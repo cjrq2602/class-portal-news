@@ -1,8 +1,251 @@
 {
  "date": "2026-11-28",
- "generated_at": 1795874348.698055,
- "count": 227,
+ "generated_at": 1795901964.1896615,
+ "count": 254,
  "items": [
+  {
+   "id": "2915fb7fccd3ed28",
+   "source": "Hacker News",
+   "title": "Silently degrading the model's capabilities IS sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 417 # Comments: 146",
+   "published_at": 1795881354.0,
+   "published_bj": "2026-11-28 23:55"
+  },
+  {
+   "id": "a462e8e7c4010b01",
+   "source": "Solidot",
+   "title": "图书作者指控英伟达做种盗版电子书",
+   "url": "https://www.solidot.org/story?sid=86020",
+   "summary": "图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。图书作者还指出，英伟达通过一个包含 2.5 亿页内容的 PDF Extraction Project 项目与包括 Adobe 在内的商业合作伙伴共享盗版书籍。这些内容部分来自影子图书馆。英伟达此举是为了从 PDF 文件中提取 token 去构建差异化模型，它还将 PDF 提取功能整合进 NeMo 管线让客户能利用其 PDF 内容。",
+   "published_at": 1795880227.0,
+   "published_bj": "2026-11-28 23:37"
+  },
+  {
+   "id": "b92f8de355dd01be",
+   "source": "cnBeta",
+   "title": "光盘技术奠基人詹姆斯·拉塞尔逝世 享年95岁",
+   "url": "https://www.cnbeta.com.tw/articles/science/1588356.htm",
+   "summary": "美国物理学家詹姆斯·T·拉塞尔日前在华盛顿州贝尔维尤平静离世，享年95岁。他的家人证实了这一消息。拉塞尔在20世纪60年代至70年代初发明了首个数字光学记录与回放系统，为CD、DVD和蓝光光盘技术奠定了基础，也推动音乐、电影和数据存储迈入数字化时代。 阅读全文",
+   "published_at": 1795879319.0,
+   "published_bj": "2026-11-28 23:21"
+  },
+  {
+   "id": "3b7408e5a853109e",
+   "source": "IT之家",
+   "title": "华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评",
+   "url": "https://www.ithome.com/1/034/026.htm",
+   "summary": "IT之家 11 月 28 日消息，首款为 AI 而生的鸿蒙手机 —— 华为星芒 OSTA O1 Pro 已于 11 月 20 日下午正式发布 ，叠加国补后 4999 元起。华为星芒品牌总经理刘赫也已开通微博，持续解答网友疑惑。 ▲ IT之家开箱：华为全新子品牌星芒 OSTA O1 Pro 手机实拍 针对近日关于星芒 OSTA O1 Pro 开售 3 天首销激活销量约 4700 台的爆料，刘赫回应：“ 呵呵，不予置评。 ” 参考IT之家此前报道，OSTA O1 Pro 提供星芒紫、星云白、星空黑三款配色；配备一块 6.39 英寸 16:9.5 比例 1.5K LTPS 直屏；后置 200Mp 1",
+   "published_at": 1795879298.0,
+   "published_bj": "2026-11-28 23:21"
+  },
+  {
+   "id": "e34e121f997f0bb2",
+   "source": "cnBeta",
+   "title": "盖茨警告：开放权重AI或引发网络攻击浪潮 呼吁美国政府决定是否放行",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588354.htm",
+   "summary": "微软联合创始人比尔·盖茨近日就人工智能的安全风险发出严厉警告。他在接受《金融时报》采访时表示，开放权重AI模型正变得越来越强大，可能导致针对银行、医院和电网的网络攻击“急剧增加”，因为攻击者可以移除模型中的监控和安全防护措施。盖茨认为，修复这些关键服务背后存在漏洞的软件大约需要五年时间，而美国政府应当决定是否允许开放权重模型继续存在。 阅读全文",
+   "published_at": 1795879288.0,
+   "published_bj": "2026-11-28 23:21"
+  },
+  {
+   "id": "ac4414deb1c4afce",
+   "source": "IT之家",
+   "title": "消息称宝马 ALPINA 中文名为“阿尔宾纳”，首款车型 2027 年可体验",
+   "url": "https://www.ithome.com/1/034/025.htm",
+   "summary": "IT之家 11 月 28 日消息，据博主 @汽车志 今日分享消息，BMW ALPINA 官方中文名为宝马阿尔宾纳，未来将由宝马集团工厂直接生产。 据其透露，宝马阿尔宾纳 2027 年起将能够体验到首款车型，具体上市时间及产品规划近期公布。品牌定位方面，该系列区别于 BMW M 追求赛道极限与操控，ALPINA 更注重高速巡航、长途舒适性与豪华体验。 此外，宝马 ALPINA 标志性车身配色、20 辐轮毂、椭圆形双出排气、经典车身装饰线条都将得到传承。 IT之家注意到，宝马中国于今年 1 月宣布，BMW ALPINA 将作为宝马集团旗下专属独立品牌全新登场。宝马中国 5 月正式发布 Vision",
+   "published_at": 1795879020.0,
+   "published_bj": "2026-11-28 23:17"
+  },
+  {
+   "id": "b39e19777cee0aac",
+   "source": "cnBeta",
+   "title": "土星卫星冰粒或藏外星生命线索",
+   "url": "https://www.cnbeta.com.tw/articles/science/1588352.htm",
+   "summary": "如果土星卫星土卫二上存在生命，那么几粒飞入太空的冰也许就能提供线索。土卫二厚厚冰壳之下存在一片全球性海洋。在月球南极附近，水通过冰层裂缝逃逸，喷射出蒸气和冰粒，形成高达数百英里的羽流，其中一些冰粒补充了土星的E环。 阅读全文",
+   "published_at": 1795878922.0,
+   "published_bj": "2026-11-28 23:15"
+  },
+  {
+   "id": "8cd1e556dc16da39",
+   "source": "cnBeta",
+   "title": "法国农村青少年现在可开微型电动车上学 无需驾照",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588350.htm",
+   "summary": "在法国农村，十几岁的青少年如今可以开着一辆最高时速45公里、无需驾照的电动车去上学。这类车辆被归类为机动四轮车或四轮轻便摩托车，过去主要面向年长的农村驾驶者，如今已发展成一个快速增长的电动细分市场，青少年成为主要客户群体之一。这一转变可以追溯到一款车——雪铁龙Ami，以及欧盟推动轻便摩托车和小型踏板车退出市场的法规。 阅读全文",
+   "published_at": 1795878887.0,
+   "published_bj": "2026-11-28 23:14"
+  },
+  {
+   "id": "e887250d4524ab87",
+   "source": "cnBeta",
+   "title": "天文学家首次实时观测到恒星吞噬伴星全过程",
+   "url": "https://www.cnbeta.com.tw/articles/science/1588348.htm",
+   "summary": "在仙女座星系边缘，一场持续数年的宇宙“吞并”事件被天文学家完整记录。两颗恒星曾相互绕行数千年，直到较小的那颗擦过伴星膨胀的外层，并在短短七个轨道周期、约七年后被完全吞没。合并后的天体被研究团队昵称为“包”（Bao），相关研究已发表在《自然》杂志上。 阅读全文",
+   "published_at": 1795878827.0,
+   "published_bj": "2026-11-28 23:13"
+  },
+  {
+   "id": "b28ec2e30ab9249f",
+   "source": "cnBeta",
+   "title": "超大质量黑洞驱动的遥远星系出现异常辐射 难以用主流理论解释",
+   "url": "https://www.cnbeta.com.tw/articles/science/1588346.htm",
+   "summary": "天文学家对一个遥远耀变体进行了近二十年的持续观测，发现其辐射变化模式难以用目前主流理论解释。这项研究由波兰科学院核物理研究所与海德堡大学的科研人员合作完成，观测对象是位于南天星座南鱼座方向、距离地球约15亿光年的耀变体PKS 2155-304。 阅读全文",
+   "published_at": 1795878570.0,
+   "published_bj": "2026-11-28 23:09"
+  },
+  {
+   "id": "056aca777c3fc4e1",
+   "source": "cnBeta",
+   "title": "Product(Red)版HomePod mini提前现身商店货架",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588344.htm",
+   "summary": "苹果Product(Red)系列的回归似乎比预期更早开始，一些商店在官方发布前就已将特别配色的HomePod mini 2摆上货架。苹果在中断两年后重新推出Product(Red)系列，预计将带来多款采用该配色的产品。尽管苹果尚未正式确认任何新品发布，但其中一款产品似乎已经提前出现在商店货架上。 阅读全文",
+   "published_at": 1795878520.0,
+   "published_bj": "2026-11-28 23:08"
+  },
+  {
+   "id": "82d6929f08a59201",
+   "source": "cnBeta",
+   "title": "马斯克再谈SpaceX算力租赁 嘲讽对手是“慢吞吞的伪超大规模厂商”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588342.htm",
+   "summary": "过去几天，埃隆·马斯克多次声称，人工智能公司Anthropic正考虑从SpaceX租用更多算力。这一说法遭到研究机构SemiAnalysis机构业务团队近期报告的质疑。尽管如此，马斯克仍选择加倍下注。这位SpaceX掌门人表示，Google也打算扩大从该公司租用的算力，同时将竞争对手中的超大规模云厂商贬称为“慢吞吞的家伙”，并称用“伪超大规模厂商”来形容它们更准确。 阅读全文",
+   "published_at": 1795878446.0,
+   "published_bj": "2026-11-28 23:07"
+  },
+  {
+   "id": "7c0798bb0839183a",
+   "source": "Solidot",
+   "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+   "url": "https://www.solidot.org/story?sid=86019",
+   "summary": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。公钥加密是互联网应用安全的基础，它所依赖的数学问题对传统计算机而言几乎不可能在合理的时间内解决。如果一种算法能在多项式时间内解决这些问题，情况将会彻底改变，互联网所依赖的安全基础可能随之动摇。最坏的情况将是 P = NP 被证明",
+   "published_at": 1795878233.0,
+   "published_bj": "2026-11-28 23:03"
+  },
+  {
+   "id": "5328d91f2684c749",
+   "source": "IT之家",
+   "title": "长安汽车预计全年海外销量突破 100 万辆，计划到 2030 年海外销量突破 200 万",
+   "url": "https://www.ithome.com/1/034/023.htm",
+   "summary": "IT之家 11 月 28 日消息，据新浪汽车，在 2026 广州车展，长安汽车品牌部总经理赵春艳透露 2026 年长安出海规模将突破 100 万辆。 出海业务上，长安已完成年初出海目标，1‑10 月长安海外销量 83 万辆，同比增长 58.7%， 预计全年海外销量突破 100 万 。采用多品牌分层出海，阿维塔主攻高端、深蓝面向科技年轻群体，长安启源与 V 标燃油车覆盖主流市场。 此外， 长安计划到 2030 年，长安海外销量突破 200 万辆 ，海外销量占比 50%。 据IT之家此前报道， 长安汽车 10 月汽车销量 23.38 万辆 ；其中 海外销量 102,400 辆 ，同比增长 77.3",
+   "published_at": 1795877840.0,
+   "published_bj": "2026-11-28 22:57"
+  },
+  {
+   "id": "0a63d4c737174e75",
+   "source": "IT之家",
+   "title": "美国航空公司两架客机发生擦碰事故，其中一架客机的翼梢小翼撞断",
+   "url": "https://www.ithome.com/1/034/022.htm",
+   "summary": "IT之家 11 月 28 日消息，据央视新闻今日报道，美国航空公司两架客机 27 日在罗纳德 · 里根华盛顿国家机场发生机翼擦碰事故， 其中一架客机的翼梢小翼撞断 ，所幸没有人员伤亡。 报道提到，这两架客机机型均为波音 737，航班号分别是 638 和 2152，一架目的地为达拉斯，另一架计划飞往芝加哥。 事故发生在客机滑行前往跑道期间。空管无线电通话录音显示，638 航班于 27 日 17 时许准备起飞时，机长报告说该机位置略微越过了等待线， 机翼与紧随其后的一架客机发生擦碰 。 其中一架飞机上的一名乘客回忆说：“撞击感非常强烈。”这名乘客说：“起初飞机晃动时，好几个人发出了惊呼。随后大家纷",
+   "published_at": 1795877730.0,
+   "published_bj": "2026-11-28 22:55"
+  },
+  {
+   "id": "4d36cf48100381cd",
+   "source": "Hacker News",
+   "title": "Physics Breakthrough Simulator",
+   "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+   "summary": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 130 # Comments: 49",
+   "published_at": 1795877565.0,
+   "published_bj": "2026-11-28 22:52"
+  },
+  {
+   "id": "e7a128d0767bce14",
+   "source": "IT之家",
+   "title": "韩国总理韩成淑敦促三星、SK 海力士扩大招聘，提供更多实习与实操机会",
+   "url": "https://www.ithome.com/1/034/020.htm",
+   "summary": "IT之家 11 月 28 日消息，据韩联社 11 月 28 日报道，韩国国务总理韩成淑当日在首尔广津区出席第一届“青年未来演唱会”（就业・创业篇）， 要求三星电子、SK 海力士等大企业扩大招聘 。 IT之家从报道获悉，韩成淑走访了现场 34 家机构的招聘咨询展位。她向三星电子有关负责人询问明年计划招聘多少新员工，并表示“ 三星是大家都想去的公司，请多招一些人 ”，还希望三星在实习等环节提供更多实际工作体验的机会。 对 SK 海力士，她询问明年招聘计划是否已经确定，并称“多招一些会更好”；对 NAVER，她表示“明年也请认真准备”。 在与青年的对话环节，韩成淑表示，企业今后恐怕不会再花时间培训员",
+   "published_at": 1795876349.0,
+   "published_bj": "2026-11-28 22:32"
+  },
+  {
+   "id": "aaf35700c1cba5ac",
+   "source": "IT之家",
+   "title": "【视频】风云概念车 AURA 首次亮相，理工男奇瑞风云开始聊审美",
+   "url": "https://www.ithome.com/1/034/019.htm",
+   "summary": "广州车展很难记住谁是谁，但风云AURA概念车一眼忘不掉：猎豹蓄力的低趴侧面、瓷器感车漆、珠宝级按键阻尼，把浪漫藏进每一处细节。 点击关注IT之家视频号",
+   "published_at": 1795876159.0,
+   "published_bj": "2026-11-28 22:29"
+  },
+  {
+   "id": "f8f6fcf2f64687cf",
+   "source": "IT之家",
+   "title": "雷军回应初代小米用户催更 18 标准版：非常感动，仿佛回到了 15 年前小米手机刚刚发布",
+   "url": "https://www.ithome.com/1/034/017.htm",
+   "summary": "IT之家 11 月 28 日消息，小米创始人、董事长兼 CEO 雷军昨日发文，披露了其 11 月 26 日前往微博公司参观学习的行程。 据微博数码消息，雷军到访新浪微博总部时， 遇到了小米 1 老用户现场催更小米 18 。 IT之家注意到，雷军今日发文，回应了此次“催更”事件： 前几天，我到微博公司参观，有位微博员工拿出他的小米手机 1，还带着蒙德里安艺术家后盖，请我签字。 那一瞬间，我真的非常感动，仿佛回到了 15 年前小米手机刚刚发布 。 值得一提的是，雷军微博还带上了“小米 18”这一话题， 或暗示新机将至 。 据IT之家今日早些时候报道，小米官方已经在小米商城、京东、天猫等平台开启小米",
+   "published_at": 1795875270.0,
+   "published_bj": "2026-11-28 22:14"
+  },
+  {
+   "id": "fce66643e63fcf3e",
+   "source": "Hacker News",
+   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "url": "https://github.com/RiccardoSottini/AffrescoUI",
+   "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 69 # Comments: 63",
+   "published_at": 1795874979.0,
+   "published_bj": "2026-11-28 22:09"
+  },
+  {
+   "id": "272f5e89eae30ec5",
+   "source": "cnBeta",
+   "title": "《GTA6》208GB PC整合包引关注 最低需要32GB内存",
+   "url": "https://www.cnbeta.com.tw/articles/game/1588340.htm",
+   "summary": "一款未经官方授权、容量高达208.62GB的《GTA6》Windows版整合包，据称已经开始在俄罗斯文件分享网站流传。该版本基于此前泄露的Xbox游戏文件，并借助VIctory兼容层运行。不过，它对电脑硬件的要求相当高，实际运行表现也不尽如人意，同时还存在不容忽视的安全风险。 阅读全文",
+   "published_at": 1795874950.0,
+   "published_bj": "2026-11-28 22:09"
+  },
+  {
+   "id": "629e8b52809a9f19",
+   "source": "cnBeta",
+   "title": "《GTA6》首次更新后 PS5和PS5 Pro玩家反映画面缩水",
+   "url": "https://www.cnbeta.com.tw/articles/game/1588338.htm",
+   "summary": "《GTA6》首次更新的补丁说明中并未提及任何画面或性能调整，但部分PS5和PS5 Pro玩家认为，游戏更新至01.002.002版本后，物体细节和光照效果出现了明显缩水。考虑到游戏对硬件性能的要求较高，Rockstar或许正在尝试降低画面负载，以减轻主机的运行压力。 阅读全文",
+   "published_at": 1795874921.0,
+   "published_bj": "2026-11-28 22:08"
+  },
+  {
+   "id": "3ddc4284a2d87d1d",
+   "source": "TechCrunch",
+   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+   "published_at": 1795874400.0,
+   "published_bj": "2026-11-28 22:00"
+  },
+  {
+   "id": "01037fb8abd6ec97",
+   "source": "IT之家",
+   "title": "上汽奥迪 E7X 将成奥迪全球首个 L3 车型，搭载 Momenta R7 世界模型",
+   "url": "https://www.ithome.com/1/034/016.htm",
+   "summary": "IT之家 11 月 28 日消息，麻辣车评官方微博今日发文称，在 2026 广州车展上，上汽奥迪营销事业部副总经理谢施奇接受媒体采访时表示，上汽奥迪对 Momenta 的要求最高 —— 既要智能，也要安全和操控；R7 因激光雷达、后轮转向、quattro 四驱及从中国场景定义底层架构而差异化。 谈到奥迪 E7X 车型，他表示目前新车带 R7 已经能够实现端到端、极限泊车可用；并已申请 L3 路测，法规允许后将首批落地， 成为奥迪全球首个 L3 车型 ，也会是 Momenta 首发的 L3。 IT之家注意到，上汽奥迪 AUDI E7X 于今年 5 月上市，全系标配前双叉臂独立悬挂、奥迪助手，可选",
+   "published_at": 1795874398.0,
+   "published_bj": "2026-11-28 21:59"
+  },
+  {
+   "id": "a7e46d04382f84bb",
+   "source": "IT之家",
+   "title": "联想来酷外骨骼机器人行者 ONE 开售：穿戴式助行设备、1.8kg 镁合金机身，6999 元",
+   "url": "https://www.ithome.com/1/034/015.htm",
+   "summary": "IT之家 11 月 28 日消息，联想来酷外骨骼机器人行者 ONE 今日正式开售， 售价 6999 元 。 这款产品是一款面向老人出行、户外徒步、上下楼锻炼场景的穿戴式助行设备，采用 1.8kg 镁合金机身，帮助缓解下肢行走负担。 动力方面，来酷行者 ONE 采用双髋独立驱动设计，单边输出 19N·m、双边合计 38N·m 峰值扭矩，峰值功率达 900W，助行效率 ≥45%，可在爬楼、户外登山等场景下降低体能消耗。 机身结构上，产品前后活动角度 ≥170°、侧向活动角度 ≥20°，反向阻尼 &lt;1N·m；采用人体工学 3 点舒适承托设计帮助分散局部压力，3 点扣锁 15 秒即可利落穿脱。 ",
+   "published_at": 1795874119.0,
+   "published_bj": "2026-11-28 21:55"
+  },
+  {
+   "id": "b40f7b94e562a25e",
+   "source": "IT之家",
+   "title": "华为 MateBook Fold S 获鸿蒙 HarmonyOS 7.0.0.109SP29 升级，支持运行 Linux 环境等",
+   "url": "https://www.ithome.com/1/034/014.htm",
+   "summary": "IT之家 11 月 28 日消息，华为官方宣布，HUAWEI MateBook Fold S 鸿蒙小折叠电脑开启了鸿蒙 HarmonyOS 7.0.0.109SP29 版本升级推送。据介绍，本次更新个性外显支持 AI 创作、上传 GIF 动图等方式设置，并预置了“融合开发引擎”应用等。 IT之家附华为 MateBook Fold S 此次更新内容如下： 【个性外显】 1. 支持使用 AI 创作、上传 GIF 动图等方式设置个性外显 (设置&gt; 桌面和个性化 &gt; 个性外显 &gt; 点“+”号图标) 2. 支持小艺圈选快捷设置，使用小艺圈选截图喜欢的照片，选择“贴到外屏显示”，即兴创作",
+   "published_at": 1795873751.0,
+   "published_bj": "2026-11-28 21:49"
+  },
+  {
+   "id": "49beb16fe82aa099",
+   "source": "Solidot",
+   "title": "能在PC上启动的 Lisp machine 仅 7KB 还带个打方块",
+   "url": "https://www.solidot.org/story?sid=86018",
+   "summary": "Nala Ginrut 写道： 周末闲来无事，我让claude把我的AnimulaVM移植到PC上，Animula是目前唯一产品级能运行在10KB内存MCU里的lisp machine。 结果claude花了20分钟用汇编写了个微缩版本，可以在PC上直接启动并且进入打方块游戏，游戏是用Scheme写的，用我的Laco编译器编译的。理论上如果bios支持legacy CSM的话，是可以直接把这7KB镜像烧入软盘或者U盘直接启动的，否则只能在qemu上启动。 我认为这是AI试图挑战old-school hacker的一次例证，如果再这么搞下去，感觉人类快要完蛋了。 总之各位少年，在人类完蛋之前不打",
+   "published_at": 1795872849.0,
+   "published_bj": "2026-11-28 21:34"
+  },
   {
    "id": "787366c9eac361ea",
    "source": "IT之家",

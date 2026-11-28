@@ -1,7 +1,7 @@
 {
  "date": "2026-11-27",
- "generated_at": 1795874348.7025843,
- "count": 327,
+ "generated_at": 1795901964.1944747,
+ "count": 329,
  "items": [
   {
    "id": "413ebb4c5215ad90",
@@ -179,6 +179,15 @@
    "source": "InfoQ中文",
    "title": "Netflix Titus为容器增加单租户VM隔离",
    "url": "https://www.infoq.cn/article/QqEgs5GtC5gbwqcV5OSR?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1795788000.0,
+   "published_bj": "2026-11-27 22:00"
+  },
+  {
+   "id": "df3e57d448453ed1",
+   "source": "InfoQ中文",
+   "title": "Snowflake 实时分析：流式摄取、实时更新与低延迟查询 ｜ 技术趋势",
+   "url": "https://www.infoq.cn/article/oCd3rsle0TZvPLRwRdXY?utm_source=rss&utm_medium=article",
    "summary": "点击查看原文>",
    "published_at": 1795788000.0,
    "published_bj": "2026-11-27 22:00"
@@ -674,6 +683,15 @@
    "source": "InfoQ中文",
    "title": "iOS 应用诡异崩溃始终无法复现！连测近 10 个版本，Apple 一个隐藏的线程约束坑了开发者",
    "url": "https://www.infoq.cn/article/dgyrhBUSBtDo85O5cXiU?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1795773600.0,
+   "published_bj": "2026-11-27 18:00"
+  },
+  {
+   "id": "ec9b985a7455a94c",
+   "source": "InfoQ中文",
+   "title": "让数据跟上 AI 的步伐：智能体时代的数据工程革新 ｜ 技术趋势",
+   "url": "https://www.infoq.cn/article/UHAMyAekF5XtgIXbiLBL?utm_source=rss&utm_medium=article",
    "summary": "点击查看原文>",
    "published_at": 1795773600.0,
    "published_bj": "2026-11-27 18:00"
