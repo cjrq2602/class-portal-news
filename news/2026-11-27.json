@@ -1,7 +1,7 @@
 {
  "date": "2026-11-27",
- "generated_at": 1795940521.811283,
- "count": 329,
+ "generated_at": 1795949974.2273324,
+ "count": 331,
  "items": [
   {
    "id": "413ebb4c5215ad90",
@@ -2749,6 +2749,15 @@
    "published_bj": "2026-11-27 05:16"
   },
   {
+   "id": "3dcda8e13e2dc2e7",
+   "source": "Hacker News",
+   "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+   "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+   "summary": "Article URL: https://spectrum.ieee.org/hair-dye-eeg-electroencephalography Comments URL: https://news.ycombinator.com/item?id=50659844 Points: 56 # Comments: 14",
+   "published_at": 1795727292.0,
+   "published_bj": "2026-11-27 05:08"
+  },
+  {
    "id": "3f0d356118a29b12",
    "source": "Hacker News",
    "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
@@ -2873,6 +2882,15 @@
    "summary": "IT之家 11 月 27 日消息，Valve 官方宣布，为迎接黑色星期五购物季，Steam 对“折扣与活动”页面进行了改版升级。 虽然 Steam 平台本身并未举办官方的黑色星期五特卖活动，但开发者与发行商正自发地在即日起至 11 月 30 日期间为各类游戏推出折扣优惠，Steam 同步为该页面换上了黑五主题装饰。 此次更新不仅涉及页面外观，还调整了内容展示方式。用户打开页面后，可以看到系统根据个人兴趣提供的个性化游戏推荐，同时结合当前热门游戏以及人气正在上升的内容，展示相关游戏和类别。 Steam 确认，黑色星期五主题装饰将于 11 月 30 日（太平洋时间）撤下，但此次页面体验改进不会随之",
    "published_at": 1795717851.0,
    "published_bj": "2026-11-27 02:30"
+  },
+  {
+   "id": "c3508abf788df85d",
+   "source": "Hacker News",
+   "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+   "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+   "summary": "Article URL: https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18 Comments URL: https://news.ycombinator.com/item?id=50658063 Points: 112 # Comments: 32",
+   "published_at": 1795717521.0,
+   "published_bj": "2026-11-27 02:25"
   },
   {
    "id": "7489b2f851dcd223",
