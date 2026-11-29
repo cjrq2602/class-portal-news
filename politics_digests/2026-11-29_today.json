@@ -1,0 +1,241 @@
+{
+ "type": "today",
+ "date": "2026-11-29",
+ "window": {
+  "start_ts": 1795881600.0,
+  "end_ts": 1795914000.0
+ },
+ "generated_at": 1795940523.8681784,
+ "generator": "action",
+ "news_count": 8,
+ "keywords": [
+  "九合",
+  "人被",
+  "台北",
+  "台灣",
+  "合一",
+  "市長",
+  "萬安",
+  "蔣萬",
+  "連任",
+  "選舉"
+ ],
+ "points": [
+  {
+   "text": "【台北】台灣2026年「九合一」地方選舉與核電政策公投案投票結束，BBC中文邀請專家學者點評，並連線選後集會現場，與你緊貼開票過程",
+   "keyword": "台北",
+   "news_ids": [
+    "ddec917cc29a4aae"
+   ],
+   "refs": [
+    {
+     "id": "ddec917cc29a4aae",
+     "title": "台灣「九合一」選舉BBC視像直播：蔣萬安台北連任 藍綠六都市長平分秋色",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/cwkgry00vk48o/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1795898645.0
+    }
+   ]
+  },
+  {
+   "text": "【人被】中新网陕西兴平11月29日电 (记者 张一辰 杨英琦)陕西兴平市牵手希望小学相关负责人涉嫌诈骗案近日引发社会关注",
+   "keyword": "人被",
+   "news_ids": [
+    "270d5d94dfcda6e1"
+   ],
+   "refs": [
+    {
+     "id": "270d5d94dfcda6e1",
+     "title": "陕西兴平一民办小学“卖惨骗捐”：4人被逮捕 5人被立案审查",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739477.shtml",
+     "published_at": 1795913273.0
+    }
+   ]
+  },
+  {
+   "text": "美国纽约举行第100届梅西百货感恩节大游行",
+   "keyword": "",
+   "news_ids": [
+    "fe5a027393d38d28"
+   ],
+   "refs": [
+    {
+     "id": "fe5a027393d38d28",
+     "title": "美国纽约举行第100届梅西百货感恩节大游行",
+     "source": "中新网即时",
+     "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-29/1211908.shtml",
+     "published_at": 1795913692.0
+    }
+   ]
+  },
+  {
+   "text": "中新网海口11月29日电 (记者 王子谦)28日举行的“高标准建设海南自由贸易港”(西安市)专场新闻发布会上，海南省委常委、宣传部部长，省委新闻",
+   "keyword": "",
+   "news_ids": [
+    "45320f0ff5c28b82"
+   ],
+   "refs": [
+    {
+     "id": "45320f0ff5c28b82",
+     "title": "海南自贸港封关近一年 整体运行平稳有序",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739479.shtml",
+     "published_at": 1795913159.0
+    }
+   ]
+  },
+  {
+   "text": "中新社比利时布吕热莱特11月28日电 (记者 德永健)来自中国四川的成年雌性大熊猫“冉冉”28日抵达比利时，正式开启旅外新生活",
+   "keyword": "",
+   "news_ids": [
+    "43196ee5caa36bef"
+   ],
+   "refs": [
+    {
+     "id": "43196ee5caa36bef",
+     "title": "大熊猫“冉冉”抵达比利时开启旅外新生活",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739472.shtml",
+     "published_at": 1795911403.0
+    }
+   ]
+  },
+  {
+   "text": "中新网北京11月29日电(记者 李京统)中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行",
+   "keyword": "",
+   "news_ids": [
+    "1c519f76cb557d45"
+   ],
+   "refs": [
+    {
+     "id": "1c519f76cb557d45",
+     "title": "2027国考今日开考：345万人报名过审，报录比97：1",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739467.shtml",
+     "published_at": 1795883394.0
+    }
+   ]
+  },
+  {
+   "text": "据以色列方面28日消息，由美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺夫向以色列看守政府总理内塔尼亚胡施压，督促其落实加沙停火协议",
+   "keyword": "",
+   "news_ids": [
+    "9deb42f4009e81c0"
+   ],
+   "refs": [
+    {
+     "id": "9deb42f4009e81c0",
+     "title": "美方被曝正施压以色列落实加沙停火协议",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739466.shtml",
+     "published_at": 1795883296.0
+    }
+   ]
+  },
+  {
+   "text": "【台灣】台灣「九合一」地方選舉順利落幕，全台選民投票選出11,051名地方公職人員，並同步針對全國性公民投票第22案「廢除非核家園」進行投票",
+   "keyword": "台灣",
+   "news_ids": [
+    "3c9b48fb464a94c6"
+   ],
+   "refs": [
+    {
+     "id": "3c9b48fb464a94c6",
+     "title": "台灣「九合一」地方選舉順利落幕：沈伯洋承認敗選 蔣萬安連任台北市長",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1795890065.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-11-29 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 8 条新闻，来自 3 家媒体。整体没有压倒性的单一主线，更像是几条线索并行推进。"
+   },
+   {
+    "kind": "section",
+    "heading": "直播",
+    "text": "先看「直播」。台灣2026年「九合一」地方選舉與核電政策公投案投票結束，BBC中文邀請專家學者點評，並連線選後集會現場，另有 1 条消息指向同一话题。对普通用户来说，政策带来的变化通常滞后半年到一年，但方向一旦确定就很难逆转。",
+    "news_ids": [
+     "ddec917cc29a4aae"
+    ],
+    "refs": [
+     {
+      "id": "ddec917cc29a4aae",
+      "title": "台灣「九合一」選舉BBC視像直播：蔣萬安台北連任 藍綠六都市長平分秋色",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cwkgry00vk48o/trad?at_medium=RSS&at_campaign=rss",
+      "published_at": 1795898645.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "审查",
+    "text": "与此同时「审查」。中新网陕西兴平11月29日电 (记者 张一辰 杨英琦)陕西兴平市牵手希望小学相关负责人涉嫌诈骗案近日引发社会关注…。规则一旦落地，短期会抬高合规成本，中期则会把不合规的玩家清出场，头部反而受益。",
+    "news_ids": [
+     "270d5d94dfcda6e1"
+    ],
+    "refs": [
+     {
+      "id": "270d5d94dfcda6e1",
+      "title": "陕西兴平一民办小学“卖惨骗捐”：4人被逮捕 5人被立案审查",
+      "source": "中新网要闻",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739477.shtml",
+      "published_at": 1795913273.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "美国纽约举行第100届梅西百货感",
+    "text": "另一个值得注意的方向是「美国纽约举行第100届梅西百货感」。美国纽约举行第100届梅西百货感恩节大游行…。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "fe5a027393d38d28"
+    ],
+    "refs": [
+     {
+      "id": "fe5a027393d38d28",
+      "title": "美国纽约举行第100届梅西百货感恩节大游行",
+      "source": "中新网即时",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-29/1211908.shtml",
+      "published_at": 1795913692.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "海南自贸港封关近一年 整体运行平",
+    "text": "相比之下「海南自贸港封关近一年 整体运行平」。中新网海口11月29日电 (记者 王子谦)28日举行的“高标准建设海南自由贸易港”(西安市)专场新闻发布会上，海南省委常委、宣传部部长，省委新闻发言人王斌说。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "45320f0ff5c28b82"
+    ],
+    "refs": [
+     {
+      "id": "45320f0ff5c28b82",
+      "title": "海南自贸港封关近一年 整体运行平稳有序",
+      "source": "中新网要闻",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739479.shtml",
+      "published_at": 1795913159.0
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "整体看，这个时段的新闻还处在「消息多、结论少」的阶段，与其急着下判断，不如盯住接下来一两周有没有可验证的后续动作。"
+   }
+  ],
+  "word_count": 562
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-11-29 00:00",
+  "end": "2026-11-29 09:00"
+ }
+}

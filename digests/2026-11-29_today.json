@@ -1,0 +1,374 @@
+{
+ "type": "today",
+ "date": "2026-11-29",
+ "window": {
+  "start_ts": 1795881600.0,
+  "end_ts": 1795914000.0
+ },
+ "generated_at": 1795940523.7546213,
+ "generator": "action",
+ "news_count": 49,
+ "keywords": [
+  "ai",
+  "of",
+  "show",
+  "the",
+  "hn",
+  "is",
+  "美国",
+  "for",
+  "gta",
+  "on"
+ ],
+ "points": [
+  {
+   "text": "【of】Article URL: https://github",
+   "keyword": "of",
+   "news_ids": [
+    "9d79aadd408bacd7"
+   ],
+   "refs": [
+    {
+     "id": "9d79aadd408bacd7",
+     "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+     "source": "Hacker News",
+     "url": "https://github.com/Zabaca/peat",
+     "published_at": 1795905560.0
+    }
+   ]
+  },
+  {
+   "text": "【of】Hey all! For the past few weeks, I've been working on a tiny replica of ",
+   "keyword": "of",
+   "news_ids": [
+    "e939f217e0468011"
+   ],
+   "refs": [
+    {
+     "id": "e939f217e0468011",
+     "title": "Show HN: I made a tiny live replica of SFO",
+     "source": "Hacker News",
+     "url": "https://tinysfo.com/",
+     "published_at": 1795897177.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 11 月 29 日消息，据《商业内幕》今天（29 日）凌晨报道，美国陆军瞄准了一项有望带来可观收益的业务： AI 数据中心 ",
+   "keyword": "ai",
+   "news_ids": [
+    "6076b794c2aa17d9"
+   ],
+   "refs": [
+    {
+     "id": "6076b794c2aa17d9",
+     "title": "美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/041.htm",
+     "published_at": 1795910168.0
+    }
+   ]
+  },
+  {
+   "text": "【the】A new sports app is looking to change the way fans engage with women’s s",
+   "keyword": "the",
+   "news_ids": [
+    "849e3c13376fb9ff"
+   ],
+   "refs": [
+    {
+     "id": "849e3c13376fb9ff",
+     "title": "This new sports app is designed specifically for women’s sports",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+     "published_at": 1795884219.0
+    }
+   ]
+  },
+  {
+   "text": "【斯拉】IT之家 11 月 29 日消息，特斯拉目前已在得克萨斯州注册了超过 1000 辆 Cybercab",
+   "keyword": "斯拉",
+   "news_ids": [
+    "637392390f500a84"
+   ],
+   "refs": [
+    {
+     "id": "637392390f500a84",
+     "title": "特斯拉 Cybercab 得州注册量突破 1000 辆，感恩节单日注册 285 辆创纪录",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/037.htm",
+     "published_at": 1795909045.0
+    }
+   ]
+  },
+  {
+   "text": "【突破】IT之家 11 月 29 日消息，PS5 越狱玩家正充分利用解密后的 R 星游戏文件，制作出能够突破 30fps 限制的《GTA 6》性能 mo",
+   "keyword": "突破",
+   "news_ids": [
+    "ac6bb3867a979e95"
+   ],
+   "refs": [
+    {
+     "id": "ac6bb3867a979e95",
+     "title": "突破性能限制，玩家在越狱 PS5 Pro 上解锁《GTA 6》4K+120fps 游戏体验",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/033.htm",
+     "published_at": 1795908000.0
+    }
+   ]
+  },
+  {
+   "text": "【美国】IT之家 11 月 29 日消息，据路透社 28 日报道，Adobe Analytics 的数据显示，美国“黑色星期五”线上消费额增长 11%，",
+   "keyword": "美国",
+   "news_ids": [
+    "f2ad0744ae09071c"
+   ],
+   "refs": [
+    {
+     "id": "f2ad0744ae09071c",
+     "title": "美国今年“黑色星期五”线上消费额增长 11%，达 131 亿美元创新高",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/043.htm",
+     "published_at": 1795910552.0
+    }
+   ]
+  },
+  {
+   "text": "【方案】IT之家 11 月 29 日消息，据华为无线网络公众号分享，在 2026 年非洲科技节（Africa Tech Festival）期间，华为与合",
+   "keyword": "方案",
+   "news_ids": [
+    "dbaa9762bfca4385"
+   ],
+   "refs": [
+    {
+     "id": "dbaa9762bfca4385",
+     "title": "上万站点落地：华为真 5G 微波回传方案获 2026 年非洲科技节“年度最佳联接解决方案”奖",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/045.htm",
+     "published_at": 1795911468.0
+    }
+   ]
+  },
+  {
+   "text": "【iphone】IT之家 11 月 29 日消息，如果你的 iPhone Duo 出现内屏开裂问题，需要留意，现阶段苹果会优先维修设备，不再直接更换整机",
+   "keyword": "iphone",
+   "news_ids": [
+    "e7160473922efead"
+   ],
+   "refs": [
+    {
+     "id": "e7160473922efead",
+     "title": "iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/042.htm",
+     "published_at": 1795910254.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "0eec503539b547a0"
+   ],
+   "refs": [
+    {
+     "id": "0eec503539b547a0",
+     "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+     "source": "Hacker News",
+     "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+     "published_at": 1795913827.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 11 月 29 日消息，据路透社报道，当地时间 28 日，欧盟委员会宣布，原定实施的部分插电式混合动力汽车排放评定规则调整将推迟至 2",
+   "keyword": "",
+   "news_ids": [
+    "0d8da56c0c330415"
+   ],
+   "refs": [
+    {
+     "id": "0d8da56c0c330415",
+     "title": "欧盟将插混汽车排放评定规则调整推迟至 2030 年，车企获政策缓冲期",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/047.htm",
+     "published_at": 1795911999.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 11 月 29 日消息，据用户反馈，华为 MateBook 鸿蒙电脑已开启 HarmonyOS 7.0.0.130 版本升级，包体大小",
+   "keyword": "",
+   "news_ids": [
+    "4f44c18536d79120"
+   ],
+   "refs": [
+    {
+     "id": "4f44c18536d79120",
+     "title": "华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.130 升级，新增远程 PC 功能",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/030.htm",
+     "published_at": 1795907217.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 11 月 29 日消息，小鹏汽车官方宣布，目前， 小鹏 X-Energy 兆瓦闪充已在中国香港投入运营 （根据此前消息，今年 9 月 ",
+   "keyword": "",
+   "news_ids": [
+    "c6e8e1dbce108331"
+   ],
+   "refs": [
+    {
+     "id": "c6e8e1dbce108331",
+     "title": "小鹏 X-Energy 兆瓦闪充在中国香港投入运营，计划三个月内建成欧洲、澳洲首座兆瓦闪充",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/028.htm",
+     "published_at": 1795905950.0
+    }
+   ]
+  },
+  {
+   "text": "Sounds like SpaceX CEO Elon Musk was not happy when he found out",
+   "keyword": "",
+   "news_ids": [
+    "4c5cd84b85923995"
+   ],
+   "refs": [
+    {
+     "id": "4c5cd84b85923995",
+     "title": "Iran reportedly used Starlink in military operations against U.S.",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+     "published_at": 1795904881.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://github",
+   "keyword": "",
+   "news_ids": [
+    "35de2a29bee01e99"
+   ],
+   "refs": [
+    {
+     "id": "35de2a29bee01e99",
+     "title": "PocketBase has moved off GitHub",
+     "source": "Hacker News",
+     "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+     "published_at": 1795903935.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-11-29 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 49 条新闻，来自 4 家媒体。把标题放在一起看，讨论主要集中在 AI、突破 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "数据中心",
+    "text": "先看「数据中心」。IT之家 11 月 29 日消息，据《商业内幕》今天（29 日）凌晨报道，美国陆军瞄准了一项有望带来可观收益的业务，另有 7 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "6076b794c2aa17d9"
+    ],
+    "refs": [
+     {
+      "id": "6076b794c2aa17d9",
+      "title": "美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/034/041.htm",
+      "published_at": 1795910168.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "突破",
+    "text": "与此同时「突破」。IT之家 11 月 29 日消息，特斯拉目前已在得克萨斯州注册了超过 1000 辆 Cybercab…，另有 3 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "637392390f500a84"
+    ],
+    "refs": [
+     {
+      "id": "637392390f500a84",
+      "title": "特斯拉 Cybercab 得州注册量突破 1000 辆，感恩节单日注册 285 辆创纪录",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/034/037.htm",
+      "published_at": 1795909045.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "性能",
+    "text": "另一个值得注意的方向是「性能」。IT之家 11 月 29 日消息，PS5 越狱玩家正充分利用解密后的 R 星游戏文件，另有 2 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "ac6bb3867a979e95"
+    ],
+    "refs": [
+     {
+      "id": "ac6bb3867a979e95",
+      "title": "突破性能限制，玩家在越狱 PS5 Pro 上解锁《GTA 6》4K+120fps 游戏体验",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/034/033.htm",
+      "published_at": 1795908000.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "创新",
+    "text": "相比之下「创新」。IT之家 11 月 29 日消息，据路透社 28 日报道，Adobe Analytics 的数据显示，美国“黑色星期五”线上消费额增长 11%。资本动作往往领先产品一年，值得盯的不是金额，而是钱最后花向了算力、场景还是补贴。",
+    "news_ids": [
+     "f2ad0744ae09071c"
+    ],
+    "refs": [
+     {
+      "id": "f2ad0744ae09071c",
+      "title": "美国今年“黑色星期五”线上消费额增长 11%，达 131 亿美元创新高",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/034/043.htm",
+      "published_at": 1795910552.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     },
+     {
+      "term": "供应链",
+      "desc": "从原材料、零部件到成品交付的整条协作链条"
+     },
+     {
+      "term": "算力",
+      "desc": "计算能力，通常用 GPU 数量和浮点性能衡量，是训练大模型的门槛"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 突破 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 620
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-11-29 00:00",
+  "end": "2026-11-29 09:00"
+ }
+}
