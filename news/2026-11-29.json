@@ -1,8 +1,404 @@
 {
  "date": "2026-11-29",
- "generated_at": 1795904768.140953,
- "count": 20,
+ "generated_at": 1795919931.1801107,
+ "count": 67,
  "items": [
+  {
+   "id": "7984c7cd7cc5127c",
+   "source": "InfoQ中文",
+   "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+   "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1795946400.0,
+   "published_bj": "2026-11-29 18:00"
+  },
+  {
+   "id": "39fce4710b0c4274",
+   "source": "InfoQ中文",
+   "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+   "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1795946400.0,
+   "published_bj": "2026-11-29 18:00"
+  },
+  {
+   "id": "cc33ad0ca124b90d",
+   "source": "InfoQ中文",
+   "title": "Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+   "url": "https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1795946400.0,
+   "published_bj": "2026-11-29 18:00"
+  },
+  {
+   "id": "82a73308308e8d6d",
+   "source": "InfoQ中文",
+   "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+   "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1795939200.0,
+   "published_bj": "2026-11-29 16:00"
+  },
+  {
+   "id": "4847955c6ee465d7",
+   "source": "IT之家",
+   "title": "现代汽车高管：力争三年内尽可能缩小与中国车企的成本差距",
+   "url": "https://www.ithome.com/1/034/066.htm",
+   "summary": "IT之家 11 月 29 日消息，据韩媒《电子新闻》报道，现代汽车集团副会长张在勋提出，要在 3 年内 尽可能缩小与中国车企的成本差距 。 张在勋 27 日在 2026 广州国际车展上说：“据我们估算，与中国车企的 成本差距在 30% 左右 。未来 3 年内，我们必须尽可能缩小差距。从配置到标准， 不全面改变就无法取胜 ，我们一直抱着这样的决心开展工作。” 在本届广州车展上，现代汽车发布了面向中国市场开发的小型 SUV“艾尼氪水星”概念车。张在勋指出：“要了解中国、借力中国，进而在中国市场赢得竞争，绝非一朝一夕就能做到。我们为此努力了 3 年多。为了赢得消费者的青睐，我们推出了售价在 2,00",
+   "published_at": 1795918207.0,
+   "published_bj": "2026-11-29 10:10"
+  },
+  {
+   "id": "a8f05a62f7330c06",
+   "source": "IT之家",
+   "title": "“武祖”接棒“炎帝”：国漫《武动乾坤》第七季今日首播，三集连发",
+   "url": "https://www.ithome.com/1/034/065.htm",
+   "summary": "IT之家 11 月 29 日消息，国漫《武动乾坤》官方微博今日宣布，“武祖”林动接棒“炎帝”萧炎， 新番今日开播，首播 3 集连发 。 《武动乾坤》第七季终极 PV： IT之家注：动漫版《武动乾坤》改编自天蚕土豆同名小说，第一季已于 2019 年 1 月播出，今年已经是连载的第七个年头。原著小说讲述了落魄林氏子弟林动，在小貂帮助下踏上修行一途为父复仇，后闯荡天玄大陆，最终踏入祖境（武祖）护佑苍生迎战异魔皇的故事。 根据原作走向，动漫第七季将迎来一段高燃剧情。同时宗派大赛结束后，主角林动三兄弟还将遭遇生死危机，并会开启“乱魔海”篇章，同时也会引出小说中的核心反派阵营“异魔族”。 以道宗之名出征宗",
+   "published_at": 1795917797.0,
+   "published_bj": "2026-11-29 10:03"
+  },
+  {
+   "id": "529ab24a32d28c61",
+   "source": "IT之家",
+   "title": "《GTA 6》每种物品交互都有三套动画，R 星游戏玩法动画总监直呼“做起来太麻烦”",
+   "url": "https://www.ithome.com/1/034/064.htm",
+   "summary": "IT之家 11 月 29 日消息，历经两次跳票，《GTA 6》终于于 11 月 19 日发售，R 星此前给出的延期理由是需要多花几个月打磨游戏。R 星游戏玩法动画总监迈克 · 琼斯近日分享的开发细节，让外界得以一窥开发团队究竟在哪些地方下了功夫。 假设露西娅刚完成一场抢劫，一手拎着旅行袋，一手拿着霰弹枪，遇到一扇紧闭的门该怎么办？如果手里拿的是饮料和三明治，又该怎么掏手机、拿其他东西？据琼斯透露， 光是解决这类问题，开发团队就花了好几个月 。 琼斯在接受 GamesRadar+ 采访时提到，开发团队甚至会琢磨角色 手里拿着饮料时该怎么开门 。比如，露西娅腾不出手时，可以背过身去，用臀部轻轻顶开",
+   "published_at": 1795917177.0,
+   "published_bj": "2026-11-29 09:52"
+  },
+  {
+   "id": "e3f5a34c63b19eec",
+   "source": "IT之家",
+   "title": "微信鸿蒙版 App 获 8.0.24.37 尝鲜升级，多人通话接入 Call Service Kit（通话服务）",
+   "url": "https://www.ithome.com/1/034/063.htm",
+   "summary": "IT之家 11 月 29 日消息，微信鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 8.0.24.37 (8394789) 版本尝鲜升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/11/28-2026/12/28。 IT之家注意到，和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶、MeoW 整理，8.0.24 版本的微信新增了如下特性： 1.设置＞朋友权限变更为通讯录权限； 2.我＞收藏＞笔记点击右上角三点新增小图模式、大图模式切换； 3.视频号＞发起直播＞更多＞互动与变现新增奖品； 4.视频号评论区左上角新增「问小微」入口（逐",
+   "published_at": 1795917090.0,
+   "published_bj": "2026-11-29 09:51"
+  },
+  {
+   "id": "1299b591857538b7",
+   "source": "IT之家",
+   "title": "分析师估算《GTA 6》发售一周多销量达 5300 万份，逼近游戏史销量前十",
+   "url": "https://www.ithome.com/1/034/062.htm",
+   "summary": "IT之家 11 月 29 日消息，一名游戏数据分析师发布消息称，《GTA 6》发售仅一周多就卖出 5300 万份，距离跻身游戏历史最高销量榜单已经非常接近。 R 星这部重磅新作发售刚过一周多，就印证了大家的预期，成为现象级大作，也创下了史上规模最大的娱乐产品首发纪录。 大家原本就预料《GTA 6》首发日销量会打破纪录，但真正的疑问在于，其能否在首发之后持续保持热度。还需要一段时间才能判断其能不能像《GTA 5》那样长期霸占销量榜单，不过一份新报告显示，发售首周过后其销量依旧强劲，距离一个里程碑节点越来越近。 X 平台上，阿利尼亚分析公司（Alinea Analytics）市场分析主管里斯 · ",
+   "published_at": 1795916513.0,
+   "published_bj": "2026-11-29 09:41"
+  },
+  {
+   "id": "0366db5778f5a636",
+   "source": "IT之家",
+   "title": "R 星：《GTA 6》荣誉系统确实借鉴了《荒野大镖客：救赎 2》",
+   "url": "https://www.ithome.com/1/034/061.htm",
+   "summary": "IT之家 11 月 29 日消息，《GTA 6》发售前不久，Rockstar North 开发负责人兼工作室联合负责人罗布 · 尼尔森接受了 Eurogamer 采访，谈到了犯罪侧写系统的设计思路。 外媒 Eurogamer 于 25 日公开的报道中提到，尼尔森表示，R 星确实从《荒野大镖客：救赎 2》的荣誉系统中汲取了灵感。不过，犯罪侧写系统 并不评判杰森和露西娅是好人还是坏人 ，而是评判两人究竟是什么样的罪犯。 据尼尔森回忆，早在 2015 年至 2016 年，工作室大部分人员还在忙于开发《荒野大镖客：救赎 2》时，一支负责《GTA 6》前期规划的小团队便有了这一想法。团队希望 丰富 NP",
+   "published_at": 1795916288.0,
+   "published_bj": "2026-11-29 09:38"
+  },
+  {
+   "id": "e6492f9f20cdb1f3",
+   "source": "IT之家",
+   "title": "金山办公陈旺：WPS 鸿蒙移动端安装量达 8219 万，PC 及平板端安装量达 600 万",
+   "url": "https://www.ithome.com/1/034/059.htm",
+   "summary": "IT之家 11 月 29 日消息，11 月 28 日，2026 开源鸿蒙技术大会在南京扬子江国际会议中心落幕。本次大会由开源鸿蒙项目群技术指导委员会（TSC）主办，华为承办，通过 1 场主论坛、20 场分论坛及创新成果展区，展示了开源鸿蒙在 AI Agent、具身智能、跨平台框架等前沿方向的最新进展。 ▲ 图源：OpenAtom OpenHarmony 开放原子开源基金会 金山办公研发总监陈旺带来《以性能突破与 AI 创新，助力办公体验再升级》实践报告。他还透露， 截至目前，WPS 鸿蒙移动端安装量达 8219 万，PC 及平板端安装量达 600 万 。 ▲ 图源：OpenAtom OpenH",
+   "published_at": 1795916278.0,
+   "published_bj": "2026-11-29 09:37"
+  },
+  {
+   "id": "9b6e656dcd34a667",
+   "source": "IT之家",
+   "title": "Kiwi Ears 带来入耳式耳机 Marcato：单 10mm 动圈，PET 振膜",
+   "url": "https://www.ithome.com/1/034/058.htm",
+   "summary": "IT之家 11 月 29 日消息，音频品牌 Kiwi Ears 当地时间 27 日推出了入耳式耳机 Marcato。这一型号采用可换线设计，配备 0.78mm 2-Pin 接口。 Marcato 尺寸小巧，拥有锌合金外壳；声学方面为单 10mm 动圈结构，配备 10mm PET 振膜。参数上，其频率响应范围 20~40,000 Hz、阻抗 18 Ω、灵敏度 104±2 dB、总谐波失真 ≤0.5%。 Kiwi Ears 表示 Marcato 的调音以还原人声为中心 ：低频响应能呈现深沉的次低频冲击力，而后是丰满的低中频，高频部分在 3kHz 处形成一个峰值。 IT之家了解到，Kiwi Ears",
+   "published_at": 1795916039.0,
+   "published_bj": "2026-11-29 09:33"
+  },
+  {
+   "id": "314132c39f0c900b",
+   "source": "IT之家",
+   "title": "联想带来 ThinkBook 14 / 16 G10 IWC 笔电，采用第 3 代英特尔酷睿处理器",
+   "url": "https://www.ithome.com/1/034/057.htm",
+   "summary": "IT之家 11 月 29 日消息，据联想 (Lenovo) 官方 PSREF 网站更新，这家企业近期推出了采用第 3 代英特尔酷睿处理器 \" Wildcat Lake \" 的 ThinkBook 14 / 16 G10 IWC 商务笔记本电脑。 ▲ ThinkBook 14 G10 IWC 两款机型均提供 1 个 DDR5-5600 的 SO-DIMM 内存插槽、 1 个 PCIe Gen4 ×4 的 M.2 2280 盘位 ，提供 2 个 USB-C 20Gbps 全功能 、 2 个 USB-A 5Gbps 、HDMI 2.1 (TMDS)、3.5mm 二合一音频插孔、1GbE RJ-45、",
+   "published_at": 1795915433.0,
+   "published_bj": "2026-11-29 09:23"
+  },
+  {
+   "id": "b6ebbee78fda0cb6",
+   "source": "IT之家",
+   "title": "三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力",
+   "url": "https://www.ithome.com/1/034/056.htm",
+   "summary": "IT之家 11 月 29 日消息，韩媒《电子新闻》今天（29 日）上午报道称，三星电子将于明年 1 月在美国拉斯维加斯举行的 CES 2027 上首次展示自主研发的人形机器人，这也是今年 7 月成立的 CEO 直属机器人体验（RX）业务推进室交出的首份成果。 三星不打算以炫目的机器人动作作为卖点，而是希望凭借机器人 在工厂执行实际作业的能力 ，迈出商业化的第一步。 26 日，三星电子董事会赴位于首尔牛眠洞的首尔研发园区，观看 RX 业务推进室的人形机器人演示，了解研发进展。演示重点展示了机器人的 全身控制能力 ，以及通过机械臂和机械手 完成物体抓取、操控等精细作业的能力 。机器人通过观察、模仿",
+   "published_at": 1795915387.0,
+   "published_bj": "2026-11-29 09:23"
+  },
+  {
+   "id": "396e82aa801eaa0c",
+   "source": "IT之家",
+   "title": "华为乾崑智驾生活圈官宣将支持全国 40 万个停车场便捷缴费，预计今年年底实现",
+   "url": "https://www.ithome.com/1/034/055.htm",
+   "summary": "IT之家 11 月 29 日消息，华为智能汽车解决方案 BU 官方微博发布视频，回顾了华为智能汽车解决方案 BU CEO 在 2026 华为乾崑生态大会上的讲话。 靳玉志宣布，华为乾崑和生态伙伴打造的乾崑智驾生活圈预计今年年底， 将支持全国 40 万个停车场的便捷缴费 。 手机和车机都能支付，出停车场时不用到处找缴费码。 1 万家洗车店可以提前预约服务 ，不用排队，用车更轻松。 支持 230 万根充电桩，在出发前可以查看充电车位状态 ，还能提前绑定账号，到了车位就能充，充完自动扣费。 另据IT之家此前报道，华为公司高级副总裁、引望公司 CEO 靳玉志在华为乾崑生态大会上披露，截至 11 月 2",
+   "published_at": 1795915325.0,
+   "published_bj": "2026-11-29 09:22"
+  },
+  {
+   "id": "d5cf7bb6af1ff6fd",
+   "source": "IT之家",
+   "title": "《GTA 6》现刷钱漏洞：几分钟可赚百万美元",
+   "url": "https://www.ithome.com/1/034/053.htm",
+   "summary": "IT之家 11 月 29 日消息，《GTA 6》出现刷钱漏洞本在预料之中，但此前流传的所谓刷钱办法其实算不上漏洞。那些热门方法大多是反复搜刮固定点位、刷出战利品，更像是游戏机制自带的小特性，并非程序 Bug。 而这次新发现的刷钱方式，明显不属于游戏的正常设计。Reddit 用户迈克尔奥萨姆（MichaelOrSum）最早发现了这个方法，几分钟就能赚到最高 100 万美元。这个办法不需要切换角色或者强制刷新战利品，只要处于第一章或第二章，找到销赃点就能操作；就算到了第三章，也有变通手段。 多数玩家建议找带绞盘的车辆，把 ATM 机拆下来刷，不过也可以沿用之前那个无限刷钱点位。核心是拿到装有赃物的",
+   "published_at": 1795915280.0,
+   "published_bj": "2026-11-29 09:21"
+  },
+  {
+   "id": "f0d95c2a0e6f5fbb",
+   "source": "IT之家",
+   "title": "PS5 版《GTA 6》更新翻车？玩家吐槽画质缩水",
+   "url": "https://www.ithome.com/1/034/052.htm",
+   "summary": "IT之家 11 月 29 日消息，《GTA 6》发售几天后就有传言，Xbox Series X 版本的表现优于 PS5 版本。依托可变刷新率技术，Xbox 版掉帧更少，流畅度更高，而 PS5 并不支持这项功能。R 星在发售数日后推送补丁，本意修复各类漏洞、闪退和小问题，但不少玩家发现 PS5 端的画面表现反而变差了。 有玩家认为，这次更新为了提升 PS5 的运行性能，牺牲了画质。不过这一说法目前还没有官方证实，需要谨慎看待。 即便如此，不少玩家十分肯定画面存在缩水。Reddit 上一名使用 PS5 Pro 的玩家表示，游戏的渲染距离有所下降，远景物体相比首发版本更加模糊。 IT之家注意到，R ",
+   "published_at": 1795914564.0,
+   "published_bj": "2026-11-29 09:09"
+  },
+  {
+   "id": "94f2345572959f58",
+   "source": "IT之家",
+   "title": "ENERMAX 推出 SPG I 850W ATX3.1 电源：标准 SFX 外形规格，金牌效率",
+   "url": "https://www.ithome.com/1/034/051.htm",
+   "summary": "IT之家 11 月 29 日消息，ENERMAX（保锐 / 安耐美）近日宣布推出 SPG I 850W ATX3.1 电源。其采用标准 SFX 外形规格， 配备全模组超软压纹线材 ，获得 80 PLUS 金牌转换效率认证。 IT之家了解到，这款电源符合 PCIe CEM 5.1 规范要求，提供 600W 12V-2×6 供电；选用工业级日系主电容；内置 92mm 尺寸 FDB 轴承风扇，负载＜50% 时噪声 16dB、 满载噪声 35dB 。 其具备 OCP、OVP、UVP、OPP、OTP、SCP 电路安全防护机制，最高工作温度 +40℃。",
+   "published_at": 1795914028.0,
+   "published_bj": "2026-11-29 09:00"
+  },
+  {
+   "id": "0eec503539b547a0",
+   "source": "Hacker News",
+   "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+   "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+   "summary": "Article URL: https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797 Comments URL: https://news.ycombinator.com/item?id=50683882 Points: 34 # Comments: 10",
+   "published_at": 1795913827.0,
+   "published_bj": "2026-11-29 08:57"
+  },
+  {
+   "id": "c5d74be474d73279",
+   "source": "IT之家",
+   "title": "R 星解读《GTA 6》道德机制：新增选择维度，预料部分玩家会排斥",
+   "url": "https://www.ithome.com/1/034/050.htm",
+   "summary": "IT之家 11 月 29 日消息，《GTA 6》里有一套完整的道德评价体系，和任务过程中造成的伤亡数量挂钩。 IT之家注意到，对于这套犯罪档案评价系统，玩家看法不一。R 星北方工作室联合负责人罗布 · 尼尔森（Rob Nelson）在近期接受 Video Games Chronicle 采访时表示，他原本很担心玩家对此的反响。尼尔森说，创作者 TGG 在早期试玩版本里发现这套机制时，他向对方说明：“它不会改变游戏的全部，只是拓宽了 GTA 可以呈现的样子。” 尼尔森认为，这套机制“为玩家打开了更多选择空间”，希望它能改变愿意体验这套玩法的玩家的游玩方式。他把它描述成一个附加系统，也预料到会有一",
+   "published_at": 1795913449.0,
+   "published_bj": "2026-11-29 08:50"
+  },
+  {
+   "id": "3ef4612d6b62769b",
+   "source": "IT之家",
+   "title": "《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降",
+   "url": "https://www.ithome.com/1/034/049.htm",
+   "summary": "IT之家 11 月 29 日消息，游戏科学创始人 / CEO、《黑神话：悟空》制作人冯骥在 27 日其个人公众号“冯骥 Yocar”发表了一篇名为《 后 AI 时代最重要的问题 》的长文。文章发出后，引发全网热议。 冯骥在文中提到，当资本可以直接拿电费去批发智力，它向普通人购买工时的必要性，便从根子上动摇了。 无论我们如何论证 AI 给普通人赋能，人类智力的总稀缺性，都大大下降了 。 他认为，AI 会给文娱内容行业带来空前的撕裂与两极分化：一面是旧时代的超级 IP 将拥有更强的马太效应（赢家通吃），一面是腰部从业者的利润微薄化乃至消失。 而 AI 的加速进化，正在掀起一场“我是不是已经没用了”",
+   "published_at": 1795912682.0,
+   "published_bj": "2026-11-29 08:38"
+  },
+  {
+   "id": "0d8da56c0c330415",
+   "source": "IT之家",
+   "title": "欧盟将插混汽车排放评定规则调整推迟至 2030 年，车企获政策缓冲期",
+   "url": "https://www.ithome.com/1/034/047.htm",
+   "summary": "IT之家 11 月 29 日消息，据路透社报道，当地时间 28 日，欧盟委员会宣布，原定实施的部分插电式混合动力汽车排放评定规则调整将推迟至 2030 年 1 月 1 日，预计此举将受到欧盟车企的欢迎。 IT之家注：该系数代表官方设定的 车辆纯电行驶里程占比 。 由于插混汽车在实际使用中的纯电行驶里程占比低于官方设定值，欧盟委员会原本希望通过调整系数， 使排放评定结果更贴近实际情况 。造成实际排放量与官方数据存在差距的主要原因之一，是车主 没有像官方预期的那样频繁充电 。 欧盟委员会在声明中指出，拟议修正案将暂时为车企提供一定的政策灵活性，让车企有机会投入资金改进车型，同时鼓励发展纯电续航更长",
+   "published_at": 1795911999.0,
+   "published_bj": "2026-11-29 08:26"
+  },
+  {
+   "id": "dbaa9762bfca4385",
+   "source": "IT之家",
+   "title": "上万站点落地：华为真 5G 微波回传方案获 2026 年非洲科技节“年度最佳联接解决方案”奖",
+   "url": "https://www.ithome.com/1/034/045.htm",
+   "summary": "IT之家 11 月 29 日消息，据华为无线网络公众号分享，在 2026 年非洲科技节（Africa Tech Festival）期间，华为与合作伙伴凭借“真 5G 微波回传”解决方案， 获得了“年度最佳联接解决方案（Connectivity Solution of the Year）”大奖 。 华为官方表示，长期以来，复杂地理环境、高昂部署成本及频谱资源紧缺等挑战，制约着非洲广大区域实现高效、经济的 5G 网络覆盖。为破解这一难题，华为联合当地运营商深入开展联合创新，基于 MAGICSwave 解决方案构建高带宽、极简部署的 5G 承载网，加速了非洲数字化包容进程。 IT之家附具体成果如下：",
+   "published_at": 1795911468.0,
+   "published_bj": "2026-11-29 08:17"
+  },
+  {
+   "id": "8cdd7483e1e2d422",
+   "source": "Hacker News",
+   "title": "Lua as a Query Language",
+   "url": "https://remy.wang/blog/lua-ql.html",
+   "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 27 # Comments: 7",
+   "published_at": 1795910946.0,
+   "published_bj": "2026-11-29 08:09"
+  },
+  {
+   "id": "9a9470ad6e72b5be",
+   "source": "IT之家",
+   "title": "酷态科 10 Ultra 充电器存在低压设备损坏隐患，官方补偿方案公布",
+   "url": "https://www.ithome.com/1/034/044.htm",
+   "summary": "IT之家 11 月 29 日消息，酷态科 10 Ultra 充电器（型号 AD1204U）被曝存在安全隐患，官方在本月早些时候作出回应， 确认产品在极低概率下会出现协议芯片不响应问题 ，导致为耳机、键盘、鼠标等低压设备充电时可能输出异常电压并造成损坏，相关修复固件已通过 OTA 推送。 据多名用户 / 网友 / 博主反馈，酷态科已开启售后服务： ① 支持 18 个月内退货退款； ② 升级固件后可继续使用，支持联系客服申请补偿（提供 3 个小礼品可三选一，含挂绳线、磁吸短线、20W 快充头）。 参考IT之家此前报道，此次问题的公开化源于近期社交平台上集中出现的用户反馈。小红书用户反馈其 10 U",
+   "published_at": 1795910672.0,
+   "published_bj": "2026-11-29 08:04"
+  },
+  {
+   "id": "f2ad0744ae09071c",
+   "source": "IT之家",
+   "title": "美国今年“黑色星期五”线上消费额增长 11%，达 131 亿美元创新高",
+   "url": "https://www.ithome.com/1/034/043.htm",
+   "summary": "IT之家 11 月 29 日消息，据路透社 28 日报道，Adobe Analytics 的数据显示，美国“黑色星期五”线上消费额增长 11%， 达到 131 亿美元 （IT之家注：现汇率约合 873.89 亿元人民币） ，高于预期并创下新高 。消费者争相购买热门玩具和搭载 AI 功能的电子设备，同时趁着促销囤积生活必需品，以应对通胀给节日消费预算带来的压力。 Adobe 此前预计当天的线上消费额约为 129 亿美元 （现汇率约合 860.55 亿元人民币） 。为吸引受到通胀和高油价困扰的美国消费者，零售商纷纷推出服装、家电等商品的折扣促销活动，带动消费额超出预期。 Adobe 在报告中指出，",
+   "published_at": 1795910552.0,
+   "published_bj": "2026-11-29 08:02"
+  },
+  {
+   "id": "e7160473922efead",
+   "source": "IT之家",
+   "title": "iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新",
+   "url": "https://www.ithome.com/1/034/042.htm",
+   "summary": "IT之家 11 月 29 日消息，如果你的 iPhone Duo 出现内屏开裂问题，需要留意，现阶段苹果会优先维修设备，不再直接更换整机。 这款机型刚出现该故障时，苹果会为受影响的用户直接更换整机。不过如今苹果直营店和苹果授权服务商已经可以订购 iPhone Duo 的维修配件，苹果也通知技术人员，遇到内屏开裂的设备，优先尝试维修，只有必要时才更换整机。 MacRumors 论坛和 Reddit 上已有不少用户提到了这项变动。苹果针对故障 iPhone Duo 的维修方案，一般会更换内屏、带铰链的内屏总成以及两块电池。 有用户提到，如果你的 iPhone Duo 购买了 AppleCare+ ",
+   "published_at": 1795910254.0,
+   "published_bj": "2026-11-29 07:57"
+  },
+  {
+   "id": "6076b794c2aa17d9",
+   "source": "IT之家",
+   "title": "美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地",
+   "url": "https://www.ithome.com/1/034/041.htm",
+   "summary": "IT之家 11 月 29 日消息，据《商业内幕》今天（29 日）凌晨报道，美国陆军瞄准了一项有望带来可观收益的业务： AI 数据中心 。 本月早些时候，美国陆军部宣布，公开招募有意租用陆军土地建设数据中心和发电设施的公共机构、非营利组织及私营机构，通过竞争方式遴选项目方案。 可供长期租赁的土地分布在布拉格堡、拉克尔堡和蓝草陆军仓库等多处军事设施内。 美国陆军倾向于 同步建设发电设施和商业数据中心 ，也接受单独建设发电设施的方案。陆军部明确指出，仅建设数据中心的方案将不予考虑。 今年 3 月，美国陆军曾宣布与两家公司达成有条件协议，计划利用军事基地的土地建设和运营超大规模数据中心。 其中，全球投",
+   "published_at": 1795910168.0,
+   "published_bj": "2026-11-29 07:56"
+  },
+  {
+   "id": "46f143f21b475c7b",
+   "source": "IT之家",
+   "title": "韩国女主播直播突遇意外，手中苹果 iPhone Duo 刚展开就当场爆屏",
+   "url": "https://www.ithome.com/1/034/040.htm",
+   "summary": "IT之家 11 月 29 日消息，近日， 苹果 iPhone Duo 内屏问题再度引发热议。起因是一韩国女主播在直播时，准备展开自己的 iPhone Duo，不料内屏当场“爆裂”。 录屏画面显示，伴随着“咔哒”碎裂声，女主播成功将 iPhone Duo 展开，但在开启瞬间， 内屏中央折叠区域瞬间出现裂纹，并伴有亮线显示异常问题 。同时，内屏也出现了漏液， 且在二次折叠展开后，漏液面积迅速扩大 ，相关过程也被录屏记录了下来。 据IT之家此前报道，苹果首款折叠屏手机 iPhone Duo 在 10 月 23 日正式上市后，有消费者反映手机内屏存在沿折叠区域开裂、出现亮线等问题。 苹果公司在向新华社",
+   "published_at": 1795909935.0,
+   "published_bj": "2026-11-29 07:52"
+  },
+  {
+   "id": "4e63bd5a44c023a0",
+   "source": "IT之家",
+   "title": "黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露",
+   "url": "https://www.ithome.com/1/034/039.htm",
+   "summary": "IT之家 11 月 29 日消息，据路透社报道，负责 SAT 大学入学考试运营的美国大学理事会表示，黑客侵入了用于新建账号和提交助学金申请的相关系统，这也是近期大型机构接连遭遇网络攻击事件中的最新一起。 据IT之家了解，这家非营利机构同时承办大学先修课程考试，运营一套应用广泛的大学助学金申请服务。其在当地时间周五晚间发布声明称，本次数据泄露事件导致部分用户的基础账号信息暴露，黑客还在部分情况下发起了密码重置操作。 这次攻击瞄准的是美国高等教育体系里一个关键入口。每年有数百万学生使用美国大学理事会的相关服务申请大学、获取学分以及申请助学金。 总部位于纽约的该机构已经暂停新账号注册，作为应对措施。",
+   "published_at": 1795909837.0,
+   "published_bj": "2026-11-29 07:50"
+  },
+  {
+   "id": "8deec36b0f22a9e4",
+   "source": "IT之家",
+   "title": "美国 AI 巨头争抢熟练建筑工，有电气公司一天被挖走 42 人",
+   "url": "https://www.ithome.com/1/034/038.htm",
+   "summary": "IT之家 11 月 29 日消息，当地时间 28 日，据美国 CNBC 报道，为建设支撑 AI 产业快速发展的大型数据中心，美国各地的科技企业纷纷争抢数量有限的电工、管道工等熟练建筑工人。美国建筑商与承包商协会（ABC）估计，2026 年美国建筑行业仅为满足用工需求，就需要 净增 34.9 万名工人 。 得克萨斯州阿比林市便面临这样的困境。数千名建筑工人涌入当地，参与大型数据中心项目的建设，房车营地和临时住房也随之扩建。与此同时，当地住宅建筑商和承包商却发现，手下的熟练工人纷纷被薪酬高得多的数据中心建设项目挖走。 阿比林住宅建筑商吉恩 · 兰特里普将数据中心建设热潮形容为一把双刃剑：当地迎来了",
+   "published_at": 1795909597.0,
+   "published_bj": "2026-11-29 07:46"
+  },
+  {
+   "id": "637392390f500a84",
+   "source": "IT之家",
+   "title": "特斯拉 Cybercab 得州注册量突破 1000 辆，感恩节单日注册 285 辆创纪录",
+   "url": "https://www.ithome.com/1/034/037.htm",
+   "summary": "IT之家 11 月 29 日消息，特斯拉目前已在得克萨斯州注册了超过 1000 辆 Cybercab。根据得州机动车管理局（Texas DMV）的数据，特斯拉做今年的感恩节单日注册了创纪录的 285 辆 Cybercab，使总数达到 1107 辆。 这是 Cybercab 注册量迄今最大的单日增幅，也是特斯拉首次跨过 1000 辆的门槛。 这些数字统计的是特斯拉在得州机动车管理局登记了多少辆 Cybercab，而不是此刻正在载客的数量。不过，它们仍能很好地反映车队扩张的速度。 IT之家注意到，上一次官方给出数字是在 10 月，当时特斯拉称有超过 300 辆 Cybercab 在奥斯汀运营。自那",
+   "published_at": 1795909045.0,
+   "published_bj": "2026-11-29 07:37"
+  },
+  {
+   "id": "be541e4d0b5a8241",
+   "source": "IT之家",
+   "title": "IT早报 1129：实测电视开机仍有广告引热议；SK 海力士人均季度奖金 2.3 亿韩元；小米武汉科技园开园；《黑神话：悟空》制作人冯骥发长文谈后 AI 时代...",
+   "url": "https://www.ithome.com/1/034/036.htm",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 11 月 29 日星期日，今天的重要科技资讯有： 1. 实测电视开机仍有广告引热议：小米客服称可向其申请关闭，消息称海信商场展示机已无广告 11 月 27 日，国家广播电视总局第 17 号令与第 18 号令正式施行，有线电视与 IPTV 广告禁令正式生效。据大风新闻 28 日报道，记者走访商场，实测 10 个品牌的电视机，仅小米电视仍存在开机广告。小米客服对此表示，小米电视属于互联网电视（OTT），用户只能向客服申请关闭开机广告，申请提交后，会在 24 小时内协助关闭。&gt;&gt; 查看详情 2. 仅今年第三季度，SK 海力士员工人均绩效奖金",
+   "published_at": 1795908914.0,
+   "published_bj": "2026-11-29 07:35"
+  },
+  {
+   "id": "e8ee60ca3d74ee7a",
+   "source": "IT之家",
+   "title": "创历史新高！我国新疆油田天然气日产量首次突破 1700 万立方米",
+   "url": "https://www.ithome.com/1/034/035.htm",
+   "summary": "IT之家 11 月 29 日消息，据央视新闻今天（29 日）早间报道，我国西部千万吨级大油田 —— 新疆油田天然气日产量首次突破 1700 万立方米，创下 投产以来历史最高水平 。 新疆油田地处准噶尔盆地，是国家重要油气生产基地。今年以来，多个区块一批新井陆续投入生产，同时深挖老井产气潜力。 根据中国石油新疆油田勘探事业部天山天然气项目经理部经理杜宗和介绍，通过钻井提速攻关，平均钻井周期 从 400 多天缩短到 210 天左右 ，呼图壁构造带已初步实现 150 天内完钻，超高压、压裂、试气、投产多项指标创造新纪录。 IT之家了解到，新疆油田主要的增产区域集中在天山北麓。此处天然气埋藏条件十分复",
+   "published_at": 1795908526.0,
+   "published_bj": "2026-11-29 07:28"
+  },
+  {
+   "id": "4e77268e49448a87",
+   "source": "IT之家",
+   "title": "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控",
+   "url": "https://www.ithome.com/1/034/034.htm",
+   "summary": "IT之家 11 月 29 日消息，特斯拉正打算收购一家生产人形机器人相关设备的德国企业。据德国《商报》（Handelsblatt）报道，特斯拉已要求德国联邦卡特尔局批准其收购 Emag，后者是一家位于斯图加特附近萨拉赫（Salach）的机床制造商。反垄断机构在周五列出了这笔交易，但没有提供更多细节。 Emag 生产的是用于批量制造金属零部件的机床和生产系统，其中就包括人形机器人所用的驱动系统。 特斯拉近期新设立了一家公司，名为 Tesla Machining Technologies Management SE。这家公司的负责人包括特斯拉德国的销售经理、一名美国机器人工程师，以及柏林超级工厂（",
+   "published_at": 1795908431.0,
+   "published_bj": "2026-11-29 07:27"
+  },
+  {
+   "id": "ac6bb3867a979e95",
+   "source": "IT之家",
+   "title": "突破性能限制，玩家在越狱 PS5 Pro 上解锁《GTA 6》4K+120fps 游戏体验",
+   "url": "https://www.ithome.com/1/034/033.htm",
+   "summary": "IT之家 11 月 29 日消息，PS5 越狱玩家正充分利用解密后的 R 星游戏文件，制作出能够突破 30fps 限制的《GTA 6》性能 mod。北京时间今天（29 日）凌晨，自制程序开发者 Sword 则展示了新的成果：游戏画面可以 达到 4K 分辨率和 120fps 。 Sword 此前曾在 PS2 模拟器 PS5SX2 上试验帧生成技术。这次社交媒体流传的视频据称录自 PS5 Pro，而且与其他演示不同，画面输出 并未经过 PC 采集卡增强 。 演示中的帧率无法一直保持在 120fps，绝大多数时候却都能够超过 100fps。只有进入车流密集的繁忙城区后，游戏性能才会下降。 监控数据显",
+   "published_at": 1795908000.0,
+   "published_bj": "2026-11-29 07:20"
+  },
+  {
+   "id": "96f1a5e9292ca837",
+   "source": "IT之家",
+   "title": "马斯克确认特斯拉 FSD v15 新功能一两周内到来：屏幕上点一下，车自己开过去",
+   "url": "https://www.ithome.com/1/034/032.htm",
+   "summary": "IT之家 11 月 29 日消息，特斯拉 CEO 埃隆 · 马斯克（Elon Musk）在 X 上回复 FSD v15 用户称，“在屏幕上的实景视图（Reality View）里点一个位置、让车开过去”的能力，会在未来一两周内通过一个小版本更新推出。 这是 FSD v15 上周开始推送以来，最早被确认的新功能之一。 IT之家注意到，FSD v15 的泊车已经比早期版本更好。到达目的地时，实景视图会在屏幕上高亮停车场和路边车位，点选其中一个，就等于告诉 FSD 停在哪里。现在它甚至能把车开进家里的车库。 目前还做不到的是，在 FSD 驾驶过程中指定具体车位。车位由 FSD 自己挑，往往会参考用户",
+   "published_at": 1795907977.0,
+   "published_bj": "2026-11-29 07:19"
+  },
+  {
+   "id": "c09bbd41ef67aac7",
+   "source": "IT之家",
+   "title": "戴尔高管：早年 AI PC 或操之过急，现在比以往更真实",
+   "url": "https://www.ithome.com/1/034/031.htm",
+   "summary": "IT之家 11 月 29 日消息，早在 Copilot+ PC 出现之前，微软和其合作伙伴就已经在推销可跑本地模型的“AI PC”了，只是那时搭载的神经网络处理器（NPU）性能更弱。到了 Copilot+ PC，微软的说法变成 AI 终于在你的电脑上落了地。戴尔此前也曾承诺带来“突破性的 AI 体验”，但当时这个承诺并没有兑现多少。2026 年 1 月，戴尔甚至表示会把重心放在游戏性能和做工上，因为消费者并不为笔记本的 AI 功能买单。 如今在 Ignite 2026 上，戴尔承认 AI PC 当年可能确实有点操之过急，但它依然认为企业应该买一台。 “几年前，AI PC 在当时可能确实早了一点",
+   "published_at": 1795907324.0,
+   "published_bj": "2026-11-29 07:08"
+  },
+  {
+   "id": "4f44c18536d79120",
+   "source": "IT之家",
+   "title": "华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.130 升级，新增远程 PC 功能",
+   "url": "https://www.ithome.com/1/034/030.htm",
+   "summary": "IT之家 11 月 29 日消息，据用户反馈，华为 MateBook 鸿蒙电脑已开启 HarmonyOS 7.0.0.130 版本升级，包体大小约 3.94GB。本次更新不但在主题、桌面等常用界面提供更多新颖的视效体验，同时新增置顶最近应用、支持设置打印缩放比例等实用功能。 ▲ IT之家图赏：华为 MateBook 14 鸿蒙版实拍 IT之家附华为 MateBook Pro 鸿蒙电脑本次版本更新内容如下： 主题 1.新增毛茸奇旅系列主题，以柔软梦幻的毛茸风格，再现环球景观。 2.支持更多在线主题等换肤内容（设置 &gt; 桌面和个性化 &gt; 更多主题 &gt; 更多在线主题）。 桌面 新增",
+   "published_at": 1795907217.0,
+   "published_bj": "2026-11-29 07:06"
+  },
+  {
+   "id": "6ab92d13985702b7",
+   "source": "IT之家",
+   "title": "《GTA 6》Xbox Series S 采用 AMD FSR 超分，Series X 后续有望支持",
+   "url": "https://www.ithome.com/1/034/029.htm",
+   "summary": "IT之家 11 月 29 日消息，一份新报告显示，《GTA 6》在 Xbox Series S 上使用 AMD 的 FSR 超分技术，但性能更强的同系列主机 Xbox Series X 却没有采用这项技术。 Xbox Series X 版《GTA 6》依靠 Rockstar 自研的时间抗锯齿超分方案，将画面拉伸至 4K 分辨率，不过不少玩家更青睐 FSR 技术。Take-Two 与 Xbox 的发行合同里包含一项功能对等条款，玩家认为，这一条款或许能让 Rockstar 在后续更新中，为 Xbox Series X 版《GTA 6》加入 AMD FSR 超分功能。 IT之家注意到，推特账号“X",
+   "published_at": 1795906603.0,
+   "published_bj": "2026-11-29 06:56"
+  },
+  {
+   "id": "c6e8e1dbce108331",
+   "source": "IT之家",
+   "title": "小鹏 X-Energy 兆瓦闪充在中国香港投入运营，计划三个月内建成欧洲、澳洲首座兆瓦闪充",
+   "url": "https://www.ithome.com/1/034/028.htm",
+   "summary": "IT之家 11 月 29 日消息，小鹏汽车官方宣布，目前， 小鹏 X-Energy 兆瓦闪充已在中国香港投入运营 （根据此前消息，今年 9 月 15 日，小鹏集团全球首座 X-Energy 兆瓦闪充站正式落地香港并投入运营，该站由小鹏集团携手 Halo 共同建设，并面向全品牌车主开放。）。 另外，小鹏计划于三个月内在德国、澳大利亚开启部署， 建成欧洲首座、澳洲首座兆瓦闪充 ，进一步拓展欧洲、亚太市场的补能网络布局。 据IT之家此前报道，小鹏集团董事长、CEO 何小鹏此前在 MONA L03 发布会上提到，小鹏目标在欧洲 13 国建成超 1000 座自营超充站， 同时全新 X-Energy 兆瓦",
+   "published_at": 1795905950.0,
+   "published_bj": "2026-11-29 06:45"
+  },
+  {
+   "id": "9d79aadd408bacd7",
+   "source": "Hacker News",
+   "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+   "url": "https://github.com/Zabaca/peat",
+   "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 42 # Comments: 8",
+   "published_at": 1795905560.0,
+   "published_bj": "2026-11-29 06:39"
+  },
+  {
+   "id": "4c5cd84b85923995",
+   "source": "TechCrunch",
+   "title": "Iran reportedly used Starlink in military operations against U.S.",
+   "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+   "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+   "published_at": 1795904881.0,
+   "published_bj": "2026-11-29 06:28"
+  },
+  {
+   "id": "35de2a29bee01e99",
+   "source": "Hacker News",
+   "title": "PocketBase has moved off GitHub",
+   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 197 # Comments: 80",
+   "published_at": 1795903935.0,
+   "published_bj": "2026-11-29 06:12"
+  },
   {
    "id": "af9da52199092841",
    "source": "Hacker News",
@@ -11,6 +407,24 @@
    "summary": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC",
    "published_at": 1795902433.0,
    "published_bj": "2026-11-29 05:47"
+  },
+  {
+   "id": "74f4a67f18f27216",
+   "source": "Hacker News",
+   "title": "The importance of understanding what the fuck is going on",
+   "url": "https://blog.jsbarretto.com/post/understanding",
+   "summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 108 # Comments: 57",
+   "published_at": 1795902096.0,
+   "published_bj": "2026-11-29 05:41"
+  },
+  {
+   "id": "1ade77d4964d7e56",
+   "source": "Hacker News",
+   "title": "Show HN: Archive95, an independent archive of the early web",
+   "url": "https://archive95.net/",
+   "summary": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored dat",
+   "published_at": 1795900671.0,
+   "published_bj": "2026-11-29 05:17"
   },
   {
    "id": "0a6b2a8dcf3bf8fa",
@@ -83,6 +497,15 @@
    "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 13 # Comments: 5",
    "published_at": 1795892267.0,
    "published_bj": "2026-11-29 02:57"
+  },
+  {
+   "id": "dc57dd28aece99f5",
+   "source": "Hacker News",
+   "title": "Show HN: Pippin – Message your agents from any device",
+   "url": "https://pippin.chat",
+   "summary": "Hi guys, Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet. It's free, no account is needed and it's end-to-end encrypted",
+   "published_at": 1795889878.0,
+   "published_bj": "2026-11-29 02:17"
   },
   {
    "id": "decde590a0e43d55",
