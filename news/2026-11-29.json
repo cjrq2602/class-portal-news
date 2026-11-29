@@ -1,8 +1,431 @@
 {
  "date": "2026-11-29",
- "generated_at": 1795949974.2203794,
- "count": 184,
+ "generated_at": 1795979291.0119512,
+ "count": 234,
  "items": [
+  {
+   "id": "9eb90995de2ee84e",
+   "source": "Hacker News",
+   "title": "A portable SCTP userland stack",
+   "url": "https://github.com/sctplab/usrsctp",
+   "summary": "Article URL: https://github.com/sctplab/usrsctp Comments URL: https://news.ycombinator.com/item?id=50689083 Points: 25 # Comments: 13",
+   "published_at": 1795967501.0,
+   "published_bj": "2026-11-29 23:51"
+  },
+  {
+   "id": "7bee4300af6ec6e6",
+   "source": "Hacker News",
+   "title": "Perplexity and Cloudflare decision models carry China bias",
+   "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+   "summary": "Article URL: https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias Comments URL: https://news.ycombinator.com/item?id=50688934 Points: 96 # Comments: 76",
+   "published_at": 1795966682.0,
+   "published_bj": "2026-11-29 23:38"
+  },
+  {
+   "id": "d5d66e5d3cbf125c",
+   "source": "TechCrunch",
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+   "published_at": 1795966560.0,
+   "published_bj": "2026-11-29 23:36"
+  },
+  {
+   "id": "234d35d0f6099520",
+   "source": "IT之家",
+   "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
+   "url": "https://www.ithome.com/1/034/244.htm",
+   "summary": "IT之家 11 月 29 日消息，据游戏媒体 GamesRadar 今天报道，《上古卷轴 6：哨兵》游戏已在 B 社内部开发很长一段时间。如今该工作室总监陶德 · 霍华德表示， 他们对这款游戏的开发进展感到满意 。 IT之家从原报道获悉，陶德表示：“我们每天都在开发这款游戏。这是目前工作的重心。工作室的大多数成员都在参与其中。…… 我们正在以非常好的速度完成大量开发工作，每天都会实际游玩它。” 本月早些时候，B 社终于公布了《上古卷轴 6》的副标题“哨兵”，并暗示游戏以落锤省为背景。 陶德补充道：“我们很早以前就已经确定，游戏的背景设定在落锤省，也确定了游戏的整体方向、主题和故事。我们始终从世",
+   "published_at": 1795965361.0,
+   "published_bj": "2026-11-29 23:16"
+  },
+  {
+   "id": "d4aa8fe0509c930d",
+   "source": "TechCrunch",
+   "title": "The best gadgets to gift the readers in your life this holiday season",
+   "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+   "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+   "published_at": 1795964655.0,
+   "published_bj": "2026-11-29 23:04"
+  },
+  {
+   "id": "358b2bdd765208a1",
+   "source": "IT之家",
+   "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
+   "url": "https://www.ithome.com/1/034/243.htm",
+   "summary": "IT之家 11 月 29 日消息，据科技媒体 Tom's Hardware 昨天报道，玩家 CKx 最近在 itch.io 平台上架了《RAM Altman》游戏。 你将在游戏中扮演 OpenAI CEO 萨姆 · 奥尔特曼的恶搞形象 ， 挨家挨户偷走内存 ，目标是提高 RAM Altman 每个季度的业绩。 据介绍，这款游戏采用等距视角和像素美术风格，如果玩家被汽车撞到，就会掉落一部分内存，这些内存可能会被加入工会的地精偷走。 这款游戏还藏着许多小彩蛋和恶搞内容。例如玩家可以打开一台笔记本电脑、阅读服务条款并诱导用户同意捐出自己的内存，或者关掉智能冰箱上的广告、将所有受害者的照片上传到云端。",
+   "published_at": 1795964607.0,
+   "published_bj": "2026-11-29 23:03"
+  },
+  {
+   "id": "1bdebe48670ff251",
+   "source": "IT之家",
+   "title": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低",
+   "url": "https://www.ithome.com/1/034/242.htm",
+   "summary": "IT之家 11 月 29 日消息，据科技媒体 ComputerBase 今天报道，数据挖掘者 Tex2 近日从《GTA6》的配置文件中提取出信息，揭示 Rockstar 如何为 PS5、PS5 Pro、XSX、XSS 四台主机调整游戏画面设置，以及 PS5 Pro 额外的图形性能究竟用在哪些地方。 据报道，PS5 Pro 版《GTA6》的纹理、植被和水体模拟画质等级，均与普通版 PS5 和 Xbox Series X 版相同。 R 星主要将 PS5 Pro 多出来的 GPU 性能用于光线追踪。 除全局光照之外，该机的包围体层次结构（BVH）质量也比其他主机高出一个等级，这种数据结构能够加快光追",
+   "published_at": 1795964068.0,
+   "published_bj": "2026-11-29 22:54"
+  },
+  {
+   "id": "8cef3df0998bc197",
+   "source": "IT之家",
+   "title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
+   "url": "https://www.ithome.com/1/034/241.htm",
+   "summary": "IT之家 11 月 29 日消息，阿里 Qoder 今日宣布，Qoder IDE V1.42 更新后， Qoder 移动端现在也可以远程遥控 IDE 里的任务了 。离开电脑后，手机上随时能看进度、点确认、追加指令，也可以新建或停掉任务。 IT之家注：Qoder IDE 是阿里巴巴推出的 AI 编程 IDE，为 Qoder 产品矩阵的组成部分。 据介绍，之前 Qoder IDE 的移动端远程控制只做在 Quest 视窗里。Quest 视窗下线后，这项功能也就跟着下线了。 这次 V1.42 把移动端远程控制重新加回 Qoder IDE 。 把 Qoder IDE 升级到 V1.42、Qoder M",
+   "published_at": 1795963718.0,
+   "published_bj": "2026-11-29 22:48"
+  },
+  {
+   "id": "3aa87d904361824d",
+   "source": "Hacker News",
+   "title": "I Like Working on Hard Problems",
+   "url": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
+   "summary": "Article URL: https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems Comments URL: https://news.ycombinator.com/item?id=50688360 Points: 25 # Comments: 14",
+   "published_at": 1795963383.0,
+   "published_bj": "2026-11-29 22:43"
+  },
+  {
+   "id": "4709575a2b7af0d8",
+   "source": "IT之家",
+   "title": "曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码",
+   "url": "https://www.ithome.com/1/034/240.htm",
+   "summary": "IT之家 11 月 29 日消息，据韩媒 Money Today 今天报道，三星电机拒绝某全球科技巨头提出的零部件降价要求。受人工智能行业需求旺盛影响，MLCC（IT之家注：多层陶瓷电容器）供应能力持续收紧。零部件供应商在与全球科技巨头的价格谈判中占据上风， 这种局面十分罕见 。 据报道，有观点认为，三星电机与该巨头在价格谈判中掌握主动权， 属公司成立以来首次 。三星电机内部认为，如果该公司不愿意提高采购价格，那么专门为其分配产能就没有实际意义。 此次谈判的导火索是内存价格大幅上涨带来的成本压力。随着内存成本上升，制造商面临的生产成本负担不断加重。如今各大 IT 企业普遍开始尝试压低非内存零部",
+   "published_at": 1795962447.0,
+   "published_bj": "2026-11-29 22:27"
+  },
+  {
+   "id": "c64d6279039c3e88",
+   "source": "IT之家",
+   "title": "全球规模最大：CCF 计算机博物馆在横店正式开馆，建筑面积约 6 万平方米",
+   "url": "https://www.ithome.com/1/034/239.htm",
+   "summary": "IT之家 11 月 29 日消息，中国计算机学会（CCF）宣布，CCF 计算机博物馆（CCM）今日在浙江东阳横店正式开馆。博物馆占地约 120 亩，建筑面积约 6 万平方米， 是目前全球规模最大的计算机专题博物馆 。 IT之家获悉，计算机博物馆首创性提出了历史馆（相当于美国计算机历史博物馆 CHM）、科普馆（相当于计算机科学中心）、未来馆（相当于计算机主题乐园）三馆合一的思路。 历史馆 位于博物馆最下层，展陈面积约 6000 平方米，以人类计算科学技术史上的伟大发现和发明为主线，按时间线分为元计算时代、主机计算时代、网络计算机时代、移动计算与万物互联时代、计算 + 与计算未来五大展区，突出展示",
+   "published_at": 1795962228.0,
+   "published_bj": "2026-11-29 22:23"
+  },
+  {
+   "id": "67f495a66cddb776",
+   "source": "cnBeta",
+   "title": "匈牙利宜家借《GTA VI》玩梗 网友却从一袋钱想到另一件事",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588458.htm",
+   "summary": "匈牙利宜家近日在Facebook上发布了一则广告，把其标志性的蓝色弗拉塔（FRAKTA）购物袋写成“FRAGTA”，借此影射备受期待的《GTA VI》。广告配图中，这只蓝色袋子里装着一大袋现金。 阅读全文",
+   "published_at": 1795961607.0,
+   "published_bj": "2026-11-29 22:13"
+  },
+  {
+   "id": "81bd655952770dd9",
+   "source": "IT之家",
+   "title": "12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等",
+   "url": "https://www.ithome.com/1/034/230.htm",
+   "summary": "IT之家 11 月 29 日消息，博主 @体验more 今日曝光了预计将于 12 月发布的新款手机。 IT之家汇总如下： vivo S70 系列 ：骁龙 8s，90W 快充，LYT610 旗舰级潜望长焦，“闪光外挂”「人像套装」，田曦薇代言 小米 18 ：无背屏无防窥的小米 18 Pro 华为 nova 17 系列 ：麒麟 8 系 + 200MP 超大底影像 荣耀 X90 Pro Max ：90W + 13300mAh 额定，电池容量再创新高 星芒 OSTA O1 ：7 英寸 1.5K 四微曲，麒麟 9020 系 OPPO A7 Ultra ：12000mAh 级别大电池 一加 Turbo 7",
+   "published_at": 1795961162.0,
+   "published_bj": "2026-11-29 22:06"
+  },
+  {
+   "id": "b10c9a7e3393991f",
+   "source": "IT之家",
+   "title": "iQOO 新机跑分曝光，搭载骁龙 8 Gen5 处理器",
+   "url": "https://www.ithome.com/1/034/229.htm",
+   "summary": "IT之家 11 月 29 日消息，一款型号为 V2642A 的 vivo 新机于 11 月 28 日现身 Geekbench 跑分平台，预计为 iQOO 旗下新机。 IT之家注意到，该机在 Geekbench 7.0.0 for Android AArch64 版本，跑出来了单核 2316 分、多核 8637 分的成绩。跑分机型搭载 SM8845 处理器， 也就是骁龙 8 Gen5 ，CPU 核心为 2 Cores @ 3.80 GHz+6 Cores @ 3.32 GHz。 据博主 @数码闲聊站 此前爆料，vivo 春节前还有 vivo S70 系列、 iQOO 16 R 等机型登场。 作为",
+   "published_at": 1795961140.0,
+   "published_bj": "2026-11-29 22:05"
+  },
+  {
+   "id": "c44c525a24b31ed2",
+   "source": "IT之家",
+   "title": "HMD Rise 手机发布，机内 AI 助手支持 22 种印度语",
+   "url": "https://www.ithome.com/1/034/228.htm",
+   "summary": "IT之家 11 月 29 日消息，HMD 现已在印度市场推出 Rise 智能手机。新机面向中低端市场，首发价格为 9,999 卢比 （IT之家注：现汇率约合 720.5 元人民币） 。 据介绍，这款手机搭载 6.5 英寸水滴屏，背部采用双色设计，拥有 1300 万像素后置主摄。 处理器为紫光展锐 SC9863A ，搭配 4GB 内存和 64GB 存储空间，支持 microSD 卡扩容。 同时，这款手机运行 Android 16 Go Edition 操作系统，官方承诺提供 2 年安全更新。机内拥有 Sarvam AI 合作开发的 Indus AI 助手， 支持 22 种印度语 ，服务器和数据均",
+   "published_at": 1795960989.0,
+   "published_bj": "2026-11-29 22:03"
+  },
+  {
+   "id": "b8fb79c7fd4d6c7f",
+   "source": "IT之家",
+   "title": "LVG 二阶段 0-3 出局，中国战队告别《CS2》PGL Major 新加坡 2026",
+   "url": "https://www.ithome.com/1/034/227.htm",
+   "summary": "IT之家 11 月 29 日消息，《CS2》PGL Major 新加坡 2026 今日展开了第二阶段的次日争夺，唯一一支中国战队 LVG 以 0:2 的比分不敌 Eternal Fire ， 累计三负被淘汰出局 。 LVG 在本次 Major 的第一阶段以 3-2 的战绩涉险晋级。而在第二阶段中，该战队首先 9:13 负于同为亚太赛区的 The MongolZ，此后 1:13 大比分不敌 Nemiga，面对 Eternal Fire 则交出了 3:13、2:13 的答卷。 IT之家了解到，与 LVG 同在今日被淘汰的还有 Imperial；G2 与 FUT 则率先晋级本次 Major 的第三阶",
+   "published_at": 1795960808.0,
+   "published_bj": "2026-11-29 22:00"
+  },
+  {
+   "id": "2d9203d1fc0861a6",
+   "source": "IT之家",
+   "title": "闪鳞 11.3L 小机箱 S400AIR 在售：兼容 BKB 与标准 ITX 主板，349 元起",
+   "url": "https://www.ithome.com/1/034/226.htm",
+   "summary": "IT之家 11 月 29 日消息，闪鳞 (ShinySnake) 本周早些时候发售了机箱新品 S400AIR。这一型号体积约 11.3L， 主要面向铭瑄 BKB 主板 、 也兼容标准 Mini-ITX ，黑 / 白款各售 349 / 369 元。 闪鳞 S400AIR 三维 340×155×215 (mm)，兼容 SFX / SFL-X 电源； 主板背部可安装 337×65×154 (mm) 扩展卡 ；搭配 BKB 主板时， 正面还兼容 200mm 以内的半高扩展卡 。 其 支持 67mm 处理器散热器 ，可安装 1 块 2.5\" 硬盘；顶部提供 2 个 120mm 风扇位、底部则有 1 个 ",
+   "published_at": 1795960748.0,
+   "published_bj": "2026-11-29 21:59"
+  },
+  {
+   "id": "c83d98b4c4f35bd4",
+   "source": "IT之家",
+   "title": "饭山 iiyama 推出 ProLite XCB4994DQSU-B1 显示器，49 英寸 32:9 QHD 带鱼屏",
+   "url": "https://www.ithome.com/1/034/225.htm",
+   "summary": "IT之家 11 月 29 日消息，日本品牌 iiyama （饭山）近日宣布推出曲面显示器 ProLite XCB4994DQSU-B1。该产品主要面向办公场景，原生分辨率为 5120×1440，相当于将两台 2K（2560×1440）显示器并排放置，可为用户提供超宽工作空间， 定价 668 欧元 （IT之家注：现汇率约合 4,878 元人民币） 。 据介绍，这款显示器采用哑光 VA 面板，曲率为 1000R，最高支持 120Hz 刷新率。最高亮度 400nits，静态对比度 3000:1，灰阶响应时间为 2ms，覆盖 100% sRGB 和 80% NTSC 色域。 同时，该显示器还支持 HD",
+   "published_at": 1795959945.0,
+   "published_bj": "2026-11-29 21:45"
+  },
+  {
+   "id": "1cdf8b92a4768da5",
+   "source": "IT之家",
+   "title": "神舟二十三号载人飞船返回舱即将返回，空中分队准备就绪",
+   "url": "https://www.ithome.com/1/034/223.htm",
+   "summary": "IT之家 11 月 29 日消息，据新华社今日报道，神舟二十三号载人飞船即将返回地球，担负搜救回收任务的空中分队已完成各项准备，将为航天员张志远、黎家盈、穆罕默德・齐尚・阿里护航。 报道称，此次任务在冬季戈壁环境开展，基本流程为暗夜搜索、凌晨处置、天亮收尾。空中分队是首批抵达现场的力量，任务是在第一时间发现返回舱、回传图像信号，并抵达着陆现场。 飞行员文荃介绍，进驻着陆场以来， 分队先后完成 24 次单独训练和 3 次全系统综合演练 ，内容涵盖空域勘察、收拢飞行、低空悬停、地形勘察及多起降点实飞实降。 针对暗夜戈壁环境缺少灯光地标参照、夜间飞行时飞行员易产生错觉、沙尘干扰近地面悬停状态保持等特",
+   "published_at": 1795959469.0,
+   "published_bj": "2026-11-29 21:37"
+  },
+  {
+   "id": "eb3d7114f94313fb",
+   "source": "IT之家",
+   "title": "优派“VA1653-3”15.6 英寸便携显示器开售：1080P 60Hz，554 元",
+   "url": "https://www.ithome.com/1/034/222.htm",
+   "summary": "IT之家 11 月 29 日消息，优派“VA1653-3”15.6 英寸便携显示器现已开售，标价 554 元， 政府补贴到手价 499 元 。 这款显示器搭载了一块 15.6 英寸 IPS 面板，分辨率 1920×1080，刷新率 60Hz，亮度 250 尼特，色域覆盖 45% NTSC；重约 0.7kg，采用三边窄边框设计，自带一体隐形支架设计，倾斜角度可在 30° - 63° 范围内调节。 这款显示器支持 Type-C 一线直连，配备 Mini HDMI（v1.4）、Type-C（PD 15W）以及独立 Type-C 电源接口；内置 0.8W ×2 扬声器。 IT之家附这款产品主要参数： ",
+   "published_at": 1795959177.0,
+   "published_bj": "2026-11-29 21:32"
+  },
+  {
+   "id": "c611916f62e73009",
+   "source": "cnBeta",
+   "title": "月球地下或藏有四条巨大熔岩管隧道",
+   "url": "https://www.cnbeta.com.tw/articles/science/1588456.htm",
+   "summary": "科学家长期以来怀疑，月球火山活动频繁的过去可能在地下留下了大量隧道。如今，月球引力场中细微的变化为这一猜想提供了新证据：研究人员发现了四条疑似熔岩管隧道，每条宽度可能超过一公里，而上方的月球岩石厚度仅约一百米。 阅读全文",
+   "published_at": 1795958734.0,
+   "published_bj": "2026-11-29 21:25"
+  },
+  {
+   "id": "df510f3e652b5da5",
+   "source": "cnBeta",
+   "title": "机房里的大象：过半的WordPress网站运行已停止官方支持的PHP版本",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588454.htm",
+   "summary": "据WordPress.org的统计数据，目前全球超过一半的自托管WordPress网站所运行的PHP版本，将在明年一月前失去官方支持。约三分之一的网站已经在使用PHP项目不再修复的版本，而第二大热门版本PHP 8.2也将在12月31日支持到期后加入这一行列。不过情况相比过去已大为好转——2022年PHP 7.4刚停止支持时，这一比例曾接近九成。 阅读全文",
+   "published_at": 1795958704.0,
+   "published_bj": "2026-11-29 21:25"
+  },
+  {
+   "id": "7be060509c12bf07",
+   "source": "IT之家",
+   "title": "福瑞泰克：800 万像素摄像头模组 FVM85 规模化量产交付，获头部车企定点",
+   "url": "https://www.ithome.com/1/034/220.htm",
+   "summary": "IT之家 11 月 29 日消息，近日，福瑞泰克宣布 800 万像素单目前视摄像头模组 FVM85 实现规模化量产交付，进一步丰富了公司的高分辨率前视产品系列。 该产品已获国内头部自主品牌车企定点 ，将为其多款车型提供视觉感知支持。 据介绍，福瑞泰克已形成覆盖摄像头模组和毫米波雷达的感知产品矩阵。2025 年上海车展期间，公司发布了 AVC31 环视、SVM30 周视及 FVM83/84 双目前视摄像头模组，以及采用自研波导技术的 FVR50 前雷达和 CVR50 角雷达。加上 FVM85 单目前视模组和 FVR60 8T8R 边缘架构 4D 成像毫米波雷达，公司可为车企提供不同规格的 前视、",
+   "published_at": 1795958429.0,
+   "published_bj": "2026-11-29 21:20"
+  },
+  {
+   "id": "d22323adfa4d969a",
+   "source": "IT之家",
+   "title": "海贝 HiBy R6 III Ultimate Edition 音乐播放器官宣，12 月登场",
+   "url": "https://www.ithome.com/1/034/219.htm",
+   "summary": "IT之家 11 月 29 日消息，海贝近日在微博官宣 HiBy R6 III Ultimate Edition 音乐播放器， 该产品将于 12 月登场 。 从官方发布的照片来看，这款播放器延续了 R6 系列的标志性外观，但配色改为金色，凸显其定位。截至目前，海贝暂未公布这款播放器的详细参数。 据IT之家此前报道，海贝 R6 III 系列播放器的最新产品 HiBy R6III SE 上市于 11 月 1 日，定价为 1798 元。该机采用 4 颗 CS43198 DAC 芯片，支持 8 路独立输出。采用骁龙 665 芯片，配备 3GB 内存与 32GB 存储空间。",
+   "published_at": 1795957924.0,
+   "published_bj": "2026-11-29 21:12"
+  },
+  {
+   "id": "c2b73ccb0217df50",
+   "source": "Hacker News",
+   "title": "Your family should have a shared two-factor authentication code",
+   "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+   "summary": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 237 # Comments: 75",
+   "published_at": 1795957320.0,
+   "published_bj": "2026-11-29 21:02"
+  },
+  {
+   "id": "dd46fb065d7013a5",
+   "source": "IT之家",
+   "title": "SK 拟将韩国 K-AI 联盟扩至 100 家企业，打造 100 万亿韩元规模 AI 生态",
+   "url": "https://www.ithome.com/1/034/218.htm",
+   "summary": "IT之家 11 月 29 日消息，据韩联社今日报道，SK 计划把 AI 企业联盟“K-AI 联盟”的会员企业扩至 100 家，打造规模达 100 万亿韩元 （IT之家注：现汇率约合 4,965 亿元人民币） 的 AI 生态。 11 月 27 日，SK AI 委员会在首尔广津区华克山庄酒店举办“K-AI 联盟首尔见面会 2026”，会上公布了这一目标。100 万亿韩元是生态内企业价值的合计规模。 SK AI 委员会委员长在主题演讲中表示，当前 AI 飞轮仍停留在靠资本和投资驱动的基础设施领域，还没有延伸到应用层。他认为， 未来 1 至 2 年是 AI 产业的重要分水岭 ，应把飞轮转向由客户价值、",
+   "published_at": 1795957174.0,
+   "published_bj": "2026-11-29 20:59"
+  },
+  {
+   "id": "4ac2ab58f043bb88",
+   "source": "IT之家",
+   "title": "优步收购德国外卖巨头 Delivery Hero 要约获 87.13% 股本支持，交易预计 2027 年下半年完成",
+   "url": "https://www.ithome.com/1/034/217.htm",
+   "summary": "IT之家 11 月 29 日消息，优步前天宣布，其自愿公开收购要约的最终结果显示，在额外接受期于 11 月 24 日结束后， 优步已获得德国外卖巨头 Delivery Hero 约 87.13% 的股本 。 优步表示，本次交易仍需满足剩余要约条件，即获得必要的合并审查及其他监管批准，交易预计将于 2027 年下半年完成。 IT之家注：Delivery Hero 总部位于柏林，业务覆盖全球 60 多个市场。今年以来，该公司股价已累计上涨约 62%，市值约为 112 亿欧元 （现汇率约合 817.89 亿元人民币） 。",
+   "published_at": 1795956980.0,
+   "published_bj": "2026-11-29 20:56"
+  },
+  {
+   "id": "5903feebe15fdcfb",
+   "source": "Hacker News",
+   "title": "Borland's DOS compilers, rebuilt from their own binaries",
+   "url": "https://github.com/abedegno/borland-reborn",
+   "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 148 # Comments: 58",
+   "published_at": 1795956699.0,
+   "published_bj": "2026-11-29 20:51"
+  },
+  {
+   "id": "fdf22d5135650306",
+   "source": "IT之家",
+   "title": "“只想颁给亲自写代码的人类”：因 AI 游戏泛滥，雅达利自制游戏奖宣布取消",
+   "url": "https://www.ithome.com/1/034/215.htm",
+   "summary": "IT之家 11 月 29 日消息，据 Tom's Hardware 报道，ZeroPage Homebrew 主持人詹姆斯 · 厄尔 · 奥布莱恩（James Earl O’Brien）发布的帖文显示，第九届年度雅达利自制游戏奖（Atari Homebrew Awards）今年因人工智能制作的游戏泛滥而宣布取消，该奖项旨在表彰爱好者为经典雅达利（Atari）游戏机和电脑开发的新作。 他表示，大多数开发者都在一定程度上使用了 AI，部分人甚至“每周发布多款游戏”，这使得作品评审与参赛资格认定变得愈发困难。 他无意将奖项颁给“大语言模型的产物，而只想颁给亲自编写代码的人类” 。 今年二月举办的第八",
+   "published_at": 1795956506.0,
+   "published_bj": "2026-11-29 20:48"
+  },
+  {
+   "id": "3249d40d6f04734a",
+   "source": "IT之家",
+   "title": "长城 H6L 混动版、插混版发布：手车互联全覆盖，10.59 万元起",
+   "url": "https://www.ithome.com/1/034/214.htm",
+   "summary": "IT之家 11 月 29 日消息，11 月 27 日，长城 H6L 混动版、插混版在 2026 广州车展上市，共推出四款配置，限时换新价 10.59 万元起。 IT之家附价格如下： 混动版 Hi2 电混 Max 版：11.99 万元，限时换新价 10.59 万元； 混动版 Hi2 电混 Ultra 版：13.39 万元，限时换新价 11.99 万元； 插混版 Hi4 210 Air 版：13.59 万元，限时换新价 13.09 万元； 插混版 Hi4 210 Max 版：14.89 万元，限时换新价 14.39 万元。 官方介绍称，该车采用“律动自然美学”设计，提供悠然青、暮云灰、远山灰、冰晶",
+   "published_at": 1795956342.0,
+   "published_bj": "2026-11-29 20:45"
+  },
+  {
+   "id": "ea9f92c871232b0e",
+   "source": "Solidot",
+   "title": "天文学家在月球表面下发现巨大隧道证据",
+   "url": "https://www.solidot.org/story?sid=86022",
+   "summary": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NASA 的两颗 Gravity Recovery and Interior Laboratory(GRAIL)探测器对月球引力场进行了详细测绘。研究人员通过分析数据识别了四个候选目标——一个位于月球最大蜿蜒月谷 Vallis Schröteri；一个位于月谷 Rima Mairan；",
+   "published_at": 1795956248.0,
+   "published_bj": "2026-11-29 20:44"
+  },
+  {
+   "id": "59e0cbd42bf67783",
+   "source": "IT之家",
+   "title": "深蓝汽车邓承浩谈华为乾崑智驾和星驰辅助驾驶差异：定位略有不同，但资源共享、流程质量同标",
+   "url": "https://www.ithome.com/1/034/213.htm",
+   "summary": "IT之家 11 月 29 日消息，在 11 月 26 日晚的 2026 华为乾崑生态大会上， 华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶系统 。 IT之家注意到，深蓝汽车董事长邓承浩在 27 日发布视频，就乾崑和星驰的区别、AI 激光版老车主后续安排等问题进行了解答。 邓承浩表示，乾崑是面向自动驾驶的解决方案，星驰则是专注辅助驾驶的解决方案， 两者定位略有不同，但资源共享、流程质量同标 。 功能方面，华为星驰辅助驾驶支持高速领航驾驶辅助、全场景辅助泊车、全维防碰撞系统等能力。 根据规划，已经和即将购买的 S07 AI 激光版和 L07 AI 激光版的用户， 明年均会通",
+   "published_at": 1795956201.0,
+   "published_bj": "2026-11-29 20:43"
+  },
+  {
+   "id": "6fc590eb5e407f84",
+   "source": "IT之家",
+   "title": "网易《逆水寒》手游藏品被全球最大计算机博物馆永久收藏",
+   "url": "https://www.ithome.com/1/034/212.htm",
+   "summary": "IT之家 11 月 29 日消息，网易《逆水寒》手游今日宣布，逆水寒出品的西周宣王五年青铜兮甲盘（复刻版）、携手国家非遗传承人周双喜还原打造的云锦织造技艺，以及诸多“电子影像原片”， 将作为“首批收录藏品”，被全球最大计算机博物馆【CCF 计算机博物馆】永久收藏 。 今日（11 月 29 日），CCF 计算机博物馆在浙江横店开馆。作为全球规模最大的计算机博物馆，由全国一级学会、中国科学技术协会成员“中国计算机学会（CCF）”推动建设，收藏了超过一万件藏品。 博物馆的“计算机游戏”展厅，把七十余年的游戏史分成五个章节：从 1947 年阴极射线管娱乐装置的专利图纸，到街机与家用机的黄金年代；从 1",
+   "published_at": 1795955706.0,
+   "published_bj": "2026-11-29 20:35"
+  },
+  {
+   "id": "8ac74bf232d564a5",
+   "source": "cnBeta",
+   "title": "一种越用越强的神奇材料问世 未来人造关节或能借此更耐用",
+   "url": "https://www.cnbeta.com.tw/articles/science/1588452.htm",
+   "summary": "大多数材料在使用过程中都会逐渐磨损、变弱，但美国圣路易斯华盛顿大学的研究团队开发出一种新型聚合物，反复弯折和拉伸反而会让它变得更强。这项受胶原蛋白启发的材料有望用于人造关节、组织修复等医疗领域，在不牺牲柔韧性的前提下提供更强支撑。 阅读全文",
+   "published_at": 1795955665.0,
+   "published_bj": "2026-11-29 20:34"
+  },
+  {
+   "id": "f770e5485d9af47e",
+   "source": "cnBeta",
+   "title": "Wi-Fi信号可精准识别个人身份 关机也难逃“无形监控”",
+   "url": "https://www.cnbeta.com.tw/articles/science/1588450.htm",
+   "summary": "德国卡尔斯鲁厄理工学院的研究人员开发出一种新方法，能够通过分析普通WiFi通信信号来识别个人身份，准确率接近百分之百。令人担忧的是，这项技术不需要特殊硬件，也不要求被识别者随身携带手机或其他电子设备，甚至不需要连接无线局域网。 阅读全文",
+   "published_at": 1795955638.0,
+   "published_bj": "2026-11-29 20:33"
+  },
+  {
+   "id": "d266b3620b900ac8",
+   "source": "cnBeta",
+   "title": "日本JAXA展示四足月球车 将赴南极寻找水冰制火箭燃料",
+   "url": "https://www.cnbeta.com.tw/articles/science/1588448.htm",
+   "summary": "日本宇宙航空研究开发机构（JAXA）近日向媒体展示了一台四足月球车的地面测试模型。这台机器人未来将前往月球南极，寻找并评估当地的水冰资源。展示活动在东京西部的调布航天中心举行，测试车在铺满砾石的场地上越过岩石和模拟陨石坑，以约每秒3厘米的速度行驶了约18米。 阅读全文",
+   "published_at": 1795955576.0,
+   "published_bj": "2026-11-29 20:32"
+  },
+  {
+   "id": "a0d09f3a1034daed",
+   "source": "cnBeta",
+   "title": "非官方Android支持工具登陆 Windows 11 26H2 一键安装工具让体验更简单",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588446.htm",
+   "summary": "2021年，微软将 Windows Subsystem for Android（WSA）作为 Windows 11 的一大卖点推出，让用户无需依赖第三方模拟器即可运行Android应用。然而，和微软的许多功能一样，实际体验并不完美，有限的亚马逊应用商店集成也没能说服多少用户尝试。2024年3月，微软宣布停止开发 WSA，官方支持于2025年3月正式结束。此后，想在 Windows 上继续运行Android应用的用户只能转向非官方项目。 阅读全文",
+   "published_at": 1795955541.0,
+   "published_bj": "2026-11-29 20:32"
+  },
+  {
+   "id": "e2ab5f4cb910b1f0",
+   "source": "cnBeta",
+   "title": "Claude帮助R星 禁止AI复刻《GTA6》非官方PC版",
+   "url": "https://www.cnbeta.com.tw/articles/game/1588444.htm",
+   "summary": "Anthropic近期悄然更新了Claude，限制对《GTA6》等现有游戏进行逆向工程。Tom’s Hardware披露，Claude Code新增了一条文本规则，禁止AI复刻某款已经存在的授权产品。与此同时，这款游戏的非官方PC移植竞赛仍在继续。 阅读全文",
+   "published_at": 1795955414.0,
+   "published_bj": "2026-11-29 20:30"
+  },
+  {
+   "id": "52fbd5a9498a902b",
+   "source": "IT之家",
+   "title": "少数用户设备遭勒索病毒攻击：极空间私有云发布重要安全提醒，称务必检查并关闭 DMZ",
+   "url": "https://www.ithome.com/1/034/211.htm",
+   "summary": "IT之家 11 月 29 日消息，极空间私有云刚刚发布重要安全提醒： 请务必检查并关闭 DMZ，切勿将设备直接暴露在公网！ 极空间私有云称，近期发现极少数用户设备遭勒索病毒攻击。排查后发现， 出现问题的设备几乎 100% 都在路由器 / 光猫中开启了 DMZ ，或者直接给设备配置了公网 IP，使整机直接暴露在了公网上。IT之家附自查流程、内容如下： 设备直接暴露在公网极其危险，不仅会持续遭受各类暴力密码破解和 DDoS 攻击，更面临着未知漏洞带来的巨大潜在风险。请大家务必立刻自查： 立即移出 DMZ / 取消公网直连： 马上检查路由器与光猫后台，若设置了 DMZ 指向极空间请第一时间关闭；若直",
+   "published_at": 1795954950.0,
+   "published_bj": "2026-11-29 20:22"
+  },
+  {
+   "id": "7d59116de69f7d80",
+   "source": "Solidot",
+   "title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
+   "url": "https://www.solidot.org/story?sid=86021",
+   "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。统计数据显示，31% 的 WordPress 网站运行的 PHP 版本已停止支持；53% 的网站版本于 ",
+   "published_at": 1795953622.0,
+   "published_bj": "2026-11-29 20:00"
+  },
+  {
+   "id": "d1779d4fdccc5487",
+   "source": "IT之家",
+   "title": "消息称小米 REDMI Turbo 6 Max 搭载 7 英寸 2K 屏、天玑 9 系处理器",
+   "url": "https://www.ithome.com/1/034/210.htm",
+   "summary": "IT之家 11 月 29 日消息，博主 @熊猫很禿然 今日曝光小米 REDMI Turbo 6 Max 手机部分配置，并称其为“第一款 7 英寸偏旗舰配置的手机”。 据其爆料，该机搭载 7 英寸显示屏并匹配 2K 超窄边框，配备 天玑 9 系处理器 、对称扬声器，内置 11000mAh 大电池。 据另一位博主 @数码闲聊站 此前爆料，某厂子系测试了 4 台 7 英寸大屏 + 万级大电池 ，包含有 2nm 旗舰机，预计明年上半年都能见到。当时，外界推测该系列机型为小米 REDMI 旗下。 目前在售的旗舰手机中，小米 17 Ultra、华为 Mate 80 Pro Max、苹果 iPhone 17",
+   "published_at": 1795953505.0,
+   "published_bj": "2026-11-29 19:58"
+  },
+  {
+   "id": "970a06538d713778",
+   "source": "IT之家",
+   "title": "国产全新奔驰 VLE MPV 车型明年 1 月上市，预计售价 40-60 万元",
+   "url": "https://www.ithome.com/1/034/209.htm",
+   "summary": "IT之家 11 月 29 日消息，据汽车之家今天报道，国产全新奔驰 VLE 将于 2027 年 1 月上市， 预计售价 40-60 万元 。该车基于奔驰新一代 VAN.EA 模块化架构打造，配备 800V 电气架构，拥有 5310mm 车长和 3340mm 轴距。 外观方面，全新奔驰 VLE 基本沿用 Vision V 概念车设计，提供两种前脸版本。简约盾标版本搭配 AMG 夜色组件适合家用；经典立标版本搭配镀铬饰条，适配商务场景。发光格栅与双星辉造型前大灯，延续奔驰品牌特征。 同时，该车提供 19 英寸、20 英寸、21 英寸轮圈可选，长宽高分别为 5310/2000/1922mm，轴距 3",
+   "published_at": 1795952748.0,
+   "published_bj": "2026-11-29 19:45"
+  },
+  {
+   "id": "0cc83fc0273bd450",
+   "source": "IT之家",
+   "title": "东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪",
+   "url": "https://www.ithome.com/1/034/207.htm",
+   "summary": "IT之家 11 月 29 日消息，据央视新闻报道，11 月 29 日，记者从酒泉卫星发射中心了解到，目前东风着陆场各项准备工作已经就绪，将于近日迎接张志远、黎家盈、穆罕默德 · 齐尚 · 阿里 3 名航天员乘神舟二十三号载人飞船返回。 这将是东风着陆场首次迎回外籍航天员。 “这次搜救处置工作主要是在暗夜低温条件下开展，需重点做好现场的照明保暖工作。”酒泉卫星发射中心毛永军介绍，着陆现场将采用“空地结合、一体照明”的保障方案，统筹优化点位布局与光源配置，整体照明亮度充足、视野清晰，能够保证暗夜环境下连贯作业。 11 月底，东风着陆场所在地区气温较低。为确保任务顺利实施，着陆场精心组建空中分队、地",
+   "published_at": 1795952640.0,
+   "published_bj": "2026-11-29 19:44"
+  },
+  {
+   "id": "75b1517da9c21844",
+   "source": "IT之家",
+   "title": "长城猛龙家族上市：燃油、混动双动力选择，限时换新价 13.69 万元起",
+   "url": "https://www.ithome.com/1/034/206.htm",
+   "summary": "IT之家 11 月 29 日消息，11 月 27 日广州车展，长城猛龙家族在国内上市，燃油版与 HEV 混动版各推出两款配置，限时换新价分别为 13.69 万元起、14.19 万元起。 官方介绍称，HEV 混动版延续猛龙家族的方盒子造型，车头为雄关方阵中网与榫卯方灯，车尾采用斗拱晶界尾灯。燃油版官方海报显示，该车同为方盒子造型，配有固定侧踏。 官方页面显示，车系可选晶钻黄、敦煌绿、水墨江南灰、揽月白等车色，其中水墨江南灰磨砂为定制色，下订可免费选装（官方标注价值 4000 元）。车身尺寸为 4800*1950*1855mm， 轴距为 2738mm。 座舱方面，官方称 HEV 混动版配备 15.",
+   "published_at": 1795952392.0,
+   "published_bj": "2026-11-29 19:39"
+  },
+  {
+   "id": "145f5627bb33c102",
+   "source": "Hacker News",
+   "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+   "url": "https://danilafe.com/blog/verifiable_language/",
+   "summary": "Article URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 69 # Comments: 44",
+   "published_at": 1795952244.0,
+   "published_bj": "2026-11-29 19:37"
+  },
+  {
+   "id": "039a55313e3d0a58",
+   "source": "IT之家",
+   "title": "开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战",
+   "url": "https://www.ithome.com/1/034/205.htm",
+   "summary": "IT之家 11 月 29 日消息，GitHub 开发者 mihonder 近日发布 AutoCAD-CS 项目， 让《反恐精英 1.6》游戏成功在 AutoCAD 内运行 。 IT之家注意到，该项目使用矢量图形重现了 CS 系列游戏标志性的 Dust 2 地图，支持 5v5 机器人对战，具备基本的射击游戏机制。玩家可以在游戏中调整机器人难度、购买和丢弃武器，以及在比赛过程中拾取武器。 同时，该项目于 11 月 26 日发布 1.1.0 版本，用户可从 GitHub 下载现成 ZIP 安装包。只需要在 64 位 Windows 系统上准备好 AutoCAD 2020-2027，就可以尝试运行。 ",
+   "published_at": 1795951879.0,
+   "published_bj": "2026-11-29 19:31"
+  },
+  {
+   "id": "67bdaf7bd780c769",
+   "source": "IT之家",
+   "title": "首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛",
+   "url": "https://www.ithome.com/1/034/200.htm",
+   "summary": "IT之家 11 月 29 日消息，据新浪科技今天报道，2026 高百接力赛总决赛在上海开跑 ，赛事首次引入人形机器人担任领跑员 。荣耀人形机器人“闪电”在决胜组带领全国 80 余所高校千余名学子完成竞速；通用机器人元气仔也在现场与选手互动，并参与颁奖环节。 IT之家了解到，荣耀“闪电”机器人身高 169cm，有效腿长 0.95 米，搭载荣耀自研一体化关节模组，峰值扭矩可达 400 牛米，并配备了自研液冷散热系统。在 8 月 22 日开赛的第二届世界人形机器人运动会 400 米大型组田径项目中， “闪电”以 40.6 秒的成绩冲线，打破人类世界纪录 。",
+   "published_at": 1795950621.0,
+   "published_bj": "2026-11-29 19:10"
+  },
   {
    "id": "825a3d984ef1d288",
    "source": "InfoQ中文",
@@ -11,6 +434,33 @@
    "summary": "点击查看原文>",
    "published_at": 1795950000.0,
    "published_bj": "2026-11-29 19:00"
+  },
+  {
+   "id": "7bf2bb39ce24260f",
+   "source": "IT之家",
+   "title": "蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一",
+   "url": "https://www.ithome.com/1/034/198.htm",
+   "summary": "IT之家 11 月 29 日消息，蚂蚁百灵升级并开源 Ming-Image-0.2-Design（6B）模型 ，新版提升了复杂构图、光照表现和文字渲染能力，可用于生成电商主图、界面设计稿和空间效果图。 据介绍，上一代图层分解模型 Ming-Image-0.1-Design-Layer（6B）已能将设计图拆成透明图层，本轮升级进一步细化到角色部件，为后续编辑和动效制作提供素材。 Artificial Analysis 的文生图榜单 AA-Image-T2I v2.1 显示， Ming-Image-0.2-Design 位列文生图总榜开放权重模型第一 。 据介绍，新版图层分解模型 Layer 分层",
+   "published_at": 1795949862.0,
+   "published_bj": "2026-11-29 18:57"
+  },
+  {
+   "id": "6d160dcaeb991d9e",
+   "source": "IT之家",
+   "title": "NixOS 26.11 系统发布：搭载 GNOME 51、KDE Plasma 6.8",
+   "url": "https://www.ithome.com/1/034/197.htm",
+   "summary": "IT之家 11 月 29 日消息，据科技媒体 Linuxiac 今天报道，NixOS 26.11 操作系统现已发布，搭载 GNOME 51 和 KDE Plasma 6.8 桌面环境，用户也可以安装 Cinnamon、Xfce、MATE、LXQt 等其他桌面环境。 IT之家从原报道获悉，NixOS 如今可在不运行后台守护进程的情况下使用 Nix，允许直接执行存储操作。用户还可以根据日志保留期限，配置自动清理旧的 Nix 构建日志。 开发工具链方面，本次更新升级至 GCC 16。PostgreSQL 18 则成为全新安装时的默认数据库版本，全新部署的 Nextcloud 如今默认使用 34 版本",
+   "published_at": 1795949206.0,
+   "published_bj": "2026-11-29 18:46"
+  },
+  {
+   "id": "a1e22d64f5246644",
+   "source": "Hacker News",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 502 # Comments: 251",
+   "published_at": 1795949191.0,
+   "published_bj": "2026-11-29 18:46"
   },
   {
    "id": "9739ada751de78bf",
