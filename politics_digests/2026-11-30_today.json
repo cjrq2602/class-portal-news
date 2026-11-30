@@ -1,0 +1,362 @@
+{
+ "type": "today",
+ "date": "2026-11-30",
+ "window": {
+  "start_ts": 1795968000.0,
+  "end_ts": 1796000400.0
+ },
+ "generated_at": 1796031121.265579,
+ "generator": "action",
+ "news_count": 50,
+ "keywords": [
+  "二十",
+  "十三",
+  "返回",
+  "三号",
+  "神舟",
+  "舟二",
+  "飞船",
+  "船返",
+  "人飞",
+  "号载"
+ ],
+ "points": [
+  {
+   "text": "【十三】新华社快讯：神舟二十三号载人飞船返回舱与推进舱分离，张志远、黎家盈、齐尚·阿里3名航天员正式踏上归途",
+   "keyword": "十三",
+   "news_ids": [
+    "ac664f7d3f240bcc"
+   ],
+   "refs": [
+    {
+     "id": "ac664f7d3f240bcc",
+     "title": "神舟二十三号载人飞船返回舱与推进舱分离，张志远、黎家盈、齐尚·阿里3名航天员正式踏上归途",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739787.shtml",
+     "published_at": 1795985929.0
+    }
+   ]
+  },
+  {
+   "text": "【外运】中国户外运动产业发展报告(2025—2026)》发布",
+   "keyword": "外运",
+   "news_ids": [
+    "30d02ec6012dff9e"
+   ],
+   "refs": [
+    {
+     "id": "30d02ec6012dff9e",
+     "title": "中国户外运动产业发展报告（2025—2026）》发布 超5亿人爱上户外运动",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/ty/2026/11-30/10739814.shtml",
+     "published_at": 1795995890.0
+    }
+   ]
+  },
+  {
+   "text": "汇聚各国警务力量 商议全球执法合作",
+   "keyword": "",
+   "news_ids": [
+    "dfbd1963e1286160"
+   ],
+   "refs": [
+    {
+     "id": "dfbd1963e1286160",
+     "title": "国际刑警组织第九十四届全体大会今天在香港开幕",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10739824.shtml",
+     "published_at": 1796000262.0
+    }
+   ]
+  },
+  {
+   "text": "意大利队2比1击败西班牙队 实现戴维斯杯四连冠",
+   "keyword": "",
+   "news_ids": [
+    "bcee5ea09a43076c"
+   ],
+   "refs": [
+    {
+     "id": "bcee5ea09a43076c",
+     "title": "意大利队2比1击败西班牙队 实现戴维斯杯四连冠",
+     "source": "中新网即时",
+     "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-30/1211981.shtml",
+     "published_at": 1795999667.0
+    }
+   ]
+  },
+  {
+   "text": "這宗針對現年81歲的杜特爾特的案件，源於他發動的血腥「禁毒戰爭」，該行動導致數千人喪生",
+   "keyword": "",
+   "news_ids": [
+    "95b9db923c94c307"
+   ],
+   "refs": [
+    {
+     "id": "95b9db923c94c307",
+     "title": "菲律賓前總統杜特爾特為何在海牙受審？",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/crx20n10j2x3o/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1795999414.0
+    }
+   ]
+  },
+  {
+   "text": "微短剧，老年人也需“防沉迷”(社会杂谈)",
+   "keyword": "",
+   "news_ids": [
+    "1912c33902fac43a"
+   ],
+   "refs": [
+    {
+     "id": "1912c33902fac43a",
+     "title": "微短剧，老年人也需“防沉迷”",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739822.shtml",
+     "published_at": 1795999169.0
+    }
+   ]
+  },
+  {
+   "text": "中国天气网讯 今天(11月30日)，全国大部晴朗天气居多，空气干燥，而新疆北部等地仍有雨雪",
+   "keyword": "",
+   "news_ids": [
+    "9aeb1f62eafc246b"
+   ],
+   "refs": [
+    {
+     "id": "9aeb1f62eafc246b",
+     "title": "全国大部天气晴朗干燥 南方多地将挑战12月最暖纪录",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739821.shtml",
+     "published_at": 1795998887.0
+    }
+   ]
+  },
+  {
+   "text": "沙特屡遭胡塞武装袭击，巴基斯坦出兵增援，土耳其尚未派遣部队，“伊斯兰版北约”机制迎来实战检验｜国际早察",
+   "keyword": "",
+   "news_ids": [
+    "4f55aeade815d390"
+   ],
+   "refs": [
+    {
+     "id": "4f55aeade815d390",
+     "title": "巴基斯坦出兵增援沙特 “伊斯兰版北约”机制迎来实战检验",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739820.shtml",
+     "published_at": 1795998559.0
+    }
+   ]
+  },
+  {
+   "text": "◆网络评价本是供消费者参考、商家接受监督的信用标尺，某些情况下却异化为可以“判店死刑”的工具",
+   "keyword": "",
+   "news_ids": [
+    "0f4776c7a075315f"
+   ],
+   "refs": [
+    {
+     "id": "0f4776c7a075315f",
+     "title": "拿什么捆住恶意差评的“黑手”",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739817.shtml",
+     "published_at": 1795996787.0
+    }
+   ]
+  },
+  {
+   "text": "清晨，城市快速路的早高峰车流如织",
+   "keyword": "",
+   "news_ids": [
+    "278b284e01951cff"
+   ],
+   "refs": [
+    {
+     "id": "278b284e01951cff",
+     "title": "打乱节奏、形成“路障”、诱发“路怒”——“龟速车” 应规束",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739815.shtml",
+     "published_at": 1795996253.0
+    }
+   ]
+  },
+  {
+   "text": "照明灯强光刺眼、改装后严重超速——",
+   "keyword": "",
+   "news_ids": [
+    "cc71e2765a9d6d6a"
+   ],
+   "refs": [
+    {
+     "id": "cc71e2765a9d6d6a",
+     "title": "私改电动自行车，为何屡禁不止",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739812.shtml",
+     "published_at": 1795995510.0
+    }
+   ]
+  },
+  {
+   "text": "中新网11月30日电 综合外媒报道，当地时间11月29日，西班牙举行议会选举，初步计票结果显示，中右翼政党人民党获得众议院最多席位，西班牙首相桑",
+   "keyword": "",
+   "news_ids": [
+    "39ee4c813008cc83"
+   ],
+   "refs": [
+    {
+     "id": "39ee4c813008cc83",
+     "title": "西班牙首相桑切斯承认败选 特朗普、马克龙、梅洛尼发声",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739813.shtml",
+     "published_at": 1795995468.0
+    }
+   ]
+  },
+  {
+   "text": "休息日定时查看工作消息”写进员工手册、下班微信秒回不算加班……",
+   "keyword": "",
+   "news_ids": [
+    "d9e972f6080c43cb"
+   ],
+   "refs": [
+    {
+     "id": "d9e972f6080c43cb",
+     "title": "休息日5小时不回工作消息被开除，“在线待命”的边界在哪？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739811.shtml",
+     "published_at": 1795995152.0
+    }
+   ]
+  },
+  {
+   "text": "每天能剪130多单，农历二月二当天还超过200单",
+   "keyword": "",
+   "news_ids": [
+    "b5be98817b65025e"
+   ],
+   "refs": [
+    {
+     "id": "b5be98817b65025e",
+     "title": "10元快剪”走红，“小生意”何以越做越大？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739810.shtml",
+     "published_at": 1795994805.0
+    }
+   ]
+  },
+  {
+   "text": "AI正悄悄“接管”作业，家长“管不管”",
+   "keyword": "",
+   "news_ids": [
+    "a40c81ad610aed80"
+   ],
+   "refs": [
+    {
+     "id": "a40c81ad610aed80",
+     "title": "AI正悄悄“接管”作业，家长“管不管”？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739807.shtml",
+     "published_at": 1795994497.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-11-30 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 50 条新闻，来自 3 家媒体。把标题放在一起看，讨论主要集中在 航天、发布 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "航天",
+    "text": "先看「航天」。新华社快讯：神舟二十三号载人飞船返回舱与推进舱分离，张志远、黎家盈，另有 17 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "ac664f7d3f240bcc"
+    ],
+    "refs": [
+     {
+      "id": "ac664f7d3f240bcc",
+      "title": "神舟二十三号载人飞船返回舱与推进舱分离，张志远、黎家盈、齐尚·阿里3名航天员正式踏上归途",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739787.shtml",
+      "published_at": 1795985929.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "发布",
+    "text": "与此同时「发布」。中国户外运动产业发展报告(2025—2026)》发布…，另有 3 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "30d02ec6012dff9e"
+    ],
+    "refs": [
+     {
+      "id": "30d02ec6012dff9e",
+      "title": "中国户外运动产业发展报告（2025—2026）》发布 超5亿人爱上户外运动",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-30/10739814.shtml",
+      "published_at": 1795995890.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "国际刑警组织第九十四届全体大会今",
+    "text": "另一个值得注意的方向是「国际刑警组织第九十四届全体大会今」。汇聚各国警务力量 商议全球执法合作…。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "dfbd1963e1286160"
+    ],
+    "refs": [
+     {
+      "id": "dfbd1963e1286160",
+      "title": "国际刑警组织第九十四届全体大会今天在香港开幕",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10739824.shtml",
+      "published_at": 1796000262.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "意大利队2比1击败西班牙队 实现",
+    "text": "相比之下「意大利队2比1击败西班牙队 实现」。意大利队2比1击败西班牙队 实现戴维斯杯四连冠…。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "bcee5ea09a43076c"
+    ],
+    "refs": [
+     {
+      "id": "bcee5ea09a43076c",
+      "title": "意大利队2比1击败西班牙队 实现戴维斯杯四连冠",
+      "source": "中新网即时",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-30/1211981.shtml",
+      "published_at": 1795999667.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 航天 和 发布 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 510
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-11-30 00:00",
+  "end": "2026-11-30 09:00"
+ }
+}

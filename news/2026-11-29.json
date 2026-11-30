@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
- "generated_at": 1796002049.5753446,
- "count": 234,
+ "generated_at": 1796031119.140748,
+ "count": 235,
  "items": [
   {
    "id": "9eb90995de2ee84e",
@@ -361,6 +361,15 @@
    "url": "https://www.solidot.org/story?sid=86021",
    "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。统计数据显示，31% 的 WordPress 网站运行的 PHP 版本已停止支持；53% 的网站版本于 ",
    "published_at": 1795953622.0,
+   "published_bj": "2026-11-29 20:00"
+  },
+  {
+   "id": "a1708d693ecb82c7",
+   "source": "InfoQ中文",
+   "title": "Agent 的快思考与慢思考：决策模型如何加速响应 ｜ 技术实践",
+   "url": "https://www.infoq.cn/article/K7VIeR6Zx9TtE019AlYH?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1795953600.0,
    "published_bj": "2026-11-29 20:00"
   },
   {

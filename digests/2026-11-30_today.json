@@ -1,0 +1,370 @@
+{
+ "type": "today",
+ "date": "2026-11-30",
+ "window": {
+  "start_ts": 1795968000.0,
+  "end_ts": 1796000400.0
+ },
+ "generated_at": 1796031121.1777108,
+ "generator": "action",
+ "news_count": 88,
+ "keywords": [
+  "the",
+  "to",
+  "游戏",
+  "and",
+  "gta",
+  "ai",
+  "pc",
+  "in",
+  "开发",
+  "息称"
+ ],
+ "points": [
+  {
+   "text": "【the】IT之家 11 月 30 日消息，近期《GTA 6》的 Xbox 版本安装包泄露之后，不少粉丝都盼着能通过非官方移植在 PC 上玩到这款游戏，尤",
+   "keyword": "the",
+   "news_ids": [
+    "cac736e9bfefa606"
+   ],
+   "refs": [
+    {
+     "id": "cac736e9bfefa606",
+     "title": "Claude 拒绝协助，开发者转用本地 AI 继续《GTA 6》PC 移植工作",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/265.htm",
+     "published_at": 1795995900.0
+    }
+   ]
+  },
+  {
+   "text": "【the】A hedge fund manager was so obsessed with optimizing his pursuit of roma",
+   "keyword": "the",
+   "news_ids": [
+    "8ed7c172866d6e83"
+   ],
+   "refs": [
+    {
+     "id": "8ed7c172866d6e83",
+     "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+     "published_at": 1795987771.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 11 月 30 日消息，《GTA 6》主机版发售还不到两周，把它搬上 PC 的非官方努力正在加快节奏",
+   "keyword": "游戏",
+   "news_ids": [
+    "1ac227832c536906"
+   ],
+   "refs": [
+    {
+     "id": "1ac227832c536906",
+     "title": "非官方《GTA 6》PC 移植项目 ScarlettPort 更新：RTX3060 帧率最高提升 71%，新增 FSR3",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/279.htm",
+     "published_at": 1795998101.0
+    }
+   ]
+  },
+  {
+   "text": "【to】Article URL: https://ailately",
+   "keyword": "to",
+   "news_ids": [
+    "2ef9703a56e9a55a"
+   ],
+   "refs": [
+    {
+     "id": "2ef9703a56e9a55a",
+     "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+     "source": "Hacker News",
+     "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+     "published_at": 1795976891.0
+    }
+   ]
+  },
+  {
+   "text": "【the】IT之家 11 月 30 日消息，据外媒 NotebookCheck 今天（30 日）早间报道，英特尔推出了一项抽奖活动，这次的奖品是一台《乐高",
+   "keyword": "the",
+   "news_ids": [
+    "4d6bd59ef5036aeb"
+   ],
+   "refs": [
+    {
+     "id": "4d6bd59ef5036aeb",
+     "title": "价值 1950 美元，英特尔将送出一台《乐高蝙蝠侠：黑暗骑士之遗》定制游戏 PC",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/278.htm",
+     "published_at": 1795997840.0
+    }
+   ]
+  },
+  {
+   "text": "【息称】IT之家 11 月 30 日消息，11 月 29 日，据财联社援引知情人士消息称，奕境汽车将与宇树科技展开战略合作，双方最快周一（IT之家注：1",
+   "keyword": "息称",
+   "news_ids": [
+    "9e48d7bc0dda0efa"
+   ],
+   "refs": [
+    {
+     "id": "9e48d7bc0dda0efa",
+     "title": "消息称奕境汽车将与宇树科技战略合作，机器人进门店帮忙卖车",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/268.htm",
+     "published_at": 1795996423.0
+    }
+   ]
+  },
+  {
+   "text": "【数据】IT之家 11 月 30 日消息，Cybertruck 的停产时点定在明年夏天，据凯利蓝皮书（Kelley Blue Book）数据显示，自上市",
+   "keyword": "数据",
+   "news_ids": [
+    "f5e077294c3bbb08"
+   ],
+   "refs": [
+    {
+     "id": "f5e077294c3bbb08",
+     "title": "数据显示特斯拉 Cybertruck 累计销量仅约 7.1 万辆，远不及马斯克预期",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/285.htm",
+     "published_at": 1796000361.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 11 月 30 日消息，韩国外设品牌 Pulsar（派世）即将于今日 09:00 发售鼠标新品 X2 CrazyLight 2",
+   "keyword": "",
+   "news_ids": [
+    "a14a5838f57ff9ee"
+   ],
+   "refs": [
+    {
+     "id": "a14a5838f57ff9ee",
+     "title": "Pulsar X2 CrazyLight 2 鼠标国行上市：标准版 849 元，另有 PRX 联名版",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/280.htm",
+     "published_at": 1795998542.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 11 月 30 日消息，据路透社报道，欧盟委员会计划将现行的插混车型排放量计算方法延长至 2029 年底，相应计算方案适用对象为纯电续",
+   "keyword": "",
+   "news_ids": [
+    "abaf49df1f289b1f"
+   ],
+   "refs": [
+    {
+     "id": "abaf49df1f289b1f",
+     "title": "欧盟拟延长现行插混车型排放量计算方法至 2029 年底，宝马等公司成核心受益车企",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/270.htm",
+     "published_at": 1795996631.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 11 月 30 日消息，据外媒 Windows Central 报道，近期又有 Reddit 用户成功入手一台第三代 XBOX 精英手",
+   "keyword": "",
+   "news_ids": [
+    "5b6b9f6bb7ed95cb"
+   ],
+   "refs": [
+    {
+     "id": "5b6b9f6bb7ed95cb",
+     "title": "第三代微软 XBOX 精英手柄原型机曝光：采用霍尔摇杆、配热插拔电池",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/267.htm",
+     "published_at": 1795996386.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://health",
+   "keyword": "",
+   "news_ids": [
+    "70c8b46522fd17d5"
+   ],
+   "refs": [
+    {
+     "id": "70c8b46522fd17d5",
+     "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+     "source": "Hacker News",
+     "url": "https://health.clevelandclinic.org/ozempic-babies",
+     "published_at": 1795995762.0
+    }
+   ]
+  },
+  {
+   "text": "11月30日，据彭博社报道，上周，黄仁勋(Jensen Huang)在复职后受到了许多英伟达员工的热烈欢迎",
+   "keyword": "",
+   "news_ids": [
+    "b7ec0105327ef791"
+   ],
+   "refs": [
+    {
+     "id": "b7ec0105327ef791",
+     "title": "黄仁勋将出席美国国会三场听证会 就出口管制等接受质询",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1588482.htm",
+     "published_at": 1795995591.0
+    }
+   ]
+  },
+  {
+   "text": "11月30日，据CNBC报道，当地时间周日，SpaceX否认了《华盛顿邮报》的一篇报道",
+   "keyword": "",
+   "news_ids": [
+    "095554d51d431adf"
+   ],
+   "refs": [
+    {
+     "id": "095554d51d431adf",
+     "title": "SpaceX否认伊朗使用星链攻击美军 要求《华盛顿邮报》撤稿道歉",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1588480.htm",
+     "published_at": 1795995555.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://kudmitry",
+   "keyword": "",
+   "news_ids": [
+    "04403109666dc630"
+   ],
+   "refs": [
+    {
+     "id": "04403109666dc630",
+     "title": "Self-hosted software development factory",
+     "source": "Hacker News",
+     "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+     "published_at": 1795995379.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://oak",
+   "keyword": "",
+   "news_ids": [
+    "4f5255fa3d2ef307"
+   ],
+   "refs": [
+    {
+     "id": "4f5255fa3d2ef307",
+     "title": "Increased Capacity Amplifies Direction",
+     "source": "Hacker News",
+     "url": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
+     "published_at": 1795995127.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-11-30 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 88 条新闻，来自 6 家媒体。把标题放在一起看，讨论主要集中在 游戏、AI、开发 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 11 月 30 日消息，近期《GTA 6》的 Xbox 版本安装包泄露之后，不少粉丝都盼着能通过非官方移植在 PC 上玩到这款游戏，另有 22 条消息指向同一话题。安全事件频繁出现说明攻击面还在扩大，普通用户能做的仍然是把补丁和二次验证当成日常。",
+    "news_ids": [
+     "cac736e9bfefa606"
+    ],
+    "refs": [
+     {
+      "id": "cac736e9bfefa606",
+      "title": "Claude 拒绝协助，开发者转用本地 AI 继续《GTA 6》PC 移植工作",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/034/265.htm",
+      "published_at": 1795995900.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "更新",
+    "text": "与此同时「更新」。IT之家 11 月 30 日消息，《GTA 6》主机版发售还不到两周，另有 6 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "1ac227832c536906"
+    ],
+    "refs": [
+     {
+      "id": "1ac227832c536906",
+      "title": "非官方《GTA 6》PC 移植项目 ScarlettPort 更新：RTX3060 帧率最高提升 71%，新增 FSR3",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/034/279.htm",
+      "published_at": 1795998101.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "显卡",
+    "text": "另一个值得注意的方向是「显卡」。IT之家 11 月 30 日消息，联想 (Lenovo) 来酷 (Lecoo) 斗战者 (BELLATOR) 台式整机新品锋 7000 锐龙版即将于今日 09:00 上市…，另有 5 条消息指向同一话题。价格和生态往往比硬件规格更能决定一款产品能不能留下来。",
+    "news_ids": [
+     "f4220c8262e84955"
+    ],
+    "refs": [
+     {
+      "id": "f4220c8262e84955",
+      "title": "斗战者锋 7000 锐龙版整机上市：9700X + NVIDIA 显卡，到手 8329.15 元起",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/034/271.htm",
+      "published_at": 1795996741.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "相比之下「游戏」。IT之家 11 月 30 日消息，据外媒 NotebookCheck 今天（30 日）早间报道，英特尔推出了一项抽奖活动，这次的奖品是一台《乐高蝙蝠侠，另有 5 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "4d6bd59ef5036aeb"
+    ],
+    "refs": [
+     {
+      "id": "4d6bd59ef5036aeb",
+      "title": "价值 1950 美元，英特尔将送出一台《乐高蝙蝠侠：黑暗骑士之遗》定制游戏 PC",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/034/278.htm",
+      "published_at": 1795997840.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "大模型",
+      "desc": "参数量巨大的神经网络，靠海量文本训练出语言理解与生成能力"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 游戏 和 AI 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 668
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-11-30 00:00",
+  "end": "2026-11-30 09:00"
+ }
+}
