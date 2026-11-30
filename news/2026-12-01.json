@@ -1,8 +1,242 @@
 {
  "date": "2026-12-01",
- "generated_at": 1796034871.986172,
- "count": 2,
+ "generated_at": 1796082040.9139884,
+ "count": 40,
  "items": [
+  {
+   "id": "c51b55df9ea98d71",
+   "source": "IT之家",
+   "title": "谷歌让步：用户不用再为了阻止 AI 训练而关闭搜索历史记录功能",
+   "url": "https://www.ithome.com/1/034/771.htm",
+   "summary": "IT之家 12 月 1 日消息，谷歌正在撤回今年早些时候宣布的一项有争议的政策调整，该政策原本允许这家科技巨头利用用户的搜索记录来训练其人工智能模型，除非用户完全关闭搜索记录功能。 按照旧政策，谷歌可以调取用户在搜索、地图、购物、航班、酒店、新闻、翻译等服务里的历史记录训练 AI。 谷歌当地时间周一宣布，会把搜索历史记录功能和 AI 数据训练权限相互解耦。也就是说，用户可以正常留存、查看账号下的搜索记录， 不再需要为了阻止 AI 训练而全盘关闭搜索历史。 此前谷歌虽然提供了退出 AI 训练的选项，但该选项并非独立开关，用户只能二选一。 谷歌在官方博客简短公告里说明，新设置可以让用户选择禁止自己",
+   "published_at": 1796081677.0,
+   "published_bj": "2026-12-01 07:34"
+  },
+  {
+   "id": "63eab9d779d2466e",
+   "source": "IT之家",
+   "title": "《战神金刚》真人电影首曝剧照，亨利 · 卡维尔造型亮相",
+   "url": "https://www.ithome.com/1/034/770.htm",
+   "summary": "IT之家 12 月 1 日消息，IGN 昨日（11 月 30 日）发布博文，报道称亚马逊米高梅影业正式公布真人版电影《战神金刚》（Voltron）首批剧照，共释出 6 张全新画面，首次呈现亨利 · 卡维尔（Henry Cavill）等主要演员的角色造型。 该真人版电影改编自 1984 年经典动画《战神金刚：宇宙守护者》（Voltron: Defender of the Universe），计划于 2027 年在 Prime Video 上线。 剧照显示，亨利 · 卡维尔将饰演阿尔提亚国王阿尔林，斯特林 ·K· 布朗饰演反派扎尔康三世，丽塔 · 奥拉饰演女巫哈格尔。IT之家援引博文介绍，附上相关",
+   "published_at": 1796081670.0,
+   "published_bj": "2026-12-01 07:34"
+  },
+  {
+   "id": "8d1c949fc3af05dd",
+   "source": "IT之家",
+   "title": "OpenAI 首席研究官陈信翰警告研究人员：远离可能攻破密码系统的数学难题",
+   "url": "https://www.ithome.com/1/034/769.htm",
+   "summary": "IT之家 12 月 1 日消息，The Information 今天（1 日）早间披露，OpenAI 的首席研究官陈信翰（Mark Chen）近日要求公司研究人员，不要再使用公司的 AI 尝试解决 可能攻破现有密码系统的数学和算法难题 。 密码学是网络安全的重要分支，依靠数学方法对信息进行加密，广泛应用于在线支付和即时通讯等领域，目的是防止信息遭到黑客攻击。 该媒体查阅的一份内部消息显示，陈信翰在给员工的通知中特别提醒，公司在这一领域必须谨慎行事。他警告说，加密技术一旦取得突破，其影响可能比近期迫使大量网站紧急修复的安全漏洞更加严重，甚至足以令整个互联网陷入瘫痪。 据IT之家此前报道，今年 1",
+   "published_at": 1796081434.0,
+   "published_bj": "2026-12-01 07:30"
+  },
+  {
+   "id": "b5a1b9e1468895a6",
+   "source": "TechCrunch",
+   "title": "Allstate’s tech outage enters second week as some systems come back online",
+   "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+   "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+   "published_at": 1796081245.0,
+   "published_bj": "2026-12-01 07:27"
+  },
+  {
+   "id": "539a3efb0d06e109",
+   "source": "IT之家",
+   "title": "Anthropic 发布格密码理论论文，称尚未对现实安全系统构成威胁",
+   "url": "https://www.ithome.com/1/034/768.htm",
+   "summary": "IT之家 12 月 1 日消息，今天，Anthropic 宣布发布一组格密码理论论文。格密码依靠极高复杂度的数学难题实现数据加密，这类难题原本被认为就算是量子计算机也无法破解。Anthropic 称，本次发布是其持续评估模型、提升密码安全抗攻击能力研究的一部分。 Anthropic 称，这些结论不会对当下正在使用的安全系统造成现实影响。其中一篇论文的核心成果是一套算法：理论上，在量子计算机上求解两项后量子密码标准（ML-KEM、ML-DSA）背后的部分数学问题时，渐近速度优于以往已知方案。但该算法仅适用于尺寸极大的密钥，远大于现实场景里的密钥规格，密钥尺寸指加密、验签时使用的数据串长度。 对于",
+   "published_at": 1796081013.0,
+   "published_bj": "2026-12-01 07:23"
+  },
+  {
+   "id": "7789b9f72d8e8072",
+   "source": "IT之家",
+   "title": "IT早报 1201：2026 中国企业 500 强榜单出炉；英伟达扩大出口管制合规计划；韩国“满分状元”作弊全过程曝光；曝苹果 iPhone Duo 折叠屏手机遭遇小幅减产...",
+   "url": "https://www.ithome.com/1/034/767.htm",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 1 日星期二，今天的重要科技资讯有： 1. 中国企联发布 2026 中国企业 500 强：国家电网蝉联榜首，京东为前十唯一民营企业 中国企业联合会、中国企业家协会 11 月 30 日发布“2026 中国企业 500 强”榜单。&gt;&gt; 查看详情 2. 英伟达宣布扩大国家安全及出口管制合规计划，新设首席合规官 英伟达 11 月 30 日发布公告，宣布扩大其国家安全和出口管制合规项目，以加强对其技术在全球范围内销售、部署和获取方式的监管。&gt;&gt; 查看详情 3. 韩国“满分状元”作弊全过程曝光：微型摄像头拍题、生成式 AI ",
+   "published_at": 1796080925.0,
+   "published_bj": "2026-12-01 07:22"
+  },
+  {
+   "id": "7f83a5ee6d2154b9",
+   "source": "IT之家",
+   "title": "三星 Galaxy S27/S27+ 手机配色抢先看：黑、蓝、粉、白 4 种",
+   "url": "https://www.ithome.com/1/034/766.htm",
+   "summary": "IT之家 12 月 1 日消息，科技媒体 sammyguru 昨日（11 月 30 日）发布博文，通过海关贸易记录， 发现三星 Galaxy S27 标准版和 Plus 版本将至少提供 4 种颜色，分别为黑色、蓝色、浅粉色和白色。 IT之家附上海关贸易记录如下，其中型号 SM-S952U 对应美版 Galaxy S27 标准版，而 Galaxy S27+ 预估采用相同的配色方案。 此次曝光的四种颜色较为经典，延续了三星 Galaxy S 系列一贯的配色风格，预计能够覆盖不同用户的审美偏好。不过，贸易记录没有涵盖三星通过官网独家发售的配色。 此外，此前传闻中的勃艮第红并未出现在本次曝光的名单中，",
+   "published_at": 1796080837.0,
+   "published_bj": "2026-12-01 07:20"
+  },
+  {
+   "id": "d804f51006d1e595",
+   "source": "IT之家",
+   "title": "英国首相伯纳姆证实：养老金部门网络攻击由 AI 助力实施",
+   "url": "https://www.ithome.com/1/034/765.htm",
+   "summary": "IT之家 12 月 1 日消息，英国首相安迪 · 伯纳姆（Andy Burnham）确认，针对英国福利与养老金部门的网络攻击，很可能是借助 AI 工具实施的。 据IT之家了解，英国福利与养老金部门负责为全英数百万民众发放政府福利与养老金。该部门在检测到网络攻击后，于当地时间上周四关停了大量对外服务系统。 今年早些时候，开源 AI 渗透测试工具在网上广泛流传，这起事件也是自此之后，英国中央政府遭遇的影响范围最大、和 AI 相关的网络攻击之一。 伯纳姆周一在伦敦的议会监督委员会对议员表示：“这是一起严重事件。”他称恶意活动的速度与特征“表明这次攻击依托 AI 工具完成”。 他补充道：“我们已经预判",
+   "published_at": 1796080462.0,
+   "published_bj": "2026-12-01 07:14"
+  },
+  {
+   "id": "8a52f7df316207f2",
+   "source": "IT之家",
+   "title": "苹果 iOS 27.3 开发者预览版 Beta 3 发布：Siri AI 解锁视频新能力",
+   "url": "https://www.ithome.com/1/034/764.htm",
+   "summary": "IT之家 12 月 1 日消息，苹果今天（12 月 1 日）推送 iOS / iPadOS 27.3 Beta 3 开发者预览版，距离 Beta 2 更新发布相隔约 2 周时间，开发者可在“设置” → “通用” → “软件更新”中选择开发者测试版进行下载。正式版预估本月底发布。 IT之家查询苹果公司官方更新日志， 本次更新最受关注的是“应用意图”（App Intents）新增视频架构域（Video schema domain） ，应用现可在 iOS、macOS、tvOS 及 visionOS 上与 Siri AI 集成，进一步拓展语音助手在视频内容场景中的能力。 App Intents 是苹果",
+   "published_at": 1796080281.0,
+   "published_bj": "2026-12-01 07:11"
+  },
+  {
+   "id": "def72a7c14a38a14",
+   "source": "IT之家",
+   "title": "OpenAI ChatGPT 6.2 Astra 检索海量史料，20 分钟破解尘封 200 年素描本作者之谜",
+   "url": "https://www.ithome.com/1/034/763.htm",
+   "summary": "IT之家 12 月 1 日消息，OpenAI 最新模型检索海量历史档案，仅用 20 分钟就找出一本描绘加拿大殖民风貌素描本的佚名创作者。历史学家马克 · 汉弗莱斯（Mark Humphries）向模型提出这项任务，并核验了该成果。他表示，这一发现展现出 AI 模型在数学、编程这类强确定性领域之外取得学术突破的潜力。 汉弗莱斯对 TechCrunch 说：“这场景特别像 11 个月前数学领域发生的变化。坦白讲，这一点最让我着迷，也同样令我担忧。” 据IT之家了解，汉弗莱斯是加拿大滑铁卢威尔弗里德 · 劳雷尔大学的教授。几年前，他在开展一战一千万页档案数字化等研究项目时，开始使用大语言模型。大语言",
+   "published_at": 1796079695.0,
+   "published_bj": "2026-12-01 07:01"
+  },
+  {
+   "id": "d7feac3479aca158",
+   "source": "IT之家",
+   "title": "Valve 宣布取消明年 2 月 Steam 新品节：上架新游戏激增导致审核积压",
+   "url": "https://www.ithome.com/1/034/762.htm",
+   "summary": "IT之家 12 月 1 日消息，Valve 宣布取消原定于 2027 年 2 月举办的下一届 Steam 新品节。由于近期 Steam 游戏上架数量大幅增长， 平台审核积压严重 ，传统审核流程已难以应对。 近几周，不少独立游戏开发者反映，Valve 原本承诺在 3 至 5 个工作日内完成 的常规审核，在当前的部分情况下 拖延至数周 ，因为平台仍在处理大量积压申请。 Valve 承认，新品节举办前后，审核压力还会进一步加大，因为大量游戏试玩版都赶着在活动开始前通过审核。首次在 Steam 发布游戏的开发者受到的影响尤其明显，平台入驻流程也比平时耗时更长。 Valve 表示，公司需要 投入更多时间",
+   "published_at": 1796079628.0,
+   "published_bj": "2026-12-01 07:00"
+  },
+  {
+   "id": "87749fbe2e0a837e",
+   "source": "IT之家",
+   "title": "苹果 Apple 播客回忆上线：把一年的“耳朵时光”变成可分享卡片",
+   "url": "https://www.ithome.com/1/034/753.htm",
+   "summary": "IT之家 12 月 1 日消息，Apple 播客今日公布了 2026 年人气最高的播客，表彰在这一年中让听众着迷的节目及其创作者。 2026 年排行榜 针对全球不同市场推出本地化版本，聚焦引发各地听众共鸣的精彩播客。 Apple 播客还首次推出“播客回忆”功能，以全新方式供听众探索和共享自己的年度播客精彩时刻。 “从全新体验到探索节目的更多方式，Apple 播客走过了激动人心的一年。”Apple 播客、音乐、体育和 Beats 副总裁 Oliver Schusser 表示，“我们的年终排行榜表彰了俘获全球听众的节目及其创作者，‘播客回忆’则聚焦每一位听众自己的心爱佳作。两者共同代表了播客在这一",
+   "published_at": 1796079479.0,
+   "published_bj": "2026-12-01 06:57"
+  },
+  {
+   "id": "8321b5bb0c7f0e85",
+   "source": "IT之家",
+   "title": "不止年度总结：苹果 Apple Music 推出“历年总览”，回看你的音乐人生",
+   "url": "https://www.ithome.com/1/034/751.htm",
+   "summary": "IT之家 11 月 30 日消息，Apple Music 今日发布「音乐回忆 2026」， 以全新设计回顾这一年的音乐体验，并推出新版历年总览界面，供符合条件的订阅用户重温初次聆听 Apple Music 直至今日的完整聆听历史。 Apple Music 还揭晓了各项 2026 年终排行榜，宣布 Ella Langley 的《Choosin’ Texas》为年度最热门歌曲。这首歌在 2026 年 Apple Music 全球每日百大热门歌曲排行榜冠军位置上停留了 50 多天，在今年的百大热门歌词排行榜上夺冠，并在百大热门歌曲：唱歌排行榜上获得季军。 Apple Music 音乐回忆 2026 ",
+   "published_at": 1796079223.0,
+   "published_bj": "2026-12-01 06:53"
+  },
+  {
+   "id": "4743409db13d0e62",
+   "source": "IT之家",
+   "title": "黄仁勋风波后，消息称英伟达正考虑对其董事会进行“全面改革”",
+   "url": "https://www.ithome.com/1/034/761.htm",
+   "summary": "IT之家 12 月 1 日消息，几周前，英伟达首席执行官、联合创始人黄仁勋（Jensen Huang）承认存在多段婚外情后，被公司董事会罢免。上周，在白宫方面施压之下，董事会改变决定，恢复了他的职务。Semafor 当地时间周一报道称，在这场风波持续受到外界审视的同时，英伟达正考虑对董事会进行“全面改革”。 商业记者罗汉 · 戈斯瓦米（Rohan Goswami）在 X 平台援引公司内部消息源发文表示，面对外界批评董事会处理黄仁勋罢免、复职以及婚外情事件的方式，英伟达计划要么扩充董事会成员规模，要么更换现有董事。 据IT之家了解，英伟达董事会目前一共 10 名成员，如今也因这一系列操作饱受质疑",
+   "published_at": 1796079067.0,
+   "published_bj": "2026-12-01 06:51"
+  },
+  {
+   "id": "7e013c4699d0fff5",
+   "source": "IT之家",
+   "title": "马斯克 AI 版图扩容：Cursor 改名 Grok Build，智能体窗口提速 3 倍",
+   "url": "https://www.ithome.com/1/034/760.htm",
+   "summary": "IT之家 12 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（11 月 30 日）发布公告， 宣布旗下人工智能编程产品 Cursor 与原有编程产品统一整合为“Grok Build”品牌，推出面向开发者和企业团队的全新 AI 编程平台。 IT之家附上相关图片如下： Grok：通用聊天助手 Grok Build：一款专为开发者和企业团队打造的编码应用 Grok Bot：通用知识工作的 AI 队友 Grok API：用于语音、图像等的产品 Grok Origin：智能体优先代码库 官方表示本次整合后，Cursor 升级为 Grok Build 桌面应用，原有集成开发环境、智能",
+   "published_at": 1796078900.0,
+   "published_bj": "2026-12-01 06:48"
+  },
+  {
+   "id": "e426bd0eb2d45ce0",
+   "source": "cnBeta",
+   "title": "美国男子自称《GTA6》主角 涉嫌劫车和入室盗窃被捕",
+   "url": "https://www.cnbeta.com.tw/articles/game/1588656.htm",
+   "summary": "FOX 5 DC报道，11月26日，警方在华盛顿特区西北部发生一连串事件后，逮捕了来自弗吉尼亚州21岁男子Dutch Arlington Dowdell。这些发生在感恩节的案件涉及一起劫车、两起入室盗窃和一起肇事逃逸。据称，Dowdell在其中一起入室盗窃案中自称是《GTA6》主角Jason Duval。 阅读全文",
+   "published_at": 1796078734.0,
+   "published_bj": "2026-12-01 06:45"
+  },
+  {
+   "id": "3f46445297ecb16f",
+   "source": "IT之家",
+   "title": "Anthropic 之后，OpenAI 也呼吁放缓人工智能发展节奏",
+   "url": "https://www.ithome.com/1/034/759.htm",
+   "summary": "IT之家 12 月 1 日消息，就在 Anthropic 首席执行官达里奥 · 阿莫迪（Dario Amodei）发布长文，提出前沿 AI 发展节奏的立法方案数小时后，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）与总裁格雷格 · 布罗克曼（Greg Brockman）也发布了一篇基调相近的博客文章，不过内容简略很多，也没有提及政府参与。 奥尔特曼和布罗克曼转而提议，“针对超级智能相对人类的智能水平设置动态上限”。随着业界在安全、防护以及对齐技术上的信心提升，这套上限标准可以同步调整。 IT之家注意到，他们写道：“即便我们成功做出完全对齐的 AI，某些远超我们认知的事物，同",
+   "published_at": 1796078715.0,
+   "published_bj": "2026-12-01 06:45"
+  },
+  {
+   "id": "f504f8aec01aba36",
+   "source": "cnBeta",
+   "title": "英伟达宣布在以色列建设AI基础设施 2030年前部署逾20万颗芯片",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588654.htm",
+   "summary": "英伟达当地时间周一表示， 未来四年将向以色列AI数据中心供应超过20万颗人工智能(AI)芯片，帮助该国扩充本土算力资源，以满足训练和运行AI模型的需求。 阅读全文",
+   "published_at": 1796078474.0,
+   "published_bj": "2026-12-01 06:41"
+  },
+  {
+   "id": "8a6337d131cb3bed",
+   "source": "TechCrunch",
+   "title": "Nine European gadgets worth gifting this holiday season",
+   "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+   "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+   "published_at": 1796078440.0,
+   "published_bj": "2026-12-01 06:40"
+  },
+  {
+   "id": "2c3ad59be5dd6455",
+   "source": "cnBeta",
+   "title": "铃木进军机器人市场 从电动轮椅技术中找到商机",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588652.htm",
+   "summary": "据《日经亚洲》报道， 日本汽车制造商铃木汽车宣布进军模块化机器人底盘业务，计划于2027年2月开始交付名为Mitra的模块化电动移动平台，瞄准物流、农业、设备巡检等应用场景，并将其打造为新的收入增长点。 阅读全文",
+   "published_at": 1796078436.0,
+   "published_bj": "2026-12-01 06:40"
+  },
+  {
+   "id": "ca6e6f6f8990ce13",
+   "source": "cnBeta",
+   "title": "AI或逼近自我进化临界点 英国首相划出红线 DeepMind CEO表态支持",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588650.htm",
+   "summary": "12月1日，Google DeepMind CEO德米斯·哈萨比斯（Demis Hassabis）转发英国首相安迪·伯纳姆（Andy Burnham）有关人工智能政策的声明，并表示， 随着AI发展加速，人类监督以及动态调整的安全与保障标准，对于管控潜在风险、释放AI的巨大潜力至关重要。 阅读全文",
+   "published_at": 1796078416.0,
+   "published_bj": "2026-12-01 06:40"
+  },
+  {
+   "id": "f91410531c78b681",
+   "source": "cnBeta",
+   "title": "Anthropic推迟下一代AI模型发布 CEO呼吁政府必要时叫停人工智能开发",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588648.htm",
+   "summary": "Anthropic首席执行官Dario Amodei表示，公司已推迟下一代AI模型的发布，他呼吁赋予美国政府以安全为由暂时叫停先进AI系统开发的权力。Amodei周一发表了一篇涉及内容广泛的文章，其中列出了他认为美国议员在AI安全立法方面应优先处理的事项，包括要求开发商开展风险评估、让外部评估人员进驻AI公司，以及授权政府叫停能力已强大到难以轻易控制的模型的开发。 阅读全文",
+   "published_at": 1796078368.0,
+   "published_bj": "2026-12-01 06:39"
+  },
+  {
+   "id": "97b3a5831038e93e",
+   "source": "TechCrunch",
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+   "published_at": 1796073460.0,
+   "published_bj": "2026-12-01 05:17"
+  },
+  {
+   "id": "b4e01b5a915e712a",
+   "source": "TechCrunch",
+   "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+   "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+   "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+   "published_at": 1796072395.0,
+   "published_bj": "2026-12-01 04:59"
+  },
+  {
+   "id": "0fed9098549aa770",
+   "source": "TechCrunch",
+   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+   "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+   "published_at": 1796069368.0,
+   "published_bj": "2026-12-01 04:09"
+  },
+  {
+   "id": "0dbdfc98cbce3ff4",
+   "source": "TechCrunch",
+   "title": "Automattic’s troubles continue with more layoffs, sources say",
+   "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+   "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+   "published_at": 1796066097.0,
+   "published_bj": "2026-12-01 03:14"
+  },
   {
    "id": "79873559f795c377",
    "source": "InfoQ中文",
@@ -20,6 +254,114 @@
    "summary": "点击查看原文>",
    "published_at": 1796060716.0,
    "published_bj": "2026-12-01 01:45"
+  },
+  {
+   "id": "827e1dbc2e0a5105",
+   "source": "TechCrunch",
+   "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+   "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+   "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+   "published_at": 1796059704.0,
+   "published_bj": "2026-12-01 01:28"
+  },
+  {
+   "id": "dc945d657e1675d2",
+   "source": "TechCrunch",
+   "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+   "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+   "published_at": 1796058000.0,
+   "published_bj": "2026-12-01 01:00"
+  },
+  {
+   "id": "96de5a6addd219f8",
+   "source": "cnBeta",
+   "title": "Google撤回争议性AI训练政策 用户搜索历史可与AI训练数据脱钩",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588646.htm",
+   "summary": "Google正在放弃今年早些时候宣布的一项颇具争议的政策调整。该政策原本允许这家科技巨头利用用户的搜索历史来训练其人工智能模型，除非用户彻底关闭搜索历史记录功能。 阅读全文",
+   "published_at": 1796057876.0,
+   "published_bj": "2026-12-01 00:57"
+  },
+  {
+   "id": "3c496b6ac7afa80d",
+   "source": "cnBeta",
+   "title": "微软解释Windows复制文件时“剩余时间”为何常常不准 因为基本靠猜",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588644.htm",
+   "summary": "Windows 复制文件时显示的“剩余时间”经常离谱，这个问题由来已久。早在2004年1月，资深微软工程师陈雷蒙就直言：“因为这个复制对话框就是在猜。”他解释说，进度条甚至可能在系统告诉你还需要更长时间的同时继续前进。他把这个估算比作数到100：如果数数的人放慢了速度，你会给他更多时间，尽管他其实离100更近了。Windows 在复制文件、速度下降时正是如此。 阅读全文",
+   "published_at": 1796057841.0,
+   "published_bj": "2026-12-01 00:57"
+  },
+  {
+   "id": "cbd1d1212927f7fa",
+   "source": "cnBeta",
+   "title": "英特尔Razor Lake-AX核显有望媲美RTX 5070 Ti",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588642.htm",
+   "summary": "据爆料，英特尔Razor Lake-AX处理器将直接对标AMD Ryzen AI Max“Halo”系列APU，后者以强大的CPU核心和大规模核显著称。消息称，Razor Lake-AX的AI算力可达700 TOPS，暗示其将搭载性能强劲的Xe3P核显。爆料人Haze2K1还透露，英特尔Razer Lake-AX集成显卡比Arc B390快156%，性与 RTX 5070 Ti笔记本显卡相当。 阅读全文",
+   "published_at": 1796057742.0,
+   "published_bj": "2026-12-01 00:55"
+  },
+  {
+   "id": "26ee7307f6bccb41",
+   "source": "cnBeta",
+   "title": "《GTA6》在PS5 Pro上通过帧生成达到120帧 但真正让游戏画面栩栩如生的还是DLSS 5",
+   "url": "https://www.cnbeta.com.tw/articles/game/1588640.htm",
+   "summary": "《GTA6》在PS5、Xbox Series X和Xbox Series S平台发售时，游戏帧率被锁定在30 FPS。虽然这一表现早在玩家预料之中，但仍然让不少人感到失望。因此，MOD制作者开始尝试突破游戏的帧率限制。借助一项专门针对破解主机开发的实验性帧生成技术，《GTA6》的运行帧率甚至可以达到120 FPS。 阅读全文",
+   "published_at": 1796057714.0,
+   "published_bj": "2026-12-01 00:55"
+  },
+  {
+   "id": "e3cca761e6164a2c",
+   "source": "cnBeta",
+   "title": "英伟达难招首席合规官：上哪找敢叫板黄仁勋的人？",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588638.htm",
+   "summary": "据路透社报道，英伟达需要一位专业的危机善后高管来收拾眼下这个烂摊子，但要找到一位既有意愿又有能力约束其强势CEO黄仁勋(Jensen Huang)的人，绝非易事。 阅读全文",
+   "published_at": 1796057568.0,
+   "published_bj": "2026-12-01 00:52"
+  },
+  {
+   "id": "203c57296c27001e",
+   "source": "cnBeta",
+   "title": "Anthropic想要药物研发数据 但生物科技企业不愿拱手相让",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588636.htm",
+   "summary": "Anthropic首席执行官达里奥·阿莫代（Dario Amodei）毫不掩饰自己想要征服药物研发领域的雄心。今年春天，Anthropic在旧金山设立一间湿法实验室，用于开展药物发现实验。公司在X平台上招揽科研人员应聘。阿莫代也不放过任何机会宣扬他的观点：人工智能很快将攻克绝大多数疾病。在Anthropic估值万亿的IPO敲钟仪式上，他近期再次重申了这一看法。 阅读全文",
+   "published_at": 1796057486.0,
+   "published_bj": "2026-12-01 00:51"
+  },
+  {
+   "id": "319036ed85c40761",
+   "source": "TechCrunch",
+   "title": "Google backtracks on controversial AI training policy",
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+   "published_at": 1796057081.0,
+   "published_bj": "2026-12-01 00:44"
+  },
+  {
+   "id": "ac8aa81c65cdea2d",
+   "source": "TechCrunch",
+   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+   "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+   "published_at": 1796055345.0,
+   "published_bj": "2026-12-01 00:15"
+  },
+  {
+   "id": "649495324199aa8a",
+   "source": "TechCrunch",
+   "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+   "url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+   "summary": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.",
+   "published_at": 1796054758.0,
+   "published_bj": "2026-12-01 00:05"
+  },
+  {
+   "id": "c0b7c126ff2fada3",
+   "source": "IT之家",
+   "title": "6899 元起，华为擎云 HM650/g 商用办公鸿蒙台式电脑正式开售",
+   "url": "https://www.ithome.com/1/034/752.htm",
+   "summary": "IT之家 12 月 1 日消息，华为首款鸿蒙台式机 —— 华为擎云 HM650 系列今日 0 点正式开售，IT之家汇总价格如下： 华为擎云 HM650 10 核麒麟 X90、16GB 内存、512GB SSD：7199 元 10 核麒麟 X90、16GB 内存、512GB SSD、自带 WiFi：7399 元 10 核麒麟 X90、24GB 内存、512GB SSD + 2TB HDD、自带 WiFi：10499 元 华为擎云 HM650g 8 核麒麟 X90、16GB 内存、512GB SSD：6899 元 8 核麒麟 X90、16GB 内存、256GB SSD + 1TB HDD：7099",
+   "published_at": 1796054411.0,
+   "published_bj": "2026-12-01 00:00"
   }
  ]
 }
