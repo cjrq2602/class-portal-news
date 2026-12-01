@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-11-30",
+ "window": {
+  "start_ts": 1795968000.0,
+  "end_ts": 1796054400.0
+ },
+ "generated_at": 1796106903.6277108,
+ "generator": "action",
+ "news_count": 319,
+ "keywords": [
+  "ai",
+  "游戏",
+  "to",
+  "模型",
+  "开发",
+  "数据",
+  "美元",
+  "芯片",
+  "息称",
+  "全球"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 11 月 30 日消息，据彭博社报道，知情人士透露，联发科正与多家银行洽谈一笔约 450 亿新台币 （IT之家注：现汇率约合 91.0",
+   "keyword": "ai",
+   "news_ids": [
+    "252cde6ec2864942"
+   ],
+   "refs": [
+    {
+     "id": "252cde6ec2864942",
+     "title": "消息称联发科拟筹集 450 亿新台币贷款，配合多家大型科技企业自行开发 AI 芯片需求",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/585.htm",
+     "published_at": 1796030917.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 11 月 30 日现场消息，在华为音频创新技术沟通会上，华为公开了音频九大黑科技，分别覆盖 AI 生产力、影音娱乐和听力健康三大板块：",
+   "keyword": "ai",
+   "news_ids": [
+    "4d88ae77071eced5"
+   ],
+   "refs": [
+    {
+     "id": "4d88ae77071eced5",
+     "title": "华为音频九大黑科技公布：自研第三代音频 AI 芯片、星闪连接、射频天线技术等",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/566.htm",
+     "published_at": 1796028087.0
+    }
+   ]
+  },
+  {
+   "text": "【芯片】IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元 （IT之家注：现汇率约合 1",
+   "keyword": "芯片",
+   "news_ids": [
+    "b25e7c7fa6d548eb"
+   ],
+   "refs": [
+    {
+     "id": "b25e7c7fa6d548eb",
+     "title": "新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/733.htm",
+     "published_at": 1796052016.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 11 月 30 日消息，爆料人士 @94G8LA 今日在 X 平台发文，曝光一款尚未公布的联想拯救者游戏台式机， 其主板上标有「IZ9",
+   "keyword": "游戏",
+   "news_ids": [
+    "2b781c6001157c0c"
+   ],
+   "refs": [
+    {
+     "id": "2b781c6001157c0c",
+     "title": "联想拯救者游戏台式机现身，搭载 Z990“Nova Lake”主板",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/731.htm",
+     "published_at": 1796051613.0
+    }
+   ]
+  },
+  {
+   "text": "【模型】IT之家 11 月 30 日消息，华为云 11 月 1 日发布公告，MaaS 模型即服务平台将于 2026 年 11 月 6 日 00:00（北",
+   "keyword": "模型",
+   "news_ids": [
+    "91b024373db043de"
+   ],
+   "refs": [
+    {
+     "id": "91b024373db043de",
+     "title": "2.1-Pro 接棒：华为云 openPangu-2.0-Flash / Pro 两款模型正式下线",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/637.htm",
+     "published_at": 1796032960.0
+    }
+   ]
+  },
+  {
+   "text": "A new survey found adults would rather give up their social media accoun",
+   "keyword": "",
+   "news_ids": [
+    "206dc2ab42de8d39"
+   ],
+   "refs": [
+    {
+     "id": "206dc2ab42de8d39",
+     "title": "Most adults would rather quit social media than comply with digital ID age checks",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+     "published_at": 1796054266.0
+    }
+   ]
+  },
+  {
+   "text": "Apple Music Replay notably arrives ahead of rival services like Spotify,",
+   "keyword": "",
+   "news_ids": [
+    "6d5336ecae80a028"
+   ],
+   "refs": [
+    {
+     "id": "6d5336ecae80a028",
+     "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+     "published_at": 1796052600.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 11 月 30 日消息，蔚来今日宣布，第 96 条蔚来加电风景线｜云南茶马古道正式贯通，全程 1,678 公里，沿途布局 13 座换电",
+   "keyword": "",
+   "news_ids": [
+    "61762a78978b9985"
+   ],
+   "refs": [
+    {
+     "id": "61762a78978b9985",
+     "title": "第 96 条蔚来加电风景线“云南茶马古道”贯通，今年目标 100 条",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/732.htm",
+     "published_at": 1796051816.0
+    }
+   ]
+  },
+  {
+   "text": "科学家近日成功将普通人类头发转化为可用的生物电子传感器",
+   "keyword": "",
+   "news_ids": [
+    "d850ebf0a74a2ded"
+   ],
+   "refs": [
+    {
+     "id": "d850ebf0a74a2ded",
+     "title": "头发摇身一变成为脑电电极 新型\"染发\"技术信号质量超越传统凝胶",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1588632.htm",
+     "published_at": 1796050996.0
+    }
+   ]
+  },
+  {
+   "text": "Google上周末表示，将引入短信验证机制，以解决因自动化系统触发的账号停用问题",
+   "keyword": "",
+   "news_ids": [
+    "c32e6c92c682eeed"
+   ],
+   "refs": [
+    {
+     "id": "c32e6c92c682eeed",
+     "title": "Google将推出短信验证以解决自动封号问题",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1588630.htm",
+     "published_at": 1796050815.0
+    }
+   ]
+  },
+  {
+   "text": "Agent如何跨Session持续工作？实测JiuwenAgentOS Hyper-Agent",
+   "keyword": "",
+   "news_ids": [
+    "7c93c3d6b7b4f9c2"
+   ],
+   "refs": [
+    {
+     "id": "7c93c3d6b7b4f9c2",
+     "title": "Agent如何跨Session持续工作？实测JiuwenAgentOS Hyper-Agent",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/RAa7xcRsVBzcQhxEMIVi?utm_source=rss&utm_medium=article",
+     "published_at": 1796048392.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 11 月 30 日消息，宝马中国今日发布 新世代 BMW i3 答网友问，回应了部分问题",
+   "keyword": "",
+   "news_ids": [
+    "497bd0f687b3e71b"
+   ],
+   "refs": [
+    {
+     "id": "497bd0f687b3e71b",
+     "title": "宝马新世代 BMW i3 明年 1 月开启交付，30L 及 50L 车型 4 月交付",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/034/722.htm",
+     "published_at": 1796047192.0
+    }
+   ]
+  },
+  {
+   "text": "三星近日宣布，将停止为Galaxy Z Fold8和Z Flip8系列用户提供首次免费更换屏幕保护膜的服务，该政策将于2026年12月1日正式生",
+   "keyword": "",
+   "news_ids": [
+    "89ac2c2c341b4b7e"
+   ],
+   "refs": [
+    {
+     "id": "89ac2c2c341b4b7e",
+     "title": "三星将终止Galaxy Z Flip与Fold免费屏幕保护膜更换服务",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1588608.htm",
+     "published_at": 1796046353.0
+    }
+   ]
+  },
+  {
+   "text": "Wine 项目近日发布了 11.23 版本更新，其中最引人注目的变化是新增对 ARM64 架构 macOS 的支持",
+   "keyword": "",
+   "news_ids": [
+    "ddd10e00f46270be"
+   ],
+   "refs": [
+    {
+     "id": "ddd10e00f46270be",
+     "title": "Wine 迎来原生运行更新 正式告别 Rosetta 2",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1588606.htm",
+     "published_at": 1796046236.0
+    }
+   ]
+  },
+  {
+   "text": "三星将在明年上半年推出年度旗舰Galaxy S27系列，新品阵容进一步扩充，包含标准版、Plus版、Pro版和Ultra版四款机型",
+   "keyword": "",
+   "news_ids": [
+    "69dd77fa26bf40b0"
+   ],
+   "refs": [
+    {
+     "id": "69dd77fa26bf40b0",
+     "title": "三星年度旗舰外观大改 Galaxy S27 Ultra用上iPhone同款设计",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1588598.htm",
+     "published_at": 1796045105.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-11-30 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 319 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、模型 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 11 月 30 日消息，据彭博社报道，知情人士透露，联发科正与多家银行洽谈一笔约 450 亿新台币 （IT之家注，另有 181 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "252cde6ec2864942"
+    ],
+    "refs": [
+     {
+      "id": "252cde6ec2864942",
+      "title": "消息称联发科拟筹集 450 亿新台币贷款，配合多家大型科技企业自行开发 AI 芯片需求",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/034/585.htm",
+      "published_at": 1796030917.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "芯片",
+    "text": "与此同时「芯片」。IT之家 11 月 30 日现场消息，在华为音频创新技术沟通会上，华为公开了音频九大黑科技，分别覆盖 AI 生产力、影音娱乐和听力健康三大板块，另有 36 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "4d88ae77071eced5"
+    ],
+    "refs": [
+     {
+      "id": "4d88ae77071eced5",
+      "title": "华为音频九大黑科技公布：自研第三代音频 AI 芯片、星闪连接、射频天线技术等",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/034/566.htm",
+      "published_at": 1796028087.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "融资",
+    "text": "另一个值得注意的方向是「融资」。IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元 （IT之家注：现汇率约合 13.33 亿元人民币） 资金，另有 1 条消息指向同一话题。融资和估值只能说明市场情绪，能不能兑现，还要看下一两个季度的收入和留存。",
+    "news_ids": [
+     "b25e7c7fa6d548eb"
+    ],
+    "refs": [
+     {
+      "id": "b25e7c7fa6d548eb",
+      "title": "新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/034/733.htm",
+      "published_at": 1796052016.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "相比之下「游戏」。IT之家 11 月 30 日消息，爆料人士 @94G8LA 今日在 X 平台发文，曝光一款尚未公布的联想拯救者游戏台式机， 其主板上标有「IZ990AL」字样，另有 1 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "2b781c6001157c0c"
+    ],
+    "refs": [
+     {
+      "id": "2b781c6001157c0c",
+      "title": "联想拯救者游戏台式机现身，搭载 Z990“Nova Lake”主板",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/034/731.htm",
+      "published_at": 1796051613.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "XR",
+      "desc": "扩展现实，VR、AR、MR 的统称"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "AR",
+      "desc": "增强现实，把虚拟图像叠加到真实世界画面上"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 730
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-11-30 00:00",
+  "end": "2026-12-01 00:00"
+ }
+}
