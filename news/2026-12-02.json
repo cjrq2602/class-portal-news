@@ -1,7 +1,7 @@
 {
  "date": "2026-12-02",
- "generated_at": 1796136522.0735128,
- "count": 2,
+ "generated_at": 1796144707.1477516,
+ "count": 9,
  "items": [
   {
    "id": "ec99813930c202b5",
@@ -20,6 +20,69 @@
    "summary": "点击查看原文>",
    "published_at": 1796144105.0,
    "published_bj": "2026-12-02 00:55"
+  },
+  {
+   "id": "bb6673bd5c60142f",
+   "source": "cnBeta",
+   "title": "AMD与Waymo今日宣布达成多年战略合作 引入大规模算力构建自动驾驶平台",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588802.htm",
+   "summary": "AMD与Waymo今日宣布达成多年战略合作，共同支持Waymo的自动驾驶计算平台。根据协议，Waymo已选择AMD的嵌入式计算技术，包括x86处理器，为其自动驾驶平台提供广泛的能力支持。 阅读全文",
+   "published_at": 1796142272.0,
+   "published_bj": "2026-12-02 00:24"
+  },
+  {
+   "id": "3956611c07854c20",
+   "source": "cnBeta",
+   "title": "英特尔为Nova Lake-S处理器更新原装散热器：两款新型号曝光 体积更高",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588800.htm",
+   "summary": "英特尔将为即将推出的Nova Lake-S桌面处理器配备全新的原装散热器。知名爆料者@momomo_us在社交平台上分享了一组图片，显示英特尔至少准备了两款新的盒装散热器，并首次揭示了它们相较前代产品的变化。 阅读全文",
+   "published_at": 1796142172.0,
+   "published_bj": "2026-12-02 00:22"
+  },
+  {
+   "id": "4909b965b7b70d48",
+   "source": "cnBeta",
+   "title": "YouTuber打造喷漆无人机 专盯Flock式监控摄像头",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588798.htm",
+   "summary": "一位 YouTube 创作者制造了一架可携带喷漆罐的无人机，能够在空中向 Flock 式车牌识别摄像头喷洒油漆，遮挡其镜头。虽然外界并不提倡破坏行为，但围绕这类监控设备的“对抗手段”正不断出现。这架无人机由 Hoarder Sam 打造，他在视频开头展示了一台所谓“AI 驱动的大规模监控摄像头”，并称这种设备在 2026 年已成为“再正常不过的东西”。 阅读全文",
+   "published_at": 1796142143.0,
+   "published_bj": "2026-12-02 00:22"
+  },
+  {
+   "id": "f851832040722883",
+   "source": "TechCrunch",
+   "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+   "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+   "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
+   "published_at": 1796141738.0,
+   "published_bj": "2026-12-02 00:15"
+  },
+  {
+   "id": "8f2217405ebd7fb2",
+   "source": "TechCrunch",
+   "title": "Google expands its tools for publishers as search traffic dries up",
+   "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+   "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+   "published_at": 1796140884.0,
+   "published_bj": "2026-12-02 00:01"
+  },
+  {
+   "id": "eeb761d3026af6cc",
+   "source": "Hacker News",
+   "title": "Why is pop culture dying?",
+   "url": "https://worksinprogress.co/issue/why-is-pop-culture-dying/",
+   "summary": "Article URL: https://worksinprogress.co/issue/why-is-pop-culture-dying/ Comments URL: https://news.ycombinator.com/item?id=50716586 Points: 50 # Comments: 38",
+   "published_at": 1796140801.0,
+   "published_bj": "2026-12-02 00:00"
+  },
+  {
+   "id": "39edf9344e445d90",
+   "source": "TechCrunch",
+   "title": "Disney+ and Hulu officially merge into one streaming app",
+   "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+   "summary": "Disney+ and Hulu have officially come together in one app.",
+   "published_at": 1796140800.0,
+   "published_bj": "2026-12-02 00:00"
   }
  ]
 }

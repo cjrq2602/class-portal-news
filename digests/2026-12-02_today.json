@@ -1,0 +1,274 @@
+{
+ "type": "today",
+ "date": "2026-12-02",
+ "window": {
+  "start_ts": 1796140800.0,
+  "end_ts": 1796173200.0
+ },
+ "generated_at": 1796144709.626026,
+ "generator": "action",
+ "news_count": 9,
+ "keywords": [
+  "google",
+  "authenticator",
+  "officially",
+  "publishers",
+  "streaming",
+  "accounts",
+  "youtuber",
+  "culture",
+  "expands",
+  "traffic"
+ ],
+ "points": [
+  {
+   "text": "【google】The faulty iOS app update is the latest example of how software failures",
+   "keyword": "google",
+   "news_ids": [
+    "f851832040722883"
+   ],
+   "refs": [
+    {
+     "id": "f851832040722883",
+     "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+     "published_at": 1796141738.0
+    }
+   ]
+  },
+  {
+   "text": "【google】Google is expanding its ‘Favorites’ feature and publisher profiles, whil",
+   "keyword": "google",
+   "news_ids": [
+    "8f2217405ebd7fb2"
+   ],
+   "refs": [
+    {
+     "id": "8f2217405ebd7fb2",
+     "title": "Google expands its tools for publishers as search traffic dries up",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+     "published_at": 1796140884.0
+    }
+   ]
+  },
+  {
+   "text": "【merge】Disney+ and Hulu have officially come together in one app",
+   "keyword": "merge",
+   "news_ids": [
+    "39edf9344e445d90"
+   ],
+   "refs": [
+    {
+     "id": "39edf9344e445d90",
+     "title": "Disney+ and Hulu officially merge into one streaming app",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+     "published_at": 1796140800.0
+    }
+   ]
+  },
+  {
+   "text": "【youtuber】一位 YouTube 创作者制造了一架可携带喷漆罐的无人机，能够在空中向 Flock 式车牌识别摄像头喷洒油漆，遮挡其镜头",
+   "keyword": "youtuber",
+   "news_ids": [
+    "4909b965b7b70d48"
+   ],
+   "refs": [
+    {
+     "id": "4909b965b7b70d48",
+     "title": "YouTuber打造喷漆无人机 专盯Flock式监控摄像头",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1588798.htm",
+     "published_at": 1796142143.0
+    }
+   ]
+  },
+  {
+   "text": "【culture】Article URL: https://worksinprogress",
+   "keyword": "culture",
+   "news_ids": [
+    "eeb761d3026af6cc"
+   ],
+   "refs": [
+    {
+     "id": "eeb761d3026af6cc",
+     "title": "Why is pop culture dying?",
+     "source": "Hacker News",
+     "url": "https://worksinprogress.co/issue/why-is-pop-culture-dying/",
+     "published_at": 1796140801.0
+    }
+   ]
+  },
+  {
+   "text": "【lake-s】英特尔将为即将推出的Nova Lake-S桌面处理器配备全新的原装散热器",
+   "keyword": "lake-s",
+   "news_ids": [
+    "3956611c07854c20"
+   ],
+   "refs": [
+    {
+     "id": "3956611c07854c20",
+     "title": "英特尔为Nova Lake-S处理器更新原装散热器：两款新型号曝光 体积更高",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1588800.htm",
+     "published_at": 1796142172.0
+    }
+   ]
+  },
+  {
+   "text": "AI 产品上线后，第一批用户从哪里来？",
+   "keyword": "",
+   "news_ids": [
+    "ec99813930c202b5"
+   ],
+   "refs": [
+    {
+     "id": "ec99813930c202b5",
+     "title": "AI 产品上线后，第一批用户从哪里来？",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&utm_medium=article",
+     "published_at": 1796151599.0
+    }
+   ]
+  },
+  {
+   "text": "万人奔赴大会的台前幕后 ｜极客邦开放日",
+   "keyword": "",
+   "news_ids": [
+    "6da932783503103d"
+   ],
+   "refs": [
+    {
+     "id": "6da932783503103d",
+     "title": "万人奔赴大会的台前幕后 ｜极客邦开放日",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/video/GfBmsU5Kv50Qv16b9BDx?utm_source=rss&utm_medium=article",
+     "published_at": 1796144105.0
+    }
+   ]
+  },
+  {
+   "text": "AMD与Waymo今日宣布达成多年战略合作，共同支持Waymo的自动驾驶计算平台",
+   "keyword": "",
+   "news_ids": [
+    "bb6673bd5c60142f"
+   ],
+   "refs": [
+    {
+     "id": "bb6673bd5c60142f",
+     "title": "AMD与Waymo今日宣布达成多年战略合作 引入大规模算力构建自动驾驶平台",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1588802.htm",
+     "published_at": 1796142272.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-02 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 9 条新闻，来自 4 家媒体。整体没有压倒性的单一主线，更像是几条线索并行推进。"
+   },
+   {
+    "kind": "section",
+    "heading": "无人机",
+    "text": "先看「无人机」。一位 YouTube 创作者制造了一架可携带喷漆罐的无人机，能够在空中向 Flock 式车牌识别摄像头喷洒油漆。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "4909b965b7b70d48"
+    ],
+    "refs": [
+     {
+      "id": "4909b965b7b70d48",
+      "title": "YouTuber打造喷漆无人机 专盯Flock式监控摄像头",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588798.htm",
+      "published_at": 1796142143.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "更新",
+    "text": "与此同时「更新」。英特尔将为即将推出的Nova Lake-S桌面处理器配备全新的原装散热器…。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "3956611c07854c20"
+    ],
+    "refs": [
+     {
+      "id": "3956611c07854c20",
+      "title": "英特尔为Nova Lake-S处理器更新原装散热器：两款新型号曝光 体积更高",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588800.htm",
+      "published_at": 1796142172.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "另一个值得注意的方向是「AI」。AI 产品上线后，第一批用户从哪里来？。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "ec99813930c202b5"
+    ],
+    "refs": [
+     {
+      "id": "ec99813930c202b5",
+      "title": "AI 产品上线后，第一批用户从哪里来？",
+      "source": "InfoQ中文",
+      "url": "https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&utm_medium=article",
+      "published_at": 1796151599.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "万人奔赴大会的台前幕后 ｜极客邦",
+    "text": "相比之下「万人奔赴大会的台前幕后 ｜极客邦」。万人奔赴大会的台前幕后 ｜极客邦开放日…。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "6da932783503103d"
+    ],
+    "refs": [
+     {
+      "id": "6da932783503103d",
+      "title": "万人奔赴大会的台前幕后 ｜极客邦开放日",
+      "source": "InfoQ中文",
+      "url": "https://www.infoq.cn/video/GfBmsU5Kv50Qv16b9BDx?utm_source=rss&utm_medium=article",
+      "published_at": 1796144105.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "无人机",
+      "desc": "不需要机上飞行员、靠远程或自主控制的飞行器"
+     },
+     {
+      "term": "算力",
+      "desc": "计算能力，通常用 GPU 数量和浮点性能衡量，是训练大模型的门槛"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "整体看，这个时段的新闻还处在「消息多、结论少」的阶段，与其急着下判断，不如盯住接下来一两周有没有可验证的后续动作。"
+   }
+  ],
+  "word_count": 453
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-02 00:00",
+  "end": "2026-12-02 09:00"
+ }
+}
