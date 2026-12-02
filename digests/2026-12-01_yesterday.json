@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-01",
+ "window": {
+  "start_ts": 1796054400.0,
+  "end_ts": 1796140800.0
+ },
+ "generated_at": 1796218886.5242486,
+ "generator": "action",
+ "news_count": 319,
+ "keywords": [
+  "ai",
+  "伟达",
+  "英伟",
+  "元",
+  "发布",
+  "汽车",
+  "支持",
+  "推出",
+  "模型",
+  "anthropic"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 1 日消息，英伟达宣布推出 Model Risk Bench 工具集",
+   "keyword": "ai",
+   "news_ids": [
+    "76d4b099e2aa0517"
+   ],
+   "refs": [
+    {
+     "id": "76d4b099e2aa0517",
+     "title": "助力 AI 管控：英伟达推出 Model Risk Bench 模型风险评估套件",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/035/210.htm",
+     "published_at": 1796119623.0
+    }
+   ]
+  },
+  {
+   "text": "【伟达】IT之家 12 月 1 日消息，NVIDIA（英伟达）今日发布 GeForce &amp; RTX Spark Game Ready 621.4",
+   "keyword": "伟达",
+   "news_ids": [
+    "709cc2b566c944da"
+   ],
+   "refs": [
+    {
+     "id": "709cc2b566c944da",
+     "title": "英伟达发布 Game Ready 621.47 驱动：支持《流放之路 2》，修复《仁王 3》色彩异常",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/035/328.htm",
+     "published_at": 1796131125.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】A few hours after Anthropic's Dario Amodei proposed laws to pace AI, Ope",
+   "keyword": "ai",
+   "news_ids": [
+    "97b3a5831038e93e"
+   ],
+   "refs": [
+    {
+     "id": "97b3a5831038e93e",
+     "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+     "published_at": 1796073460.0
+    }
+   ]
+  },
+  {
+   "text": "【元】IT之家 12 月 1 日消息，安克现已在京东上架一款 Anker 胶囊桌面充电站，该产品是一款总输出为 160W 的六合一桌面供电设备，定价为",
+   "keyword": "元",
+   "news_ids": [
+    "fa5d01e3467b36c4"
+   ],
+   "refs": [
+    {
+     "id": "fa5d01e3467b36c4",
+     "title": "安克推出 160W 六合一胶囊桌面充电站：4C + 2A、屏幕提供时钟功能，559 元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/035/347.htm",
+     "published_at": 1796134994.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
+   "keyword": "发布",
+   "news_ids": [
+    "5a1404f5db61f58d"
+   ],
+   "refs": [
+    {
+     "id": "5a1404f5db61f58d",
+     "title": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article",
+     "published_at": 1796134272.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】Anthropic于周一表示，尚未对外发布的Claude版本帮助研究人员发现了后量子密码体系中的理论缺陷，但该研究结论不会对当下的计算机系统构成",
+   "keyword": "发布",
+   "news_ids": [
+    "97dd782ae71e3a79"
+   ],
+   "refs": [
+    {
+     "id": "97dd782ae71e3a79",
+     "title": "Anthropic：后量子密码标准存在理论漏洞 但暂无即时风险",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1588792.htm",
+     "published_at": 1796140166.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】Google已修复Google身份验证器在iOS 27系统上的崩溃问题，iPhone用户只需更新应用，即可重新获取双因素验证码",
+   "keyword": "发布",
+   "news_ids": [
+    "54ccf9ae79082e2b"
+   ],
+   "refs": [
+    {
+     "id": "54ccf9ae79082e2b",
+     "title": "Google Authenticator在iOS 27 上的闪退问题已修复",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1588790.htm",
+     "published_at": 1796138116.0
+    }
+   ]
+  },
+  {
+   "text": "【用户】今年的巴特西电站圣诞投影项目正式向全英国iPad用户开放，邀请他们提交节日装饰球绘画作品",
+   "keyword": "用户",
+   "news_ids": [
+    "043dd2d4a6d8d983"
+   ],
+   "refs": [
+    {
+     "id": "043dd2d4a6d8d983",
+     "title": "苹果重启巴特西电站圣诞投影项目 邀请英国民众用iPad绘制节日装饰球",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1588776.htm",
+     "published_at": 1796128476.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "235b97cff658fe35"
+   ],
+   "refs": [
+    {
+     "id": "235b97cff658fe35",
+     "title": "Cryptopocalypse",
+     "source": "Hacker News",
+     "url": "https://www.argmin.net/p/cryptopocalypse",
+     "published_at": 1796139469.0
+    }
+   ]
+  },
+  {
+   "text": "Canada is the latest country grappling with a spate of AI-driven cyberat",
+   "keyword": "",
+   "news_ids": [
+    "c8c5642b6603012f"
+   ],
+   "refs": [
+    {
+     "id": "c8c5642b6603012f",
+     "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+     "published_at": 1796138304.0
+    }
+   ]
+  },
+  {
+   "text": "一个研究团队分析了荷兰 Utrecht 市及周边地区 105 个家庭的灰尘样本，发现室内环境富含微塑料和纳米塑料",
+   "keyword": "",
+   "news_ids": [
+    "c8136bf830326a6d"
+   ],
+   "refs": [
+    {
+     "id": "c8136bf830326a6d",
+     "title": "室内环境富含微塑料和纳米塑料",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86045",
+     "published_at": 1796136344.0
+    }
+   ]
+  },
+  {
+   "text": "科学家长期认为猛禽无法捕捉大型灵长类动物，但灵长类动物学家在撒哈拉沙漠 Ennedi 高原发现的证据显示，猛禽能猎杀体重超过 20 公斤的成年狒",
+   "keyword": "",
+   "news_ids": [
+    "79a2c3902753a8a5"
+   ],
+   "refs": [
+    {
+     "id": "79a2c3902753a8a5",
+     "title": "猛禽能猎杀重达 20 公斤的成年狒狒",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86044",
+     "published_at": 1796134632.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://hugo0",
+   "keyword": "",
+   "news_ids": [
+    "7988ceec4a05dfdb"
+   ],
+   "refs": [
+    {
+     "id": "7988ceec4a05dfdb",
+     "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+     "source": "Hacker News",
+     "url": "https://hugo0.com/micromorts",
+     "published_at": 1796134439.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 1 日消息，据人民财讯报道，蔚来创始人、董事长、CEO 李斌在 2026 年三季度财报电话会上表示，2027 年蔚来品牌 E",
+   "keyword": "",
+   "news_ids": [
+    "6b687ff94c2108f0"
+   ],
+   "refs": [
+    {
+     "id": "6b687ff94c2108f0",
+     "title": "蔚来李斌：2027 年部分核心产品将全新升级，乐道品牌将推全新战略性车型",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/035/337.htm",
+     "published_at": 1796133324.0
+    }
+   ]
+  },
+  {
+   "text": "早咖啡｜直击亚马逊云科技 re:Invent 2026 高光时刻 Day 1",
+   "keyword": "",
+   "news_ids": [
+    "0a0ff44c75a7b537"
+   ],
+   "refs": [
+    {
+     "id": "0a0ff44c75a7b537",
+     "title": "早咖啡｜直击亚马逊云科技 re:Invent 2026 高光时刻 Day 1",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/8jgQZPlA5o7NQmuxbEyg?utm_source=rss&utm_medium=article",
+     "published_at": 1796132883.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-01 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 319 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、模型、芯片 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 1 日消息，英伟达宣布推出 Model Risk Bench 工具集…，另有 184 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "76d4b099e2aa0517"
+    ],
+    "refs": [
+     {
+      "id": "76d4b099e2aa0517",
+      "title": "助力 AI 管控：英伟达推出 Model Risk Bench 模型风险评估套件",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/035/210.htm",
+      "published_at": 1796119623.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "发布",
+    "text": "与此同时「发布」。IT之家 12 月 1 日消息，NVIDIA（英伟达）今日发布 GeForce &amp，另有 16 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "709cc2b566c944da"
+    ],
+    "refs": [
+     {
+      "id": "709cc2b566c944da",
+      "title": "英伟达发布 Game Ready 621.47 驱动：支持《流放之路 2》，修复《仁王 3》色彩异常",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/035/328.htm",
+      "published_at": 1796131125.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "中能拾贝刘勇",
+    "text": "另一个值得注意的方向是「中能拾贝刘勇」。中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？，另有 14 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "3caa562f32347a68"
+    ],
+    "refs": [
+     {
+      "id": "3caa562f32347a68",
+      "title": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
+      "source": "InfoQ中文",
+      "url": "https://www.infoq.cn/article/gQQWDPeW6fLWds9YVzhx?utm_source=rss&utm_medium=article",
+      "published_at": 1796138952.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "屏幕",
+    "text": "相比之下「屏幕」。IT之家 12 月 1 日消息，安克现已在京东上架一款 Anker 胶囊桌面充电站，该产品是一款总输出为 160W 的六合一桌面供电设备，另有 4 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "fa5d01e3467b36c4"
+    ],
+    "refs": [
+     {
+      "id": "fa5d01e3467b36c4",
+      "title": "安克推出 160W 六合一胶囊桌面充电站：4C + 2A、屏幕提供时钟功能，559 元",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/035/347.htm",
+      "published_at": 1796134994.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "VR",
+      "desc": "虚拟现实，戴上头显进入一个全虚拟的画面"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "IPO",
+      "desc": "首次公开募股，公司第一次把股票卖给公众并上市"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 模型 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 622
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-01 00:00",
+  "end": "2026-12-02 00:00"
+ }
+}
