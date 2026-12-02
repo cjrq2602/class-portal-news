@@ -1,8 +1,125 @@
 {
  "date": "2026-12-03",
- "generated_at": 1796218885.0294964,
- "count": 6,
+ "generated_at": 1796250452.3975234,
+ "count": 65,
  "items": [
+  {
+   "id": "44278cea0601ef29",
+   "source": "InfoQ中文",
+   "title": "PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
+   "url": "https://www.infoq.cn/article/lNHez5vSzc08P5Nu9NwL?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1796252600.0,
+   "published_bj": "2026-12-03 07:03"
+  },
+  {
+   "id": "42edfad83fc0cc88",
+   "source": "Hacker News",
+   "title": "After a year of tinkering, my factory is finally running smoothly",
+   "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+   "summary": "Article URL: https://twitter.com/Steve_Yegge/status/2127977854944288923 Comments URL: https://news.ycombinator.com/item?id=50736864 Points: 16 # Comments: 24",
+   "published_at": 1796248363.0,
+   "published_bj": "2026-12-03 05:52"
+  },
+  {
+   "id": "3108a150f7a4314c",
+   "source": "TechCrunch",
+   "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+   "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+   "published_at": 1796247723.0,
+   "published_bj": "2026-12-03 05:42"
+  },
+  {
+   "id": "117d40c304a8b838",
+   "source": "TechCrunch",
+   "title": "Waymo is opening its robotaxi services to teens in six more cities",
+   "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+   "summary": "Teens can now hail Waymo robotaxis in eight cities total.",
+   "published_at": 1796247692.0,
+   "published_bj": "2026-12-03 05:41"
+  },
+  {
+   "id": "ee8803743a910302",
+   "source": "cnBeta",
+   "title": "索尼发布UAB-C200 紧凑型解码器 将Walkman音频技术带入日常便携设备",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589022.htm",
+   "summary": "索尼今日宣布推出UAB-C200，这是一款紧凑型USB DAC（数字模拟转换器），可让用户通过有线耳机，在智能手机或个人电脑上享受高品质音乐。该产品继承了索尼Walkman系列积累的音频技术。 阅读全文",
+   "published_at": 1796246901.0,
+   "published_bj": "2026-12-03 05:28"
+  },
+  {
+   "id": "b53fc098a4199b09",
+   "source": "Hacker News",
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 151 # Comments: 13",
+   "published_at": 1796246760.0,
+   "published_bj": "2026-12-03 05:26"
+  },
+  {
+   "id": "3e375b7fbc1c031e",
+   "source": "cnBeta",
+   "title": "苹果门店出现iPhone Duo维修零件短缺状况",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589020.htm",
+   "summary": "据彭博社报道，由于大量iPhone Duo出现屏幕问题，苹果在补充更换零件方面正面临困难。苹果本周向零售员工发出内部通知，告知部分零部件短缺的情况，并表示相关问题预计将“很快”得到解决。 阅读全文",
+   "published_at": 1796245291.0,
+   "published_bj": "2026-12-03 05:01"
+  },
+  {
+   "id": "de95d7f4d8c7317f",
+   "source": "Hacker News",
+   "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+   "url": "https://therightsmonster.org/",
+   "summary": "Article URL: https://therightsmonster.org/ Comments URL: https://news.ycombinator.com/item?id=50736019 Points: 20 # Comments: 11",
+   "published_at": 1796244939.0,
+   "published_bj": "2026-12-03 04:55"
+  },
+  {
+   "id": "1bbb57f36addb1d0",
+   "source": "TechCrunch",
+   "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+   "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+   "summary": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
+   "published_at": 1796244813.0,
+   "published_bj": "2026-12-03 04:53"
+  },
+  {
+   "id": "1d3f6fe5f09c0a12",
+   "source": "TechCrunch",
+   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+   "published_at": 1796244413.0,
+   "published_bj": "2026-12-03 04:46"
+  },
+  {
+   "id": "00363fe2b1162715",
+   "source": "Hacker News",
+   "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+   "url": "https://guitarist.tools",
+   "summary": "Article URL: https://guitarist.tools Comments URL: https://news.ycombinator.com/item?id=50735795 Points: 26 # Comments: 7",
+   "published_at": 1796244038.0,
+   "published_bj": "2026-12-03 04:40"
+  },
+  {
+   "id": "3b4d1a9e6b2cd597",
+   "source": "Hacker News",
+   "title": "The Uberization of Software",
+   "url": "https://lsrx.net/blog/the-uberization-of-software",
+   "summary": "Article URL: https://lsrx.net/blog/the-uberization-of-software Comments URL: https://news.ycombinator.com/item?id=50735630 Points: 15 # Comments: 1",
+   "published_at": 1796243534.0,
+   "published_bj": "2026-12-03 04:32"
+  },
+  {
+   "id": "3adb4d41279a30d0",
+   "source": "Hacker News",
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "summary": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap Comments URL: https://news.ycombinator.com/item?id=50735572 Points: 304 # Comments: 142",
+   "published_at": 1796243334.0,
+   "published_bj": "2026-12-03 04:28"
+  },
   {
    "id": "a702ecd2eb0258a0",
    "source": "InfoQ中文",
@@ -11,6 +128,15 @@
    "summary": "点击查看原文>",
    "published_at": 1796240857.0,
    "published_bj": "2026-12-03 03:47"
+  },
+  {
+   "id": "a094b72d0b67fd0b",
+   "source": "Hacker News",
+   "title": "OpenSSH Post-Quantum Cryptography",
+   "url": "https://www.openssh.org/pq.html",
+   "summary": "Article URL: https://www.openssh.org/pq.html Comments URL: https://news.ycombinator.com/item?id=50734745 Points: 89 # Comments: 7",
+   "published_at": 1796240552.0,
+   "published_bj": "2026-12-03 03:42"
   },
   {
    "id": "c9f78627d8e35af5",
@@ -22,6 +148,51 @@
    "published_bj": "2026-12-03 03:39"
   },
   {
+   "id": "052fe3fccc9805df",
+   "source": "TechCrunch",
+   "title": "Flock to lay off 28% of its staff",
+   "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+   "summary": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
+   "published_at": 1796240350.0,
+   "published_bj": "2026-12-03 03:39"
+  },
+  {
+   "id": "0836eecf1923850a",
+   "source": "cnBeta",
+   "title": "美国国家安全局敦促加快国家保密系统向后量子加密迁移",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589018.htm",
+   "summary": "美国国家安全局周三呼吁联邦机构以及为国家保密系统提供设备和服务的供应商，加快向后量子密码技术的过渡，并警告称，对手已经在收集加密信息，企图有朝一日将其破解读取。 阅读全文",
+   "published_at": 1796239795.0,
+   "published_bj": "2026-12-03 03:29"
+  },
+  {
+   "id": "db99c2af72d8e310",
+   "source": "cnBeta",
+   "title": "MIT新技术有望将锂生产成本减半",
+   "url": "https://www.cnbeta.com.tw/articles/science/1589016.htm",
+   "summary": "在清洁能源转型中占据核心地位的锂，其生产过程却异常耗能。传统方法从硬岩矿物中提取锂，通常需要将矿石加热到超过1000摄氏度。麻省理工学院的研究人员如今开发出一种替代工艺，可在室温下溶解矿石，并有望把锂的生产成本降低近一半。相关成果已发表在《科学》期刊上。 阅读全文",
+   "published_at": 1796239768.0,
+   "published_bj": "2026-12-03 03:29"
+  },
+  {
+   "id": "a4192e551e86ea8f",
+   "source": "TechCrunch",
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+   "published_at": 1796239756.0,
+   "published_bj": "2026-12-03 03:29"
+  },
+  {
+   "id": "2d0bc28d83d38335",
+   "source": "cnBeta",
+   "title": "Google推出Gemini 4 Live语音模型 响应速度提升逾3倍 新增主动视频监测功能",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589014.htm",
+   "summary": "Google于12月2日发布新一代实时语音AI模型Gemini 4 Live。Google表示，新模型的响应速度较上一代提升超过3倍，能够更自然地进行实时语音交流，并在处理复杂任务时兼顾推理能力。此次更新还引入了面向开发者的“主动视频”功能，使AI能够持续分析实时摄像头画面或屏幕内容，并在发现变化时主动向用户发出提醒，而不必等待用户提出问题。 阅读全文",
+   "published_at": 1796239709.0,
+   "published_bj": "2026-12-03 03:28"
+  },
+  {
    "id": "7bf2f54efe8a4496",
    "source": "InfoQ中文",
    "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
@@ -29,6 +200,168 @@
    "summary": "点击查看原文>",
    "published_at": 1796239658.0,
    "published_bj": "2026-12-03 03:27"
+  },
+  {
+   "id": "06f5cacfad91515a",
+   "source": "Hacker News",
+   "title": "What to Make of the NSA Advisory",
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 330 # Comments: 104",
+   "published_at": 1796239481.0,
+   "published_bj": "2026-12-03 03:24"
+  },
+  {
+   "id": "bf62e0d454ca55aa",
+   "source": "TechCrunch",
+   "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+   "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+   "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
+   "published_at": 1796238651.0,
+   "published_bj": "2026-12-03 03:10"
+  },
+  {
+   "id": "8f1c3a7e0af47083",
+   "source": "TechCrunch",
+   "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+   "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+   "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
+   "published_at": 1796238486.0,
+   "published_bj": "2026-12-03 03:08"
+  },
+  {
+   "id": "077042a987987488",
+   "source": "Hacker News",
+   "title": "Truss: A programming language optimized for agent-written software",
+   "url": "https://github.com/finiteloop/truss",
+   "summary": "Article URL: https://github.com/finiteloop/truss Comments URL: https://news.ycombinator.com/item?id=50733838 Points: 78 # Comments: 54",
+   "published_at": 1796237495.0,
+   "published_bj": "2026-12-03 02:51"
+  },
+  {
+   "id": "5f91e8b8813b023b",
+   "source": "Hacker News",
+   "title": "NPM crossed 1T monthly downloads in September",
+   "url": "https://jonchurch.com/npm-global-trend/",
+   "summary": "Article URL: https://jonchurch.com/npm-global-trend/ Comments URL: https://news.ycombinator.com/item?id=50733695 Points: 44 # Comments: 23",
+   "published_at": 1796237129.0,
+   "published_bj": "2026-12-03 02:45"
+  },
+  {
+   "id": "6d4ab593e4276e97",
+   "source": "Hacker News",
+   "title": "Zig gets improved float parser/formatter",
+   "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+   "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 124 # Comments: 27",
+   "published_at": 1796236941.0,
+   "published_bj": "2026-12-03 02:42"
+  },
+  {
+   "id": "92ceec68e5e86176",
+   "source": "Hacker News",
+   "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+   "url": "https://8e9f.github.io/amber_eye/",
+   "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 132 # Comments: 71",
+   "published_at": 1796236715.0,
+   "published_bj": "2026-12-03 02:38"
+  },
+  {
+   "id": "c9143406f542f6d3",
+   "source": "TechCrunch",
+   "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+   "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+   "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
+   "published_at": 1796236545.0,
+   "published_bj": "2026-12-03 02:35"
+  },
+  {
+   "id": "fbe563e6d319039b",
+   "source": "Hacker News",
+   "title": "AI adoption is an org design problem",
+   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+   "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 81 # Comments: 42",
+   "published_at": 1796235752.0,
+   "published_bj": "2026-12-03 02:22"
+  },
+  {
+   "id": "084f8ffc880fd2f6",
+   "source": "cnBeta",
+   "title": "Google搜索将变身“个人知识管家”：从帮找答案到把事办妥",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589012.htm",
+   "summary": "Google正计划围绕一个核心理念重塑搜索业务：让软件记住你是谁，跟踪你关注的内容，并最终替你处理日常事务。一份由Google搜索负责人莉兹·里德制定的内部路线图，经《商业内幕》查阅后曝光，其中将这一产品描述为“个人知识管家”。该计划打算把搜索引擎、聊天机器人和智能助手整合为单一系统，而要让这套系统运转，Google需要获取更多用户个人数据。 阅读全文",
+   "published_at": 1796235508.0,
+   "published_bj": "2026-12-03 02:18"
+  },
+  {
+   "id": "84b04b5aecaeec48",
+   "source": "cnBeta",
+   "title": "英特尔确认第四代酷睿Ultra“Nova Lake”处理器即将登场",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589010.htm",
+   "summary": "英特尔已预告其下一代Nova Lake处理器，这一家族预计将在2027年1月的国际消费电子展（CES）上正式亮相。Nova Lake将采用英特尔先进的18A-P制程工艺，在桌面市场接替Arrow Lake，在笔记本领域则取代Panther Lake。 阅读全文",
+   "published_at": 1796235475.0,
+   "published_bj": "2026-12-03 02:17"
+  },
+  {
+   "id": "52d51680db2a2c1b",
+   "source": "cnBeta",
+   "title": "Twitch首席执行官丹·克兰西宣布卸任",
+   "url": "https://www.cnbeta.com.tw/articles/game/1589008.htm",
+   "summary": "Twitch首席执行官丹·克兰西日前宣布，他将卸任这一职务。克兰西在Twitch官方博客上发文表示，自己在Twitch工作了七年，其中近四年担任首席执行官，如今将离开这一岗位。不过，他并不会立即离开公司，而是计划留任至新任首席执行官接棒，并协助完成过渡。目前，Twitch尚未公布交接时间表，也没有确定继任人选。 阅读全文",
+   "published_at": 1796235420.0,
+   "published_bj": "2026-12-03 02:17"
+  },
+  {
+   "id": "8e448a902e253d51",
+   "source": "Hacker News",
+   "title": "Laravel Go",
+   "url": "https://github.com/laravel/go",
+   "summary": "Article URL: https://github.com/laravel/go Comments URL: https://news.ycombinator.com/item?id=50733083 Points: 97 # Comments: 93",
+   "published_at": 1796235371.0,
+   "published_bj": "2026-12-03 02:16"
+  },
+  {
+   "id": "52a17dd12cc89c64",
+   "source": "cnBeta",
+   "title": "《半条命3》再起波澜：2011年旧版截图疑似泄露 15年等待仍未获官方证实",
+   "url": "https://www.cnbeta.com.tw/articles/game/1589006.htm",
+   "summary": "围绕着《半条命3》的传闻再度升温。近日，一批据称来自2011年开发版本的疑似游戏截图在网络上流传开来，再次点燃了玩家社群对这款“有生之年”作品的讨论热情。 阅读全文",
+   "published_at": 1796235270.0,
+   "published_bj": "2026-12-03 02:14"
+  },
+  {
+   "id": "af5a4edc25ec6db5",
+   "source": "cnBeta",
+   "title": "苹果在线商店或引入AI代理 用于提供个性化购物推荐",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589004.htm",
+   "summary": "苹果公司近期发布的招聘信息显示，其在线商店可能将引入AI代理，用于帮助用户挑选产品，而非直接代替用户完成购买。至少从现阶段来看，苹果的目标是让AI承担导购和推荐角色，而不是让聊天机器人自动下单。 阅读全文",
+   "published_at": 1796234852.0,
+   "published_bj": "2026-12-03 02:07"
+  },
+  {
+   "id": "a15f66d4f93e8cfd",
+   "source": "Hacker News",
+   "title": "Meta Announces IRL App",
+   "url": "https://irl.meta.com/",
+   "summary": "Article URL: https://irl.meta.com/ Comments URL: https://news.ycombinator.com/item?id=50732953 Points: 55 # Comments: 43",
+   "published_at": 1796234828.0,
+   "published_bj": "2026-12-03 02:07"
+  },
+  {
+   "id": "b3474773531d80a1",
+   "source": "Hacker News",
+   "title": "The end of freelance web development",
+   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+   "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 240 # Comments: 215",
+   "published_at": 1796234441.0,
+   "published_bj": "2026-12-03 02:00"
+  },
+  {
+   "id": "0baf2e63c05fbfc8",
+   "source": "Hacker News",
+   "title": "Subminute CI",
+   "url": "https://engineering.moab.com/posts/subminute-ci/",
+   "summary": "Article URL: https://engineering.moab.com/posts/subminute-ci/ Comments URL: https://news.ycombinator.com/item?id=50732761 Points: 114 # Comments: 44",
+   "published_at": 1796234046.0,
+   "published_bj": "2026-12-03 01:54"
   },
   {
    "id": "f43f0ded4ad9f6c1",
@@ -40,6 +373,15 @@
    "published_bj": "2026-12-03 01:48"
   },
   {
+   "id": "a331a509fcd60a7e",
+   "source": "IT之家",
+   "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+   "url": "https://www.ithome.com/1/036/051.htm",
+   "summary": "IT之家 12 月 3 日消息，谷歌正式推出 Gemini 4 Live 与 Gemini 4 Live Translate ，两款模型基于前代产品迭代，大幅压低实时交互延迟，同时提升语音对话与实时翻译的自然度。 Gemini 4 Live 对比前代 Gemini 3.8 Live，首音频输出速度提升 3 倍以上，初始延迟从上一代的 1 秒以上压缩至 0.39 秒 。开发者可灵活调节思考等级：简单对话保持高速响应，复杂多步任务自动提升推理强度。在高思考模式下，该模型 Tau Voice v2 得分达 79.6% ，前代 Gemini 3.8 Live 为 65.1%，在速度与推理质量间达到帕累",
+   "published_at": 1796231809.0,
+   "published_bj": "2026-12-03 01:16"
+  },
+  {
    "id": "cc9355cd666b2182",
    "source": "InfoQ中文",
    "title": "技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
@@ -49,6 +391,60 @@
    "published_bj": "2026-12-03 01:04"
   },
   {
+   "id": "473bd7c9f4380469",
+   "source": "TechCrunch",
+   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+   "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+   "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+   "published_at": 1796230920.0,
+   "published_bj": "2026-12-03 01:02"
+  },
+  {
+   "id": "7a830cc89843fe36",
+   "source": "TechCrunch",
+   "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+   "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+   "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
+   "published_at": 1796230802.0,
+   "published_bj": "2026-12-03 01:00"
+  },
+  {
+   "id": "bf71e792189b9e91",
+   "source": "TechCrunch",
+   "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+   "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+   "published_at": 1796230523.0,
+   "published_bj": "2026-12-03 00:55"
+  },
+  {
+   "id": "705f3a2bf3de0528",
+   "source": "Solidot",
+   "title": "玩家在 Steam 上减少原价购买游戏",
+   "url": "https://www.solidot.org/story?sid=86058",
+   "summary": "对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的主要原因。平台优惠和会员奖励对玩家有较强的吸引力，44% 的用户会因此转向 Steam 以外的平台。36% 的用户看重第三方平台允许玩家交易、转售或赠送闲置激活码的灵活性。在仍选择通过 Steam 购买游戏的 31% 用户中，其中 57% 是出于便利性，45% 是为了避免遭遇诈骗或购买到假激活码。近半数用户表示，如果其它平台能提供更低的价格，他们愿意考虑转向",
+   "published_at": 1796230178.0,
+   "published_bj": "2026-12-03 00:49"
+  },
+  {
+   "id": "6ba55f2f95c71e3f",
+   "source": "Hacker News",
+   "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+   "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+   "summary": "Article URL: https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396 Comments URL: https://news.ycombinator.com/item?id=50731512 Points: 103 # Comments: 114",
+   "published_at": 1796229322.0,
+   "published_bj": "2026-12-03 00:35"
+  },
+  {
+   "id": "174e4f766dfc33c0",
+   "source": "cnBeta",
+   "title": "Google Gemini新功能曝光：可离线使用、自主构建技能并支持聊天气泡回复",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589002.htm",
+   "summary": "对Android版Google应用最新版本的APK拆解显示，Google正在为Gemini开发多项新功能，涵盖离线使用、技能自动构建以及聊天回复气泡等方面。 阅读全文",
+   "published_at": 1796228699.0,
+   "published_bj": "2026-12-03 00:24"
+  },
+  {
    "id": "4847b6b0289e4b36",
    "source": "InfoQ中文",
    "title": "阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间",
@@ -56,6 +452,141 @@
    "summary": "点击查看原文>",
    "published_at": 1796228565.0,
    "published_bj": "2026-12-03 00:22"
+  },
+  {
+   "id": "2ec65f02dc8b66b7",
+   "source": "cnBeta",
+   "title": "T2发起大规模DMCA删除行动 7800个《GTA6》PC移植版的GitHub代码库消失",
+   "url": "https://www.cnbeta.com.tw/articles/game/1589000.htm",
+   "summary": "Take-Two持续打压社区开发的《GTA6》PC移植版本。他们向GitHub发送了11份DMCA版权侵权通知函，导致7800个代码库被下架。Take Two认为，像Victory-Nvidia这样的分支版本绕过了泄露的Xbox版本的安全保护措施。 阅读全文",
+   "published_at": 1796228565.0,
+   "published_bj": "2026-12-03 00:22"
+  },
+  {
+   "id": "ab29fc2b9a4b1ecf",
+   "source": "cnBeta",
+   "title": "前银行劫匪点评《GTA6》：现实中抢劫小店根本不值得",
+   "url": "https://www.cnbeta.com.tw/articles/game/1588998.htm",
+   "summary": "曾抢劫银行的Jeffrey Morgan在Gamology的节目中观看了《GTA6》的几段抢劫场面，点评了Jason和Lucia一亮枪时旁人的反应，以及枪战打响后两人的动作和开车方式。Morgan自称坐过20年牢，现在从事心态辅导。他尤其质疑两处细节，即有人在被抢时还敢开口，以及角色在有人朝自己开枪时还会探头。 阅读全文",
+   "published_at": 1796228505.0,
+   "published_bj": "2026-12-03 00:21"
+  },
+  {
+   "id": "884a72d1f2ad42c5",
+   "source": "Hacker News",
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "summary": "Article URL: https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/ Comments URL: https://news.ycombinator.com/item?id=50731215 Points: 86 # Comments: 18",
+   "published_at": 1796228423.0,
+   "published_bj": "2026-12-03 00:20"
+  },
+  {
+   "id": "48ad84746bb60236",
+   "source": "cnBeta",
+   "title": "苹果iPad冲上热搜：唯一没有年龄焦虑的电子产品",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588996.htm",
+   "summary": "今天晚间，微博话题“iPad耐用无年龄焦虑”登上热搜榜，引发不少网友共鸣。 有网友表示，平时使用手机还会留意一下产品型号，但iPad买回来之后，甚至意识不到它有多老，新款和老款用起来差别不大，都记不清手里的iPad用了多少年，依然不觉得过时。 阅读全文",
+   "published_at": 1796228268.0,
+   "published_bj": "2026-12-03 00:17"
+  },
+  {
+   "id": "358551364fc40c27",
+   "source": "cnBeta",
+   "title": "特斯拉与SpaceX合并预期升温 马斯克的Terafab正在模糊两家公司边界",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588994.htm",
+   "summary": "马斯克长久以来的计划，是将他旗下两大商业帝国——SpaceX与特斯拉合二为一。如果两家公司在年底前如期向股东提交合并方案，这项计划很快将迈出重要一步。 阅读全文",
+   "published_at": 1796228159.0,
+   "published_bj": "2026-12-03 00:15"
+  },
+  {
+   "id": "af676bd0fac8439f",
+   "source": "IT之家",
+   "title": "鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿",
+   "url": "https://www.ithome.com/1/036/049.htm",
+   "summary": "IT之家 12 月 3 日消息，华为官方在海外发布了一条题为《A Road Built Together》的发布会混剪视频。 在视频简介和片尾， 华为面向海外正式官宣 HarmonyOS 终端设备数突破 1 亿 。 据IT之家早些时候报道，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在“鸿蒙生态集体大功连表彰大会”上发表讲话。他表示， 鸿蒙要走向世界，成为源自中国的全球性操作系统生态 。 最新数据显示，鸿蒙生态物联网设备规模现已突破 14.8 亿，搭载 HarmonyOS 5/6/7 的手机、平板和电脑设备数量突破 1.03 亿（截至 2026 年 12 月 2 日）。",
+   "published_at": 1796228143.0,
+   "published_bj": "2026-12-03 00:15"
+  },
+  {
+   "id": "3aaa39f1e31cb5db",
+   "source": "cnBeta",
+   "title": "特斯拉与英特尔洽谈生产AI芯片 曾与阿斯麦会谈",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588992.htm",
+   "summary": "知情人士表示，特斯拉最近与英特尔举行了会谈，讨论在英特尔的晶圆代工厂生产特斯拉人工智能（AI）芯片的可能性。Terafab团队已开始从英特尔获取有关其最新一代芯片制造工艺14A的信息。 阅读全文",
+   "published_at": 1796228129.0,
+   "published_bj": "2026-12-03 00:15"
+  },
+  {
+   "id": "eb8c58f9c4eab76a",
+   "source": "cnBeta",
+   "title": "全球变暖使当前厄尔尼诺现象发生概率增至六倍 且强度更高",
+   "url": "https://www.cnbeta.com.tw/articles/science/1588990.htm",
+   "summary": "最新研究显示，气候危机使当前这轮厄尔尼诺现象的发生概率达到工业化前气候条件下的六倍，且强度显著增强。这项发表于《环境研究通讯》期刊的研究，是最早将单次厄尔尼诺事件的强度归因于人类燃烧化石燃料排放温室气体所导致全球变暖的研究之一。 阅读全文",
+   "published_at": 1796228030.0,
+   "published_bj": "2026-12-03 00:13"
+  },
+  {
+   "id": "a30b6b2e8e9a424e",
+   "source": "cnBeta",
+   "title": "剑桥研究显示AI辅导学生功课的效果难敌真人教师",
+   "url": "https://www.cnbeta.com.tw/articles/science/1588988.htm",
+   "summary": "一项最新研究显示，在帮助高中生应对高难度数学问题时，真人教师的效果优于人工智能辅导工具。剑桥大学的研究人员对149名高中六年级学生进行了实验，观察他们在真人教师、AI聊天机器人或互联网搜索引擎辅助下解答数学题的表现。结果显示，虽然聊天机器人促使学生投入更多努力，但在真人教师指导下，学生压力更小，解出的题目也更多。 阅读全文",
+   "published_at": 1796228004.0,
+   "published_bj": "2026-12-03 00:13"
+  },
+  {
+   "id": "c09581da1917cc17",
+   "source": "cnBeta",
+   "title": "纳德拉谈Windows 11：先把更新、驱动和性能做好 再实现本地AI",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588986.htm",
+   "summary": "在微软CEO萨提亚·纳德拉与记者亚历克斯·希思近一小时的对话中，Windows只在结尾处获得了大约两分钟的讨论时间。就在这短暂的时间里，纳德拉点出了Windows 11用户抱怨最多的问题，并表示希望Windows团队“非常、非常专注”于更新、驱动质量和性能。不过，他对“下一代Windows”的愿景依然是“无计量智能”，即让个人电脑在本地运行AI模型，必要时再将更大的任务交给云端。 阅读全文",
+   "published_at": 1796227893.0,
+   "published_bj": "2026-12-03 00:11"
+  },
+  {
+   "id": "a831ec08bb07fe97",
+   "source": "cnBeta",
+   "title": "AMD Zen 6桌面处理器频率或突破6.0GHz 爆料称将于CES 2027亮相",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588984.htm",
+   "summary": "知名爆料者“zhangzhonghao”在Chiphell论坛发文称，基于Zen 6架构的下一代AMD Ryzen桌面处理器（代号Olympic Ridge）有望突破6.0GHz频率大关，这将创下主流Ryzen处理器史上的最高频率纪录。目前该消息仍属非官方传闻，相关说法有待进一步证实。 阅读全文",
+   "published_at": 1796227833.0,
+   "published_bj": "2026-12-03 00:10"
+  },
+  {
+   "id": "f585a61414de2f7c",
+   "source": "cnBeta",
+   "title": "Palantir CEO炮轰欧洲科技决策者“半吊子” 称其已无基于AI的防务和情报替代方案",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588982.htm",
+   "summary": "帕兰提尔科技公司首席执行官亚历克斯·卡普近日对欧洲的技术领导力发起猛烈抨击。他声称，欧洲大陆在人工智能驱动的防务和情报软件方面，没有可以替代其公司的可行选择。与此同时，欧洲各国政府正日益寻求减少对美国技术的依赖。 阅读全文",
+   "published_at": 1796227775.0,
+   "published_bj": "2026-12-03 00:09"
+  },
+  {
+   "id": "97040b1164ef78b4",
+   "source": "cnBeta",
+   "title": "马斯克坦言最怕失去孩子与理智 警告自认清醒者“可能已经完了”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588980.htm",
+   "summary": "特斯拉与SpaceX亿万富翁埃隆·马斯克近日在与记者利尔·莱博维茨的对谈中，围绕超级智能、人类存续以及个人恐惧等话题发表了看法。他认为，在面对数字超级智能时，人类至少可以扮演一道“后备防线”。 阅读全文",
+   "published_at": 1796227692.0,
+   "published_bj": "2026-12-03 00:08"
+  },
+  {
+   "id": "5ce2d9481e695963",
+   "source": "cnBeta",
+   "title": "黄仁勋意外现身英伟达GTC华盛顿大会 结束国会作证后直达舞台",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588978.htm",
+   "summary": "英伟达首席执行官黄仁勋周三意外出现在公司于华盛顿特区举行的GTC大会上。此前一天，他因在国会作证而缺席了大会首日活动。当他身穿蓝色布质夹克和黑色长裤从舞台右侧走入会场时，现场约600名观众爆发出热烈欢呼，有人甚至喊出“哇”。黄仁勋表示：“很高兴和大家在一起。GTC是我最重要的工作之一，也是我们发布新产品的机会。” 阅读全文",
+   "published_at": 1796227635.0,
+   "published_bj": "2026-12-03 00:07"
+  },
+  {
+   "id": "4a1005108998c8ef",
+   "source": "TechCrunch",
+   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+   "published_at": 1796227200.0,
+   "published_bj": "2026-12-03 00:00"
   }
  ]
 }

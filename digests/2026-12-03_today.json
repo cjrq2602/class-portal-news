@@ -1,0 +1,374 @@
+{
+ "type": "today",
+ "date": "2026-12-03",
+ "window": {
+  "start_ts": 1796227200.0,
+  "end_ts": 1796259600.0
+ },
+ "generated_at": 1796250453.9518802,
+ "generator": "action",
+ "news_count": 65,
+ "keywords": [
+  "ai",
+  "the",
+  "and",
+  "of",
+  "to",
+  "ceo",
+  "in",
+  "is",
+  "software",
+  "gemini"
+ ],
+ "points": [
+  {
+   "text": "【the】Article URL: https://words",
+   "keyword": "the",
+   "news_ids": [
+    "06f5cacfad91515a"
+   ],
+   "refs": [
+    {
+     "id": "06f5cacfad91515a",
+     "title": "What to Make of the NSA Advisory",
+     "source": "Hacker News",
+     "url": "https://words.filippo.io/nsa-advisory/",
+     "published_at": 1796239481.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Article URL: https://therightsmonster",
+   "keyword": "ai",
+   "news_ids": [
+    "de95d7f4d8c7317f"
+   ],
+   "refs": [
+    {
+     "id": "de95d7f4d8c7317f",
+     "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+     "source": "Hacker News",
+     "url": "https://therightsmonster.org/",
+     "published_at": 1796244939.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】At least for the foreseeable future, there's a huge role for human being",
+   "keyword": "ai",
+   "news_ids": [
+    "473bd7c9f4380469"
+   ],
+   "refs": [
+    {
+     "id": "473bd7c9f4380469",
+     "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+     "published_at": 1796230920.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Google于12月2日发布新一代实时语音AI模型Gemini 4 Live",
+   "keyword": "ai",
+   "news_ids": [
+    "2d0bc28d83d38335"
+   ],
+   "refs": [
+    {
+     "id": "2d0bc28d83d38335",
+     "title": "Google推出Gemini 4 Live语音模型 响应速度提升逾3倍 新增主动视频监测功能",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589014.htm",
+     "published_at": 1796239709.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】苹果公司近期发布的招聘信息显示，其在线商店可能将引入AI代理，用于帮助用户挑选产品，而非直接代替用户完成购买",
+   "keyword": "ai",
+   "news_ids": [
+    "af5a4edc25ec6db5"
+   ],
+   "refs": [
+    {
+     "id": "af5a4edc25ec6db5",
+     "title": "苹果在线商店或引入AI代理 用于提供个性化购物推荐",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589004.htm",
+     "published_at": 1796234852.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Article URL: https://lists",
+   "keyword": "ai",
+   "news_ids": [
+    "b53fc098a4199b09"
+   ],
+   "refs": [
+    {
+     "id": "b53fc098a4199b09",
+     "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+     "source": "Hacker News",
+     "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+     "published_at": 1796246760.0
+    }
+   ]
+  },
+  {
+   "text": "【设备】索尼今日宣布推出UAB-C200，这是一款紧凑型USB DAC（数字模拟转换器），可让用户通过有线耳机，在智能手机或个人电脑上享受高品质音乐",
+   "keyword": "设备",
+   "news_ids": [
+    "ee8803743a910302"
+   ],
+   "refs": [
+    {
+     "id": "ee8803743a910302",
+     "title": "索尼发布UAB-C200 紧凑型解码器 将Walkman音频技术带入日常便携设备",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589022.htm",
+     "published_at": 1796246901.0
+    }
+   ]
+  },
+  {
+   "text": "Quick BI 数据分析智能体的可靠工程实践",
+   "keyword": "",
+   "news_ids": [
+    "a702ecd2eb0258a0"
+   ],
+   "refs": [
+    {
+     "id": "a702ecd2eb0258a0",
+     "title": "Quick BI 数据分析智能体的可靠工程实践",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article",
+     "published_at": 1796240857.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "a094b72d0b67fd0b"
+   ],
+   "refs": [
+    {
+     "id": "a094b72d0b67fd0b",
+     "title": "OpenSSH Post-Quantum Cryptography",
+     "source": "Hacker News",
+     "url": "https://www.openssh.org/pq.html",
+     "published_at": 1796240552.0
+    }
+   ]
+  },
+  {
+   "text": "云计算的客户，正在从人变成 Agent",
+   "keyword": "",
+   "news_ids": [
+    "c9f78627d8e35af5"
+   ],
+   "refs": [
+    {
+     "id": "c9f78627d8e35af5",
+     "title": "云计算的客户，正在从人变成 Agent",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh?utm_source=rss&utm_medium=article",
+     "published_at": 1796240397.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://codeberg",
+   "keyword": "",
+   "news_ids": [
+    "6d4ab593e4276e97"
+   ],
+   "refs": [
+    {
+     "id": "6d4ab593e4276e97",
+     "title": "Zig gets improved float parser/formatter",
+     "source": "Hacker News",
+     "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+     "published_at": 1796236941.0
+    }
+   ]
+  },
+  {
+   "text": "英特尔已预告其下一代Nova Lake处理器，这一家族预计将在2027年1月的国际消费电子展（CES）上正式亮相",
+   "keyword": "",
+   "news_ids": [
+    "84b04b5aecaeec48"
+   ],
+   "refs": [
+    {
+     "id": "84b04b5aecaeec48",
+     "title": "英特尔确认第四代酷睿Ultra“Nova Lake”处理器即将登场",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589010.htm",
+     "published_at": 1796235475.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://github",
+   "keyword": "",
+   "news_ids": [
+    "8e448a902e253d51"
+   ],
+   "refs": [
+    {
+     "id": "8e448a902e253d51",
+     "title": "Laravel Go",
+     "source": "Hacker News",
+     "url": "https://github.com/laravel/go",
+     "published_at": 1796235371.0
+    }
+   ]
+  },
+  {
+   "text": "围绕着《半条命3》的传闻再度升温",
+   "keyword": "",
+   "news_ids": [
+    "52a17dd12cc89c64"
+   ],
+   "refs": [
+    {
+     "id": "52a17dd12cc89c64",
+     "title": "半条命3》再起波澜：2011年旧版截图疑似泄露 15年等待仍未获官方证实",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/game/1589006.htm",
+     "published_at": 1796235270.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://irl",
+   "keyword": "",
+   "news_ids": [
+    "a15f66d4f93e8cfd"
+   ],
+   "refs": [
+    {
+     "id": "a15f66d4f93e8cfd",
+     "title": "Meta Announces IRL App",
+     "source": "Hacker News",
+     "url": "https://irl.meta.com/",
+     "published_at": 1796234828.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-03 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 65 条新闻，来自 6 家媒体。把标题放在一起看，讨论主要集中在 AI、模型 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "Twitch首席执行官丹·克兰西",
+    "text": "先看「Twitch首席执行官丹·克兰西」。Twitch首席执行官丹·克兰西日前宣布，另有 15 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "52d51680db2a2c1b"
+    ],
+    "refs": [
+     {
+      "id": "52d51680db2a2c1b",
+      "title": "Twitch首席执行官丹·克兰西宣布卸任",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/game/1589008.htm",
+      "published_at": 1796235420.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "与此同时「AI」。AI 凶猛，还有必要做媒体吗?｜极客邦开放日…，另有 10 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "f43f0ded4ad9f6c1"
+    ],
+    "refs": [
+     {
+      "id": "f43f0ded4ad9f6c1",
+      "title": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+      "source": "InfoQ中文",
+      "url": "https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h?utm_source=rss&utm_medium=article",
+      "published_at": 1796233688.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "更新",
+    "text": "另一个值得注意的方向是「更新」。在微软CEO萨提亚·纳德拉与记者亚历克斯·希思近一小时的对话中，另有 4 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "c09581da1917cc17"
+    ],
+    "refs": [
+     {
+      "id": "c09581da1917cc17",
+      "title": "纳德拉谈Windows 11：先把更新、驱动和性能做好 再实现本地AI",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588986.htm",
+      "published_at": 1796227893.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "模型",
+    "text": "相比之下「模型」。Google于12月2日发布新一代实时语音AI模型Gemini 4 Live…，另有 5 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "2d0bc28d83d38335"
+    ],
+    "refs": [
+     {
+      "id": "2d0bc28d83d38335",
+      "title": "Google推出Gemini 4 Live语音模型 响应速度提升逾3倍 新增主动视频监测功能",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589014.htm",
+      "published_at": 1796239709.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "云计算",
+      "desc": "把服务器、存储和软件放到远端按需租用，不用自己买机器"
+     },
+     {
+      "term": "开源",
+      "desc": "源代码公开，允许他人查看、修改并再分发"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 模型 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 532
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-03 00:00",
+  "end": "2026-12-03 09:00"
+ }
+}
