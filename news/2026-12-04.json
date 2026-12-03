@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
- "generated_at": 1796312720.224038,
- "count": 8,
+ "generated_at": 1796320651.6170652,
+ "count": 23,
  "items": [
   {
    "id": "a3ec11c64677712c",
@@ -31,6 +31,69 @@
    "published_bj": "2026-12-04 02:34"
   },
   {
+   "id": "70419b6dd0264ddf",
+   "source": "cnBeta",
+   "title": "苹果是巴菲特最成功的投资之一 解析这笔投资的独到之处",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589200.htm",
+   "summary": "沃伦・巴菲特这笔出人意料的苹果（AAPL）投资，为这位传奇投资者稳稳赚得 1500 亿美元，成为他最广为人知的投资操作之一。苹果堪称伯克希尔‑哈撒韦（BRK.B）的皇冠明珠。这家 iPhone 制造商是该集团规模最大的股票持仓。从 2016 年初次建仓算起，短短十年，苹果持仓税前市值最高膨胀超五倍，约达 1850 亿美元。今年 5 月，巴菲特在自己最后一届股东大会现场，讲述了这笔投资带来的丰厚收益。 阅读全文",
+   "published_at": 1796319906.0,
+   "published_bj": "2026-12-04 01:45"
+  },
+  {
+   "id": "900922abc443c471",
+   "source": "cnBeta",
+   "title": "消息称特斯拉与SpaceX拟于圣诞节前宣布超级合并",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589198.htm",
+   "summary": "据知情人士透露，埃隆·马斯克旗下的特斯拉与太空探索技术公司（SpaceX）正加紧推进谈判，力争在圣诞节前就一项“超级合并”交易达成协议。报道称，两家公司设立的特别委员会目前正展开“激烈磋商”，整体谈判进展迅速。特斯拉将于周四（美东时间12月3日）在得克萨斯州奥斯汀举行年度股东大会，预计投资者将在会上追问有关潜在合并的更多细节。 阅读全文",
+   "published_at": 1796319851.0,
+   "published_bj": "2026-12-04 01:44"
+  },
+  {
+   "id": "90cd2f4de38079a2",
+   "source": "TechCrunch",
+   "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+   "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+   "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+   "published_at": 1796319644.0,
+   "published_bj": "2026-12-04 01:40"
+  },
+  {
+   "id": "9359c57c840bec19",
+   "source": "TechCrunch",
+   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+   "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+   "published_at": 1796319394.0,
+   "published_bj": "2026-12-04 01:36"
+  },
+  {
+   "id": "a878f9624f8168e3",
+   "source": "Hacker News",
+   "title": "Prelude 9B open European model",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 15 # Comments: 1",
+   "published_at": 1796319171.0,
+   "published_bj": "2026-12-04 01:32"
+  },
+  {
+   "id": "51041e08b2b81339",
+   "source": "TechCrunch",
+   "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
+   "url": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
+   "summary": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
+   "published_at": 1796318740.0,
+   "published_bj": "2026-12-04 01:25"
+  },
+  {
+   "id": "6494be730d79edce",
+   "source": "Hacker News",
+   "title": "Rex is now available to everyone",
+   "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "summary": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 14 # Comments: 2",
+   "published_at": 1796318453.0,
+   "published_bj": "2026-12-04 01:20"
+  },
+  {
    "id": "b92217d510fbfdb5",
    "source": "InfoQ中文",
    "title": "亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本",
@@ -58,6 +121,33 @@
    "published_bj": "2026-12-04 00:47"
   },
   {
+   "id": "5e2a54ab5224cae7",
+   "source": "TechCrunch",
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+   "published_at": 1796316008.0,
+   "published_bj": "2026-12-04 00:40"
+  },
+  {
+   "id": "2bce07bbf3439c36",
+   "source": "IT之家",
+   "title": "EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架",
+   "url": "https://www.ithome.com/1/036/673.htm",
+   "summary": "IT之家 12 月 4 日消息，EA《钢铁侠》游戏今日凌晨释出首支正式预告。 本作计划 2027 年发售， 将登陆 PS5、Xbox Series X|S 和 PC 平台 。另外，2027 年 1 月 20 日，官方还将发布实机游玩视频，届时则会公布具体玩法。 据IT之家此前报道， 这款《钢铁侠》游戏于 2022 年官宣 ，当时 EA 与漫威娱乐宣布达成多款作品的合作，共同打造动作冒险游戏，《钢铁侠》是其中之一。游戏定位为单人第三人称动作冒险作品。此前流出的画面显示，钢铁侠登上一艘仍在建造中的神盾局航母，并在疑似芝加哥的城市上空飞行。 相关阅读： 《 官宣已 4 年，EA〈钢铁侠〉游戏先导预告",
+   "published_at": 1796315985.0,
+   "published_bj": "2026-12-04 00:39"
+  },
+  {
+   "id": "52130b815b1e091a",
+   "source": "Hacker News",
+   "title": "Laravel for COBOL",
+   "url": "https://github.com/pihedy/laravel-cobol",
+   "summary": "Article URL: https://github.com/pihedy/laravel-cobol Comments URL: https://news.ycombinator.com/item?id=50748433 Points: 112 # Comments: 34",
+   "published_at": 1796315864.0,
+   "published_bj": "2026-12-04 00:37"
+  },
+  {
    "id": "d135ebe800fffcb6",
    "source": "InfoQ中文",
    "title": "【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测",
@@ -67,6 +157,33 @@
    "published_bj": "2026-12-04 00:33"
   },
   {
+   "id": "b72434523ab0fd40",
+   "source": "TechCrunch",
+   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+   "published_at": 1796315269.0,
+   "published_bj": "2026-12-04 00:27"
+  },
+  {
+   "id": "67fb24e612b29f30",
+   "source": "cnBeta",
+   "title": "黄仁勋出席美国参议院听证会：承认芯片可能流入中国 否认知情参与违规转运",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589196.htm",
+   "summary": "英伟达首席执行官黄仁勋于12月3日出席美国参议院银行委员会公开听证会，围绕英伟达先进人工智能芯片流入中国、公司出口管制合规机制，以及他与一家涉嫌协助芯片转运企业负责人之间的关系接受议员质询。这是黄仁勋复任英伟达CEO之后首次公开接受美国国会听证，也是围绕英伟达与中国业务争议持续发酵以来，最受关注的一次国会问询。 阅读全文",
+   "published_at": 1796315085.0,
+   "published_bj": "2026-12-04 00:24"
+  },
+  {
+   "id": "e3c1693f649b5265",
+   "source": "Hacker News",
+   "title": "How Far Behind Are Open-Weight Models?",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html Comments URL: https://news.ycombinator.com/item?id=50748168 Points: 108 # Comments: 71",
+   "published_at": 1796314977.0,
+   "published_bj": "2026-12-04 00:22"
+  },
+  {
    "id": "1bdbfe056c462154",
    "source": "InfoQ中文",
    "title": "代理互操作性的开放协议第1部分：MCP上的代理间通信",
@@ -74,6 +191,24 @@
    "summary": "点击查看原文>",
    "published_at": 1796314857.0,
    "published_bj": "2026-12-04 00:20"
+  },
+  {
+   "id": "5320797c8a42ca62",
+   "source": "cnBeta",
+   "title": "二十周年iPhone或重拾钛金属 来自苹果的粉末订单激增引发猜测",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589194.htm",
+   "summary": "随着有关苹果二十周年纪念版iPhone的传闻持续升温，钛金属可能重新回到Pro系列机型上。一位爆料者称，明年钛金属粉末的订单量出现了明显增长。 阅读全文",
+   "published_at": 1796314129.0,
+   "published_bj": "2026-12-04 00:08"
+  },
+  {
+   "id": "f8d17bf7bcf63a21",
+   "source": "IT之家",
+   "title": "Epic 喜加一：《Strange Antiquities》游戏免费领，探索神秘文物揭开谜团",
+   "url": "https://www.ithome.com/1/036/671.htm",
+   "summary": "IT之家 12 月 4 日消息，Epic 游戏商城本周免费赠送的游戏为《Strange Antiquities》，玩家现可前往 Epic 游戏商城领取。 IT之家附领取链接： 《Strange Antiquities》 《Strange Antiquities》是一款以 Undermere 为背景的神秘题材游戏。玩家将扮演一名神秘学术士学徒，探索各种神秘文物，辨别具有魔法力量的物品，并帮助当地居民解决问题，逐步揭开小镇隐藏的黑暗谜团。 作为《Strange Horticulture》的续作，《Strange Antiquities》延续了前作的神秘学主题，加入探索和解谜等元素，玩家需要通过调查",
+   "published_at": 1796313612.0,
+   "published_bj": "2026-12-04 00:00"
   }
  ]
 }

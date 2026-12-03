@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-03",
+ "window": {
+  "start_ts": 1796227200.0,
+  "end_ts": 1796313600.0
+ },
+ "generated_at": 1796320652.9938457,
+ "generator": "action",
+ "news_count": 248,
+ "keywords": [
+  "ai",
+  "to",
+  "in",
+  "发布",
+  "the",
+  "of",
+  "with",
+  "is",
+  "技术",
+  "模型"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 3 日消息，DeepSeek 官网透明度中心显示，DeepSeek 在本月发布了一份名为《 DeepSeek AI 系统性风",
+   "keyword": "ai",
+   "news_ids": [
+    "06830161e273bf1f"
+   ],
+   "refs": [
+    {
+     "id": "06830161e273bf1f",
+     "title": "DeepSeek 发布开源 AI 风险管控文件：设三道“防线”，或为未来更强模型设开源门槛",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/036/622.htm",
+     "published_at": 1796305670.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】The 2026 App Store Awards highlight Not Boring's camera app that embrace",
+   "keyword": "ai",
+   "news_ids": [
+    "5ce38faf678cd686"
+   ],
+   "refs": [
+    {
+     "id": "5ce38faf678cd686",
+     "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
+     "published_at": 1796312694.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】The Senator's warning comes at a time when AI is front-of-mind on Capito",
+   "keyword": "ai",
+   "news_ids": [
+    "1d3f6fe5f09c0a12"
+   ],
+   "refs": [
+    {
+     "id": "1d3f6fe5f09c0a12",
+     "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe ",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+     "published_at": 1796244413.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】据美国消费者新闻与商业频道（CNBC）查阅的文件显示，英伟达的人工智能芯片曾被用于训练一颗伊朗拥有的中国长光卫星的人工智能系统，而该系统随后被用",
+   "keyword": "ai",
+   "news_ids": [
+    "47171b6f70abb8f0"
+   ],
+   "refs": [
+    {
+     "id": "47171b6f70abb8f0",
+     "title": "英伟达芯片曾被用于训练一颗被出售给伊朗的中国长光卫星AI系统",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589188.htm",
+     "published_at": 1796307986.0
+    }
+   ]
+  },
+  {
+   "text": "【to】Article URL: https://apnews",
+   "keyword": "to",
+   "news_ids": [
+    "9a41da9fa206c73e"
+   ],
+   "refs": [
+    {
+     "id": "9a41da9fa206c73e",
+     "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
+     "source": "Hacker News",
+     "url": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
+     "published_at": 1796309533.0
+    }
+   ]
+  },
+  {
+   "text": "【预计】英特尔首席财务官大卫·津斯纳表示，公司对其14A芯片制造工艺充满信心，并预计将于2027年初启动该工艺的风险生产",
+   "keyword": "预计",
+   "news_ids": [
+    "6144869ce04d3ebe"
+   ],
+   "refs": [
+    {
+     "id": "6144869ce04d3ebe",
+     "title": "英特尔CFO：对14A工艺信心十足 预计2027年初启动风险生产",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589192.htm",
+     "published_at": 1796310638.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://github",
+   "keyword": "",
+   "news_ids": [
+    "e5e919f153d16762"
+   ],
+   "refs": [
+    {
+     "id": "e5e919f153d16762",
+     "title": "Introducing MiniMax M4",
+     "source": "Hacker News",
+     "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+     "published_at": 1796313154.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 3 日消息，UGREEN 绿联官方今日宣布， 绿联 NAS 私有云正式接入鸿蒙生态，移动端 &amp; 电脑端均可搜索下载「",
+   "keyword": "",
+   "news_ids": [
+    "78361986e6c33f8a"
+   ],
+   "refs": [
+    {
+     "id": "78361986e6c33f8a",
+     "title": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/036/668.htm",
+     "published_at": 1796312756.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 3 日消息，当地时间 1 日，Lucid 宣布旗下 Gravity Grand Touring 纯电 SUV 单次充电行驶 ",
+   "keyword": "",
+   "news_ids": [
+    "c65c4809924d853e"
+   ],
+   "refs": [
+    {
+     "id": "c65c4809924d853e",
+     "title": "单次充电跑了 1002.98 公里，Lucid Gravity 纯电 SUV 刷新吉尼斯世界纪录",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/036/665.htm",
+     "published_at": 1796312443.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 3 日消息，据《卫报》今天报道，欧盟指控 Meta 公司未能有效打击诈骗广告，导致 Facebook、Instagram 等",
+   "keyword": "",
+   "news_ids": [
+    "761bc8313a1c7b58"
+   ],
+   "refs": [
+    {
+     "id": "761bc8313a1c7b58",
+     "title": "欧盟指控 Meta 未能有效打击诈骗广告，涉嫌违反《数字服务法》",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/036/648.htm",
+     "published_at": 1796311762.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 3 日消息，华为 WATCH 6 系列智能手表已开启鸿蒙 HarmonyOS 7.0.0.115 SP15 版本升级推送，系",
+   "keyword": "",
+   "news_ids": [
+    "be4bed23560243cf"
+   ],
+   "refs": [
+    {
+     "id": "be4bed23560243cf",
+     "title": "华为 WATCH 6 系列智能手表推 HarmonyOS 7.0.0.115 升级，支持表端接听 / 挂断微信来电",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/036/646.htm",
+     "published_at": 1796311424.0
+    }
+   ]
+  },
+  {
+   "text": "缓步动物是一种体型微小、长有八条腿的生物，可在完全脱水状态下存活数年，这一能力长期令科学家困惑",
+   "keyword": "",
+   "news_ids": [
+    "355a08e846d7cbed"
+   ],
+   "refs": [
+    {
+     "id": "355a08e846d7cbed",
+     "title": "这种生物为何能在无水条件下存活30年？",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1589190.htm",
+     "published_at": 1796310615.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 3 日消息，日本宇宙航空研究开发机构（JAXA）已将艾普斯龙 7 号机（Epsilon F7，Epsilon-S 运载火箭验",
+   "keyword": "",
+   "news_ids": [
+    "10546fbbca023a88"
+   ],
+   "refs": [
+    {
+     "id": "10546fbbca023a88",
+     "title": "日本 Epsilon-S 固体运载火箭定档 2027 年 2 月 1 日首飞：两次试验异常后，改用成熟二级发动机",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/036/634.htm",
+     "published_at": 1796308407.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 3 日消息，华为鸿蒙 HarmonyOS 7.0.0.130 版本已于昨日开启陆续推送，首批适配机型覆盖 Mate 80 系",
+   "keyword": "",
+   "news_ids": [
+    "24f8af19686081a0"
+   ],
+   "refs": [
+    {
+     "id": "24f8af19686081a0",
+     "title": "华为鸿蒙 HarmonyOS 7 悄悄给相册加了把锁，新增使用生物识别或密码查看“最近删除”功能",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/036/633.htm",
+     "published_at": 1796308360.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 3 日消息，OWC（Other World Computing）今日宣布推出 ThunderBay Dual 硬盘盒，该产品",
+   "keyword": "",
+   "news_ids": [
+    "de3a5f1fd9adefef"
+   ],
+   "refs": [
+    {
+     "id": "de3a5f1fd9adefef",
+     "title": "OWC 推出 ThunderBay Dual 双盘位雷电 5 RAID 硬盘盒，最高可扩容 64TB",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/036/631.htm",
+     "published_at": 1796307829.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-03 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 248 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、模型、安全 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 3 日消息，DeepSeek 官网透明度中心显示，DeepSeek 在本月发布了一份名为《 DeepSeek AI 系统性风险管理政策摘要 》文件…，另有 115 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "06830161e273bf1f"
+    ],
+    "refs": [
+     {
+      "id": "06830161e273bf1f",
+      "title": "DeepSeek 发布开源 AI 风险管控文件：设三道“防线”，或为未来更强模型设开源门槛",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/036/622.htm",
+      "published_at": 1796305670.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "上市",
+    "text": "与此同时「上市」。IT之家 12 月 3 日消息，小米智能生态今日宣布，小米旗舰智能手表新品现已开启全渠道预定，另有 41 条消息指向同一话题。消费电子的看点不在参数堆叠，而在这些参数能不能变成日常可感知的体验差异。",
+    "news_ids": [
+     "53ebf600050b0767"
+    ],
+    "refs": [
+     {
+      "id": "53ebf600050b0767",
+      "title": "小米旗舰智能手表开启全渠道预定，预计近期上市",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/036/640.htm",
+      "published_at": 1796310395.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "卫星",
+    "text": "另一个值得注意的方向是「卫星」。据美国消费者新闻与商业频道（CNBC）查阅的文件显示，英伟达的人工智能芯片曾被用于训练一颗伊朗拥有的中国长光卫星的人工智能系统，另有 1 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "47171b6f70abb8f0"
+    ],
+    "refs": [
+     {
+      "id": "47171b6f70abb8f0",
+      "title": "英伟达芯片曾被用于训练一颗被出售给伊朗的中国长光卫星AI系统",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589188.htm",
+      "published_at": 1796307986.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "风险",
+    "text": "相比之下「风险」。英特尔首席财务官大卫·津斯纳表示，公司对其14A芯片制造工艺充满信心。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "6144869ce04d3ebe"
+    ],
+    "refs": [
+     {
+      "id": "6144869ce04d3ebe",
+      "title": "英特尔CFO：对14A工艺信心十足 预计2027年初启动风险生产",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589192.htm",
+      "published_at": 1796310638.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "Robotaxi",
+      "desc": "无人驾驶出租车，车里没有司机，靠自动驾驶系统接单运营"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 模型 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 647
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-03 00:00",
+  "end": "2026-12-04 00:00"
+ }
+}

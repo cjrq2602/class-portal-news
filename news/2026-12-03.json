@@ -1,8 +1,44 @@
 {
  "date": "2026-12-03",
- "generated_at": 1796312720.2246954,
- "count": 241,
+ "generated_at": 1796320651.6188936,
+ "count": 248,
  "items": [
+  {
+   "id": "1b0796f16656c636",
+   "source": "IT之家",
+   "title": "英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz",
+   "url": "https://www.ithome.com/1/036/669.htm",
+   "summary": "IT之家 12 月 3 日消息，英特尔宣布推出全新 Arc Pro B65 Super 工作站显卡。该产品在保留标准版 Arc Pro B65 核心配置的基础上，提高了图形频率和功耗上限，以提供更高的图形及 AI 推理性能。 英特尔 Arc Pro B65 Super 最高速频率达 2.75GHz，高于标准版 Arc Pro B65 的 2.4GHz；功耗上限（TBP）则从 200W 提升至 260W。 核心硬件方面，该显卡配备 20 个 X e 2 核心和 32GB GDDR6 显存，显存带宽最高可达 608GB/s，与标准版 Arc Pro B65 保持一致。 英特尔表示，提高图形频率后，",
+   "published_at": 1796313411.0,
+   "published_bj": "2026-12-03 23:56"
+  },
+  {
+   "id": "e5e919f153d16762",
+   "source": "Hacker News",
+   "title": "Introducing MiniMax M4",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 143 # Comments: 40",
+   "published_at": 1796313154.0,
+   "published_bj": "2026-12-03 23:52"
+  },
+  {
+   "id": "196e94f2d4403e14",
+   "source": "TechCrunch",
+   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+   "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+   "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+   "published_at": 1796312882.0,
+   "published_bj": "2026-12-03 23:48"
+  },
+  {
+   "id": "78361986e6c33f8a",
+   "source": "IT之家",
+   "title": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统",
+   "url": "https://www.ithome.com/1/036/668.htm",
+   "summary": "IT之家 12 月 3 日消息，UGREEN 绿联官方今日宣布， 绿联 NAS 私有云正式接入鸿蒙生态，移动端 &amp; 电脑端均可搜索下载「绿联云」应用 ，适配 HarmonyOS NEXT 6.1.1 (24) 及以上系统。 绿联官方表示： HarmonyOS NEXT 被称为“纯血鸿蒙”，从内核到应用框架均为自研 。其他生态的应用要在其中运行的话，需要面向鸿蒙体系重新开发，或是采用过渡方案，选择卓易通作为中转，打造安卓兼容运行环境。 在接入鸿蒙生态之前，不少鸿蒙用户用的就是卓易通版本绿联云。因此，最初规划绿联云鸿蒙版的时候，曾考虑过简单方案：做一个套件，补足卓易通版本覆盖不到的痛点即可",
+   "published_at": 1796312756.0,
+   "published_bj": "2026-12-03 23:45"
+  },
   {
    "id": "5ce38faf678cd686",
    "source": "TechCrunch",
@@ -19,6 +55,15 @@
    "url": "https://www.ithome.com/1/036/665.htm",
    "summary": "IT之家 12 月 3 日消息，当地时间 1 日，Lucid 宣布旗下 Gravity Grand Touring 纯电 SUV 单次充电行驶 1002.98 公里，拿下了一项吉尼斯世界纪录 —— 单次充电行驶里程最长的电动 SUV 。 Lucid 公布纪录的时间，恰逢公司计划于 2027 年进入法国市场之际，为证明车辆能够应对法国道路环境，挑战路线特意安排在一年中 最不利于续航表现 的月份。 2026 年 11 月 21 日至 23 日，该车横穿法国完成挑战。曾获得多项吉尼斯世界纪录的企业家乌米特 · 萨班哲与团队驾驶 Gravity Grand Touring， 连续行驶了 27 小时 6",
    "published_at": 1796312443.0,
+   "published_bj": "2026-12-03 23:40"
+  },
+  {
+   "id": "75c0c57ae9e231f7",
+   "source": "Hacker News",
+   "title": "Adobe nukes lifetime Acrobat Pro 2020 licenses",
+   "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+   "summary": "Article URL: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778 Comments URL: https://news.ycombinator.com/item?id=50747415 Points: 97 # Comments: 57",
+   "published_at": 1796312423.0,
    "published_bj": "2026-12-03 23:40"
   },
   {
@@ -328,6 +373,15 @@
    "published_bj": "2026-12-03 22:05"
   },
   {
+   "id": "f5063c17fee2789a",
+   "source": "Hacker News",
+   "title": "Mistral Crash Dynamics, aka Crashtral",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "summary": "Article URL: https://mistral.ai/news/mistral-crash-dynamics/ Comments URL: https://news.ycombinator.com/item?id=50745806 Points: 21 # Comments: 0",
+   "published_at": 1796306545.0,
+   "published_bj": "2026-12-03 22:02"
+  },
+  {
    "id": "225f637960c9d4c5",
    "source": "IT之家",
    "title": "中汽协会：10 月汽车整车进口 2.3 万辆，环比增长 7.8%，同比下降 47.7%",
@@ -371,6 +425,15 @@
    "summary": "Flo Clinic will initially offer care for perimenopause, with plans to expand into other areas of reproductive, hormonal, and overall health in the coming months.",
    "published_at": 1796306400.0,
    "published_bj": "2026-12-03 22:00"
+  },
+  {
+   "id": "413cd637b2547731",
+   "source": "Hacker News",
+   "title": "What Could Object Pascal Look Like in 2030?",
+   "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
+   "summary": "Article URL: https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/ Comments URL: https://news.ycombinator.com/item?id=50745638 Points: 12 # Comments: 3",
+   "published_at": 1796305802.0,
+   "published_bj": "2026-12-03 21:50"
   },
   {
    "id": "06830161e273bf1f",
