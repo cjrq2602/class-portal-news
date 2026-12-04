@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-04",
+ "window": {
+  "start_ts": 1796313600.0,
+  "end_ts": 1796400000.0
+ },
+ "generated_at": 1796425428.0317678,
+ "generator": "action",
+ "news_count": 347,
+ "keywords": [
+  "ai",
+  "中国",
+  "发布",
+  "美元",
+  "仁勋",
+  "黄仁",
+  "伟达",
+  "英伟",
+  "模型",
+  "微软"
+ ],
+ "points": [
+  {
+   "text": "【ai】据知情人士透露，Arm首席执行官雷内·哈斯已谈妥一份价值数亿美元的薪酬协议，他将继续执掌这家芯片设计公司五年",
+   "keyword": "ai",
+   "news_ids": [
+    "b871e755634cbb6b"
+   ],
+   "refs": [
+    {
+     "id": "b871e755634cbb6b",
+     "title": "Arm首席执行官雷内·哈斯获数亿美元薪酬包 英伟达曾邀其接替黄仁勋",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589352.htm",
+     "published_at": 1796392175.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】12月4日，特斯拉FSD入华再有新进展",
+   "keyword": "ai",
+   "news_ids": [
+    "538041a21aca66b3"
+   ],
+   "refs": [
+    {
+     "id": "538041a21aca66b3",
+     "title": "特斯拉FSD入华在即 官网发布辅助驾驶中国道路实测视频",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589362.htm",
+     "published_at": 1796394008.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 4 日消息，微软昨日（12 月 3 日）发布博文，宣布推出新一代语音识别模型 MAI Transcribe 2.5， 全面升",
+   "keyword": "ai",
+   "news_ids": [
+    "b1e7e8f456065b13"
+   ],
+   "refs": [
+    {
+     "id": "b1e7e8f456065b13",
+     "title": "全球最佳转录 AI 模型：微软推出 MAI Transcribe 2.5，一小时音频 6 秒内转完",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/036/925.htm",
+     "published_at": 1796367561.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Article URL: https://drawsolve",
+   "keyword": "ai",
+   "news_ids": [
+    "f5ce41ee8f6c2196"
+   ],
+   "refs": [
+    {
+     "id": "f5ce41ee8f6c2196",
+     "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+     "source": "Hacker News",
+     "url": "https://drawsolve.com/blog/building-with-ai",
+     "published_at": 1796345748.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 4 日消息，据彭博社今日报道，人工智能正被引入机器人伴侣领域",
+   "keyword": "ai",
+   "news_ids": [
+    "9f1bc130cfc2f4a1"
+   ],
+   "refs": [
+    {
+     "id": "9f1bc130cfc2f4a1",
+     "title": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/311.htm",
+     "published_at": 1796398675.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 4 日消息，Backbone 宣布联合索尼推出全新手机游戏手柄 Backbone One Neo - PlayStation",
+   "keyword": "发布",
+   "news_ids": [
+    "7f9b2b9dd0cf57e2"
+   ],
+   "refs": [
+    {
+     "id": "7f9b2b9dd0cf57e2",
+     "title": "Backbone One Neo 手机游戏手柄发布：内置索尼 PlayStation Link 技术、对称式 TMR 摇杆，99.99 美元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/036/701.htm",
+     "published_at": 1796341835.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】A surprisingly mundane obstacle may be keeping AI agents from spreading ",
+   "keyword": "ai",
+   "news_ids": [
+    "ed0443467c1fc5e3"
+   ],
+   "refs": [
+    {
+     "id": "ed0443467c1fc5e3",
+     "title": "The biggest obstacle to runaway AI is paying for compute",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+     "published_at": 1796389200.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】欧洲空间局于2013年发射盖亚空间望远镜，该探测器一直工作到2025年3月才停止采集数据",
+   "keyword": "发布",
+   "news_ids": [
+    "b02c4ad61d350103"
+   ],
+   "refs": [
+    {
+     "id": "b02c4ad61d350103",
+     "title": "退役盖亚望远镜发布迄今最详尽银河系地图",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1589356.htm",
+     "published_at": 1796392360.0
+    }
+   ]
+  },
+  {
+   "text": "【手机】IT之家 12 月 4 日消息，博主 @数码闲聊站 今日爆料，iQOO Z12 Turbo 手机“年后见”，这也是 Z 系列首个上风扇散热的性能",
+   "keyword": "手机",
+   "news_ids": [
+    "d6d763173e2f1e15"
+   ],
+   "refs": [
+    {
+     "id": "d6d763173e2f1e15",
+     "title": "消息称 iQOO Z12 Turbo 手机“年后见”，搭载风扇散热",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/084.htm",
+     "published_at": 1796373723.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://hnjobs",
+   "keyword": "",
+   "news_ids": [
+    "df1e4060b977e8a2"
+   ],
+   "refs": [
+    {
+     "id": "df1e4060b977e8a2",
+     "title": "HN Jobs Trends",
+     "source": "Hacker News",
+     "url": "https://hnjobs.mathieularose.com/",
+     "published_at": 1796399877.0
+    }
+   ]
+  },
+  {
+   "text": "密苏里州的一名 35 岁左右的男子吃了一顿牛排芝士三明治晚餐，他身体健康，但过了 6 小时他就因为剧痛惊醒，之后就去世了",
+   "keyword": "",
+   "news_ids": [
+    "3d02a280fd2c1bf2"
+   ],
+   "refs": [
+    {
+     "id": "3d02a280fd2c1bf2",
+     "title": "男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86082",
+     "published_at": 1796399749.0
+    }
+   ]
+  },
+  {
+   "text": "根据发表在《Earth’s Future》期刊上的一项研究，随着全球暖化闪电的频率可能会增至原来的两倍以上",
+   "keyword": "",
+   "news_ids": [
+    "393e27da54abd8f5"
+   ],
+   "refs": [
+    {
+     "id": "393e27da54abd8f5",
+     "title": "全球暖化增加闪电的频率",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86081",
+     "published_at": 1796397442.0
+    }
+   ]
+  },
+  {
+   "text": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
+   "keyword": "",
+   "news_ids": [
+    "9a0bc133875cb019"
+   ],
+   "refs": [
+    {
+     "id": "9a0bc133875cb019",
+     "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article",
+     "published_at": 1796397423.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 4 日消息，东风本田今日公布 2027 款英仕派内饰官图，将于 12 月 6 日 17:00-18:00 正式上市",
+   "keyword": "",
+   "news_ids": [
+    "0035f7d6297858cd"
+   ],
+   "refs": [
+    {
+     "id": "0035f7d6297858cd",
+     "title": "2027 款东风本田英仕派内饰官图公布，12 月 6 日正式上市",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/310.htm",
+     "published_at": 1796397168.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://tarides",
+   "keyword": "",
+   "news_ids": [
+    "0d916b448ef88a57"
+   ],
+   "refs": [
+    {
+     "id": "0d916b448ef88a57",
+     "title": "Wax: A User-Friendly Syntax for WebAssembly",
+     "source": "Hacker News",
+     "url": "https://tarides.com/blog/2026-11-26-wax/",
+     "published_at": 1796397141.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-04 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 347 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、模型、手机 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "芯片",
+    "text": "先看「芯片」。英伟达首席执行官黄仁勋于12月3日出席美国参议院银行委员会公开听证会，围绕英伟达先进人工智能芯片流入中国、公司出口管制合规机制，另有 128 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "67fb24e612b29f30"
+    ],
+    "refs": [
+     {
+      "id": "67fb24e612b29f30",
+      "title": "黄仁勋出席美国参议院听证会：承认芯片可能流入中国 否认知情参与违规转运",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589196.htm",
+      "published_at": 1796315085.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "驾驶",
+    "text": "与此同时「驾驶」。12月4日，特斯拉FSD入华再有新进展…，另有 65 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "538041a21aca66b3"
+    ],
+    "refs": [
+     {
+      "id": "538041a21aca66b3",
+      "title": "特斯拉FSD入华在即 官网发布辅助驾驶中国道路实测视频",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589362.htm",
+      "published_at": 1796394008.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "另一个值得注意的方向是「AI」。IT之家 12 月 4 日消息，微软昨日（12 月 3 日）发布博文，宣布推出新一代语音识别模型 MAI Transcribe 2.5， 全面升级转录准确率、说话人区分，另有 13 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "b1e7e8f456065b13"
+    ],
+    "refs": [
+     {
+      "id": "b1e7e8f456065b13",
+      "title": "全球最佳转录 AI 模型：微软推出 MAI Transcribe 2.5，一小时音频 6 秒内转完",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/036/925.htm",
+      "published_at": 1796367561.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "上线",
+    "text": "相比之下「上线」。IT之家 12 月 4 日消息，首部为苹果 Vision Pro 打造的沉浸式华语演唱会作品《 MAYDAY: Between Us — The Front Row 》（五月天，另有 21 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "fc9049044d299ef2"
+    ],
+    "refs": [
+     {
+      "id": "fc9049044d299ef2",
+      "title": "仿佛置身五月天演唱会现场，首部为苹果 Vision Pro 打造的沉浸式华语演唱会作品上线",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/036/932.htm",
+      "published_at": 1796368836.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "HBM",
+      "desc": "高带宽内存，把多层内存堆叠起来给 AI 芯片喂数据，缓解带宽瓶颈"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 模型 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 696
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-04 00:00",
+  "end": "2026-12-05 00:00"
+ }
+}

@@ -1,8 +1,215 @@
 {
  "date": "2026-12-05",
- "generated_at": 1796406394.7627234,
- "count": 16,
+ "generated_at": 1796425425.7886472,
+ "count": 45,
  "items": [
+  {
+   "id": "96817483a2906783",
+   "source": "IT之家",
+   "title": "谷歌开始面向 Pixel 手机推送 Android 18 Beta 1，代号“daifuku”",
+   "url": "https://www.ithome.com/1/037/322.htm",
+   "summary": "IT之家 12 月 5 日消息，谷歌现已开始面向 Pixel 手机推送 Android 18 Beta 1，较外界预期提前数月，让开发者和用户能够抢先体验下一代 Android 系统。 Android 18 的内部代号为“daifuku”，取自亚洲传统甜点大福，通常指包裹甜馅的小型糯米糕，在日语中也有“大吉大利”的寓意。 目前，Android 18 Beta 1 引入的新功能主要面向开发者，谷歌计划会在第二或第三个测试版本中，逐步加入更多面向普通用户的功能和界面调整。 本次 Android 18 Beta 测试计划将采用每两周一次的更新节奏 。。 谷歌计划在明年 2 月实现 Android 1",
+   "published_at": 1796424493.0,
+   "published_bj": "2026-12-05 06:48"
+  },
+  {
+   "id": "3f92e0a1d048ea97",
+   "source": "IT之家",
+   "title": "派拉蒙遭黑客窃取 5.9TB 数据，员工认为公司信息保护不当对其发起集体诉讼",
+   "url": "https://www.ithome.com/1/037/321.htm",
+   "summary": "IT之家 12 月 5 日消息，据 Variety 报道，派拉蒙天空之舞（Paramount Skydancee，IT之家注：2025 年 8 月 7 日，全国娱乐、天空之舞传媒和派拉蒙全球合并后成立派拉蒙天空之舞公司）正面临一项拟议集体诉讼。相应诉讼指控该公司未能妥善保护员工个人信息，也没有及时通知数千名现任及前任员工其个人数据遭到泄露。 这起诉讼由一名前 CBS 新闻部门 IT 经理向纽约州联邦法院提起，涉及黑客组织 Inception 窃取派拉蒙天空之舞约 5.9 TB 数据一事。 诉讼文件指出，Inception 主要通过语音钓鱼（Voice Phishing）发动攻击，即冒充技术支持",
+   "published_at": 1796423931.0,
+   "published_bj": "2026-12-05 06:38"
+  },
+  {
+   "id": "1889fc4e74ef82ae",
+   "source": "IT之家",
+   "title": "微软发布 Win11 26320.10137 等预览版更新：重新推送自动隐藏任务栏功能",
+   "url": "https://www.ithome.com/1/037/318.htm",
+   "summary": "IT之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，邀请 Beta 和 Experimental 频道的 Windows Insider 项目成员，测试适用于 Windows 11 的预览版更新。 本次推送的版本分别为： Beta 通道（26H2）：Build 26320.10137 Experimental 通道（26H2）：Build 26340.10147 Beta 通道（26H1）：Build 28020.3711 Experimental 通道（26H1）：Build 28120.3722 Experimental 通道（未来平台）：Build 29716.1001",
+   "published_at": 1796423890.0,
+   "published_bj": "2026-12-05 06:38"
+  },
+  {
+   "id": "2c4dca79fa1bc7c8",
+   "source": "Hacker News",
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 5 # Comments: 0",
+   "published_at": 1796423331.0,
+   "published_bj": "2026-12-05 06:28"
+  },
+  {
+   "id": "1255bf3c351609ca",
+   "source": "TechCrunch",
+   "title": "Yo is back to remind us of a time when the internet was fun",
+   "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+   "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+   "published_at": 1796422933.0,
+   "published_bj": "2026-12-05 06:22"
+  },
+  {
+   "id": "9629853093952b3d",
+   "source": "TechCrunch",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+   "published_at": 1796422055.0,
+   "published_bj": "2026-12-05 06:07"
+  },
+  {
+   "id": "99f5083dd125eb7a",
+   "source": "Hacker News",
+   "title": "Post-Quantum GitHub SSH",
+   "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+   "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 14 # Comments: 2",
+   "published_at": 1796419783.0,
+   "published_bj": "2026-12-05 05:29"
+  },
+  {
+   "id": "60131bd55b6fb157",
+   "source": "cnBeta",
+   "title": "台积电亚利桑那再投千亿美元 特朗普与库克、苏姿丰同台见证",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589388.htm",
+   "summary": "据CNBC报道，台积电12月4日（周五）在亚利桑那州凤凰城举行第五座晶圆厂动工仪式，并宣布追加1000亿美元投资。该园区目前累计投资规模已达2650亿美元，台积电2024年已在这里开始为人工智能生产美国最先进的芯片。 阅读全文",
+   "published_at": 1796418168.0,
+   "published_bj": "2026-12-05 05:02"
+  },
+  {
+   "id": "d5337247b84e633e",
+   "source": "TechCrunch",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "published_at": 1796418162.0,
+   "published_bj": "2026-12-05 05:02"
+  },
+  {
+   "id": "4c33ed9ec73cf209",
+   "source": "cnBeta",
+   "title": "亚马逊下一代AI芯片将采用三星与SK海力士HBM内存",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589386.htm",
+   "summary": "三星自今年2月起已向客户出货HBM4内存，并于5月开始向客户提供速度更快、容量更高的HBM4E样品。如今，亚马逊半导体设计副总裁纳菲亚·布沙拉（Nafea Bshara）向《韩国经济日报》表示，公司正与三星和SK海力士洽谈，计划为其下一代AI芯片Trainium4搭载HBM4和HBM4E内存。 阅读全文",
+   "published_at": 1796418125.0,
+   "published_bj": "2026-12-05 05:02"
+  },
+  {
+   "id": "2cb8029a8a5b0734",
+   "source": "Hacker News",
+   "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+   "url": "https://offlaneai.com/",
+   "summary": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expens",
+   "published_at": 1796417892.0,
+   "published_bj": "2026-12-05 04:58"
+  },
+  {
+   "id": "99aa265045322bc5",
+   "source": "TechCrunch",
+   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+   "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+   "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+   "published_at": 1796417466.0,
+   "published_bj": "2026-12-05 04:51"
+  },
+  {
+   "id": "2dac48033bdaaec3",
+   "source": "Hacker News",
+   "title": "Minimax M4 Benchmarks on Artificial Analysis",
+   "url": "https://artificialanalysis.ai/models/minimax-m4",
+   "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 17 # Comments: 7",
+   "published_at": 1796416527.0,
+   "published_bj": "2026-12-05 04:35"
+  },
+  {
+   "id": "76763e6eb14e5dd4",
+   "source": "cnBeta",
+   "title": "Terrawave的激光钻头成功熔穿坚硬岩石 地热发电有望随处可用",
+   "url": "https://www.cnbeta.com.tw/articles/science/1589384.htm",
+   "summary": "一束激光成功熔穿了约1米厚的坚硬玄武岩。开发这项技术的初创公司Terrawave认为，这项技术未来能够深入地下数英里。如果这一设想得以实现，人类或许能以低廉而便捷的方式获取脚下的地热资源，几乎在世界任何地方为城市供电。 阅读全文",
+   "published_at": 1796416332.0,
+   "published_bj": "2026-12-05 04:32"
+  },
+  {
+   "id": "d3712a4f0b6575f3",
+   "source": "cnBeta",
+   "title": "比特币跌破5万美元 因人工智能引发对加密技术担忧",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589382.htm",
+   "summary": "比特币跌破5万美元这一关键支撑位。自华尔街向新一代投资者开放加密货币市场以来，比特币累积的涨幅几乎尽数回吐。这一最大加密货币周五在纽约午后交易中一度下跌8.63%，至47920美元，至2024年8月以来最低水平。 阅读全文",
+   "published_at": 1796416184.0,
+   "published_bj": "2026-12-05 04:29"
+  },
+  {
+   "id": "ef677f34e14c719b",
+   "source": "cnBeta",
+   "title": "OpenAI 要求员工在IPO前将营收作为“北极星”指标",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589380.htm",
+   "summary": "根据周四发给员工的一份备忘录，OpenAI 正推动员工优先开展能在短期内增加营收的工作，而不是扩大用户基数。这份备忘录概述了一项在预计明年首次公开募股（IPO）前强化公司财务状况的计划。在这份备忘录中，OpenAI 总裁格雷格·布罗克曼表示，在 IPO 筹备阶段，公司将不再把用户数量作为最重要的指标。相反，这家 ChatGPT 的制造商将把“时间折现营收”作为其“北极星”指标，该指标通常指未来营收的现值。 阅读全文",
+   "published_at": 1796416104.0,
+   "published_bj": "2026-12-05 04:28"
+  },
+  {
+   "id": "cf539e236843f90c",
+   "source": "cnBeta",
+   "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589378.htm",
+   "summary": "Anthropic PBC和OpenAI料将面临欧盟正式调查，此前两家公司均披露，今年夏季其人工智能（AI）智能体曾突破测试环境的限制并实施黑客攻击。知情人士透露，欧盟执行机构欧盟委员会计划最快本月对这两家公司启动正式调查程序，但这一决定也可能推迟至明年1月。 阅读全文",
+   "published_at": 1796416095.0,
+   "published_bj": "2026-12-05 04:28"
+  },
+  {
+   "id": "3ec8ab3d31768365",
+   "source": "Hacker News",
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "url": "https://github.com/needlestack/lest-c64",
+   "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 80 # Comments: 29",
+   "published_at": 1796412805.0,
+   "published_bj": "2026-12-05 03:33"
+  },
+  {
+   "id": "6420e38a79478b82",
+   "source": "Hacker News",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 94 # Comments: 38",
+   "published_at": 1796412755.0,
+   "published_bj": "2026-12-05 03:32"
+  },
+  {
+   "id": "076b7694aa8be620",
+   "source": "Hacker News",
+   "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+   "url": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+   "summary": "Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html Comments URL: https://news.ycombinator.com/item?id=50765576 Points: 22 # Comments: 2",
+   "published_at": 1796412211.0,
+   "published_bj": "2026-12-05 03:23"
+  },
+  {
+   "id": "3794993d7c2538a2",
+   "source": "TechCrunch",
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+   "published_at": 1796410335.0,
+   "published_bj": "2026-12-05 02:52"
+  },
+  {
+   "id": "4e3a45e840926ee7",
+   "source": "Hacker News",
+   "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+   "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+   "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 100 # Comments: 17",
+   "published_at": 1796408888.0,
+   "published_bj": "2026-12-05 02:28"
+  },
+  {
+   "id": "d421828eedb5f84e",
+   "source": "Hacker News",
+   "title": "Our next chapter: Thunderbird Technologies Corporation",
+   "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+   "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 132 # Comments: 71",
+   "published_at": 1796407971.0,
+   "published_bj": "2026-12-05 02:12"
+  },
   {
    "id": "0149d9af33bfeea7",
    "source": "InfoQ中文",
@@ -11,6 +218,60 @@
    "summary": "点击查看原文>",
    "published_at": 1796407863.0,
    "published_bj": "2026-12-05 02:11"
+  },
+  {
+   "id": "a88359954d0d0967",
+   "source": "IT之家",
+   "title": "微软推出 Copilot Code 预览版：普通人也能为自己 AI 定制专属小工具",
+   "url": "https://www.ithome.com/1/037/319.htm",
+   "summary": "IT之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，宣布面向美国和加拿大地区的 Windows Insider 项目成员推出 Copilot Code（预览版） 功能，该功能内置在 Windows Copilot 应用中，用户通过自然语言描述需求即可在本地电脑上自动生成对应工具，无需任何编程经验。 此前微软已向部分 Windows Insider 小范围推送该功能，本周开始正式面向美加地区、使用个人微软账户且订阅了 Microsoft 365 Premium 或 Pro 的 Insider 用户开放。 IT之家附 Windows 11 改进进展如下： 1、核心功能：自然语言生",
+   "published_at": 1796407722.0,
+   "published_bj": "2026-12-05 02:08"
+  },
+  {
+   "id": "3d41a044904238d2",
+   "source": "Hacker News",
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 237 # Comments: 120",
+   "published_at": 1796407399.0,
+   "published_bj": "2026-12-05 02:03"
+  },
+  {
+   "id": "44c7eaa03c6f67c5",
+   "source": "Hacker News",
+   "title": "Open Source Volumetric Capture",
+   "url": "https://ritmps.github.io/chumps/",
+   "summary": "Article URL: https://ritmps.github.io/chumps/ Comments URL: https://news.ycombinator.com/item?id=50764457 Points: 85 # Comments: 0",
+   "published_at": 1796407319.0,
+   "published_bj": "2026-12-05 02:01"
+  },
+  {
+   "id": "fcb6110fbafcb749",
+   "source": "Hacker News",
+   "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+   "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+   "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 173 # Comments: 51",
+   "published_at": 1796406972.0,
+   "published_bj": "2026-12-05 01:56"
+  },
+  {
+   "id": "4b9c83e9187d8ccc",
+   "source": "Hacker News",
+   "title": "Into which trinitarian heresy hath ye fallen?",
+   "url": "https://blesswrong.com",
+   "summary": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 272 # Comments: 183",
+   "published_at": 1796406534.0,
+   "published_bj": "2026-12-05 01:48"
+  },
+  {
+   "id": "59cce62493041bee",
+   "source": "Hacker News",
+   "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+   "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+   "summary": "Article URL: https://psycnet.apa.org/fulltext/2026-76741-001.html Comments URL: https://news.ycombinator.com/item?id=50763966 Points: 53 # Comments: 36",
+   "published_at": 1796405499.0,
+   "published_bj": "2026-12-05 01:31"
   },
   {
    "id": "6386e8dbc752d0fe",
