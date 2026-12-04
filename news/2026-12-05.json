@@ -1,8 +1,89 @@
 {
  "date": "2026-12-05",
- "generated_at": 1796374410.5831816,
- "count": 1,
+ "generated_at": 1796406394.7627234,
+ "count": 16,
  "items": [
+  {
+   "id": "0149d9af33bfeea7",
+   "source": "InfoQ中文",
+   "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+   "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1796407863.0,
+   "published_bj": "2026-12-05 02:11"
+  },
+  {
+   "id": "6386e8dbc752d0fe",
+   "source": "InfoQ中文",
+   "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
+   "url": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1796404884.0,
+   "published_bj": "2026-12-05 01:21"
+  },
+  {
+   "id": "cac12d86c28f51c9",
+   "source": "Hacker News",
+   "title": "Icewind Dale",
+   "url": "https://www.filfre.net/2026/12/icewind-dale/",
+   "summary": "Article URL: https://www.filfre.net/2026/12/icewind-dale/ Comments URL: https://news.ycombinator.com/item?id=50763626 Points: 6 # Comments: 0",
+   "published_at": 1796404105.0,
+   "published_bj": "2026-12-05 01:08"
+  },
+  {
+   "id": "269efcc48adaed0a",
+   "source": "Solidot",
+   "title": "Bernie Sanders 呼吁对亿万富翁征税",
+   "url": "https://www.solidot.org/story?sid=86083",
+   "summary": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95% 人口拥有的财富总和。美国最富有 1% 群体所拥有的财富超过了最底层 93% 群体的财富总和。俄罗斯最富有的 500 人财富总和超过了底层 99.8% 民众的财富总和。法国 53 位亿万富翁所拥有的财富总和超过了全国半数人口的财富总和。非洲四位亿万富翁所拥有的财富超过了整个非洲",
+   "published_at": 1796403966.0,
+   "published_bj": "2026-12-05 01:06"
+  },
+  {
+   "id": "7eb3fdc843780c11",
+   "source": "Hacker News",
+   "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+   "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+   "summary": "Article URL: https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve Comments URL: https://news.ycombinator.com/item?id=50763308 Points: 34 # Comments: 1",
+   "published_at": 1796402849.0,
+   "published_bj": "2026-12-05 00:47"
+  },
+  {
+   "id": "71c114dc59f927e9",
+   "source": "Hacker News",
+   "title": "The spectrum between coding and vibe coding",
+   "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+   "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 10 # Comments: 6",
+   "published_at": 1796402033.0,
+   "published_bj": "2026-12-05 00:33"
+  },
+  {
+   "id": "5ad2b0d3632573ee",
+   "source": "cnBeta",
+   "title": "近四分之三企业已部署智能体AI 四成预计将因之裁员",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589376.htm",
+   "summary": "最新调查显示，智能体人工智能（agentic AI）在企业中的落地速度远超外界预期，但其带来的冲击也正逐渐显现。TECHnalysis Research对全美十大行业、逾1000名中大型企业IT决策者进行的调查，清晰揭示了这项技术的&quot;双刃剑&quot;特性。 阅读全文",
+   "published_at": 1796401997.0,
+   "published_bj": "2026-12-05 00:33"
+  },
+  {
+   "id": "0ef76fd886518969",
+   "source": "cnBeta",
+   "title": "OpenAI推出ChatGPT“税务体检”功能 免费助美国用户提前规划报税季",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589374.htm",
+   "summary": "在报税季来临之际，OpenAI宣布在ChatGPT中推出一项名为“税务体检”（Tax Checkup）的新功能。该功能可根据用户提供的财务信息，估算其在2026纳税年度可能需要缴纳的税款或能够获得的退税金额，并在年底前帮助识别用户可能符合条件的税收减免和抵免项目。 阅读全文",
+   "published_at": 1796401948.0,
+   "published_bj": "2026-12-05 00:32"
+  },
+  {
+   "id": "eeda196c0038701c",
+   "source": "IT之家",
+   "title": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用",
+   "url": "https://www.ithome.com/1/037/316.htm",
+   "summary": "IT之家 12 月 5 日消息，英伟达 CEO 黄仁勋当地时间 12 月 3 日出席美国参议院银行委员会听证会时，证实黄乐（Alice Huang）曾在两人婚外关系结束后向英伟达寻求工作机会。 黄仁勋表示，黄乐提出与其团队会面、介绍自己的想法，黄仁勋将其提议转交公司团队，但团队评估后最终决定不予录用。 据 CBS News 报道，共和党参议员戴夫 · 麦考密克在听证会上询问黄仁勋，黄乐求职时两人的关系是否已经结束，以及考虑聘用曾与自己有过婚外关系的客户是否合适。 黄仁勋回答称，他最后一次见到她时，黄乐已经从新加坡数据中心企业 Megaspeed 离职，正在考虑下一步的职业方向，并提出“英伟达在",
+   "published_at": 1796401564.0,
+   "published_bj": "2026-12-05 00:26"
+  },
   {
    "id": "cbeedc1f3e133eaf",
    "source": "InfoQ中文",
@@ -11,6 +92,60 @@
    "summary": "点击查看原文>",
    "published_at": 1796400972.0,
    "published_bj": "2026-12-05 00:16"
+  },
+  {
+   "id": "0306569782a9b042",
+   "source": "Hacker News",
+   "title": "Where Does the Fourier Transform Come From?",
+   "url": "https://fasterik.net/blog/where-does-the-fourier-transform-come-from/",
+   "summary": "Article URL: https://fasterik.net/blog/where-does-the-fourier-transform-come-from/ Comments URL: https://news.ycombinator.com/item?id=50762626 Points: 10 # Comments: 1",
+   "published_at": 1796400202.0,
+   "published_bj": "2026-12-05 00:03"
+  },
+  {
+   "id": "16dbaa9732c2c817",
+   "source": "Hacker News",
+   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   "url": "https://github.com/weavon/weavon",
+   "summary": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports al",
+   "published_at": 1796400199.0,
+   "published_bj": "2026-12-05 00:03"
+  },
+  {
+   "id": "bcae4ec1feafc8b8",
+   "source": "IT之家",
+   "title": "拉瑞安新作《神界》设计细节公开：玩家行动将改变整个世界，衬托得《博德之门 3》像线性游戏",
+   "url": "https://www.ithome.com/1/037/315.htm",
+   "summary": "IT之家 12 月 5 日消息，拉瑞安工作室正在为新作《神界》（Divinity）打造更加开放、复杂的世界交互系统。 拉瑞安创始人兼 CEO 斯温 · 文克（Swen Vincke）表示，相比此前的《博德之门 3》，《神界》的世界设计将更加自由，玩家的行动甚至可能改变整个游戏世界。 在 PC Gamer 举办的 PC Gaming Show：Most Wanted 2026 活动中，Swen Vincke、编剧总监 Adam Smith 和艺术总监 Alena Dubrovina 分享了《神界》的最新开发细节。 他们表示，团队希望让《博德之门 3》看起来都像是一款线性游戏。《神界》虽然会为玩家",
+   "published_at": 1796400160.0,
+   "published_bj": "2026-12-05 00:02"
+  },
+  {
+   "id": "241e211ffa63c496",
+   "source": "cnBeta",
+   "title": "上海政坛震荡波及科技融资 两家AI企业暂停赴港上市",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589372.htm",
+   "summary": "据两位知情人士透露，在上海市委书记陈吉宁落马后，中国人工智能初创企业阶跃星辰（StepFun）与无问芯穹（Infinigence）已暂停在香港上市的计划。与此同时，监管机构对这位官员所支持的技术投资审查正在收紧。 阅读全文",
+   "published_at": 1796400116.0,
+   "published_bj": "2026-12-05 00:01"
+  },
+  {
+   "id": "89564bebb3bef299",
+   "source": "IT之家",
+   "title": "国内航线燃油附加费今日起调整：800 公里以上涨 10 元，800 公里及以下不变",
+   "url": "https://www.ithome.com/1/037/314.htm",
+   "summary": "IT之家 12 月 5 日消息，自 2026 年 12 月 5 日起，国内航线旅客运输燃油附加费征收标准调整。 对于出票日期自 2026 年 12 月 5 日零时起的国内客票： 800 公里（含）以下航线，每位旅客燃油附加征收标准调整为 80 元，保持不变 800 公里以上航线，每位旅客燃油附加征收标准调整为 150 元，上涨 10 元 婴儿旅客免收燃油附加 儿童、按民航局规定享受成人公布普通票价 50% 优惠的革命伤残军人、因公致残的人民警察和残疾消防救援人员实行减半收取，800 公里（含）以下航线每位旅客收取 40 元，800 公里以上航线每位旅客收取 70 元 燃油附加的征收以原始出票日",
+   "published_at": 1796400067.0,
+   "published_bj": "2026-12-05 00:01"
+  },
+  {
+   "id": "15c0bab8ddb71b65",
+   "source": "Hacker News",
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 217 # Comments: 140",
+   "published_at": 1796400011.0,
+   "published_bj": "2026-12-05 00:00"
   }
  ]
 }
