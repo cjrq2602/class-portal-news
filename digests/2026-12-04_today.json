@@ -1,0 +1,370 @@
+{
+ "type": "today",
+ "date": "2026-12-04",
+ "window": {
+  "start_ts": 1796313600.0,
+  "end_ts": 1796346000.0
+ },
+ "generated_at": 1796348880.4555445,
+ "generator": "action",
+ "news_count": 98,
+ "keywords": [
+  "ai",
+  "the",
+  "发布",
+  "and",
+  "to",
+  "游戏",
+  "huang",
+  "仁勋",
+  "微软",
+  "黄仁"
+ ],
+ "points": [
+  {
+   "text": "【ai】Article URL: https://drawsolve",
+   "keyword": "ai",
+   "news_ids": [
+    "f5ce41ee8f6c2196"
+   ],
+   "refs": [
+    {
+     "id": "f5ce41ee8f6c2196",
+     "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+     "source": "Hacker News",
+     "url": "https://drawsolve.com/blog/building-with-ai",
+     "published_at": 1796345748.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 4 日消息，科技媒体 Business Insider 今天（12 月 4 日）发布博文，报道称英伟达首席执行官黄仁勋在出席",
+   "keyword": "发布",
+   "news_ids": [
+    "5849ad4945a4826b"
+   ],
+   "refs": [
+    {
+     "id": "5849ad4945a4826b",
+     "title": "黄仁勋首次承认与英伟达高管有婚外情",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/036/716.htm",
+     "published_at": 1796345593.0
+    }
+   ]
+  },
+  {
+   "text": "【the】Nvidia CEO Jensen Huang testified that he resigned from Nvidia because h",
+   "keyword": "the",
+   "news_ids": [
+    "9359c57c840bec19"
+   ],
+   "refs": [
+    {
+     "id": "9359c57c840bec19",
+     "title": "The board did not ask me to leave,’ Jensen Huang says",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+     "published_at": 1796319394.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 4 日消息，Backbone 宣布联合索尼推出全新手机游戏手柄 Backbone One Neo - PlayStation",
+   "keyword": "发布",
+   "news_ids": [
+    "7f9b2b9dd0cf57e2"
+   ],
+   "refs": [
+    {
+     "id": "7f9b2b9dd0cf57e2",
+     "title": "Backbone One Neo 手机游戏手柄发布：内置索尼 PlayStation Link 技术、对称式 TMR 摇杆，99.99 美元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/036/701.htm",
+     "published_at": 1796341835.0
+    }
+   ]
+  },
+  {
+   "text": "【spacex】IT之家 12 月 4 日消息，据路透社今日报道，特斯拉董事长罗宾 · 德诺姆（Robyn Denholm）当地时间周四表示， 特斯拉和 Spa",
+   "keyword": "spacex",
+   "news_ids": [
+    "fdb66755b7cceafc"
+   ],
+   "refs": [
+    {
+     "id": "fdb66755b7cceafc",
+     "title": "特斯拉董事长罗宾 · 德诺姆：尚未就合并与 SpaceX 达成协议，无法保证一定能成功",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/036/717.htm",
+     "published_at": 1796345721.0
+    }
+   ]
+  },
+  {
+   "text": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等",
+   "keyword": "",
+   "news_ids": [
+    "44ede28479a9b1d2"
+   ],
+   "refs": [
+    {
+     "id": "44ede28479a9b1d2",
+     "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+     "source": "少数派",
+     "url": "https://sspai.com/post/119998",
+     "published_at": 1796344236.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 4 日消息，综合外媒 Bleepingcomputer 报道，Linux 内核近期曝出一项存在近 21 年的严重安全漏洞，攻",
+   "keyword": "",
+   "news_ids": [
+    "3afbcbd06b9f8d5b"
+   ],
+   "refs": [
+    {
+     "id": "3afbcbd06b9f8d5b",
+     "title": "Linux 内核曝 21 年高龄高危漏洞：黑客可借 IPv6 数据包绕过防火墙",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/036/706.htm",
+     "published_at": 1796342473.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 4 日消息，全球人形机器人市场在 2026 年第三季度延续扩张态势",
+   "keyword": "",
+   "news_ids": [
+    "6b0a1dc6baeac887"
+   ],
+   "refs": [
+    {
+     "id": "6b0a1dc6baeac887",
+     "title": "Counterpoint：今年 Q3 全球人形机器人出货突破 1.6 万台，服务场景成核心增长驱动力",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/036/682.htm",
+     "published_at": 1796337939.0
+    }
+   ]
+  },
+  {
+   "text": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+   "keyword": "",
+   "news_ids": [
+    "a3ec11c64677712c"
+   ],
+   "refs": [
+    {
+     "id": "a3ec11c64677712c",
+     "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
+     "published_at": 1796334464.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://wojciechkulik",
+   "keyword": "",
+   "news_ids": [
+    "40e2d9342e3a7665"
+   ],
+   "refs": [
+    {
+     "id": "40e2d9342e3a7665",
+     "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+     "source": "Hacker News",
+     "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+     "published_at": 1796334078.0
+    }
+   ]
+  },
+  {
+   "text": "OpenAI和Anthropic取得的技术突破促使美国国家安全局（NSA）及科技行业本周发出警告，敦促企业紧急采用先进加密技术",
+   "keyword": "",
+   "news_ids": [
+    "6f45abc1385127aa"
+   ],
+   "refs": [
+    {
+     "id": "6f45abc1385127aa",
+     "title": "知情人士：OpenAI和Anthropic取得的技术突破并未攻破RSA-2048加密技术",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589216.htm",
+     "published_at": 1796333009.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://axel-labs",
+   "keyword": "",
+   "news_ids": [
+    "0294836e92e4587b"
+   ],
+   "refs": [
+    {
+     "id": "0294836e92e4587b",
+     "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+     "source": "Hacker News",
+     "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+     "published_at": 1796329854.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://nixos",
+   "keyword": "",
+   "news_ids": [
+    "73c3150e89e98b5e"
+   ],
+   "refs": [
+    {
+     "id": "73c3150e89e98b5e",
+     "title": "NixOS 26.11",
+     "source": "Hacker News",
+     "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+     "published_at": 1796325874.0
+    }
+   ]
+  },
+  {
+   "text": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
+   "keyword": "",
+   "news_ids": [
+    "5992c50be74f5df5"
+   ],
+   "refs": [
+    {
+     "id": "5992c50be74f5df5",
+     "title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article",
+     "published_at": 1796322855.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://openeurollm",
+   "keyword": "",
+   "news_ids": [
+    "a878f9624f8168e3"
+   ],
+   "refs": [
+    {
+     "id": "a878f9624f8168e3",
+     "title": "Prelude 9B open European model",
+     "source": "Hacker News",
+     "url": "https://openeurollm.eu/blog/prelude-announcement",
+     "published_at": 1796319171.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-04 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 98 条新闻，来自 6 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 4 日消息，谷歌实验室昨日（12 月 3 日）发布实验性游戏创作工具 Pillowfort…，另有 40 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "1f201473b69df1d3"
+    ],
+    "refs": [
+     {
+      "id": "1f201473b69df1d3",
+      "title": "手绘草图秒变可玩游戏：谷歌推出 AI 游戏创作工具 Pillowfort，打破编程门槛",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/036/690.htm",
+      "published_at": 1796339583.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "供应链",
+    "text": "与此同时「供应链」。美国国会参议院银行委员会于周四就英伟达高端芯片违反出口禁令流入中国一事举行听证会，另有 15 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "327247e0bf3f39f9"
+    ],
+    "refs": [
+     {
+      "id": "327247e0bf3f39f9",
+      "title": "黄仁勋称供应链“泄漏”导致芯片走私",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589214.htm",
+      "published_at": 1796328744.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "另一个值得注意的方向是「游戏」。IT之家 12 月 4 日消息，Backbone 宣布联合索尼推出全新手机游戏手柄 Backbone One Neo - PlayStation Edition，另有 10 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "7f9b2b9dd0cf57e2"
+    ],
+    "refs": [
+     {
+      "id": "7f9b2b9dd0cf57e2",
+      "title": "Backbone One Neo 手机游戏手柄发布：内置索尼 PlayStation Link 技术、对称式 TMR 摇杆，99.99 美元",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/036/701.htm",
+      "published_at": 1796341835.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "合并",
+    "text": "相比之下「合并」。IT之家 12 月 4 日消息，据路透社今日报道，特斯拉董事长罗宾 · 德诺姆（Robyn Denholm）当地时间周四表示，另有 4 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "fdb66755b7cceafc"
+    ],
+    "refs": [
+     {
+      "id": "fdb66755b7cceafc",
+      "title": "特斯拉董事长罗宾 · 德诺姆：尚未就合并与 SpaceX 达成协议，无法保证一定能成功",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/036/717.htm",
+      "published_at": 1796345721.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "供应链",
+      "desc": "从原材料、零部件到成品交付的整条协作链条"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 660
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-04 00:00",
+  "end": "2026-12-04 09:00"
+ }
+}
