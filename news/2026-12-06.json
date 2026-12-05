@@ -1,8 +1,197 @@
 {
  "date": "2026-12-06",
- "generated_at": 1796492917.4032862,
- "count": 5,
+ "generated_at": 1796510334.9947586,
+ "count": 27,
  "items": [
+  {
+   "id": "4f87ae8c6dfd38b6",
+   "source": "Hacker News",
+   "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+   "url": "https://d20bench.com",
+   "summary": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 4 # Comments: 1",
+   "published_at": 1796506736.0,
+   "published_bj": "2026-12-06 05:38"
+  },
+  {
+   "id": "7167e0e3df6c15da",
+   "source": "Hacker News",
+   "title": "RSS Still Works",
+   "url": "https://toolbox.rss.here.now/",
+   "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 95 # Comments: 32",
+   "published_at": 1796506639.0,
+   "published_bj": "2026-12-06 05:37"
+  },
+  {
+   "id": "2509057b1664a9d6",
+   "source": "Hacker News",
+   "title": "Royal Society Publishing Photography Competition Finalists 2026",
+   "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+   "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/ Comments URL: https://news.ycombinator.com/item?id=50778103 Points: 14 # Comments: 0",
+   "published_at": 1796506628.0,
+   "published_bj": "2026-12-06 05:37"
+  },
+  {
+   "id": "0488e3d844b8b685",
+   "source": "Hacker News",
+   "title": "OpenBridge, a modern standard for industrial UIs",
+   "url": "https://www.openbridge.no",
+   "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 47 # Comments: 4",
+   "published_at": 1796506311.0,
+   "published_bj": "2026-12-06 05:31"
+  },
+  {
+   "id": "77765d342feb85a2",
+   "source": "Hacker News",
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 63 # Comments: 14",
+   "published_at": 1796505656.0,
+   "published_bj": "2026-12-06 05:20"
+  },
+  {
+   "id": "4ab46c106fe0f899",
+   "source": "Hacker News",
+   "title": "I'm Archiving the GTK Bindings",
+   "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+   "summary": "Article URL: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601 Comments URL: https://news.ycombinator.com/item?id=50777899 Points: 26 # Comments: 10",
+   "published_at": 1796505297.0,
+   "published_bj": "2026-12-06 05:14"
+  },
+  {
+   "id": "3ae069fbbb43c83d",
+   "source": "Hacker News",
+   "title": "Science Fiction for People Who Hate Science Fiction",
+   "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+   "summary": "Article URL: https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/ Comments URL: https://news.ycombinator.com/item?id=50777858 Points: 29 # Comments: 22",
+   "published_at": 1796505019.0,
+   "published_bj": "2026-12-06 05:10"
+  },
+  {
+   "id": "4b898299227c6e6b",
+   "source": "Hacker News",
+   "title": "Cryptography rumors are getting more specific",
+   "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+   "summary": "Article URL: https://www.johndcook.com/blog/2026/12/05/dlp-attack/ Comments URL: https://news.ycombinator.com/item?id=50777765 Points: 22 # Comments: 7",
+   "published_at": 1796504398.0,
+   "published_bj": "2026-12-06 04:59"
+  },
+  {
+   "id": "15a21a9af121ad39",
+   "source": "Hacker News",
+   "title": "All-Attention Transformer",
+   "url": "https://arxiv.org/abs/1907.01470",
+   "summary": "Article URL: https://arxiv.org/abs/1907.01470 Comments URL: https://news.ycombinator.com/item?id=50777717 Points: 17 # Comments: 3",
+   "published_at": 1796503920.0,
+   "published_bj": "2026-12-06 04:52"
+  },
+  {
+   "id": "a00383bba1cafd88",
+   "source": "Hacker News",
+   "title": "Anthropic is not living up to its ideals",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 169 # Comments: 101",
+   "published_at": 1796503381.0,
+   "published_bj": "2026-12-06 04:43"
+  },
+  {
+   "id": "7dc7b6a0a0c3c848",
+   "source": "TechCrunch",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "published_at": 1796502160.0,
+   "published_bj": "2026-12-06 04:22"
+  },
+  {
+   "id": "9dfafee6647458fa",
+   "source": "cnBeta",
+   "title": "GeForce RTX 5090显卡在美国亚马逊平台出现明显降价 部分型号降14.9%",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589496.htm",
+   "summary": "英伟达GeForce RTX 5090显卡在美国亚马逊平台出现明显降价，部分型号单月价格最高下滑14.9%，而AMD Radeon RX 9060 XT 16GB版则逆势上涨，部分型号涨幅达到22.7%。这一价格变化显示出高端旗舰显卡与主流中端显卡市场走势的明显分化。 阅读全文",
+   "published_at": 1796499476.0,
+   "published_bj": "2026-12-06 03:37"
+  },
+  {
+   "id": "06c3702b5e616385",
+   "source": "cnBeta",
+   "title": "科学家首次实现光的“时间反射” 让红外光在材料突变中折返",
+   "url": "https://www.cnbeta.com.tw/articles/science/1589494.htm",
+   "summary": "物理学家首次在光波中实现了“时间反射”。与镜子或水面把光从表面反射回来不同，研究人员是在光已经穿行的材料内部，于极短时间内突然改变材料的性质，使一部分光波沿原路反向返回。这一成果近日发表于《科学》杂志。 阅读全文",
+   "published_at": 1796499328.0,
+   "published_bj": "2026-12-06 03:35"
+  },
+  {
+   "id": "288cdba14a699301",
+   "source": "cnBeta",
+   "title": "美光证实已不再生产移动NAND存储器",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589492.htm",
+   "summary": "美光公司证实已基本退出移动端NAND存储芯片市场，将产能和业务重心全面转向数据中心及人工智能领域。这一战略调整可能使全球存储芯片供应进一步趋紧，并推高手机、平板等消费电子产品的存储成本。 阅读全文",
+   "published_at": 1796499271.0,
+   "published_bj": "2026-12-06 03:34"
+  },
+  {
+   "id": "5a150bfcac2d0437",
+   "source": "cnBeta",
+   "title": "加州将要求大型企业为消费者提供“人工客服权”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589490.htm",
+   "summary": "加州将要求大型企业为消费者提供“人工客服权”：从2027年1月1日起，当用户明确要求与真人客服沟通时，相关企业必须在15分钟内安排真人接听；若无法即时安排，则须在下一个工作日内预约通话。该规定旨在让用户能够绕开仅由人工智能驱动的聊天机器人，直接获得真人服务。 阅读全文",
+   "published_at": 1796499032.0,
+   "published_bj": "2026-12-06 03:30"
+  },
+  {
+   "id": "070518d1bea6fa58",
+   "source": "Hacker News",
+   "title": "The need for at least a third mobile OS option",
+   "url": "https://blog.ovalerio.net/archives/3359",
+   "summary": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 33 # Comments: 24",
+   "published_at": 1796499007.0,
+   "published_bj": "2026-12-06 03:30"
+  },
+  {
+   "id": "9e3be13f26af7083",
+   "source": "cnBeta",
+   "title": "无人成功入侵比特币 但其市价因担忧密码学已暴跌65%",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589488.htm",
+   "summary": "比特币周五跌至41666美元，较2025年10月高点下跌约65%，24小时内约36.2亿美元的头寸被强制平仓。然而，此次暴跌并非源于交易所失窃、网络被攻击或比特币本身遭破解，而是市场对一项密码学风险及其修复进程的担忧。 阅读全文",
+   "published_at": 1796498905.0,
+   "published_bj": "2026-12-06 03:28"
+  },
+  {
+   "id": "2a4fcbbf0bd6229e",
+   "source": "cnBeta",
+   "title": "天问二号探测器首次成功开展小行星采样",
+   "url": "https://www.cnbeta.com.tw/articles/science/1589486.htm",
+   "summary": "天问二号探测器于2026年12月5日对小行星2016HO3实施首次采样，成功获取到小行星样品。当天07时30分，探测器在距离小行星30米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，成功实现采样。 阅读全文",
+   "published_at": 1796498173.0,
+   "published_bj": "2026-12-06 03:16"
+  },
+  {
+   "id": "8e26145b66e40fab",
+   "source": "Hacker News",
+   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+   "url": "https://dreamstation.systems/personal/dkimdebian.html",
+   "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 119 # Comments: 23",
+   "published_at": 1796497976.0,
+   "published_bj": "2026-12-06 03:12"
+  },
+  {
+   "id": "8d8068f7e6801310",
+   "source": "TechCrunch",
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "published_at": 1796496663.0,
+   "published_bj": "2026-12-06 02:51"
+  },
+  {
+   "id": "32ff022168bfbae2",
+   "source": "Hacker News",
+   "title": "Yes, P-256 is probably cooked",
+   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+   "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 148 # Comments: 77",
+   "published_at": 1796492241.0,
+   "published_bj": "2026-12-06 01:37"
+  },
   {
    "id": "d9dd340043c1f0a7",
    "source": "Hacker News",
@@ -20,6 +209,15 @@
    "summary": "Article URL: https://www.anthropic.com/news/joint-statement-cryptography Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 20 # Comments: 1",
    "published_at": 1796491351.0,
    "published_bj": "2026-12-06 01:22"
+  },
+  {
+   "id": "cdc593eae126275f",
+   "source": "Hacker News",
+   "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+   "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+   "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 171 # Comments: 36",
+   "published_at": 1796490544.0,
+   "published_bj": "2026-12-06 01:09"
   },
   {
    "id": "5ee0b2de860b8219",

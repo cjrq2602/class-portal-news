@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-05",
+ "window": {
+  "start_ts": 1796400000.0,
+  "end_ts": 1796486400.0
+ },
+ "generated_at": 1796510336.799821,
+ "generator": "action",
+ "news_count": 270,
+ "keywords": [
+  "ai",
+  "openai",
+  "in",
+  "the",
+  "美元",
+  "美国",
+  "元",
+  "发布",
+  "to",
+  "亿美"
+ ],
+ "points": [
+  {
+   "text": "【ai】随着Epic Games全力在即将推出的虚幻引擎6中深度整合AI功能，Unity也明确表示将紧跟其步伐",
+   "keyword": "ai",
+   "news_ids": [
+    "c0f99807e05f6560"
+   ],
+   "refs": [
+    {
+     "id": "c0f99807e05f6560",
+     "title": "Unity推出AI氛围编程工具 无需启动引擎即可开发游戏",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/game/1589448.htm",
+     "published_at": 1796461010.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Article URL: https://www",
+   "keyword": "ai",
+   "news_ids": [
+    "3e15c8a55936df96"
+   ],
+   "refs": [
+    {
+     "id": "3e15c8a55936df96",
+     "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+     "source": "Hacker News",
+     "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+     "published_at": 1796484847.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】据两位知情人士透露，在上海市委书记陈吉宁落马后，中国人工智能初创企业阶跃星辰（StepFun）与无问芯穹（Infinigence）已暂停在香港上",
+   "keyword": "ai",
+   "news_ids": [
+    "241e211ffa63c496"
+   ],
+   "refs": [
+    {
+     "id": "241e211ffa63c496",
+     "title": "上海政坛震荡波及科技融资 两家AI企业暂停赴港上市",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589372.htm",
+     "published_at": 1796400116.0
+    }
+   ]
+  },
+  {
+   "text": "【美元】IT之家 12 月 5 日消息，今日，在合肥举办的“寻仙之夜”仙剑嘉年华活动上，方块游戏宣布《仙剑奇侠传四：重制》PC 国区中文版定档 2027",
+   "keyword": "美元",
+   "news_ids": [
+    "a84dc92bf8d21ed9"
+   ],
+   "refs": [
+    {
+     "id": "a84dc92bf8d21ed9",
+     "title": "十九年之约如期而至：198 元《仙剑奇侠传四：重制》定档 2027 年 5 月 28 日发售，虚幻引擎 5 完全重制",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/502.htm",
+     "published_at": 1796463754.0
+    }
+   ]
+  },
+  {
+   "text": "【the】台积电执行长魏哲家开玩笑说，每次与美国总统特朗普会面，公司就要在美国追加1000亿美元投资",
+   "keyword": "the",
+   "news_ids": [
+    "a5d34292f590b075"
+   ],
+   "refs": [
+    {
+     "id": "a5d34292f590b075",
+     "title": "台积电CEO魏哲家笑称每次会见美国总统都要追加1000亿美元投资",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589404.htm",
+     "published_at": 1796452723.0
+    }
+   ]
+  },
+  {
+   "text": "【openai】IT之家 12 月 5 日消息，在韩国首尔 COEX 举办的第 63 届“贸易日”纪念仪式上，韩国政府向推动年度出口额首次突破 1 万亿美元 （",
+   "keyword": "openai",
+   "news_ids": [
+    "38bc8376addeec01"
+   ],
+   "refs": [
+    {
+     "id": "38bc8376addeec01",
+     "title": "韩国年度出口额首破万亿美元，三星、SK 海力士高管获最高产业界勋章",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/548.htm",
+     "published_at": 1796478033.0
+    }
+   ]
+  },
+  {
+   "text": "【元】IT之家 12 月 5 日消息，泰坦军团 P278 PLUS 电竞显示器现已开售，标价 777 元， 到手价 699 元 ",
+   "keyword": "元",
+   "news_ids": [
+    "86260679064353c8"
+   ],
+   "refs": [
+    {
+     "id": "86260679064353c8",
+     "title": "泰坦军团推出 27 英寸双模显示器 P278 PLUS：2K 180Hz，到手价 699 元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/520.htm",
+     "published_at": 1796467032.0
+    }
+   ]
+  },
+  {
+   "text": "英特尔确认，其超线程技术在多代处理器中存在一项缺陷，且目前没有计划提供硬件层面的修复",
+   "keyword": "",
+   "news_ids": [
+    "959734f9d73a5093"
+   ],
+   "refs": [
+    {
+     "id": "959734f9d73a5093",
+     "title": "英特尔确认其超线程技术在多代处理器中存在缺陷 且没有计划修复",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589482.htm",
+     "published_at": 1796486143.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 5 日消息，华为董事、终端 BG CEO 何刚今日发文称，鸿蒙终端设备数突破一亿是全新起点， 华为将持续加码鸿蒙投入 ",
+   "keyword": "",
+   "news_ids": [
+    "0cb872026e74ee58"
+   ],
+   "refs": [
+    {
+     "id": "0cb872026e74ee58",
+     "title": "华为何刚：鸿蒙终端设备数突破一亿是全新起点，将持续加码鸿蒙投入",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/557.htm",
+     "published_at": 1796484597.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 5 日消息，Windows XP 经典壁纸的拍摄者查尔斯 · 奥里尔（Charles O'Rear）于 11 月 17 日在",
+   "keyword": "",
+   "news_ids": [
+    "ad2c5145ec47f82f"
+   ],
+   "refs": [
+    {
+     "id": "ad2c5145ec47f82f",
+     "title": "微软 Windows XP 经典壁纸《Bliss》摄影师查尔斯 · 奥里尔去世：享年 84 岁，作品摄于 1996 年",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/555.htm",
+     "published_at": 1796483508.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "dad7c4383e6957b7"
+   ],
+   "refs": [
+    {
+     "id": "dad7c4383e6957b7",
+     "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+     "source": "Hacker News",
+     "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+     "published_at": 1796481248.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 5 日消息，据韩联社报道，韩国电池行业 4 日消息，SK 集团旗下电池公司 SK on 于今年 8 月签署协议，拟以 3.3",
+   "keyword": "",
+   "news_ids": [
+    "72b1fc1c7184aa81"
+   ],
+   "refs": [
+    {
+     "id": "72b1fc1c7184aa81",
+     "title": "SK on 电池拟出售常州合资厂股权，在华基地仅剩盐城",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/551.htm",
+     "published_at": 1796480831.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://journals",
+   "keyword": "",
+   "news_ids": [
+    "851d4db5991cff82"
+   ],
+   "refs": [
+    {
+     "id": "851d4db5991cff82",
+     "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+     "source": "Hacker News",
+     "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+     "published_at": 1796480629.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://rlvrbook",
+   "keyword": "",
+   "news_ids": [
+    "a7bc3eee824d4c44"
+   ],
+   "refs": [
+    {
+     "id": "a7bc3eee824d4c44",
+     "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+     "source": "Hacker News",
+     "url": "https://rlvrbook.com/",
+     "published_at": 1796480284.0
+    }
+   ]
+  },
+  {
+   "text": "了解Xbox计划的Windows Central记者在最新一期Xbox Two播客中透露，微软很可能不会在2026年TGA颁奖典礼上公布《光环》",
+   "keyword": "",
+   "news_ids": [
+    "4b88eab1f14b6674"
+   ],
+   "refs": [
+    {
+     "id": "4b88eab1f14b6674",
+     "title": "传TGA 2026不会公布新《光环》和Helix主机消息",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/game/1589480.htm",
+     "published_at": 1796479892.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-05 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 270 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。随着Epic Games全力在即将推出的虚幻引擎6中深度整合AI功能，另有 99 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "c0f99807e05f6560"
+    ],
+    "refs": [
+     {
+      "id": "c0f99807e05f6560",
+      "title": "Unity推出AI氛围编程工具 无需启动引擎即可开发游戏",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/game/1589448.htm",
+      "published_at": 1796461010.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "数据中心",
+    "text": "与此同时「数据中心」。IT之家 12 月 5 日消息，据英国《独立报》报道，美国新泽西州多个家庭正起诉微软以及一座人工智能数据中心背后的两家公司，称该中心持续不断的噪音导致孩子无法入睡、房屋震颤，另有 31 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "f8a9e8d895a4114b"
+    ],
+    "refs": [
+     {
+      "id": "f8a9e8d895a4114b",
+      "title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/556.htm",
+      "published_at": 1796483729.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "企业",
+    "text": "另一个值得注意的方向是「企业」。据两位知情人士透露，在上海市委书记陈吉宁落马后，中国人工智能初创企业阶跃星辰（StepFun）与无问芯穹（Infinigence）已暂停在香港上市的计划…，另有 11 条消息指向同一话题。这类交易背后通常是行业在提前整合，中小玩家的选择空间会被进一步压缩。",
+    "news_ids": [
+     "241e211ffa63c496"
+    ],
+    "refs": [
+     {
+      "id": "241e211ffa63c496",
+      "title": "上海政坛震荡波及科技融资 两家AI企业暂停赴港上市",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589372.htm",
+      "published_at": 1796400116.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "显示",
+    "text": "相比之下「显示」。IT之家 12 月 5 日消息，明基 BenQ 旗下专为 Mac 影像创作者打造的显示器产品“MA320UG”现已在京东上架，该机采用 Nano Gloss Panel 镜面面板，另有 27 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "25e175ef3d38e1b9"
+    ],
+    "refs": [
+     {
+      "id": "25e175ef3d38e1b9",
+      "title": "明基“MA320UG”31.5 英寸镜面显示器上架：专为 Mac 影像创作者打造，4K 120Hz + 双雷电 4，6999 元",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/403.htm",
+      "published_at": 1796453348.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Transformer",
+      "desc": "2017 年提出的神经网络结构，是当今绝大多数大模型的基础"
+     },
+     {
+      "term": "AIGC",
+      "desc": "由 AI 生成内容，包括文字、图片、音频和视频"
+     },
+     {
+      "term": "HBM",
+      "desc": "高带宽内存，把多层内存堆叠起来给 AI 芯片喂数据，缓解带宽瓶颈"
+     },
+     {
+      "term": "IPO",
+      "desc": "首次公开募股，公司第一次把股票卖给公众并上市"
+     },
+     {
+      "term": "LLM",
+      "desc": "大语言模型，主打文字理解与生成，是「大模型」的同义词"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 703
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-05 00:00",
+  "end": "2026-12-06 00:00"
+ }
+}
