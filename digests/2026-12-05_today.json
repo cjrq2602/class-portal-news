@@ -1,0 +1,382 @@
+{
+ "type": "today",
+ "date": "2026-12-05",
+ "window": {
+  "start_ts": 1796400000.0,
+  "end_ts": 1796432400.0
+ },
+ "generated_at": 1796460625.6398835,
+ "generator": "action",
+ "news_count": 70,
+ "keywords": [
+  "ai",
+  "openai",
+  "in",
+  "the",
+  "and",
+  "of",
+  "to",
+  "智能",
+  "is",
+  "手机"
+ ],
+ "points": [
+  {
+   "text": "【ai】https://archive",
+   "keyword": "ai",
+   "news_ids": [
+    "da7b3a8aa138cfa4"
+   ],
+   "refs": [
+    {
+     "id": "da7b3a8aa138cfa4",
+     "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+     "source": "Hacker News",
+     "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+     "published_at": 1796421684.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Show HN: AI tools that run in browser via WebGPU with no uploads",
+   "keyword": "ai",
+   "news_ids": [
+    "2cb8029a8a5b0734"
+   ],
+   "refs": [
+    {
+     "id": "2cb8029a8a5b0734",
+     "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+     "source": "Hacker News",
+     "url": "https://offlaneai.com/",
+     "published_at": 1796417892.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Anthropic PBC和OpenAI料将面临欧盟正式调查，此前两家公司均披露，今年夏季其人工智能（AI）智能体曾突破测试环境的限制并实施黑客",
+   "keyword": "ai",
+   "news_ids": [
+    "cf539e236843f90c"
+   ],
+   "refs": [
+    {
+     "id": "cf539e236843f90c",
+     "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589378.htm",
+     "published_at": 1796416095.0
+    }
+   ]
+  },
+  {
+   "text": "【the】比特币跌破5万美元这一关键支撑位",
+   "keyword": "the",
+   "news_ids": [
+    "d3712a4f0b6575f3"
+   ],
+   "refs": [
+    {
+     "id": "d3712a4f0b6575f3",
+     "title": "比特币跌破5万美元 因人工智能引发对加密技术担忧",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589382.htm",
+     "published_at": 1796416184.0
+    }
+   ]
+  },
+  {
+   "text": "【智能】IT之家 12 月 5 日消息，《GTA 6》提供了丰富的角色服装自定义选项",
+   "keyword": "智能",
+   "news_ids": [
+    "663410d276cf77a3"
+   ],
+   "refs": [
+    {
+     "id": "663410d276cf77a3",
+     "title": "第三方《GTA 6》服装数据库网站 GTAFits 上线，玩家可查全部服饰与获取位置",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/339.htm",
+     "published_at": 1796429210.0
+    }
+   ]
+  },
+  {
+   "text": "【手机】IT之家 12 月 5 日消息，科技媒体 Android Central 昨日（12 月 4 日）发布博文，报道称在 12 月推送的 Andro",
+   "keyword": "手机",
+   "news_ids": [
+    "09234ac12cff358d"
+   ],
+   "refs": [
+    {
+     "id": "09234ac12cff358d",
+     "title": "告别 Pixel 独占：谷歌向小米 18 Pro 系列等开放“轻触分享”，手机碰一碰就传文件",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/337.htm",
+     "published_at": 1796428829.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 5 日消息，据外媒 linuxiac 报道，近期市面上出现一款名为 VoidStation 的独立 Linux 发行版，其号",
+   "keyword": "",
+   "news_ids": [
+    "7f06dbad8f312d01"
+   ],
+   "refs": [
+    {
+     "id": "7f06dbad8f312d01",
+     "title": "Linux 发行版 VoidStation 公布：专为客厅娱乐打造，采用磁贴风格界面",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/341.htm",
+     "published_at": 1796429787.0
+    }
+   ]
+  },
+  {
+   "text": "IT早报”时间，大家好，现在是 2026 年 12 月 5 日星期六，今天的重要科技资讯有： 1. 税务部门明确：个人折价出售闲置物品无需缴纳个",
+   "keyword": "",
+   "news_ids": [
+    "063662dbd7732383"
+   ],
+   "refs": [
+    {
+     "id": "063662dbd7732383",
+     "title": "IT早报 1205：税务部门称个人折价出售闲置物品无需缴纳个税；特斯拉 TAD 辅助驾驶入华；黄仁勋首次承认与英伟达高管有婚外情；曝一汽大众宝来停产停售...",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/333.htm",
+     "published_at": 1796426693.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://bauer",
+   "keyword": "",
+   "news_ids": [
+    "99f5083dd125eb7a"
+   ],
+   "refs": [
+    {
+     "id": "99f5083dd125eb7a",
+     "title": "Post-Quantum GitHub SSH",
+     "source": "Hacker News",
+     "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+     "published_at": 1796419783.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "6c899b2a082b49b2"
+   ],
+   "refs": [
+    {
+     "id": "6c899b2a082b49b2",
+     "title": "I just heard from a reliable source that ECC P-256 was broken",
+     "source": "Hacker News",
+     "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+     "published_at": 1796419529.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://blog",
+   "keyword": "",
+   "news_ids": [
+    "d421828eedb5f84e"
+   ],
+   "refs": [
+    {
+     "id": "d421828eedb5f84e",
+     "title": "Our next chapter: Thunderbird Technologies Corporation",
+     "source": "Hacker News",
+     "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+     "published_at": 1796407971.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://ritmps",
+   "keyword": "",
+   "news_ids": [
+    "44c7eaa03c6f67c5"
+   ],
+   "refs": [
+    {
+     "id": "44c7eaa03c6f67c5",
+     "title": "Open Source Volumetric Capture",
+     "source": "Hacker News",
+     "url": "https://ritmps.github.io/chumps/",
+     "published_at": 1796407319.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://blesswrong",
+   "keyword": "",
+   "news_ids": [
+    "4b9c83e9187d8ccc"
+   ],
+   "refs": [
+    {
+     "id": "4b9c83e9187d8ccc",
+     "title": "Into which trinitarian heresy hath ye fallen?",
+     "source": "Hacker News",
+     "url": "https://blesswrong.com",
+     "published_at": 1796406534.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "cac12d86c28f51c9"
+   ],
+   "refs": [
+    {
+     "id": "cac12d86c28f51c9",
+     "title": "Icewind Dale",
+     "source": "Hacker News",
+     "url": "https://www.filfre.net/2026/12/icewind-dale/",
+     "published_at": 1796404105.0
+    }
+   ]
+  },
+  {
+   "text": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税",
+   "keyword": "",
+   "news_ids": [
+    "269efcc48adaed0a"
+   ],
+   "refs": [
+    {
+     "id": "269efcc48adaed0a",
+     "title": "Bernie Sanders 呼吁对亿万富翁征税",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86083",
+     "published_at": 1796403966.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-05 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 70 条新闻，来自 6 家媒体。把标题放在一起看，讨论主要集中在 AI、手机 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "Agent",
+    "text": "先看「Agent」。数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案…，另有 20 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "6386e8dbc752d0fe"
+    ],
+    "refs": [
+     {
+      "id": "6386e8dbc752d0fe",
+      "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
+      "source": "InfoQ中文",
+      "url": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
+      "published_at": 1796404884.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "与此同时「AI」。Anthropic PBC和OpenAI料将面临欧盟正式调查，此前两家公司均披露，另有 7 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "cf539e236843f90c"
+    ],
+    "refs": [
+     {
+      "id": "cf539e236843f90c",
+      "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589378.htm",
+      "published_at": 1796416095.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "加密",
+    "text": "另一个值得注意的方向是「加密」。比特币跌破5万美元这一关键支撑位…，另有 5 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "d3712a4f0b6575f3"
+    ],
+    "refs": [
+     {
+      "id": "d3712a4f0b6575f3",
+      "title": "比特币跌破5万美元 因人工智能引发对加密技术担忧",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589382.htm",
+      "published_at": 1796416184.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "数据",
+    "text": "相比之下「数据」。IT之家 12 月 5 日消息，《GTA 6》提供了丰富的角色服装自定义选项…，另有 6 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "663410d276cf77a3"
+    ],
+    "refs": [
+     {
+      "id": "663410d276cf77a3",
+      "title": "第三方《GTA 6》服装数据库网站 GTAFits 上线，玩家可查全部服饰与获取位置",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/339.htm",
+      "published_at": 1796429210.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "HBM",
+      "desc": "高带宽内存，把多层内存堆叠起来给 AI 芯片喂数据，缓解带宽瓶颈"
+     },
+     {
+      "term": "IPO",
+      "desc": "首次公开募股，公司第一次把股票卖给公众并上市"
+     },
+     {
+      "term": "LLM",
+      "desc": "大语言模型，主打文字理解与生成，是「大模型」的同义词"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "反垄断",
+      "desc": "防止企业滥用市场支配地位、限制竞争"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 手机 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 573
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-05 00:00",
+  "end": "2026-12-05 09:00"
+ }
+}
