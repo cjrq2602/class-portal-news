@@ -1,8 +1,188 @@
 {
  "date": "2026-12-05",
- "generated_at": 1796425425.7886472,
- "count": 45,
+ "generated_at": 1796431384.8473752,
+ "count": 69,
  "items": [
+  {
+   "id": "7f06dbad8f312d01",
+   "source": "IT之家",
+   "title": "Linux 发行版 VoidStation 公布：专为客厅娱乐打造，采用磁贴风格界面",
+   "url": "https://www.ithome.com/1/037/341.htm",
+   "summary": "IT之家 12 月 5 日消息，据外媒 linuxiac 报道，近期市面上出现一款名为 VoidStation 的独立 Linux 发行版，其号称专为客厅娱乐设备使用者打造，旨在帮助用户构建完整的家庭娱乐中心，实现便捷电影播放、欣赏音乐、网络流媒体及游戏等能力。 据报道，VoidStation 基于 Void Linux 开发，底层采用 Void Linux 滚动更新分支，使用 runit 作为初始化系统、XBPS 作为软件包管理器，并搭配 XLibre 显示服务器、Openbox 窗口管理器及 PipeWire 音频系统。 与传统 Linux 桌面环境不同，VoidStation 采用专门设",
+   "published_at": 1796429787.0,
+   "published_bj": "2026-12-05 08:16"
+  },
+  {
+   "id": "856805ada5d140fb",
+   "source": "TechCrunch",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "published_at": 1796429687.0,
+   "published_bj": "2026-12-05 08:14"
+  },
+  {
+   "id": "a1dd8bc51a4dfc52",
+   "source": "IT之家",
+   "title": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成",
+   "url": "https://www.ithome.com/1/037/340.htm",
+   "summary": "IT之家 12 月 5 日消息，当地时间 4 日，YouTube 通过官方博客宣布，完全由 AI 生成的音乐将 无法获得 YouTube Premium 订阅收入分成 ，上传这些歌曲的用户也因此无法从中获利。 AI 音乐上传者或仍能通过 YouTube 的 广告分成获得收入 ，不过仍需内容符合平台的其他营利政策。此外，YouTube 要求创作者发布的内容 必须真实、原创 ，不能是批量生产、千篇一律、重复或带有操纵性的内容。 YouTube 还将扩大对 AI 仿声内容的识别能力，让艺人更容易发现用 AI 技术冒充自己的声音。IT之家获悉，这套“业内首创”的技术会自动扫描 YouTube，寻找利用",
+   "published_at": 1796429312.0,
+   "published_bj": "2026-12-05 08:08"
+  },
+  {
+   "id": "663410d276cf77a3",
+   "source": "IT之家",
+   "title": "第三方《GTA 6》服装数据库网站 GTAFits 上线，玩家可查全部服饰与获取位置",
+   "url": "https://www.ithome.com/1/037/339.htm",
+   "summary": "IT之家 12 月 5 日消息，《GTA 6》提供了丰富的角色服装自定义选项。近日便有游戏社区就此推出了一个名为 GTAFits 的网站（ 点此访问 ），专门收录游戏中的各类服饰、发型、纹身及化妆选项，并标注了相应物品的获取位置。 除了提供物品查询功能外，该网站还推出了每日穿搭挑战。玩家可以根据当天指定的主题提交自己的角色造型，其他用户则能够投票选出最出色的搭配。截至报道发布时，当天的主题为「优雅」（Elegant），已经有数百份穿搭作品参与。 值得一提的是，玩家还利用游戏中的服装系统还原了其他知名作品中的经典角色，例如《荒野大镖客：救赎 2》中的亚瑟 · 摩根，以及美剧《绝命毒师》中的海森堡",
+   "published_at": 1796429210.0,
+   "published_bj": "2026-12-05 08:06"
+  },
+  {
+   "id": "ed0de5293c492601",
+   "source": "IT之家",
+   "title": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险",
+   "url": "https://www.ithome.com/1/037/338.htm",
+   "summary": "IT之家 12 月 5 日消息，当地时间 4 日，Anthropic 联合创始人兼首席科学官贾里德 · 卡普兰公开了 Claude 历代预训练损失曲线，回应 OpenAI 首席科学家雅库布 · 帕乔茨基近期提出的倡议。 帕乔茨基此前呼吁将预训练损失作为行业 共同遵守的速度上限 ，以防范不受监控的递归式自我改进。 卡普兰肯定了 OpenAI 分享罕见内部训练数据的做法，但认为预训练损失本身 不足以成为遏制前沿 AI 风险的有效手段 。原因在于，大规模强化学习（RL）能够在不改变预训练损失的情况下，显著提升模型能力。 卡普兰还披露了一项值得注意的算力数据：Anthropic 在 2026 年发布的",
+   "published_at": 1796428851.0,
+   "published_bj": "2026-12-05 08:00"
+  },
+  {
+   "id": "09234ac12cff358d",
+   "source": "IT之家",
+   "title": "告别 Pixel 独占：谷歌向小米 18 Pro 系列等开放“轻触分享”，手机碰一碰就传文件",
+   "url": "https://www.ithome.com/1/037/337.htm",
+   "summary": "IT之家 12 月 5 日消息，科技媒体 Android Central 昨日（12 月 4 日）发布博文，报道称在 12 月推送的 Android Drop 功能更新中，谷歌进一步推广“轻触分享”（Tap to Share）功能，告别 Pixel 手机独占，扩展到小米 17、小米 18 Pro 系列， OPPO Find X10 系列以及摩托罗拉 Signature 27 手机。 该媒体称这让安卓阵营离苹果隔空投送（AirDrop）式的跨品牌互传体验更近了一步 。 IT之家查询公开资料，轻触分享此前为 Pixel 系列手机独占功能，用户先在分享菜单中选择内容，再让两台兼容手机相互轻触，就能完",
+   "published_at": 1796428829.0,
+   "published_bj": "2026-12-05 08:00"
+  },
+  {
+   "id": "c960d7026f0c59e3",
+   "source": "IT之家",
+   "title": "GameStop 与 eBay 矛盾再度升级：1 亿美元 Game Informer Vault 游戏藏品拍卖活动遭后者下架",
+   "url": "https://www.ithome.com/1/037/336.htm",
+   "summary": "IT之家 12 月 5 日消息，据外媒 kotaku 报道，GameStop 与 eBay 之间的网络纠纷再度升级。此前，GameStop 曾要求 eBay 取消其为价值连城的 Game Informer Vault 游戏及纪念品收藏设定的“1 亿美元 （IT之家注：现汇率约合 6.67 亿元人民币） ”竞拍上限，但 eBay 并未照做，而是宣布以违反平台政策为由，直接下架整个拍卖页面。 据报道，eBay 先前曾主动联系 GameStop，希望将这批收藏品转入专门针对高价值拍卖的流程，但 GameStop 拒绝了这一提议。 此次 Game Informer Vault 拍卖此前已经创下 eBa",
+   "published_at": 1796428745.0,
+   "published_bj": "2026-12-05 07:59"
+  },
+  {
+   "id": "3acc8b810477cf71",
+   "source": "IT之家",
+   "title": "达人用 AI“接管”32 岁 Jeep 切诺基，ChatGPT 可启动发动机、控制雨刷",
+   "url": "https://www.ithome.com/1/037/335.htm",
+   "summary": "IT之家 12 月 5 日消息，穆罕默德 · 祖拉利持续记录着将 AI 整合进自己 1994 款 Jeep 切诺基的进展。继利用 Anthropic 的 Claude 帮助汽车通过加州尾气排放检测后，他又开始让 ChatGPT 乃至其他 AI 模型充当汽车的“大脑”。 12 月 2 日发布的最新视频显示，AI 不仅能够操控这辆 32 岁老 Jeep 的多项功能，整套系统还兼容多种不同的 AI 模型。 祖拉利进一步展示了这套系统的能力：ChatGPT 能 启动发动机、控制雨刷 ，还可以 激活“经济模式” 。 最初他使用 Arduino Nano 实现这些功能，随后又加入了性能通常更强的 ESP-",
+   "published_at": 1796427713.0,
+   "published_bj": "2026-12-05 07:41"
+  },
+  {
+   "id": "8c3bd91fcce8fbf1",
+   "source": "IT之家",
+   "title": "“出于热爱”：AMD 高管称 FSR 将覆盖更多新老显卡，让更多玩家用上最前沿图形技术",
+   "url": "https://www.ithome.com/1/037/334.htm",
+   "summary": "IT之家 12 月 5 日消息，在和“游戏大奖”（The Game Awards，简称 TGA）创始人兼主持人杰夫 · 基斯利（Geoff Keighley）的炉边谈话中，AMD 高管杰克 · 胡因 (Jack Huynh) 表示，公司仍在持续推进神经渲染技术研发，并承诺把 FSR 技术带到更多上一代和下一代产品上。 IT之家注：FSR 全称名为 FidelityFX Super Resolution，是 AMD 推出的图像超分增强技术。游戏先以较低分辨率渲染画面，再放大到目标分辨率，这样尽量保持画质的情况下能提升游戏帧率。 在谈话中胡因表示，神经渲染是 AMD 正在积极研发的技术方向之一，A",
+   "published_at": 1796427580.0,
+   "published_bj": "2026-12-05 07:39"
+  },
+  {
+   "id": "063662dbd7732383",
+   "source": "IT之家",
+   "title": "IT早报 1205：税务部门称个人折价出售闲置物品无需缴纳个税；特斯拉 TAD 辅助驾驶入华；黄仁勋首次承认与英伟达高管有婚外情；曝一汽大众宝来停产停售...",
+   "url": "https://www.ithome.com/1/037/333.htm",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 5 日星期六，今天的重要科技资讯有： 1. 税务部门明确：个人折价出售闲置物品无需缴纳个税 12 月 4 日，税务部门发布 12366 热点问答，对通过“闲鱼”“转转”等二手物品销售平台交易的涉税问题作出解答，厘清个人闲置物品转让与经营性销售的纳税口径。&gt;&gt; 查看详情 2. “特斯拉辅助驾驶”中国道路实测视频上线官网：首页第一屏展示，FSD 入华在即 打开特斯拉中国官网首页，第一屏直接展示了“特斯拉辅助驾驶”的中国道路演示视频，甚至还有“预约试驾”按钮，不过点击之后是车辆的预约试驾页面。&gt;&gt; 查看详情 3. 黄仁",
+   "published_at": 1796426693.0,
+   "published_bj": "2026-12-05 07:24"
+  },
+  {
+   "id": "589abf37fd9b732a",
+   "source": "IT之家",
+   "title": "iQOO 16s 手机首秀“矢量”设计语言：流光背板主打钛金属质感",
+   "url": "https://www.ithome.com/1/037/332.htm",
+   "summary": "IT之家 12 月 5 日消息，科技媒体 smartprix 昨日（12 月 4 日）发布博文， 报道称 iQOO 16s 手机将引入名为“Vector”（矢量）的全新设计语言，关键词是精准、细节与独特性。 根据曝光的渲染图，iQOO 16s 手机采用浅银色机身，背部布满几何图案，摄像头模组位于左上角。 工艺方面，iQOO 16s 手机为了提升耐用性， 背板采用一整块冷雕玻璃，历经 33 道精密切割和抛光工序，形成无缝 3D 玻璃结构。 玻璃下方的被动式流光层通过丝网印刷露出蓝色 PET 薄膜，视角变化时光效随之流转。三角形马赛克图案由光刻技术制成，包含数千个微米级三维三角形结构，呈现钛金属质",
+   "published_at": 1796426679.0,
+   "published_bj": "2026-12-05 07:24"
+  },
+  {
+   "id": "5c5dbc0f9dd95e9b",
+   "source": "IT之家",
+   "title": "欧盟反垄断负责人力挺数字税：对科技巨头而言只是小钱，却能帮我们发展技术",
+   "url": "https://www.ithome.com/1/037/331.htm",
+   "summary": "IT之家 12 月 5 日消息，据路透社 4 日报道，欧盟反垄断事务负责人特雷莎 · 里韦拉力挺针对大型科技公司的数字税提案。她认为，这笔税款对科技巨头而言微不足道，却有望为欧洲技术投资提供助力。 欧洲理事会主席安东尼奥 · 科斯塔上个月重提欧盟委员会 2018 年提出的数字税方案。目前，欧盟各国政府正考虑将其作为一项新的收入来源，为欧盟政策提供资金。 欧盟各国对数字税意见不一。法国是最积极的支持者之一，苹果、谷歌、Meta 和微软均将欧洲总部设在爱尔兰，而爱尔兰反对征收数字税。 过去两年，里韦拉因谷歌、苹果和 Meta 违反欧盟竞争规则，对三家公司开出了 总额达数十亿欧元的罚款 。她认为，受",
+   "published_at": 1796426475.0,
+   "published_bj": "2026-12-05 07:21"
+  },
+  {
+   "id": "7c065c1d6e58c72f",
+   "source": "IT之家",
+   "title": "宝马拟推出手动挡 M2 CS Handschalter 汽车：2028 年 8 月投产、为现款 G87 系列车型收官",
+   "url": "https://www.ithome.com/1/037/330.htm",
+   "summary": "IT之家 12 月 5 日消息，近年来手动变速箱逐渐从普通家用车的常见配置，转变为高性能车型和小众驾驶爱好者的选择。如今，消费者仍可以在宝马 M3、保时捷 911 等车型上选择手动挡，但往往需要为此支付更高价格。 据 BMW BLOG 报道，宝马计划继续生产现款 M2（G87）至 2029 年 7 月，该公司同时计划推出一款搭载手动变速箱的 M2 CS Handschalter 车型，以此为现款 M2 车系画上句号。 这款车型预计将于 2028 年 8 月开始生产，定位类似于此前推出的 M3 CS Handschalter 。 目前，宝马已经为普通版 M2 提供 6 速手动变速箱，但性能更强、",
+   "published_at": 1796426297.0,
+   "published_bj": "2026-12-05 07:18"
+  },
+  {
+   "id": "98356839e6d65c0e",
+   "source": "IT之家",
+   "title": "苹果联合 LG 为 Apple Home Collection 新增三款智能家居配件：含智能温控器、泛光灯摄像头等",
+   "url": "https://www.ithome.com/1/037/329.htm",
+   "summary": "IT之家 12 月 5 日消息，苹果今年 10 月宣布推出 Apple Home Collection 智能家居配件系列，该系列由苹果联合 LG 和施耐德电气共同开发，旨在为用户提供经过筛选和整合的智能家居产品，如今又有三款新品正式上架。 具体来看，这三款 LG 智能家居配件分别为智能温控器、泛光灯摄像头和温度传感器。其中，LG 智能温控器售价 199.95 美元 （IT之家注：现汇率约合 1,334 元人民币） ，LG 泛光灯摄像头售价 399.95 美元 （现汇率约合 2,669 元人民币） ，LG 温度传感器售价 39.95 美元 （现汇率约合 266.6 元人民币） 。 其中，LG 智",
+   "published_at": 1796425880.0,
+   "published_bj": "2026-12-05 07:11"
+  },
+  {
+   "id": "5fafaa74c2433500",
+   "source": "IT之家",
+   "title": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
+   "url": "https://www.ithome.com/1/037/328.htm",
+   "summary": "IT之家 12 月 5 日消息，彭博社今天（12 月 5 日）发布博文，报道称 OpenAI 总裁格雷格 · 布罗克曼（Greg Brockman）当地时间本周四（12 月 3 日）向员工发送备忘录，表示公司将在 IPO 上市前调整重心， 不再把用户数量作为最重要的指标，转而优先推动近期营收增长，并将其作为“北极星”指标。 IT之家注：“北极星指标”（North Star Metric）是企业管理里的常用说法，指一家公司在特定阶段最看重的那一个核心指标。它像北极星一样，位置固定，能给团队指明方向，所有人的工作都要围绕它来判断对错、取舍优先级。 备忘录显示，OpenAI 今后将以“时间折现收入”",
+   "published_at": 1796425864.0,
+   "published_bj": "2026-12-05 07:11"
+  },
+  {
+   "id": "764c14e53637236a",
+   "source": "IT之家",
+   "title": "德国慕尼黑医疗机构 Sonnen Gesundheitszentrum 遭黑客勒索软件攻击，22.5 万患者数据泄露",
+   "url": "https://www.ithome.com/1/037/327.htm",
+   "summary": "IT之家 12 月 5 日消息，据外媒 Borncity 报道，德国慕尼黑一家医疗机构 Sonnen Gesundheitszentrum（SOGZ）近日遭遇黑客网络攻击，攻击者窃取了约 22.5 万名患者的个人信息及医疗记录，并以此向运营方勒索赎金。 公开信息显示，慕尼黑 Sonnen Gesundheitszentrum 医疗中心提供血液凝固学、风湿病学、内分泌学、血液学及输血医学等医疗服务，该医疗中心还设有专门的血液凝固学实验室，并提供输血医学、脂质代谢异常等相关检查和诊疗服务。 综合《南德意志报》（Süddeutsche Zeitung），此次事件属于勒索软件攻击。攻击者成功入侵该医疗",
+   "published_at": 1796425531.0,
+   "published_bj": "2026-12-05 07:05"
+  },
+  {
+   "id": "effa2dda806efe90",
+   "source": "IT之家",
+   "title": "电脑硬件制造商芝奇官网遭黑客入侵，下载链接被篡改用于分发恶意软件",
+   "url": "https://www.ithome.com/1/037/326.htm",
+   "summary": "IT之家 12 月 5 日消息，据 BleepingComputer 报道，电脑硬件及外设制造商 G.SKILL （芝奇）官方网站昨日遭黑客入侵，攻击者篡改了网站上的软件下载链接，将用户引导至外部恶意域名以分发恶意软件。 据报道， G.SKILL 官方网站 gskill.com 上的部分软件下载链接遭到篡改，原本指向官方网站的下载地址被替换为外部域名 gskill [.]cfd。相应可疑域名于 2026 年 12 月 1 日通过 NiceNIC 注册，托管服务器位于匈牙利，对应 IP 地址为 91.219.238 [.]66。 具体来看，被篡改的下载链接指向 ZIP 压缩包，其中包含一个未经数",
+   "published_at": 1796425208.0,
+   "published_bj": "2026-12-05 07:00"
+  },
+  {
+   "id": "62c9e253828ae8cf",
+   "source": "IT之家",
+   "title": "三星三折叠手机再进化，Galaxy Z Trifold2 研发提速",
+   "url": "https://www.ithome.com/1/037/325.htm",
+   "summary": "IT之家 12 月 5 日消息，科技媒体 sammyguru 昨日（12 月 4 日）发布博文 ，在贸易数据中挖掘发现 Galaxy Z TriFold 2 的踪迹，表明三星正在推进这款三折叠手机的研发。 记录日期为 2026 年 9 月 19 日，从韩国进口，内容为名为“Q9M MAIN LOWER PBA REV0.0”的手机用组装印刷电路板（PCB）。IT之家此前报道，Q9m 对应的就是三星三折叠手机 Galaxy Z Trifold 继任者，上市后预估名为 Galaxy Z Trifold2。 三星于 2025 年首次推出 Galaxy Z Trifold，采用三块屏幕面板和两个铰链。",
+   "published_at": 1796425130.0,
+   "published_bj": "2026-12-05 06:58"
+  },
+  {
+   "id": "d607e7cf974c780a",
+   "source": "IT之家",
+   "title": "Instagram 平台出现间歇性服务故障，用户无法正常发布内容",
+   "url": "https://www.ithome.com/1/037/324.htm",
+   "summary": "IT之家 12 月 5 日消息，据外媒 neowin 报道，近两天不少 Instagram 用户在网络上反映平台部分服务出现异常，导致用户无法正常发布帖子、上传快拍（Stories）等内容。 从故障监测平台的数据来看，截至报道发布时，Instagram 相关故障报告数量明显增加。 相比平时约 19 起的基准报告量，目前已有约 1000 起用户报告，表明此次异常具有一定影响范围 。 部分用户表示，虽然仍能正常浏览其他人的快拍和帖子，却无法查看或发布自己的内容。目前来看，此次故障呈现间歇性特征，尚未导致 Instagram 整个平台长时间无法访问。不过 Instagram 官方尚未就此进行回应。",
+   "published_at": 1796424846.0,
+   "published_bj": "2026-12-05 06:54"
+  },
+  {
+   "id": "7130da841fc7c759",
+   "source": "IT之家",
+   "title": "消息称英特尔 Raptor Lake Next 处理器将与 Nova Lake-S 同场明年 2 月发布",
+   "url": "https://www.ithome.com/1/037/323.htm",
+   "summary": "IT之家 12 月 5 日消息，消息源 @jaykihn0 于 12 月 3 日在 X 平台发布推文，爆料称英特尔可能不会在 CES 2027 期间推出 Raptor Lake Next 桌面处理器， 可能会选择 2027 年 2 月随 Nova Lake-S 系列处理器一同发布。 Raptor Lake Next 被视作英特尔延续 LGA 1700 平台生命周期的重要举措。该系列将基于初代 Raptor Lake（对应第 13 代酷睿）设计，而非 Raptor Lake Refresh（对应第 14 代），Raptor Lake Next 是这条产品线的第三次迭代，最大亮点是同时支持 DDR",
+   "published_at": 1796424616.0,
+   "published_bj": "2026-12-05 06:50"
+  },
   {
    "id": "96817483a2906783",
    "source": "IT之家",
@@ -49,6 +229,15 @@
    "published_bj": "2026-12-05 06:22"
   },
   {
+   "id": "e3abf231fe81ae9d",
+   "source": "Hacker News",
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "summary": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 74 # Comments: 25",
+   "published_at": 1796422360.0,
+   "published_bj": "2026-12-05 06:12"
+  },
+  {
    "id": "9629853093952b3d",
    "source": "TechCrunch",
    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -58,6 +247,15 @@
    "published_bj": "2026-12-05 06:07"
   },
   {
+   "id": "da7b3a8aa138cfa4",
+   "source": "Hacker News",
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "summary": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 10 # Comments: 4",
+   "published_at": 1796421684.0,
+   "published_bj": "2026-12-05 06:01"
+  },
+  {
    "id": "99f5083dd125eb7a",
    "source": "Hacker News",
    "title": "Post-Quantum GitHub SSH",
@@ -65,6 +263,15 @@
    "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 14 # Comments: 2",
    "published_at": 1796419783.0,
    "published_bj": "2026-12-05 05:29"
+  },
+  {
+   "id": "6c899b2a082b49b2",
+   "source": "Hacker News",
+   "title": "I just heard from a reliable source that ECC P-256 was broken",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 234 # Comments: 101",
+   "published_at": 1796419529.0,
+   "published_bj": "2026-12-05 05:25"
   },
   {
    "id": "60131bd55b6fb157",
@@ -182,6 +389,15 @@
    "summary": "Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html Comments URL: https://news.ycombinator.com/item?id=50765576 Points: 22 # Comments: 2",
    "published_at": 1796412211.0,
    "published_bj": "2026-12-05 03:23"
+  },
+  {
+   "id": "79b626e35379f313",
+   "source": "Hacker News",
+   "title": "Rust (game) is being rewritten in C#",
+   "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+   "summary": "Article URL: https://rust.facepunch.com/news/skin-deep#RustEngine Comments URL: https://news.ycombinator.com/item?id=50765213 Points: 72 # Comments: 77",
+   "published_at": 1796410666.0,
+   "published_bj": "2026-12-05 02:57"
   },
   {
    "id": "3794993d7c2538a2",
