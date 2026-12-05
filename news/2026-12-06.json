@@ -1,8 +1,152 @@
 {
  "date": "2026-12-06",
- "generated_at": 1796510334.9947586,
- "count": 27,
+ "generated_at": 1796514818.2720041,
+ "count": 43,
  "items": [
+  {
+   "id": "d4055eaa3d998858",
+   "source": "cnBeta",
+   "title": "OpenAI、Anthropic罕见联手官宣：未发布的AI模型发现互联网密码学弱点",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589498.htm",
+   "summary": "未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府。OpenAI 和 Anthropic 罕见地发布了一份联合声明。过去几个月，在测试尚未公开发布的 AI 模型时，双方研究人员分别发现了保护互联网安全的部分密码技术存在弱点。 而且，这些问题出在密码学赖以建立的底层数学原理上。 阅读全文",
+   "published_at": 1796513192.0,
+   "published_bj": "2026-12-06 07:26"
+  },
+  {
+   "id": "ab57b0340015cc29",
+   "source": "IT之家",
+   "title": "IT早报 1206：英伟达 CEO 黄仁勋将再赴国会作证；CR450 动车组完成设计定型；比特币创 3 年来最低价格；英特尔确认多代 CPU 存在超线程硬件缺陷...",
+   "url": "https://www.ithome.com/1/037/572.htm",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 6 日星期日，今天的重要科技资讯有： 1. 路透社：英伟达 CEO 黄仁勋 12 月 10 日将再赴国会作证 路透社 12 月 5 日发布博文，报道称英伟达首席执行官黄仁勋将于 12 月 10 日出席美国众议院情报委员会举行的闭门听证会。&gt;&gt; 查看详情 2. 国际领先！全球最快的中国高铁列车 CR450 完成设计定型 专家表示，CR450 动车组攻克了全要素轻量化、整车综合减阻、减振降噪等 10 项关键技术，推动整车层面系统集成创新，实现技术、装备、标准、产业的全链条创新，运营速度、运行能耗、车内噪声、制动距离等主要指标国际",
+   "published_at": 1796512886.0,
+   "published_bj": "2026-12-06 07:21"
+  },
+  {
+   "id": "4907ae1e97094dad",
+   "source": "IT之家",
+   "title": "特斯拉 Robovan 造型移动餐车将入驻部分超级充电站，充电时可吃千兆汉堡",
+   "url": "https://www.ithome.com/1/037/571.htm",
+   "summary": "IT之家 12 月 6 日消息，本周特斯拉 2026 年股东大会上，一个颇为特别的展品是一台外观模仿 Robovan 的特斯拉移动餐厅。它不会只在活动现场亮相，特斯拉充电业务主管马克斯 · 德泽赫（Max de Zegher）表示，公司计划把它布置到超级充电站。 IT之家注意到，马克斯 · 德泽赫当地时间 12 月 4 日在 X 平台回复用户 @BLKMDL3 发布的现场视频时写道：“我们打算在部分超级充电站投放它，让大家充电的时候能吃上美味食物。” 这个厨房被安置在一台 Robovan 造型的拖车上，由 Cybertruck 牵引，车身外侧带有特斯拉餐厅标识。拖车一侧的大板向上翻开，里面是全",
+   "published_at": 1796512818.0,
+   "published_bj": "2026-12-06 07:20"
+  },
+  {
+   "id": "995d41c136ab45de",
+   "source": "IT之家",
+   "title": "中国首个，哈尔滨工程大学深海机器人研究院成立",
+   "url": "https://www.ithome.com/1/037/570.htm",
+   "summary": "IT之家 12 月 6 日消息，哈尔滨工程大学深海机器人研究院于 11 月底在黑龙江哈尔滨举行成立大会。 这是由国家队成立的中国首个深海机器人研究院 ，世航智能创始人、哈尔滨工程大学特聘教授、海洋强国青年科学家陈晓博担任首任院长。 黑龙江省政府副秘书长赵荣国表示，哈尔滨工程大学深海机器人研究院的设立，既是学校主动对接国家战略，优化资源布局的重大举措，更为全省前沿科技创新，产学研深度融合搭建了一个崭新的平台。希望研究院锚定国家重大需求，坚持目标导向和问题导向， 聚力攻克深海机器人前沿的科学难题 ，打通从基础研究样机研制到产业落地的创新链条。 哈尔滨工程大学党委副书记、校长殷敬伟表示，哈尔滨工程大",
+   "published_at": 1796512395.0,
+   "published_bj": "2026-12-06 07:13"
+  },
+  {
+   "id": "d3900d8167eb8734",
+   "source": "IT之家",
+   "title": "美国监管机构驳回召回 220 万辆特斯拉请愿：无证据显示车辆存在非预期加速问题，事故多为驾驶员操作失误",
+   "url": "https://www.ithome.com/1/037/569.htm",
+   "summary": "IT之家 12 月 6 日消息，据路透社当地时间 12 月 5 日报道，美国汽车安全监管机构已经驳回一份请愿书，这份请愿书要求召回约 220 万辆特斯拉汽车，理由是这些车辆可能出现非预期加速问题。监管机构表示， 相关事故大概率是驾驶员操作失误导致 。 IT之家注意到，这份请愿书于 2023 年 6 月提交，要求召回 2013 年至 2023 年间生产的特斯拉 Model S、Model 3、Model X 以及 Model Y 车型。请愿方声称，车辆存在电子系统缺陷，会引发突然的非预期加速。 美国国家公路交通安全管理局（NHTSA）表示，没有证据可以佐证请愿方的说法，判定涉事事故很可能由驾驶员",
+   "published_at": 1796512134.0,
+   "published_bj": "2026-12-06 07:08"
+  },
+  {
+   "id": "4be0bbd7488bc29f",
+   "source": "IT之家",
+   "title": "育碧确认《雷曼：起源》增强版不单独发售，玩家若想游玩则必须购买《雷曼：传奇再叙》游戏",
+   "url": "https://www.ithome.com/1/037/568.htm",
+   "summary": "IT之家 12 月 6 日消息，育碧近日推出《雷曼：传奇再叙（Rayman Legends Retold）》游戏，本作还附带 《雷曼：起源》增强版 ，这是对 2011 年原作的重制版本，支持 4K 60 FPS 运行，同时提供新的收集品、奖励内容，并改善手柄触觉反馈支持。 目前，育碧品牌制作人 Loïc Gounon 在接受采访时确认， 《雷曼：起源》增强版 目前不会单独发售。他表示， 育碧现阶段希望该版本仅作为《雷曼：传奇再叙》的附带内容推出，如果玩家只想体验其中附带的《雷曼：起源增强版》，就只能通过购买《雷曼：传奇再叙》获得 。 Gounon 进一步解释称，《雷曼：起源》增强版的诞生，主要",
+   "published_at": 1796511941.0,
+   "published_bj": "2026-12-06 07:05"
+  },
+  {
+   "id": "3b54a270f802bff8",
+   "source": "IT之家",
+   "title": "马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用",
+   "url": "https://www.ithome.com/1/037/567.htm",
+   "summary": "IT之家 12 月 6 日消息，在特斯拉 2026 年年度股东大会上，埃隆 · 马斯克（Elon Musk）表示，目前在 AI4 上运行的 FSD 软件，效率相比去年年初提升了约十倍，而且特斯拉尚未摸到这块芯片的性能上限。 马斯克说：“很多时候我都觉得，AI4 的潜力已经被榨干，再也挖不出更多性能了。”但他补充道，每一次，工程团队都能找到办法把性能再翻一倍。 马斯克表示，性能提升来自模型训练。特斯拉投入的训练算力越多，车载模型运行效率就越高。他称，特斯拉拥有的人工智能训练算力，比其余所有汽车厂商加起来还要多，大概是行业总和的十倍，这也是特斯拉最大的支出项目之一。 IT之家注意到，FSD v15",
+   "published_at": 1796511652.0,
+   "published_bj": "2026-12-06 07:00"
+  },
+  {
+   "id": "95eeeafc0475978e",
+   "source": "IT之家",
+   "title": "国产 9000 公斤级涡扇发动机首次亮相中国航展，具备完全自主知识产权",
+   "url": "https://www.ithome.com/1/037/566.htm",
+   "summary": "IT之家 12 月 6 日消息，据央视新闻今日报道，第十六届中国航展即将开幕，一款 9000 公斤级中等推力涡扇发动机首次在中国航展亮相。 这是中国航空发动机集团此次展出的又一强劲“中国心”。 它由我国自主研制，具备完全自主知识产权 ，是我国航空发动机自主创新和系列化发展的最新成果之一。 报道称，这款发动机动力强劲，性能出众，既能够适应不同地域和复杂环境，还可以根据不同任务进行系列化、谱系化改进改型， 推力覆盖 8000 至 10000 公斤力 。 中国航发集团展台现场讲解孙京臣：这款发动机， 天上、海上等复杂环境都能够从容应对 ，是一个标准的“多边形”战士。它的成功研制，也标志着我国中等推力",
+   "published_at": 1796511518.0,
+   "published_bj": "2026-12-06 06:58"
+  },
+  {
+   "id": "8ce851f8c8f7d595",
+   "source": "IT之家",
+   "title": "安伯尼克展示品牌旗下首款竖屏骁龙掌机 RG 47G1，搭载骁龙 G1 Gen 2 芯片",
+   "url": "https://www.ithome.com/1/037/565.htm",
+   "summary": "IT之家 12 月 6 日消息，安伯尼克（Anbernic）现已发布视频，展示了旗下即将推出的 RG 47G1 掌机。这款竖屏 Android 掌机搭载高通骁龙处理器，支持模拟运行 PS2、任天堂 GameCube、Wii U、Wii 等多个平台的游戏。 RG 47G1 并非安伯尼克推出的首款竖屏掌机，不过它是该品牌首款搭载高通骁龙处理器的竖屏掌机。其采用对称式摇杆设计，搭载骁龙 G1 Gen 2 芯片，与安伯尼克 RG 55G1 以及 Retroid Pocket Classic 使用相同处理器。 参考介绍视频，该机可流畅运行《茶杯头》的 PC 版本、《神之手》《最终幻想 X》和《战神 2》",
+   "published_at": 1796511355.0,
+   "published_bj": "2026-12-06 06:55"
+  },
+  {
+   "id": "f998afb5f52fb552",
+   "source": "IT之家",
+   "title": "国产大众汽车首次出口至北美市场，凌渡 GTS 车型正式登陆墨西哥",
+   "url": "https://www.ithome.com/1/037/564.htm",
+   "summary": "IT之家 12 月 6 日消息，据外媒 AutoEvolution 报道，大众汽车已正式在墨西哥推出中国制造的凌渡 GTS。这是大众集团首次向北美市场出口中国制造的乘用车。不过，受美国对中国进口商品加征关税，以及禁止进口中国技术相关限制的影响，这款车型暂时无缘美国市场。 目前，首批出口墨西哥的凌渡 L 轿车已在中国工厂下线并开始发运，墨西哥经销商于 11 月下旬开启销售。该车型在当地仅提供一个配置版本，命名为“凌渡 GTS（Volkswagen Lamando GTS）”。 大众将全新凌渡 GTS 定位为墨西哥轿车产品线中的旗舰车型。该车采用掀背式设计，配备无框车门和溜背式车顶线条。 动力方面",
+   "published_at": 1796511060.0,
+   "published_bj": "2026-12-06 06:51"
+  },
+  {
+   "id": "05e75fd322e7a89e",
+   "source": "IT之家",
+   "title": "消息称 OpenAI 年化营收约 500 亿美元，增长未达预期",
+   "url": "https://www.ithome.com/1/037/563.htm",
+   "summary": "IT之家 12 月 6 日消息，据消息人士向《华尔街日报》透露，截至 11 月底，OpenAI 的年化营收约为 500 亿美元 （IT之家注：现汇率约合 3,340.3 亿元人民币） 。 知情人士表示，这一数字和两个月前基本持平，意味着 OpenAI 本季度的营收增长没能达到预期。 值得留意的是，OpenAI 在 11 月 17 日推出了旗舰模型的新版本。营收没有随之立刻上涨，或许说明这批新模型的普及速度不及这家人工智能实验室的预想。 让情况更麻烦的是，OpenAI 的蒂博 · 索蒂奥（Tibo Sottiaux）在 X 平台上提到，老用户因为模型计费故障享受到了优惠。 他在当地时间 11 月",
+   "published_at": 1796511058.0,
+   "published_bj": "2026-12-06 06:50"
+  },
+  {
+   "id": "d603706f9e4d26f6",
+   "source": "IT之家",
+   "title": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学",
+   "url": "https://www.ithome.com/1/037/562.htm",
+   "summary": "IT之家 12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的最新进展。 声明称，在最近几个月里，Anthropic 和 OpenAI 的研究人员在测试一些尚未发布的模型时， 分别发现一些用于保护互联网安全的加密算法中存在漏洞 。这些漏洞存在于底层数学算法中，而且这些漏洞一直都存在。不过，这些发现并不会影响 NIST（美国国家标准与技术研究院）提出的后量子计算标准， 也不会对公众造成直接的威胁 。 Anthropic 和 OpenAI 立即将这些问题报告给了美国政府，此后一直与他们密切合作，并就哪些信息需",
+   "published_at": 1796510883.0,
+   "published_bj": "2026-12-06 06:48"
+  },
+  {
+   "id": "f2655983c920145c",
+   "source": "IT之家",
+   "title": "消息称三星 Galaxy S27 Ultra 手机屏幕峰值亮度将达 3000 尼特",
+   "url": "https://www.ithome.com/1/037/561.htm",
+   "summary": "IT之家 12 月 6 日消息，据外媒 SAMMobile 透露，三星 Galaxy S27 Ultra 的屏幕峰值亮度将达到 3000 尼特， 相比 Galaxy S26 系列的 2600 尼特提升 400 尼特 。这一增幅与 Galaxy Z Fold 7 升级至 Galaxy Z Fold 8 系列时的变化相同。 尽管目前爆料仅提及 Galaxy S27 Ultra，但考虑到此前有消息称 Galaxy S27 全系将采用更新一代的 OLED 面板，预计其余三款机型也有望达到相同的峰值亮度。 IT之家注意到，此前消息显示 Galaxy S27 Pro 将采用 Galaxy S26 Ultr",
+   "published_at": 1796510684.0,
+   "published_bj": "2026-12-06 06:44"
+  },
+  {
+   "id": "11b43cf1b3c5becf",
+   "source": "IT之家",
+   "title": "Valve 旗下《求生之路 2》游戏源代码泄露，包含最早期 Terror Strike 原型项目文件",
+   "url": "https://www.ithome.com/1/037/560.htm",
+   "summary": "IT之家 12 月 6 日消息，距离《传送门 2》（Portal 2）源代码泄露事件还不到一周，Valve 旗下另一款游戏《求生之路 2》（Left 4 Dead 2）也遭遇类似情况。据 Valve 数据挖掘者 Gabe Follower 透露，《求生之路 2》的源代码目前已现身地下论坛，其中还包含最早期的 Terror Strike 原型项目文件。 与此前《传送门 2》的源代码泄露事件类似，此次《求生之路 2》的泄露文件中也出现了其他 Valve 游戏项目的相关目录，包括《反恐精英（Counter-Strike）》、《军团要塞 2（Team Fortress 2）》以及被砍的《半条命 2：第",
+   "published_at": 1796510314.0,
+   "published_bj": "2026-12-06 06:38"
+  },
+  {
+   "id": "27f3b218a14cfb6a",
+   "source": "Hacker News",
+   "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+   "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+   "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Points: 6 # Comments: 2",
+   "published_at": 1796509698.0,
+   "published_bj": "2026-12-06 06:28"
+  },
+  {
+   "id": "8a6d03c691a2df96",
+   "source": "Hacker News",
+   "title": "Literature and History: Assyriology, Religious Studies, and Classics",
+   "url": "https://literatureandhistory.com/previous-seasons/",
+   "summary": "Article URL: https://literatureandhistory.com/previous-seasons/ Comments URL: https://news.ycombinator.com/item?id=50778558 Points: 5 # Comments: 0",
+   "published_at": 1796509550.0,
+   "published_bj": "2026-12-06 06:25"
+  },
   {
    "id": "4f87ae8c6dfd38b6",
    "source": "Hacker News",
