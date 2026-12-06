@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-06",
+ "window": {
+  "start_ts": 1796486400.0,
+  "end_ts": 1796572800.0
+ },
+ "generated_at": 1796596923.0693624,
+ "generator": "action",
+ "news_count": 256,
+ "keywords": [
+  "ai",
+  "中国",
+  "推出",
+  "游戏",
+  "国航",
+  "模型",
+  "航展",
+  "元",
+  "and",
+  "亮相"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 6 日消息，天思智慧 (SKYSI) 昨日宣布推出国产 AI 计算终端设备 —— E310 星核 Pro AI 智算盒",
+   "keyword": "ai",
+   "news_ids": [
+    "42698eb0f3a3c820"
+   ],
+   "refs": [
+    {
+     "id": "42698eb0f3a3c820",
+     "title": "天思智慧推出国产 AI 计算终端 E310 星核 Pro AI 智算盒，基于海光 1000 系列 CPU",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/681.htm",
+     "published_at": 1796540182.0
+    }
+   ]
+  },
+  {
+   "text": "【中国】IT之家 12 月 6 日消息，据央视军事今日报道，在第十六届中国航展现场， 全球首款弹链供弹霰弹机枪首次亮相 ",
+   "keyword": "中国",
+   "news_ids": [
+    "3f9bc2b55c4d2f59"
+   ],
+   "refs": [
+    {
+     "id": "3f9bc2b55c4d2f59",
+     "title": "用机枪的射速打霰弹！全球首款弹链供弹霰弹机枪首次亮相 2026 中国航展",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/657.htm",
+     "published_at": 1796534325.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府",
+   "keyword": "ai",
+   "news_ids": [
+    "d4055eaa3d998858"
+   ],
+   "refs": [
+    {
+     "id": "d4055eaa3d998858",
+     "title": "OpenAI、Anthropic罕见联手官宣：未发布的AI模型发现互联网密码学弱点",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589498.htm",
+     "published_at": 1796513192.0
+    }
+   ]
+  },
+  {
+   "text": "【and】OpenAI and Anthropic released a joint statement discussing recent resear",
+   "keyword": "and",
+   "news_ids": [
+    "7dc7b6a0a0c3c848"
+   ],
+   "refs": [
+    {
+     "id": "7dc7b6a0a0c3c848",
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "published_at": 1796502160.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Article URL: https://openexecutive",
+   "keyword": "ai",
+   "news_ids": [
+    "b494b8a6010eb9de"
+   ],
+   "refs": [
+    {
+     "id": "b494b8a6010eb9de",
+     "title": "Time to Replace the Managers with AI?",
+     "source": "Hacker News",
+     "url": "https://openexecutive.ai",
+     "published_at": 1796529508.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 12 月 6 日消息，解谜游戏《塔罗斯的法则》系列官方近日宣布，该系列的第三部将于 2027 年 3 月 11 日发售",
+   "keyword": "游戏",
+   "news_ids": [
+    "c51bc2af191cdc51"
+   ],
+   "refs": [
+    {
+     "id": "c51bc2af191cdc51",
+     "title": "解谜游戏《塔罗斯的法则 3》2027 年 3 月 11 日发售，登陆 Steam、PS5、XBOX",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/781.htm",
+     "published_at": 1796566508.0
+    }
+   ]
+  },
+  {
+   "text": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5",
+   "keyword": "",
+   "news_ids": [
+    "fecec7bd94f0d9a8"
+   ],
+   "refs": [
+    {
+     "id": "fecec7bd94f0d9a8",
+     "title": "Linux 5.x 系列内核终止支持",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86089",
+     "published_at": 1796571989.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://blog",
+   "keyword": "",
+   "news_ids": [
+    "e64a53cffe13817b"
+   ],
+   "refs": [
+    {
+     "id": "e64a53cffe13817b",
+     "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+     "source": "Hacker News",
+     "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+     "published_at": 1796567334.0
+    }
+   ]
+  },
+  {
+   "text": "韦伯太空望远镜在仙后座A超新星遗迹中，发现了大质量恒星在爆发前发生剧烈内部转变的线索",
+   "keyword": "",
+   "news_ids": [
+    "a7346fe28ef54401"
+   ],
+   "refs": [
+    {
+     "id": "a7346fe28ef54401",
+     "title": "詹姆斯·韦伯望远镜揭示了一颗恒星在爆炸前夕的惊人蜕变",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1589578.htm",
+     "published_at": 1796562706.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://analogue",
+   "keyword": "",
+   "news_ids": [
+    "26676d55f68c2b46"
+   ],
+   "refs": [
+    {
+     "id": "26676d55f68c2b46",
+     "title": "An Antikythera Field Trip",
+     "source": "Hacker News",
+     "url": "https://analogue.press/p/an-antikythera-field-trip",
+     "published_at": 1796561840.0
+    }
+   ]
+  },
+  {
+   "text": "天文学家近日发现了一个距宇宙诞生仅6.3亿年的超大质量黑洞",
+   "keyword": "",
+   "news_ids": [
+    "75ac210613daff17"
+   ],
+   "refs": [
+    {
+     "id": "75ac210613daff17",
+     "title": "宇宙最遥远类星体现身 大爆炸后仅6.3亿年就已生成",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1589576.htm",
+     "published_at": 1796560869.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "98af2d9623241003"
+   ],
+   "refs": [
+    {
+     "id": "98af2d9623241003",
+     "title": "Local models are good enough now",
+     "source": "Hacker News",
+     "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+     "published_at": 1796560370.0
+    }
+   ]
+  },
+  {
+   "text": "17岁离开Kimi后，不到两个月，这位少年开发者又有了新去向",
+   "keyword": "",
+   "news_ids": [
+    "dd49895e154149cf"
+   ],
+   "refs": [
+    {
+     "id": "dd49895e154149cf",
+     "title": "17岁Kimi天才少年转投新东家 Google四大技术元老坐镇 刚拿下80亿融资",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589556.htm",
+     "published_at": 1796544645.0
+    }
+   ]
+  },
+  {
+   "text": "澳大利亚16岁以下社交媒体禁令实施近一年来，Meta公司表示已删除超过150万个由未成年人使用的Facebook和Instagram账号",
+   "keyword": "",
+   "news_ids": [
+    "0d2b393d6d05c43d"
+   ],
+   "refs": [
+    {
+     "id": "0d2b393d6d05c43d",
+     "title": "澳大利亚16岁以下社交媒体禁令实施近一年来 Meta已删除超过150万个账户",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589542.htm",
+     "published_at": 1796544228.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://tldrdailynews",
+   "keyword": "",
+   "news_ids": [
+    "8f91a206f6b4f464"
+   ],
+   "refs": [
+    {
+     "id": "8f91a206f6b4f464",
+     "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+     "source": "Hacker News",
+     "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+     "published_at": 1796543627.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-06 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 256 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、模型 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 6 日消息，天思智慧 (SKYSI) 昨日宣布推出国产 AI 计算终端设备 —— E310 星核 Pro AI 智算盒…，另有 175 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "42698eb0f3a3c820"
+    ],
+    "refs": [
+     {
+      "id": "42698eb0f3a3c820",
+      "title": "天思智慧推出国产 AI 计算终端 E310 星核 Pro AI 智算盒，基于海光 1000 系列 CPU",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/681.htm",
+      "published_at": 1796540182.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "全球",
+    "text": "与此同时「全球」。IT之家 12 月 6 日消息，据央视军事今日报道，在第十六届中国航展现场，另有 19 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "3f9bc2b55c4d2f59"
+    ],
+    "refs": [
+     {
+      "id": "3f9bc2b55c4d2f59",
+      "title": "用机枪的射速打霰弹！全球首款弹链供弹霰弹机枪首次亮相 2026 中国航展",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/657.htm",
+      "published_at": 1796534325.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "模型",
+    "text": "另一个值得注意的方向是「模型」。未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，另有 8 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "d4055eaa3d998858"
+    ],
+    "refs": [
+     {
+      "id": "d4055eaa3d998858",
+      "title": "OpenAI、Anthropic罕见联手官宣：未发布的AI模型发现互联网密码学弱点",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589498.htm",
+      "published_at": 1796513192.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "B社为患癌粉丝圆梦",
+    "text": "相比之下「B社为患癌粉丝圆梦」。Bethesda近日帮助一名身患癌症的《上古卷轴5：天际》粉丝实现了心愿，另有 4 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "24760e8e34b92ae1"
+    ],
+    "refs": [
+     {
+      "id": "24760e8e34b92ae1",
+      "title": "B社为患癌粉丝圆梦：邀请其提前试玩《上古卷轴6》",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/game/1589580.htm",
+      "published_at": 1796568784.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "LLM",
+      "desc": "大语言模型，主打文字理解与生成，是「大模型」的同义词"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "Robotaxi",
+      "desc": "无人驾驶出租车，车里没有司机，靠自动驾驶系统接单运营"
+     },
+     {
+      "term": "VR",
+      "desc": "虚拟现实，戴上头显进入一个全虚拟的画面"
+     },
+     {
+      "term": "Transformer",
+      "desc": "2017 年提出的神经网络结构，是当今绝大多数大模型的基础"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 613
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-06 00:00",
+  "end": "2026-12-07 00:00"
+ }
+}
