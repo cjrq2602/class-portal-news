@@ -1,0 +1,374 @@
+{
+ "type": "today",
+ "date": "2026-12-06",
+ "window": {
+  "start_ts": 1796486400.0,
+  "end_ts": 1796518800.0
+ },
+ "generated_at": 1796546177.387621,
+ "generator": "action",
+ "news_count": 64,
+ "keywords": [
+  "anthropic",
+  "openai",
+  "and",
+  "for",
+  "游戏",
+  "the",
+  "cryptography",
+  "from",
+  "ai",
+  "at"
+ ],
+ "points": [
+  {
+   "text": "【and】Article URL: https://latinamericanpost",
+   "keyword": "and",
+   "news_ids": [
+    "77765d342feb85a2"
+   ],
+   "refs": [
+    {
+     "id": "77765d342feb85a2",
+     "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+     "source": "Hacker News",
+     "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+     "published_at": 1796505656.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 12 月 6 日消息，据消息源 Sarge OP 透露，拳头游戏（Riot Games）正在开发一款全新的 3V3 街机风格足球游戏，",
+   "keyword": "游戏",
+   "news_ids": [
+    "60266c133a35a83c"
+   ],
+   "refs": [
+    {
+     "id": "60266c133a35a83c",
+     "title": "消息称拳头游戏正开发全新 3V3 街机风格足球游戏“Project G/FLX”，采用快节奏对战机制",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/581.htm",
+     "published_at": 1796515567.0
+    }
+   ]
+  },
+  {
+   "text": "【and】Article URL: https://openai",
+   "keyword": "and",
+   "news_ids": [
+    "d9dd340043c1f0a7"
+   ],
+   "refs": [
+    {
+     "id": "d9dd340043c1f0a7",
+     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "source": "Hacker News",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+     "published_at": 1796491490.0
+    }
+   ]
+  },
+  {
+   "text": "【anthropic】未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府",
+   "keyword": "anthropic",
+   "news_ids": [
+    "d4055eaa3d998858"
+   ],
+   "refs": [
+    {
+     "id": "d4055eaa3d998858",
+     "title": "OpenAI、Anthropic罕见联手官宣：未发布的AI模型发现互联网密码学弱点",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589498.htm",
+     "published_at": 1796513192.0
+    }
+   ]
+  },
+  {
+   "text": "【斯拉】IT之家 12 月 6 日消息，据路透社当地时间 12 月 5 日报道，美国汽车安全监管机构已经驳回一份请愿书，这份请愿书要求召回约 220 万",
+   "keyword": "斯拉",
+   "news_ids": [
+    "d3900d8167eb8734"
+   ],
+   "refs": [
+    {
+     "id": "d3900d8167eb8734",
+     "title": "美国监管机构驳回召回 220 万辆特斯拉请愿：无证据显示车辆存在非预期加速问题，事故多为驾驶员操作失误",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/569.htm",
+     "published_at": 1796512134.0
+    }
+   ]
+  },
+  {
+   "text": "【机器】IT之家 12 月 6 日消息，据央视军事 12 月 5 日报道，在第十六届中国航展现场，全国首款“ 机器虎 ”亮相",
+   "keyword": "机器",
+   "news_ids": [
+    "3a9433e7100a4cff"
+   ],
+   "refs": [
+    {
+     "id": "3a9433e7100a4cff",
+     "title": "全国首款“机器虎”亮相中国航展，扛着两个火箭筒压迫感十足",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/582.htm",
+     "published_at": 1796516172.0
+    }
+   ]
+  },
+  {
+   "text": "【中国】IT之家 12 月 6 日消息，据央视新闻今日报道，第十六届中国航展即将开幕，一款 9000 公斤级中等推力涡扇发动机首次在中国航展亮相",
+   "keyword": "中国",
+   "news_ids": [
+    "95eeeafc0475978e"
+   ],
+   "refs": [
+    {
+     "id": "95eeeafc0475978e",
+     "title": "国产 9000 公斤级涡扇发动机首次亮相中国航展，具备完全自主知识产权",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/566.htm",
+     "published_at": 1796511518.0
+    }
+   ]
+  },
+  {
+   "text": "【cryptography】Article URL: https://www",
+   "keyword": "cryptography",
+   "news_ids": [
+    "4b898299227c6e6b"
+   ],
+   "refs": [
+    {
+     "id": "4b898299227c6e6b",
+     "title": "Cryptography rumors are getting more specific",
+     "source": "Hacker News",
+     "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+     "published_at": 1796504398.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 6 日消息，据联合早报援引马来西亚媒体报道，马来西亚航空 MH370 航班失踪至今已超过 12 年， 搜寻工作于当地时间周日",
+   "keyword": "",
+   "news_ids": [
+    "20927287d0a69c34"
+   ],
+   "refs": [
+    {
+     "id": "20927287d0a69c34",
+     "title": "马航 MH370 航班搜寻今日重启，12 年仍未找到残骸",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/587.htm",
+     "published_at": 1796517974.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://github",
+   "keyword": "",
+   "news_ids": [
+    "0a38c744857bb73d"
+   ],
+   "refs": [
+    {
+     "id": "0a38c744857bb73d",
+     "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+     "source": "Hacker News",
+     "url": "https://github.com/ActionRetro/nugget-linux",
+     "published_at": 1796517465.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 6 日消息，制造商 Viwoods 现已推出 AiPaper Pro 和 AiPaper Go 两款黑白墨水屏阅读器，其中 ",
+   "keyword": "",
+   "news_ids": [
+    "6705fb639f79c6de"
+   ],
+   "refs": [
+    {
+     "id": "6705fb639f79c6de",
+     "title": "Viwoods 推出 AiPaper 系列墨水屏阅读器：搭 Carta 1300 面板，可选 8.2/10.65 英寸版本",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/579.htm",
+     "published_at": 1796515118.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 6 日消息，制造商 OneRugged 宣布推出一款型号为 EM-IS19N 的三防 Windows 平板，该机配备了入门级",
+   "keyword": "",
+   "news_ids": [
+    "cfb02eab28e72616"
+   ],
+   "refs": [
+    {
+     "id": "cfb02eab28e72616",
+     "title": "OneRugged 发布 EM-IS19N 三防 Windows 平板：搭英特尔 N150 处理器，支持 5G 网络",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/575.htm",
+     "published_at": 1796513947.0
+    }
+   ]
+  },
+  {
+   "text": "IT早报”时间，大家好，现在是 2026 年 12 月 6 日星期日，今天的重要科技资讯有： 1. 路透社：英伟达 CEO 黄仁勋 12 月 1",
+   "keyword": "",
+   "news_ids": [
+    "ab57b0340015cc29"
+   ],
+   "refs": [
+    {
+     "id": "ab57b0340015cc29",
+     "title": "IT早报 1206：英伟达 CEO 黄仁勋将再赴国会作证；CR450 动车组完成设计定型；比特币创 3 年来最低价格；英特尔确认多代 CPU 存在超线程硬件缺陷...",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/572.htm",
+     "published_at": 1796512886.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 6 日消息，安伯尼克（Anbernic）现已发布视频，展示了旗下即将推出的 RG 47G1 掌机",
+   "keyword": "",
+   "news_ids": [
+    "8ce851f8c8f7d595"
+   ],
+   "refs": [
+    {
+     "id": "8ce851f8c8f7d595",
+     "title": "安伯尼克展示品牌旗下首款竖屏骁龙掌机 RG 47G1，搭载骁龙 G1 Gen 2 芯片",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/565.htm",
+     "published_at": 1796511355.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://toolbox",
+   "keyword": "",
+   "news_ids": [
+    "7167e0e3df6c15da"
+   ],
+   "refs": [
+    {
+     "id": "7167e0e3df6c15da",
+     "title": "RSS Still Works",
+     "source": "Hacker News",
+     "url": "https://toolbox.rss.here.now/",
+     "published_at": 1796506639.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-06 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 64 条新闻，来自 4 家媒体。把标题放在一起看，讨论主要集中在 游戏、AI、显示 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "先看「游戏」。IT之家 12 月 6 日消息，据消息源 Sarge OP 透露，拳头游戏（Riot Games）正在开发一款全新的 3V3 街机风格足球游戏，另有 13 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "60266c133a35a83c"
+    ],
+    "refs": [
+     {
+      "id": "60266c133a35a83c",
+      "title": "消息称拳头游戏正开发全新 3V3 街机风格足球游戏“Project G/FLX”，采用快节奏对战机制",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/581.htm",
+      "published_at": 1796515567.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "与此同时「AI」。未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，另有 4 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "d4055eaa3d998858"
+    ],
+    "refs": [
+     {
+      "id": "d4055eaa3d998858",
+      "title": "OpenAI、Anthropic罕见联手官宣：未发布的AI模型发现互联网密码学弱点",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589498.htm",
+      "published_at": 1796513192.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "显示",
+    "text": "另一个值得注意的方向是「显示」。IT之家 12 月 6 日消息，据路透社当地时间 12 月 5 日报道，美国汽车安全监管机构已经驳回一份请愿书，这份请愿书要求召回约 220 万辆特斯拉汽车，另有 3 条消息指向同一话题。对普通用户来说，政策带来的变化通常滞后半年到一年，但方向一旦确定就很难逆转。",
+    "news_ids": [
+     "d3900d8167eb8734"
+    ],
+    "refs": [
+     {
+      "id": "d3900d8167eb8734",
+      "title": "美国监管机构驳回召回 220 万辆特斯拉请愿：无证据显示车辆存在非预期加速问题，事故多为驾驶员操作失误",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/569.htm",
+      "published_at": 1796512134.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "研究",
+    "text": "相比之下「研究」。IT之家 12 月 6 日消息，哈尔滨工程大学深海机器人研究院于 11 月底在黑龙江哈尔滨举行成立大会…，另有 3 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "995d41c136ab45de"
+    ],
+    "refs": [
+     {
+      "id": "995d41c136ab45de",
+      "title": "中国首个，哈尔滨工程大学深海机器人研究院成立",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/570.htm",
+      "published_at": 1796512395.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Transformer",
+      "desc": "2017 年提出的神经网络结构，是当今绝大多数大模型的基础"
+     },
+     {
+      "term": "算力",
+      "desc": "计算能力，通常用 GPU 数量和浮点性能衡量，是训练大模型的门槛"
+     },
+     {
+      "term": "推理",
+      "desc": "模型根据输入算出输出的过程；日常语境里也指模型的逻辑思考能力"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 游戏 和 AI 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 653
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-06 00:00",
+  "end": "2026-12-06 09:00"
+ }
+}
