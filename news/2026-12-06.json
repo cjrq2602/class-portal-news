@@ -1,8 +1,44 @@
 {
  "date": "2026-12-06",
- "generated_at": 1796572135.6692986,
- "count": 251,
+ "generated_at": 1796596821.3618164,
+ "count": 256,
  "items": [
+  {
+   "id": "fecec7bd94f0d9a8",
+   "source": "Solidot",
+   "title": "Linux 5.x 系列内核终止支持",
+   "url": "https://www.solidot.org/story?sid=86089",
+   "summary": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议、IGMPv3/MLDv2 等的支持；Linux 5.15 LTS 于 2021 年 10 月释出，引入了新的 NTFS 文件系统实现、内核 SMB3 服务器 ksmbd，修正 XFS",
+   "published_at": 1796571989.0,
+   "published_bj": "2026-12-06 23:46"
+  },
+  {
+   "id": "302eac71e30c995e",
+   "source": "IT之家",
+   "title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
+   "url": "https://www.ithome.com/1/037/793.htm",
+   "summary": "IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。其中一种设想是，当用户下载某个 iPhone 应用时，相关的智能助手也会自动安装到用户设备上 —— 就像现在的 iMessage 扩展功能一样。 IT之家从文中获悉，古尔曼提到，与 2007 年苹果为移动计算重新设计软件不同，公司内部似乎没有动力为这个新时代重新设计 iOS。相反，过去几年，苹果一直在现有基于应用的操作系统和界面中叠加人工智能技术和 Siri 助手功能，而非从根本上重新思考其软件以适应新的计算范式。 他认为，苹果有财务上的",
+   "published_at": 1796571857.0,
+   "published_bj": "2026-12-06 23:44"
+  },
+  {
+   "id": "5c87ef7602e13b58",
+   "source": "IT之家",
+   "title": "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列",
+   "url": "https://www.ithome.com/1/037/792.htm",
+   "summary": "IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今天在最新一期《Power On》通讯中透露，苹果预计将在 2027 年第一季度优先更新平价产品线，为广大消费者带来 iPhone 18、MacBook Air、MacBook Neo 等新品。 古尔曼表示，苹果 2027 年将优先推出多款平价产品， 率先登场的产品包括 iPhone 18、iPhone 18e、数字款 iPad、MacBook Air 和 MacBook Neo 。WWDC 2027 临近时，部分定位更高端的产品才会发布。 同时古尔曼透露，iPhone Air 2 可能不会和其他 iPhone 新机同步推出，而是稍晚亮",
+   "published_at": 1796571560.0,
+   "published_bj": "2026-12-06 23:39"
+  },
+  {
+   "id": "0d91c96044aed27f",
+   "source": "IT之家",
+   "title": "古尔曼：苹果用蘑菇纤维开发新材料，计划取代 TechWoven 科技织物",
+   "url": "https://www.ithome.com/1/037/791.htm",
+   "summary": "IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日在新一期《Power On》通讯中透露，苹果在推出精织斜纹、科技织物后，仍在持续为 iPhone 配件探索皮革替代材料。 IT之家注：精织斜纹（FineWoven）是苹果 2023 年推出的一种合成材料，旨在取代皮革材质保护壳，但最终市场反响不佳。这款产品后来的继任者是科技织物（TechWoven），但实际表现仍然没有达到预期。 古尔曼表示， 苹果位于美国科罗拉多州博尔德市的研究团队 ， 正在研发一种以菌丝为基础的新材料 。菌丝体是蘑菇等真菌的纤维结构，这种材料目前正在实验室中培育，苹果希望未来能够实现大规模量产。",
+   "published_at": 1796570926.0,
+   "published_bj": "2026-12-06 23:28"
+  },
   {
    "id": "22c798c0665015d5",
    "source": "IT之家",
@@ -92,6 +128,15 @@
    "summary": "IT之家 12 月 6 日消息，据多名玩家分享，索尼现已在海外市场悄然上架新款 DualSense Edge 精英手柄，型号为 CFI-ZCP2。 据 Reddit 用户 Raging_Rooster 所述，他通过售后换机拿到了这款新型号 DualSense Edge。新手柄采用更加简洁的包装设计，原装收纳盒改为布面材质，内部配件包含不同的摇杆帽、背键等， 附赠的数据线改为 C-C ，可直接连上 PS5 Slim 主机前面板的 C 口。 新款 DualSense Edge 提供午夜黑和白色两种配色，表面采用了更加光亮的处理工艺，机身外部按键符号的印刷也更加清晰，尺寸和按键布局与此前的 CFI-",
    "published_at": 1796567430.0,
    "published_bj": "2026-12-06 22:30"
+  },
+  {
+   "id": "e64a53cffe13817b",
+   "source": "Hacker News",
+   "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+   "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+   "summary": "Article URL: https://blog.everstrike.io/mt-gox-repayment-timeline/ Comments URL: https://news.ycombinator.com/item?id=50784058 Points: 210 # Comments: 144",
+   "published_at": 1796567334.0,
+   "published_bj": "2026-12-06 22:28"
   },
   {
    "id": "78c3e4a2d29d4f13",
