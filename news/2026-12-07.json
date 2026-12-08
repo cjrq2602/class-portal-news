@@ -1,7 +1,7 @@
 {
  "date": "2026-12-07",
- "generated_at": 1796654861.715102,
- "count": 332,
+ "generated_at": 1796702508.3421855,
+ "count": 345,
  "items": [
   {
    "id": "f5251fa18d283dc7",
@@ -22,6 +22,24 @@
    "published_bj": "2026-12-07 23:51"
   },
   {
+   "id": "8af57c1a1af968f6",
+   "source": "Solidot",
+   "title": "巨细胞病毒感染后会终生留在大脑",
+   "url": "https://www.solidot.org/story?sid=86104",
+   "summary": "一旦感染巨细胞病毒，它会终生留在大脑且产生影响。根据发表在《Nature Neuroscience》期刊上的一项针对小鼠的研究，即使巨细胞病毒处于休眠状态且未表现出任何外在症状，其存在也可能导致神经损伤。在美国， 50%-80% 的成年人都携带该病毒。在新生儿和弱免疫系统人群中，巨细胞病毒可能引发危险炎症。在最新针对的小鼠的研究中，研究人员发现，即使巨细胞病毒在大脑中处于休眠状态，它也可能持续激活大脑免疫细胞，导致海马体中的神经连接丧失。研究显示，大脑免疫细胞在抑制病毒过程中可能会付出某种代价。这或许解释了为什么感染巨细胞病毒与痴呆症等神经退行性疾病的风险增加相关。",
+   "published_at": 1796658623.0,
+   "published_bj": "2026-12-07 23:50"
+  },
+  {
+   "id": "8911cee129a1f6ea",
+   "source": "TechCrunch",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+   "published_at": 1796658453.0,
+   "published_bj": "2026-12-07 23:47"
+  },
+  {
    "id": "bc6390286a1e05bd",
    "source": "InfoQ中文",
    "title": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践",
@@ -29,6 +47,51 @@
    "summary": "点击查看原文>",
    "published_at": 1796658430.0,
    "published_bj": "2026-12-07 23:47"
+  },
+  {
+   "id": "78f79c363e4d35a5",
+   "source": "cnBeta",
+   "title": "纽约华人厨师梁杰财遭袭身亡 吴彦祖批市府及主流媒体回应迟缓",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589750.htm",
+   "summary": "艺人吴彦祖在个人Ins账号发帖，就梁杰财（Jacky）遇害一事表达看法。他批评纽约市政府和主流媒体反应缓慢，呼吁社群互相照应。欧阳靖（MC Jin）也在其Ins账号的动态中发布了梁杰财的黑白纪念照片。 阅读全文",
+   "published_at": 1796657989.0,
+   "published_bj": "2026-12-07 23:39"
+  },
+  {
+   "id": "1be8dd3b0afb40e8",
+   "source": "cnBeta",
+   "title": "索尼自适应超分辨率专利或帮助PS6真正实现4K/120帧",
+   "url": "https://www.cnbeta.com.tw/articles/game/1589748.htm",
+   "summary": "外媒Wccftech关注的一项美国新公开专利显示，SIE未来可能为PSSR超分辨率技术加入“自适应超分辨率”。这项技术只用AI提高清晰度，只处理系统预计玩家当下会看到的那部分游戏画面。 阅读全文",
+   "published_at": 1796657978.0,
+   "published_bj": "2026-12-07 23:39"
+  },
+  {
+   "id": "e9fd8e63fa86c8f6",
+   "source": "Hacker News",
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the ",
+   "published_at": 1796657946.0,
+   "published_bj": "2026-12-07 23:39"
+  },
+  {
+   "id": "1775cabd2599cb7d",
+   "source": "cnBeta",
+   "title": "奔驰员工同意无偿增加工时 换取德国工厂得以维持运营",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589746.htm",
+   "summary": "这家豪华车企（MBG‑FF）的员工于周一达成劳资协议：为避免德国工厂关闭，员工每周将无偿额外工作 2.5 小时。眼下欧洲汽车行业正面临重组压力，大规模裁员、工厂关停层出不穷，同时还要应对激烈的全球市场竞争。 阅读全文",
+   "published_at": 1796657902.0,
+   "published_bj": "2026-12-07 23:38"
+  },
+  {
+   "id": "09bddaa861006c2e",
+   "source": "cnBeta",
+   "title": "纽约时报将以3.3亿美元收购影迷社群Letterboxd",
+   "url": "https://www.cnbeta.com.tw/articles/movie/1589744.htm",
+   "summary": "《纽约时报》公司周一表示，已达成协议，以3.3亿美元收购深受影迷欢迎的社交网络Letterboxd，进一步扩充其旗舰新闻报道之外的产品与服务组合。这笔交易预计将于明年初完成交割，将为《纽约时报》产品矩阵带来3500万月活用户，大幅拓展其数字广告业务的覆盖范围。 阅读全文",
+   "published_at": 1796657850.0,
+   "published_bj": "2026-12-07 23:37"
   },
   {
    "id": "143bcb03b06f9884",
@@ -40,6 +103,33 @@
    "published_bj": "2026-12-07 23:29"
   },
   {
+   "id": "47f3e7cdc2c97b19",
+   "source": "cnBeta",
+   "title": "《侠盗猎车手6》销量或已达5850万份 总营收约50亿美元",
+   "url": "https://www.cnbeta.com.tw/articles/game/1589742.htm",
+   "summary": "根据GameDiscoverCo的最新数据，Rockstar Games旗下《侠盗猎车手6》（Grand Theft Auto VI）截至2026年11月底的销量约为5850万份，总营收预计超过50亿美元。这一数据并非Rockstar或发行商Take-Two的官方披露，而是由分析师Simon Carless基于其GameDiscoverCo模型估算得出。 阅读全文",
+   "published_at": 1796657151.0,
+   "published_bj": "2026-12-07 23:25"
+  },
+  {
+   "id": "f00b524a9c2e53c1",
+   "source": "cnBeta",
+   "title": "MiniMax开源MFlashKV引擎 将大模型KV缓存直接写入NVMe固态硬盘",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589740.htm",
+   "summary": "中国人工智能公司MiniMax近日宣布开源MFlashKV，这是一款面向大语言模型推理场景的高性能NVMe输入输出引擎。该系统旨在把模型推理过程中产生的键值缓存，即KV缓存，从昂贵的高带宽显存或内存中卸载到普通固态硬盘，从而在扩大上下文容量和并发会话规模的同时，控制显存和内存成本。 阅读全文",
+   "published_at": 1796657114.0,
+   "published_bj": "2026-12-07 23:25"
+  },
+  {
+   "id": "0daa25f42b228198",
+   "source": "cnBeta",
+   "title": "三星据称再度大幅上调DRAM价格 第四季度价格较第三季度再涨约20%",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589738.htm",
+   "summary": "三星据称再度大幅上调DRAM价格，第四季度价格较第三季度再涨约20%，涵盖HBM、LPDDR以及面向数据中心、消费电子等领域的DDR内存。这一轮涨价使本已高企的内存价格进一步攀升，消费者升级内存的门槛正持续提高。 阅读全文",
+   "published_at": 1796657043.0,
+   "published_bj": "2026-12-07 23:24"
+  },
+  {
    "id": "e1f1b3d0f23a414d",
    "source": "InfoQ中文",
    "title": "印度码农神话破灭？AI逼停20年“免学费包分配”软件学院：他们找不到工作了",
@@ -47,6 +137,24 @@
    "summary": "点击查看原文>",
    "published_at": 1796656891.0,
    "published_bj": "2026-12-07 23:21"
+  },
+  {
+   "id": "2dbe6f8aacefa460",
+   "source": "Hacker News",
+   "title": "Lawmakers Probe Data Security at ID Verification Firms",
+   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+   "summary": "Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/ Comments URL: https://news.ycombinator.com/item?id=50796259 Points: 186 # Comments: 68",
+   "published_at": 1796656781.0,
+   "published_bj": "2026-12-07 23:19"
+  },
+  {
+   "id": "cef443b190eeea73",
+   "source": "Solidot",
+   "title": "AI 订阅服务的留存率较低",
+   "url": "https://www.solidot.org/story?sid=86103",
+   "summary": "哈佛商学院教授 Mark Egan 领导的团队发表论文《Competition in Generative AI: Evidence from Consumer Demand（尚未经过同行评审）》，分析了 1.74 亿消费者和 1140 亿笔交易的信用卡及借记卡数据。数据显示，截至 2026 年 4 月，约 2.9% 的美国消费者曾为至少一项主流生成式 AI 服务付费。四家主要 AI 服务提供商 OpenAI、Anthropic、Google 和 xAI 的年用户留存率在 20% 到 45% 之间。研究人员发现，同时付费订阅多项 AI 服务的情况确实很常见，但随着主流模型能力不断增强，多重订阅",
+   "published_at": 1796656082.0,
+   "published_bj": "2026-12-07 23:08"
   },
   {
    "id": "a71bd9bf99501ce3",
@@ -110,6 +218,15 @@
    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
    "published_at": 1796652555.0,
    "published_bj": "2026-12-07 22:09"
+  },
+  {
+   "id": "64d49210e193fe34",
+   "source": "Solidot",
+   "title": "Wireshark 5.0 发布",
+   "url": "https://www.solidot.org/story?sid=86102",
+   "summary": "开源网络抓包分析工具 Wireshark 释出了 v5.0 版本。主要新特性包括：记录发送或接收每个数据包的本地进程；HTTP/3 解析器支持重组和解压；统计捕获数据中字段值的出现频率；支持更改颜色、字体和外观模式；等等。Wireshark 上一个版本是 4.6.10，版本号跃迁不是因为包含大量新特性，而是 Wireshark 主开发 Gerald Combs 希望和配套的系统调用和日志分析工具 Stratoshark 对应起来，Stratoshark 刚刚发布了 1.0 版本，它和 Wireshark 共享代码库。",
+   "published_at": 1796652506.0,
+   "published_bj": "2026-12-07 22:08"
   },
   {
    "id": "accdea33b74c5500",
