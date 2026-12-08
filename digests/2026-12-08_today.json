@@ -1,0 +1,382 @@
+{
+ "type": "today",
+ "date": "2026-12-08",
+ "window": {
+  "start_ts": 1796659200.0,
+  "end_ts": 1796691600.0
+ },
+ "generated_at": 1796730073.7791317,
+ "generator": "action",
+ "news_count": 76,
+ "keywords": [
+  "and",
+  "ai",
+  "of",
+  "the",
+  "伟达",
+  "微软",
+  "曝光",
+  "英伟",
+  "with",
+  "hn"
+ ],
+ "points": [
+  {
+   "text": "【ai】Article URL: https://thereader",
+   "keyword": "ai",
+   "news_ids": [
+    "ed05fc3b1ac2d7f2"
+   ],
+   "refs": [
+    {
+     "id": "ed05fc3b1ac2d7f2",
+     "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+     "source": "Hacker News",
+     "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+     "published_at": 1796687444.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 8 日消息，据彭博社今天（8 日）凌晨报道，英伟达、微软和 OpenAI 宣布筹建一个新联盟，旨在推动不同 AI 智能体之间",
+   "keyword": "ai",
+   "news_ids": [
+    "e12c4da00c412953"
+   ],
+   "refs": [
+    {
+     "id": "e12c4da00c412953",
+     "title": "英伟达、微软、OpenAI 宣布结盟，打破 AI 智能体数据壁垒",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/330.htm",
+     "published_at": 1796688355.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Hi HN! I'm Thomas",
+   "keyword": "ai",
+   "news_ids": [
+    "038d8ea2b30b9db9"
+   ],
+   "refs": [
+    {
+     "id": "038d8ea2b30b9db9",
+     "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+     "source": "Hacker News",
+     "url": "https://getfrostbyte.dev/?via=hn",
+     "published_at": 1796686716.0
+    }
+   ]
+  },
+  {
+   "text": "【微软】IT之家 12 月 8 日消息，科技媒体 Notebookcheck 昨日（12 月 7 日）发布博文，分享了一组实物图片， 展示了 Honey",
+   "keyword": "微软",
+   "news_ids": [
+    "1438b6285e00ea47"
+   ],
+   "refs": [
+    {
+     "id": "1438b6285e00ea47",
+     "title": "Honeycomb 飞行 XBOX 手柄实物曝光，专为《微软飞行模拟 2024》游戏打造",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/340.htm",
+     "published_at": 1796691240.0
+    }
+   ]
+  },
+  {
+   "text": "少数派的近期动态给Apple的2026打分，请你一起参与",
+   "keyword": "",
+   "news_ids": [
+    "724a37a24e494906"
+   ],
+   "refs": [
+    {
+     "id": "724a37a24e494906",
+     "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+     "source": "少数派",
+     "url": "https://sspai.com/post/120177",
+     "published_at": 1796688921.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://blog",
+   "keyword": "",
+   "news_ids": [
+    "210bfca20ab7a909"
+   ],
+   "refs": [
+    {
+     "id": "210bfca20ab7a909",
+     "title": "Let's Make a Theremin",
+     "source": "Hacker News",
+     "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+     "published_at": 1796687113.0
+    }
+   ]
+  },
+  {
+   "text": "英国政府宣布，16岁以下未成年人将自5月26日起被禁止使用社交媒体账号",
+   "keyword": "",
+   "news_ids": [
+    "8e81276326da9223"
+   ],
+   "refs": [
+    {
+     "id": "8e81276326da9223",
+     "title": "英国16岁以下未成年人将自5月26日起被禁止使用社交媒体账号",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589802.htm",
+     "published_at": 1796685039.0
+    }
+   ]
+  },
+  {
+   "text": "美国存储芯片制造商Solidigm已放弃在纽约州北部建设450亿美元NAND闪存工厂的计划",
+   "keyword": "",
+   "news_ids": [
+    "2761c4b47dc0f9aa"
+   ],
+   "refs": [
+    {
+     "id": "2761c4b47dc0f9aa",
+     "title": "Solidigm已取消其在纽约投资450亿美元的NAND工厂项目",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589800.htm",
+     "published_at": 1796684998.0
+    }
+   ]
+  },
+  {
+   "text": "GTA6》自11月发售以来不断打破纪录，目前只支持PS5和Xbox Series X/S，还没有推出PC版",
+   "keyword": "",
+   "news_ids": [
+    "a40fe9f3dba689f0"
+   ],
+   "refs": [
+    {
+     "id": "a40fe9f3dba689f0",
+     "title": "曝《GTA6》PC版目标为2027年第一季度 Steam是否同步发售仍未定",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/game/1589794.htm",
+     "published_at": 1796684648.0
+    }
+   ]
+  },
+  {
+   "text": "暴雪确认2027年不举办暴雪嘉年华",
+   "keyword": "",
+   "news_ids": [
+    "c1261e90dc16e461"
+   ],
+   "refs": [
+    {
+     "id": "c1261e90dc16e461",
+     "title": "暴雪确认2027年停办暴雪嘉年华 2028年11月回归阿纳海姆",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/game/1589792.htm",
+     "published_at": 1796684642.0
+    }
+   ]
+  },
+  {
+   "text": "金球奖提名公布前，女星印达・纳瓦雷特(Inde Navarrette)紧张得靠玩《GTA6》让自己冷静下来",
+   "keyword": "",
+   "news_ids": [
+    "bb42bd2aca7af79c"
+   ],
+   "refs": [
+    {
+     "id": "bb42bd2aca7af79c",
+     "title": "好莱坞女星自述等待金球奖提名揭晓时玩《GTA6》缓解紧张",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/game/1589788.htm",
+     "published_at": 1796684600.0
+    }
+   ]
+  },
+  {
+   "text": "改装玩家Patrick花了约三年逆向研究PS2，做出了一台用原版PS2芯片运行游戏的掌机",
+   "keyword": "",
+   "news_ids": [
+    "829ccdff6e4dcb75"
+   ],
+   "refs": [
+    {
+     "id": "829ccdff6e4dcb75",
+     "title": "大神耗时约三年打造开源PS2掌机 支持从SD卡载入游戏",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589786.htm",
+     "published_at": 1796684590.0
+    }
+   ]
+  },
+  {
+   "text": "12月8日，据《洛杉矶时报》报道， 随着美国硅谷争相打造本土机器人产业中心，越来越多的机器人初创公司发现，如果不依赖中国零部件，它们很难快速实现",
+   "keyword": "",
+   "news_ids": [
+    "945d58123e8d6c2c"
+   ],
+   "refs": [
+    {
+     "id": "945d58123e8d6c2c",
+     "title": "硅谷想打造机器人产业中心 却发现绕不开中国",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589774.htm",
+     "published_at": 1796684407.0
+    }
+   ]
+  },
+  {
+   "text": "知情人士透露，特斯拉负责电池生产的副总裁Bonne Eggleston大约一个月前离职",
+   "keyword": "",
+   "news_ids": [
+    "6905d7c290fe2823"
+   ],
+   "refs": [
+    {
+     "id": "6905d7c290fe2823",
+     "title": "特斯拉负责电池生产的副总裁已离职",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589768.htm",
+     "published_at": 1796684337.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://orca",
+   "keyword": "",
+   "news_ids": [
+    "aed274117dae96b4"
+   ],
+   "refs": [
+    {
+     "id": "aed274117dae96b4",
+     "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+     "source": "Hacker News",
+     "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+     "published_at": 1796678441.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-08 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 76 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、数据 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 8 日消息，据彭博社今天（8 日）凌晨报道，英伟达、微软和 OpenAI 宣布筹建一个新联盟，旨在推动不同 AI 智能体之间的数据互通，另有 24 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "e12c4da00c412953"
+    ],
+    "refs": [
+     {
+      "id": "e12c4da00c412953",
+      "title": "英伟达、微软、OpenAI 宣布结盟，打破 AI 智能体数据壁垒",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/038/330.htm",
+      "published_at": 1796688355.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "苹果HomeView即将迎来Ch",
+    "text": "与此同时「苹果HomeView即将迎来Ch」。苹果HomeView智能家庭中枢即将迎来ChatGPT，另有 4 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "3da0e2824dca961c"
+    ],
+    "refs": [
+     {
+      "id": "3da0e2824dca961c",
+      "title": "苹果HomeView即将迎来ChatGPT、Claude及其他主流AI应用",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/movie/1589756.htm",
+      "published_at": 1796672409.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "另一个值得注意的方向是「游戏」。IT之家 12 月 8 日消息，科技媒体 Notebookcheck 昨日（12 月 7 日）发布博文，分享了一组实物图片，另有 4 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "1438b6285e00ea47"
+    ],
+    "refs": [
+     {
+      "id": "1438b6285e00ea47",
+      "title": "Honeycomb 飞行 XBOX 手柄实物曝光，专为《微软飞行模拟 2024》游戏打造",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/038/340.htm",
+      "published_at": 1796691240.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "社交",
+    "text": "相比之下「社交」。少数派的近期动态给Apple的2026打分。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "724a37a24e494906"
+    ],
+    "refs": [
+     {
+      "id": "724a37a24e494906",
+      "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+      "source": "少数派",
+      "url": "https://sspai.com/post/120177",
+      "published_at": 1796688921.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "HBM",
+      "desc": "高带宽内存，把多层内存堆叠起来给 AI 芯片喂数据，缓解带宽瓶颈"
+     },
+     {
+      "term": "AGI",
+      "desc": "通用人工智能，指能在各类任务上都接近人类水平、而不是只擅长单一任务的 AI"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 数据 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 591
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-08 00:00",
+  "end": "2026-12-08 09:00"
+ }
+}
