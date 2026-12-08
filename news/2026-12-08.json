@@ -1,8 +1,26 @@
 {
  "date": "2026-12-08",
- "generated_at": 1796702508.3394988,
- "count": 131,
+ "generated_at": 1796705571.50158,
+ "count": 161,
  "items": [
+  {
+   "id": "e258ebe3dd6ed31a",
+   "source": "InfoQ中文",
+   "title": "从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京",
+   "url": "https://www.infoq.cn/article/6ycU80R9lfFbdBBjsAkH?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1796731200.0,
+   "published_bj": "2026-12-08 20:00"
+  },
+  {
+   "id": "10ba4fdf281ce5ef",
+   "source": "InfoQ中文",
+   "title": "GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
+   "url": "https://www.infoq.cn/article/lgTyMLzTRCiI008NNck2?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1796731200.0,
+   "published_bj": "2026-12-08 20:00"
+  },
   {
    "id": "8797c6df3d040f0b",
    "source": "InfoQ中文",
@@ -22,6 +40,168 @@
    "published_bj": "2026-12-08 18:00"
   },
   {
+   "id": "fb19aa9319468826",
+   "source": "cnBeta",
+   "title": "《GTA6》发售逾两周，PS5和Xbox Series X|S通关率均低于7%",
+   "url": "https://www.cnbeta.com.tw/articles/game/1589842.htm",
+   "summary": "《GTA6》创纪录发售两个多星期后，PS5的官方奖杯数据和Xbox Series X|S的官方成就数据显示，绝大多数玩家还没有完成第四章，因而尚未获得“Top Of The World, Ma”奖杯或成就。 阅读全文",
+   "published_at": 1796704380.0,
+   "published_bj": "2026-12-08 12:33"
+  },
+  {
+   "id": "4e86ea13218096b1",
+   "source": "cnBeta",
+   "title": "陈妍希晒出儿子担任模特走秀的照片 首次公开其清晰正脸",
+   "url": "https://www.cnbeta.com.tw/articles/movie/1589840.htm",
+   "summary": "近日陈妍希在微博(@陈妍希michelle)晒出照片，配文写道：“陈星星首秀”。她分享了儿子“小星星”当模特走秀的模样，也首次公开了儿子的长相。小星星是她和前夫陈晓的儿子，12月20日就满10岁了。 阅读全文",
+   "published_at": 1796704359.0,
+   "published_bj": "2026-12-08 12:32"
+  },
+  {
+   "id": "a32aaf65785564c4",
+   "source": "cnBeta",
+   "title": "又一道顶级数学难题被攻克？Anthropic数学家称借Claude证出ABC猜想",
+   "url": "https://www.cnbeta.com.tw/articles/science/1589838.htm",
+   "summary": "12月8日消息，Anthropic数学家莱文特·阿尔珀格（Levent Alpöge）在X上发文称，他与一位暂不具名的同事大量使用Claude，找到了abc猜想在数域上成立的证明，并在沃伊塔猜想（Vojta conjecture）等数论问题上取得进展。两人已经列出了他们声称证明了什么，但尚未公开完整推导。 阅读全文",
+   "published_at": 1796704204.0,
+   "published_bj": "2026-12-08 12:30"
+  },
+  {
+   "id": "774b33b1d26b13cd",
+   "source": "cnBeta",
+   "title": "特斯拉与SpaceX合并谈判破裂：控制权价码谈不拢 股价分化加剧分歧",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589836.htm",
+   "summary": "12月8日， 特斯拉、SpaceX在周一宣布终止双方的合并谈判，令人意外。彭博社等外媒发文，披露了背后的内幕。 其实，特斯拉董事长罗宾·丹霍姆(Robyn Denholm)上周向股东发表讲话时就已经在暗示，与SpaceX的合并谈判可能遇到了麻烦。 阅读全文",
+   "published_at": 1796704162.0,
+   "published_bj": "2026-12-08 12:29"
+  },
+  {
+   "id": "45878546285f701c",
+   "source": "cnBeta",
+   "title": "苏姿丰向遇害华人厨师梁杰才捐款 募捐已突破超500万美元",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589834.htm",
+   "summary": "在为纽约遇害华人厨师梁杰财家属发起的募捐中，AMD董事长兼CEO苏姿丰的名字出现在捐款名单上，名下捐款金额为1万美元。美东时间12月7日，这场募捐收到的善款已突破500万美元，捐款超过8万笔。 据悉，除了苏姿丰，美国投资人比尔·阿克曼也捐出1万美元。 阅读全文",
+   "published_at": 1796704119.0,
+   "published_bj": "2026-12-08 12:28"
+  },
+  {
+   "id": "354048f2373e2fbb",
+   "source": "cnBeta",
+   "title": "400吨变压器卡在桥梁承重 运输成美国AI数据中心新瓶颈",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589832.htm",
+   "summary": "美国印第安纳州霍巴特一处亚马逊数据中心需要五台变压器，为配套变电站供电。 但每趟运输的车辆和设备总重约80万磅，合400美制短吨、约363公吨，是美国一辆合法卡车8万磅总重上限的十倍。州交通部门对沿途桥梁的承重能力提出疑虑，原定11月中旬开始的运输因此推迟。 阅读全文",
+   "published_at": 1796704055.0,
+   "published_bj": "2026-12-08 12:27"
+  },
+  {
+   "id": "c09288fe016e5ea0",
+   "source": "cnBeta",
+   "title": "段永平称Claude已写99%代码、码农工作大概没了 但AI未必什么都比人强",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589830.htm",
+   "summary": "12月8日， 知名投资人段永平在社交平台谈及AI编程及其对程序员职业的影响，引发关注。 12月7日，段永平在回复一位自称“半年没写代码了”的网友时表示：“现在还写什么代码啊？Claude已经写了99%的代码了，码农的工作大概是没了啊。” 阅读全文",
+   "published_at": 1796704036.0,
+   "published_bj": "2026-12-08 12:27"
+  },
+  {
+   "id": "99a646329276a857",
+   "source": "cnBeta",
+   "title": "美媒：失去特斯拉，SpaceX的麻烦恐怕会更大",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589828.htm",
+   "summary": "12月8日，据《华尔街日报》报道， 在特斯拉周一宣布终止与SpaceX的合并谈判后，投资者纷纷抛售特斯拉股票。 但是，SpaceX面临的麻烦可能更大。失去特斯拉后， SpaceX必须另寻途径，为其庞大的AI支出计划筹集资金。 阅读全文",
+   "published_at": 1796703995.0,
+   "published_bj": "2026-12-08 12:26"
+  },
+  {
+   "id": "31462d9033da2a0a",
+   "source": "cnBeta",
+   "title": "Suno拟为音乐标注“含人量”，区分AI辅助与一键生成",
+   "url": "https://www.cnbeta.com.tw/articles/music/1589826.htm",
+   "summary": "AI音乐平台Suno发布博客， 提出将为达到“可验证的最低人类创作量”的歌曲提供“人类创作”徽章，并推出名为Suno Liner Notes的创作说明功能。 前者挂在歌上，听众可见；后者是一条私有只读链接，是否分享出去由创作者决定。 阅读全文",
+   "published_at": 1796703974.0,
+   "published_bj": "2026-12-08 12:26"
+  },
+  {
+   "id": "2d62b01fd63c2f8d",
+   "source": "cnBeta",
+   "title": "不用连网不花算力费 开源工具Strata带火“本地跑大模型”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589824.htm",
+   "summary": "据GitHub趋势榜及各项目主页，让普通电脑在本地运行大模型的开源工具，正在GitHub上集中走红。 截至发稿，当日趋势榜前九位中有五个是这类项目，其中名为Strata的项目排第二，已获得约5.6万个星标（用户对项目的收藏，可理解为点赞），当日新增2847个。 阅读全文",
+   "published_at": 1796703930.0,
+   "published_bj": "2026-12-08 12:25"
+  },
+  {
+   "id": "3f38e32557e9dc04",
+   "source": "cnBeta",
+   "title": "马斯克的数据中心项目成为美国众议院民主党人新一轮调查目标",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589822.htm",
+   "summary": "据报道，包括埃隆·马斯克旗下SpaceX在内的多家正在筹划数据中心项目的公司，正成为美国众议院一位重量级民主党人新一轮调查的目标。这表明，在下一届国会任期到来之前，数据中心项目以及这位亿万富翁企业家，均已进入了民主党人的关注视野。 阅读全文",
+   "published_at": 1796703634.0,
+   "published_bj": "2026-12-08 12:20"
+  },
+  {
+   "id": "b495f76534d66f89",
+   "source": "IT之家",
+   "title": "发售 5 年后，谷歌正式终止 Pixel 6 / 6 Pro 手机软件更新支持",
+   "url": "https://www.ithome.com/1/038/487.htm",
+   "summary": "IT之家 12 月 8 日消息，Pixel 6 和 Pixel 6 Pro 是谷歌首批搭载自研 Tensor 芯片的手机，也是最早承诺五年更新支持的机型，不过最初仅包含安全更新；2024 年，谷歌把它们连同 Pixel Fold、Pixel 7 系列的系统大版本更新期限一并延长到五年。 IT之家注意到，本周谷歌支持页面已经把这两款机型归入“不再接收 Android 版本更新与安全更新”列表。这是自 2024 年 Pixel 5a 停止支持之后，该名单新增的首批机型。 按发售时间，这两款机型本应在 10 月五周年节点结束支持，但谷歌额外推送了 10 月和 12 月的安全补丁。Pixel 6 和 ",
+   "published_at": 1796703394.0,
+   "published_bj": "2026-12-08 12:16"
+  },
+  {
+   "id": "2ec269c1d7c41dbe",
+   "source": "cnBeta",
+   "title": "礼来：新药减重效果优于替尔泊肽 计划于2027年第一季度在美提交上市申请",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589820.htm",
+   "summary": "12月8日上午消息，礼来宣布Retatrutide对比替尔泊肽的减重III期TRIUMPH-5研究达到了主要终点和所有关键次要终点。礼来称，这是首个在头对头III期研究中证明减重效果优于替尔泊肽的药物，计划于2027年第一季度向美国FDA递交该疗法治疗肥胖的上市申请。 阅读全文",
+   "published_at": 1796703205.0,
+   "published_bj": "2026-12-08 12:13"
+  },
+  {
+   "id": "da4196699094a1f5",
+   "source": "cnBeta",
+   "title": "NASA公布罗曼空间望远镜拍摄的首批影像",
+   "url": "https://www.cnbeta.com.tw/articles/science/1589818.htm",
+   "summary": "NASA罗曼空间望远镜发布首批七张宇宙影像，呈现银河系中心、船底座星云及多个遥远星系与星云的震撼画面。这批图像既是望远镜正式巡天观测的预览，也被视为人类探索暗能量、暗物质和系外行星的重要开端。 阅读全文",
+   "published_at": 1796702993.0,
+   "published_bj": "2026-12-08 12:09"
+  },
+  {
+   "id": "23276a9e7c338f84",
+   "source": "IT之家",
+   "title": "联想来酷挂耳式 AI 耳机 FlowOpen 开售：支持 SBC / AAC 高清音频解码，599 元",
+   "url": "https://www.ithome.com/1/038/486.htm",
+   "summary": "IT之家 12 月 8 日消息，联想来酷 FlowOpen 耳挂式 AI 耳机今日正式开售，定价为 599 元。 京东 来酷（Lecoo）FlowOpen 耳挂式 AI 耳机 599 元 直达链接 作为面向商务人群打造的开放式耳挂耳机，来酷 FlowOpen 采用不入耳设计，搭配可拆卸磁吸唛杆，可直抵嘴边精准收音，大幅过滤环境底噪，只传递用户的清晰原声；唛杆支持 60° 转轴调节，左右耳通用，收纳时可隐藏在鹅卵石造型的充电仓内。 在通话降噪方面，来酷 FlowOpen 搭载 2×2 麦克风阵列，配合历经 1600 万小时模型训练的 AI 深度降噪算法，实现最高 90dB 的通话降噪深度，面对高",
+   "published_at": 1796702961.0,
+   "published_bj": "2026-12-08 12:09"
+  },
+  {
+   "id": "e97aa736f4cd4924",
+   "source": "cnBeta",
+   "title": "英特尔“Wildcat Lake-R”现身Linux内核补丁 被明确称为“Refresh”型号",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589816.htm",
+   "summary": "传闻已久的英特尔“Wildcat Lake-R”再次浮出水面。根据12月1日出现在Linux内核邮件列表中的首个补丁，这一产品线被确认为英特尔入门级移动处理器阵容的“刷新版”，其代号WCL-R中的“R”即代表“Refresh”。 阅读全文",
+   "published_at": 1796702915.0,
+   "published_bj": "2026-12-08 12:08"
+  },
+  {
+   "id": "0231be251b29f5e2",
+   "source": "cnBeta",
+   "title": "Xendroid+让Xbox 360游戏在Android设备上可玩",
+   "url": "https://www.cnbeta.com.tw/articles/game/1589814.htm",
+   "summary": "Xbox 360模拟在Android平台上的进展正以肉眼可见的速度加快。开源项目Xendroid+基于Xenia核心继续开发，并针对搭载Adreno GPU的高通骁龙芯片进行了优化。近期，YouTube频道Retro Game Corps在Xendroid+ 0.4.0版本上测试了约15款游戏，结果显示，部分Xbox 360游戏已能在Android掌机上达到相当可玩的水平。 阅读全文",
+   "published_at": 1796702881.0,
+   "published_bj": "2026-12-08 12:08"
+  },
+  {
+   "id": "90ca92ec427d1a4b",
+   "source": "IT之家",
+   "title": "原特斯拉高管孔艳双加入小米后职位确定，担任汽车销交服部零售运营部负责人",
+   "url": "https://www.ithome.com/1/038/485.htm",
+   "summary": "IT之家 12 月 8 日消息，据新浪科技今日报道，小米近日宣布人事任命，原特斯拉中国区域总经理孔艳双入职小米后的职位得到正式确定， 担任汽车销交服部零售运营部负责人 ，向汽车销交服部总经理夏志国汇报。 界面新闻今年 4 月报道称， 特斯拉中国区原总经理孔艳双已入职小米 ，将接替原小米汽车总监李晓锐，负责汽车销售方面工作。 公开资料显示，孔艳双是特斯拉中国区核心高管，历任特斯拉中国华南大区总经理、中国区域总经理等职务，长期主导特斯拉在华销售体系布局与品牌推广。 小米汽车体系内已有多位来自特斯拉的高管。据IT之家今年 4 月报道， 宋钢加入小米，出任汽车部副总裁和参谋长 。他曾任特斯拉上海超级工",
+   "published_at": 1796702472.0,
+   "published_bj": "2026-12-08 12:01"
+  },
+  {
    "id": "815dd685b95cabb8",
    "source": "cnBeta",
    "title": "犯罪分子在GitHub上伪造ChatGPT等热门应用下载页面 诱导用户运行恶意命令",
@@ -29,6 +209,24 @@
    "summary": "网络犯罪分子在GitHub上伪造ChatGPT、OpenVPN等热门应用下载页面，诱导用户运行恶意命令，进而传播名为ClickFix的信息窃取恶意软件。安全研究人员发现，攻击者曾在不到40分钟内批量创建214个GitHub账号，并随后建立215个冒充知名软件的仓库。 阅读全文",
    "published_at": 1796702393.0,
    "published_bj": "2026-12-08 11:59"
+  },
+  {
+   "id": "5d0fc269a689d798",
+   "source": "IT之家",
+   "title": "鸿蒙智行首款科技豪华硬派 SUV：享界 G9 累计交付量突破 10000 台",
+   "url": "https://www.ithome.com/1/038/484.htm",
+   "summary": "IT之家 12 月 8 日消息，今天（8 日）上午，享界汽车宣布：鸿蒙智行首款科技豪华硬派 SUV—— 享界 G9 的累计交付量突破 10000 台。 就在本月 4 日，华为智选车产品总监（享界系列）彭磊今天（4 日）上午宣布，享界 G9 第 10000 辆在该周完成下线，又达成一个里程碑。 鸿蒙智行首款科技豪华硬派 SUV 享界 G9 已于今年 8 月上市发布 。该车首发搭载鸿蒙智行智能全地形系统、800V 全主动可断开稳定杆、自适应牙嵌式差速锁等硬核配置，去露营还能升起电动顶帐、打开尾门厨房，售价 42.98 万元起。 据IT之家此前报道，11 月初，彭磊表示，随着享界超级工厂生产爬坡上量",
+   "published_at": 1796702340.0,
+   "published_bj": "2026-12-08 11:59"
+  },
+  {
+   "id": "de788dedc7eb1a2f",
+   "source": "IT之家",
+   "title": "索尼新专利曝光：PS6 有望靠 AI 实现 4K 120FPS 游戏体验",
+   "url": "https://www.ithome.com/1/038/482.htm",
+   "summary": "IT之家 12 月 8 日消息，科技媒体 Wccftech 昨日（12 月 7 日）发布博文，报道称索尼互动娱乐（SIE）获批公示一项新专利， 描述了自适应超分辨率技术系统，未来有望让 PlayStation 6 游戏主机实现 4K 120FPS。 该专利编号为 US 2026/0388001 A1，描述构想了名为“自适应超分辨率”的图像增强技术。IT之家翻译专利摘要内容如下： 本文描述了一种利用计算机提升游戏画面资源清晰度的方法。该方法包括：接收场景信息，例如摄像机位置，以及图像或视频帧中一个或多个物体的可见性数据。 系统会根据这些场景信息，预测渲染至少一个物体所需的图形资源，例如纹理和模型",
+   "published_at": 1796702008.0,
+   "published_bj": "2026-12-08 11:53"
   },
   {
    "id": "8e7360e64dff88c6",
@@ -58,6 +256,33 @@
    "published_bj": "2026-12-08 11:49"
   },
   {
+   "id": "f2196574039b1093",
+   "source": "IT之家",
+   "title": "映泰推出 EdgeComp MS-U304 无风扇工业边缘计算系统",
+   "url": "https://www.ithome.com/1/038/481.htm",
+   "summary": "IT之家 12 月 8 日消息，映泰 (BIOSTAR) 昨日宣布推出 EdgeComp MS-U304 无风扇工业边缘计算系统。 其基于英特尔 \"Wildcat Lake\" 酷睿 3 处理器 304，三维 167×135×60 (mm)，质量 1.2kg， 支持−20~+50℃ 工作温度 、5~90% 工作相对湿度，采用 9~24V 宽幅 DC 供电。 EdgeComp MS-U304 内置 1 个 DDR5-6400 CSO-DIMM 内存插槽，提供 M.2 M-Key 2242 / 2280 (PCIe Gen4 ×2) SSD 盘位； 可扩展蜂窝网络模块、Wi-Fi &amp; 蓝牙无",
+   "published_at": 1796701740.0,
+   "published_bj": "2026-12-08 11:49"
+  },
+  {
+   "id": "3cba49cf77b7019e",
+   "source": "IT之家",
+   "title": "2027 款岚图泰山上市：120 度宁德时代电池、后轮转向加持，42.99 万元",
+   "url": "https://www.ithome.com/1/038/480.htm",
+   "summary": "IT之家 12 月 8 日消息，2027 款岚图泰山于今天（8 日）上午正式上市，新车提供 1 款配置，上市指导价 42.99 万元。 据IT之家了解，2027 款岚图泰山定位中式豪华大六座 SUV，采用 6 座布局，拥有 108L 电动前备厢，后排升级 LC 智能调光车窗，前排换用全新双联屏设计，搭载华为鸿蒙座舱 HarmonySpace 6。新车车身尺寸为 5230/2025/1817mm，轴距 3120mm，定位大型 SUV。 2027 款岚图泰山的外观延续前代，前脸采用“天地鲲鹏”设计，拥有 588 片“龙鳞纹”展示东方美学。新车还搭载华为乾崑 896 线激光雷达、虎踞底盘，并采用华为",
+   "published_at": 1796701719.0,
+   "published_bj": "2026-12-08 11:48"
+  },
+  {
+   "id": "2bc3c8a3c0f2e250",
+   "source": "IT之家",
+   "title": "暴雪承诺将继续开发《风暴英雄》：不会再回到维护模式，接下来重点给老玩家带来新内容",
+   "url": "https://www.ithome.com/1/038/479.htm",
+   "summary": "IT之家 12 月 8 日消息，暴雪今年 9 月推出了 《风暴英雄》近六年来的首个新英雄 ，让许多《风暴英雄》粉丝重燃希望。如今，暴雪开发者透露了这款 MOBA 游戏未来的走向。 据 Windows Central 本月报道，暴雪新任特许业务发展负责人 Holly Longdale 宣布成立一支专门负责暴雪经典游戏的新团队，这些游戏包括《魔兽争霸》《星际争霸》《风暴英雄》。 IT之家注：《风暴英雄》摒弃了 MOBA 模式中的物品经济体系，转而采用以目标为导向的游戏玩法，融合了暴雪旗下的多个游戏世界，包括《暗黑破坏神》《星际争霸》《魔兽》以及《守望先锋》等暴雪 IP 人物，都在“时空枢纽”中展开",
+   "published_at": 1796701675.0,
+   "published_bj": "2026-12-08 11:47"
+  },
+  {
    "id": "42ce84b6a80c918e",
    "source": "cnBeta",
    "title": "Google调整系统最低要求 Chrome 160将是部分旧版Windows 10的最后受支持版本",
@@ -65,6 +290,24 @@
    "summary": "Google计划调整 Chrome for Windows 10 的支持，对于较新的版本Google将继续提供支持，但如果用户仍然使用非常老旧的版本，则后续将无法更新到最新版的Google浏览器。 阅读全文",
    "published_at": 1796701625.0,
    "published_bj": "2026-12-08 11:47"
+  },
+  {
+   "id": "a9152bc8eb4254e9",
+   "source": "IT之家",
+   "title": "三星 Galaxy S27 Ultra 手机认证曝光，国际版恐无缘 5G 毫米波",
+   "url": "https://www.ithome.com/1/038/469.htm",
+   "summary": "IT之家 12 月 8 日消息，科技媒体 sammyguru 今天（12 月 8 日）发布博文，报道称三星 Galaxy S27 系列 4 款机型获得乌拉圭电信监管机构 URSEC 认证， 且美版 Galaxy S27 Ultra（型号 SM-S958U）通过美国联邦通信委员会（FCC）认证。 根据 URSEC 数据库信息，本次获得认证的机型包括 Galaxy S27（SM-S952B）、S27+（SM-S956B）、S27 Pro（SM-S957B）和 S27 Ultra（SM-S958B），从后缀 B 来看均为国际版。 而根据 FCC 认证文件，在无线通信配置上，美国版 Galaxy S2",
+   "published_at": 1796701383.0,
+   "published_bj": "2026-12-08 11:43"
+  },
+  {
+   "id": "63094b7fcffa526c",
+   "source": "IT之家",
+   "title": "MCN 机构批量打造“单身离异带娃”骗打赏，公安网安部门对“主播 + 机构”开展打击",
+   "url": "https://www.ithome.com/1/038/468.htm",
+   "summary": "IT之家 12 月 8 日消息，公安部网安局微信公众号今日发文称，公安网安部门深入推进“净网 —2026”专项行动，持续加大网络违法犯罪打击整治力度，维护网络空间安全有序。近日，湖南公安网安部门依据今年 9 月 1 日正式施行的《互联网信息内容多渠道分发服务管理规定》，依法对涉事 MCN 机构“一案双查”—— 不仅打击涉案主播，更追究背后 MCN 机构内容管理责任，实现对网络直播乱象“主播 + 机构”的全链条打击治理。 流水线造人设，直播间割韭菜 湖南衡阳某 MCN 机构旗下签约主播近 300 人，公司统一发放话术手册、培训镜头表情，手把手教主播打造“单身离异带娃”等虚假人设，牟取非法利益。 ",
+   "published_at": 1796701376.0,
+   "published_bj": "2026-12-08 11:42"
   },
   {
    "id": "30a203cc35dd129c",
@@ -137,6 +380,15 @@
    "summary": "IT之家 12 月 8 日消息，据央视新闻今日报道，2026 年 10 月以来，在国际打击电信网络诈骗联盟框架下，中国和老挝两国警方紧密合作，通过中方提供线索、老方组织打击的方式， 成功捣毁老挝万象、占巴塞省等地 14 处电诈窝点，抓获 226 名犯罪嫌疑人 ，查获一批用于实施诈骗的手机、电脑等设备。这是在联盟框架下国际打诈合作取得的又一重大战果。 据IT之家此前报道，9 月 10 日， 国际打击电信网络诈骗联盟在中国连云港正式成立 。该联盟是由中国政府发起筹建的，为有效应对跨国电诈犯罪、由各国执法部门广泛参与，具有一定行动协调力和专业性的政府间国际组织，目前有 46 个创始国。 中国作为联盟",
    "published_at": 1796699547.0,
    "published_bj": "2026-12-08 11:12"
+  },
+  {
+   "id": "3f7d578679059f11",
+   "source": "少数派",
+   "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+   "url": "https://sspai.com/post/120065",
+   "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+   "published_at": 1796699387.0,
+   "published_bj": "2026-12-08 11:09"
   },
   {
    "id": "66e7b920520f38aa",
@@ -679,6 +931,15 @@
    "published_bj": "2026-12-08 07:56"
   },
   {
+   "id": "ed05fc3b1ac2d7f2",
+   "source": "Hacker News",
+   "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+   "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+   "summary": "Article URL: https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/ Comments URL: https://news.ycombinator.com/item?id=50802361 Points: 5 # Comments: 3",
+   "published_at": 1796687444.0,
+   "published_bj": "2026-12-08 07:50"
+  },
+  {
    "id": "210bfca20ab7a909",
    "source": "Hacker News",
    "title": "Let's Make a Theremin",
@@ -686,6 +947,15 @@
    "summary": "Article URL: https://blog.coredump.cx/p/lets-make-a-theremin Comments URL: https://news.ycombinator.com/item?id=50802312 Points: 11 # Comments: 1",
    "published_at": 1796687113.0,
    "published_bj": "2026-12-08 07:45"
+  },
+  {
+   "id": "038d8ea2b30b9db9",
+   "source": "Hacker News",
+   "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+   "url": "https://getfrostbyte.dev/?via=hn",
+   "summary": "Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own ",
+   "published_at": 1796686716.0,
+   "published_bj": "2026-12-08 07:38"
   },
   {
    "id": "9b634896f84f69cf",

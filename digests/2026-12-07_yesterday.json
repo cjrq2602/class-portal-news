@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-07",
+ "window": {
+  "start_ts": 1796572800.0,
+  "end_ts": 1796659200.0
+ },
+ "generated_at": 1796705573.4306583,
+ "generator": "action",
+ "news_count": 345,
+ "keywords": [
+  "ai",
+  "发布",
+  "元",
+  "the",
+  "美元",
+  "推出",
+  "in",
+  "pro",
+  "中国",
+  "亿美"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 7 日消息，据小米智能生态消息，全新小米 AI 眼镜 Pro 登场， 定档 12 月 10 日晚 7 点发布 ",
+   "keyword": "ai",
+   "news_ids": [
+    "2b9fb66043d078d6"
+   ],
+   "refs": [
+    {
+     "id": "2b9fb66043d078d6",
+     "title": "全新小米 AI 眼镜 Pro 登场：搭载 1/2.75″大底传感器、支持 4K 全场景录制，12 月 10 日发布",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/037/950.htm",
+     "published_at": 1796623662.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践",
+   "keyword": "ai",
+   "news_ids": [
+    "bc6390286a1e05bd"
+   ],
+   "refs": [
+    {
+     "id": "bc6390286a1e05bd",
+     "title": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/Lo0V8Aefb8ofVGeE6lrZ?utm_source=rss&utm_medium=article",
+     "published_at": 1796658430.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】亚马逊已投资其创始人杰夫·贝索斯（JeffBezos）创办的火箭公司蓝色起源（BlueOrigin）",
+   "keyword": "ai",
+   "news_ids": [
+    "c8ff946695efbea7"
+   ],
+   "refs": [
+    {
+     "id": "c8ff946695efbea7",
+     "title": "蓝色起源首次引入外部资本：英伟达OpenAI等参投 估值1400亿美元",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589714.htm",
+     "published_at": 1796643036.0
+    }
+   ]
+  },
+  {
+   "text": "【智能】周日播出的一则采访中，OpenAI首席执行官山姆·奥特曼表态，支持美国政府加强对人工智能企业密码学研究的监管",
+   "keyword": "智能",
+   "news_ids": [
+    "7add6c15cf81c603"
+   ],
+   "refs": [
+    {
+     "id": "7add6c15cf81c603",
+     "title": "OpenAI CEO：密码学是“重大国家安全议题” 美政府有权监管",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589702.htm",
+     "published_at": 1796634922.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 7 日消息，汇顶科技今日宣布，在 AI 应用加速落地、后量子迁移提速的背景下，推出新一代安全芯片 GSE30，将经典密码兼容",
+   "keyword": "ai",
+   "news_ids": [
+    "98b2c3882c0c7436"
+   ],
+   "refs": [
+    {
+     "id": "98b2c3882c0c7436",
+     "title": "汇顶科技推出新一代安全芯片 GSE30，具备经典密码和后量子密码能力",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/279.htm",
+     "published_at": 1796647499.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 7 日消息，小米手表 6 将于 12 月 10 日晚 7 点发布，官方现已公布新品部分规格",
+   "keyword": "发布",
+   "news_ids": [
+    "63bf1b12f627d903"
+   ],
+   "refs": [
+    {
+     "id": "63bf1b12f627d903",
+     "title": "小米手表 6 预热：支持连续手势操控、新增每日状态评估，12 月 10 日发布",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/294.htm",
+     "published_at": 1796652933.0
+    }
+   ]
+  },
+  {
+   "text": "【pro】IT之家 12 月 7 日消息，荣耀全球首席营销官关海涛公布了 荣耀 Magic9 Pro Max 手机全新配色“幸运红”",
+   "keyword": "pro",
+   "news_ids": [
+    "4bec731e4ffaa399"
+   ],
+   "refs": [
+    {
+     "id": "4bec731e4ffaa399",
+     "title": "本月亮相：荣耀 Magic9 Pro Max 手机全新配色“幸运红”公布",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/196.htm",
+     "published_at": 1796636954.0
+    }
+   ]
+  },
+  {
+   "text": "【the】Letterboxd, a popular social platform where users can rate and discuss f",
+   "keyword": "the",
+   "news_ids": [
+    "0294b92b74699204"
+   ],
+   "refs": [
+    {
+     "id": "0294b92b74699204",
+     "title": "The New York Times is acquiring Letterboxd for $330M",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+     "published_at": 1796654125.0
+    }
+   ]
+  },
+  {
+   "text": "【手机】IT之家 12 月 7 日消息，长期关注国内手机市场份额的博主 @RD观测 今日曝光了华为旗舰手机的销量最新数据：截至 2026 W48（IT之",
+   "keyword": "手机",
+   "news_ids": [
+    "1f3b9dd7759605dd"
+   ],
+   "refs": [
+    {
+     "id": "1f3b9dd7759605dd",
+     "title": "今年下半年唯二达成百万激活国产旗舰，曝华为 Mate 90 系列手机最新销量约 105.31 万台",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/092.htm",
+     "published_at": 1796632529.0
+    }
+   ]
+  },
+  {
+   "text": "【元】苹果 iPad mini（A20 Pro）搭载 8.5 英寸 OLED 屏幕，比上一代薄了 14%，采用 A20 Pro 芯片 ，定价 5499",
+   "keyword": "元",
+   "news_ids": [
+    "97e54db1575cfaeb"
+   ],
+   "refs": [
+    {
+     "id": "97e54db1575cfaeb",
+     "title": "5499 → 4019 元：苹果 iPad mini 8 国补再降，京东多重优惠再降价",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/290.htm",
+     "published_at": 1796651027.0
+    }
+   ]
+  },
+  {
+   "text": "一旦感染巨细胞病毒，它会终生留在大脑且产生影响",
+   "keyword": "",
+   "news_ids": [
+    "8af57c1a1af968f6"
+   ],
+   "refs": [
+    {
+     "id": "8af57c1a1af968f6",
+     "title": "巨细胞病毒感染后会终生留在大脑",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86104",
+     "published_at": 1796658623.0
+    }
+   ]
+  },
+  {
+   "text": "艺人吴彦祖在个人Ins账号发帖，就梁杰财（Jacky）遇害一事表达看法",
+   "keyword": "",
+   "news_ids": [
+    "78f79c363e4d35a5"
+   ],
+   "refs": [
+    {
+     "id": "78f79c363e4d35a5",
+     "title": "纽约华人厨师梁杰财遭袭身亡 吴彦祖批市府及主流媒体回应迟缓",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589750.htm",
+     "published_at": 1796657989.0
+    }
+   ]
+  },
+  {
+   "text": "这家豪华车企（MBG‑FF）的员工于周一达成劳资协议：为避免德国工厂关闭，员工每周将无偿额外工作 2.5 小时",
+   "keyword": "",
+   "news_ids": [
+    "1775cabd2599cb7d"
+   ],
+   "refs": [
+    {
+     "id": "1775cabd2599cb7d",
+     "title": "奔驰员工同意无偿增加工时 换取德国工厂得以维持运营",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589746.htm",
+     "published_at": 1796657902.0
+    }
+   ]
+  },
+  {
+   "text": "Personal Agent 的下一站是人身上：认知共生体需要怎样的系统架构",
+   "keyword": "",
+   "news_ids": [
+    "143bcb03b06f9884"
+   ],
+   "refs": [
+    {
+     "id": "143bcb03b06f9884",
+     "title": "Personal Agent 的下一站是人身上：认知共生体需要怎样的系统架构",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/FCT0EP1AoKt8ELKeU8Dz?utm_source=rss&utm_medium=article",
+     "published_at": 1796657367.0
+    }
+   ]
+  },
+  {
+   "text": "三星据称再度大幅上调DRAM价格，第四季度价格较第三季度再涨约20%，涵盖HBM、LPDDR以及面向数据中心、消费电子等领域的DDR内存",
+   "keyword": "",
+   "news_ids": [
+    "0daa25f42b228198"
+   ],
+   "refs": [
+    {
+     "id": "0daa25f42b228198",
+     "title": "三星据称再度大幅上调DRAM价格 第四季度价格较第三季度再涨约20%",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589738.htm",
+     "published_at": 1796657043.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-07 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 345 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、手机、模型 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 7 日消息，据小米智能生态消息，全新小米 AI 眼镜 Pro 登场，另有 188 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "2b9fb66043d078d6"
+    ],
+    "refs": [
+     {
+      "id": "2b9fb66043d078d6",
+      "title": "全新小米 AI 眼镜 Pro 登场：搭载 1/2.75″大底传感器、支持 4K 全场景录制，12 月 10 日发布",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/950.htm",
+      "published_at": 1796623662.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "Agent",
+    "text": "与此同时「Agent」。把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践…，另有 18 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "bc6390286a1e05bd"
+    ],
+    "refs": [
+     {
+      "id": "bc6390286a1e05bd",
+      "title": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践",
+      "source": "InfoQ中文",
+      "url": "https://www.infoq.cn/article/Lo0V8Aefb8ofVGeE6lrZ?utm_source=rss&utm_medium=article",
+      "published_at": 1796658430.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "估值",
+    "text": "另一个值得注意的方向是「估值」。亚马逊已投资其创始人杰夫·贝索斯（JeffBezos）创办的火箭公司蓝色起源（BlueOrigin）…，另有 6 条消息指向同一话题。资本动作往往领先产品一年，值得盯的不是金额，而是钱最后花向了算力、场景还是补贴。",
+    "news_ids": [
+     "c8ff946695efbea7"
+    ],
+    "refs": [
+     {
+      "id": "c8ff946695efbea7",
+      "title": "蓝色起源首次引入外部资本：英伟达OpenAI等参投 估值1400亿美元",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589714.htm",
+      "published_at": 1796643036.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "监管",
+    "text": "相比之下「监管」。周日播出的一则采访中，OpenAI首席执行官山姆·奥特曼表态，另有 3 条消息指向同一话题。规则一旦落地，短期会抬高合规成本，中期则会把不合规的玩家清出场，头部反而受益。",
+    "news_ids": [
+     "7add6c15cf81c603"
+    ],
+    "refs": [
+     {
+      "id": "7add6c15cf81c603",
+      "title": "OpenAI CEO：密码学是“重大国家安全议题” 美政府有权监管",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589702.htm",
+      "published_at": 1796634922.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "IPO",
+      "desc": "首次公开募股，公司第一次把股票卖给公众并上市"
+     },
+     {
+      "term": "LLM",
+      "desc": "大语言模型，主打文字理解与生成，是「大模型」的同义词"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 手机 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 617
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-07 00:00",
+  "end": "2026-12-08 00:00"
+ }
+}
