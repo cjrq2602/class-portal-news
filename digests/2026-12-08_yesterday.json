@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-08",
+ "window": {
+  "start_ts": 1796659200.0,
+  "end_ts": 1796745600.0
+ },
+ "generated_at": 1796780657.2607694,
+ "generator": "action",
+ "news_count": 363,
+ "keywords": [
+  "ai",
+  "游戏",
+  "元",
+  "微软",
+  "支持",
+  "数据",
+  "智能",
+  "发布",
+  "and",
+  "the"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 8 日消息，据彭博社今天（8 日）凌晨报道，英伟达、微软和 OpenAI 宣布筹建一个新联盟，旨在推动不同 AI 智能体之间",
+   "keyword": "ai",
+   "news_ids": [
+    "e12c4da00c412953"
+   ],
+   "refs": [
+    {
+     "id": "e12c4da00c412953",
+     "title": "英伟达、微软、OpenAI 宣布结盟，打破 AI 智能体数据壁垒",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/330.htm",
+     "published_at": 1796688355.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】北京时间 12 月 8 日消息，美国印第安纳州霍巴特一处亚马逊数据中心需要五台变压器，为配套变电站供电",
+   "keyword": "ai",
+   "news_ids": [
+    "b3cda8a37b21819e"
+   ],
+   "refs": [
+    {
+     "id": "b3cda8a37b21819e",
+     "title": "400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/944.htm",
+     "published_at": 1796743929.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】据多名知情人士透露，随着华盛顿加大对经东南亚非法输华芯片的打击力度， 中国走私者正将先进芯片的采购与转运路线转向欧洲",
+   "keyword": "ai",
+   "news_ids": [
+    "f90d1cc1a2324f0b"
+   ],
+   "refs": [
+    {
+     "id": "f90d1cc1a2324f0b",
+     "title": "美国加强打击令中国科技业加速补足算力 走私者转向欧洲中转AI芯片",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589846.htm",
+     "published_at": 1796713481.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 12 月 8 日消息，史克威尔艾尼克斯（SE）昨天在美国官网表示， 《最终幻想 14》游戏 Mac 版将在未来原生支持苹果芯片 ",
+   "keyword": "游戏",
+   "news_ids": [
+    "c5141a79eeeef1f3"
+   ],
+   "refs": [
+    {
+     "id": "c5141a79eeeef1f3",
+     "title": "最终幻想 14》游戏 Mac 版将原生支持苹果芯片，摆脱 Rosetta 2",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/912.htm",
+     "published_at": 1796737770.0
+    }
+   ]
+  },
+  {
+   "text": "【元】IT之家 12 月 8 日消息，小米米家智能水暖毯 Pro 已在有品现货发售（ 点此访问 ），定价为 1099 元",
+   "keyword": "元",
+   "news_ids": [
+    "736a3334bf795305"
+   ],
+   "refs": [
+    {
+     "id": "736a3334bf795305",
+     "title": "小米米家智能水暖毯 Pro 发售：左右双区独立调温，1099 元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/785.htm",
+     "published_at": 1796723984.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】三星下一代旗舰手机Galaxy S27系列近日已通过美国联邦通信委员会（FCC）的认证，距离正式发布又近了一步",
+   "keyword": "发布",
+   "news_ids": [
+    "68a88d824a936bf3"
+   ],
+   "refs": [
+    {
+     "id": "68a88d824a936bf3",
+     "title": "三星Galaxy S27系列通过美国FCC认证 S27+疑似取消UWB功能",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589894.htm",
+     "published_at": 1796738454.0
+    }
+   ]
+  },
+  {
+   "text": "【微软】微软总裁布拉德·史密斯（Brad Smith）表示，美国议员似乎已经接受了人工智能灾难可能发生的现实",
+   "keyword": "微软",
+   "news_ids": [
+    "638e938bbf3bd9c4"
+   ],
+   "refs": [
+    {
+     "id": "638e938bbf3bd9c4",
+     "title": "微软总裁：美国议员正浑然不觉地走向人工智能“灾难”",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589914.htm",
+     "published_at": 1796741718.0
+    }
+   ]
+  },
+  {
+   "text": "【智能】前诺基亚品牌运营方HMD正在筹备一款名为XR30的三防智能手机",
+   "keyword": "智能",
+   "news_ids": [
+    "879d80d951845982"
+   ],
+   "refs": [
+    {
+     "id": "879d80d951845982",
+     "title": "HMD XR30三防手机曝光：配备120Hz屏幕、6200mAh电池与骁龙6s Gen 4芯片",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589890.htm",
+     "published_at": 1796737985.0
+    }
+   ]
+  },
+  {
+   "text": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+   "keyword": "",
+   "news_ids": [
+    "9ff6231c5f00d615"
+   ],
+   "refs": [
+    {
+     "id": "9ff6231c5f00d615",
+     "title": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article",
+     "published_at": 1796744267.0
+    }
+   ]
+  },
+  {
+   "text": "GTA6》引发系列老玩家的强烈不满，有玩家在视频中强烈批评为什么《GTA6》已经死了",
+   "keyword": "",
+   "news_ids": [
+    "31f0965e65843e6b"
+   ],
+   "refs": [
+    {
+     "id": "31f0965e65843e6b",
+     "title": "GTA6》引发老玩家强烈不满 有了钱却没地方花",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/game/1589930.htm",
+     "published_at": 1796743549.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "410879472a642707"
+   ],
+   "refs": [
+    {
+     "id": "410879472a642707",
+     "title": "Australia Post Hacked",
+     "source": "Hacker News",
+     "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+     "published_at": 1796742931.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://developers",
+   "keyword": "",
+   "news_ids": [
+    "0b47226a5b92bdb4"
+   ],
+   "refs": [
+    {
+     "id": "0b47226a5b92bdb4",
+     "title": "Updates to R2 Pricing in 2027",
+     "source": "Hacker News",
+     "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+     "published_at": 1796742718.0
+    }
+   ]
+  },
+  {
+   "text": "据《极片Lab》报道，特斯拉负责电池生产的副总裁邦妮·埃格尔斯顿（Bonne Eggleston）约一个月前离职后，没有继任者接替",
+   "keyword": "",
+   "news_ids": [
+    "a767f44feec97706"
+   ],
+   "refs": [
+    {
+     "id": "a767f44feec97706",
+     "title": "与SpaceX合并告吹后 特斯拉解散4680电池团队",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589926.htm",
+     "published_at": 1796742562.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 8 日消息，OWC（Other World Computing）今日宣布推出 USB4 便携扩展坞， 售价 109.99 美",
+   "keyword": "",
+   "news_ids": [
+    "75ac20abb85ddf39"
+   ],
+   "refs": [
+    {
+     "id": "75ac20abb85ddf39",
+     "title": "OWC 推出 USB4 便携扩展坞，配备双 HDMI 2.1 接口",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/939.htm",
+     "published_at": 1796742409.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 8 日消息，蔚来官方今日宣布，第 98 条蔚来加电风景线 —— G317 川藏北线正式贯通",
+   "keyword": "",
+   "news_ids": [
+    "3a289c5682cea156"
+   ],
+   "refs": [
+    {
+     "id": "3a289c5682cea156",
+     "title": "第 98 条蔚来加电风景线“G317 川藏北线”正式贯通：全长 2,422 公里，沿途布局 22 座充换电站",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/938.htm",
+     "published_at": 1796742176.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-08 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 363 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、手机 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 8 日消息，据彭博社今天（8 日）凌晨报道，英伟达、微软和 OpenAI 宣布筹建一个新联盟，旨在推动不同 AI 智能体之间的数据互通，另有 184 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "e12c4da00c412953"
+    ],
+    "refs": [
+     {
+      "id": "e12c4da00c412953",
+      "title": "英伟达、微软、OpenAI 宣布结盟，打破 AI 智能体数据壁垒",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/038/330.htm",
+      "published_at": 1796688355.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "数据中心",
+    "text": "与此同时「数据中心」。北京时间 12 月 8 日消息，美国印第安纳州霍巴特一处亚马逊数据中心需要五台变压器，另有 52 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "b3cda8a37b21819e"
+    ],
+    "refs": [
+     {
+      "id": "b3cda8a37b21819e",
+      "title": "400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/038/944.htm",
+      "published_at": 1796743929.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "算力",
+    "text": "另一个值得注意的方向是「算力」。据多名知情人士透露，随着华盛顿加大对经东南亚非法输华芯片的打击力度，另有 5 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "f90d1cc1a2324f0b"
+    ],
+    "refs": [
+     {
+      "id": "f90d1cc1a2324f0b",
+      "title": "美国加强打击令中国科技业加速补足算力 走私者转向欧洲中转AI芯片",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589846.htm",
+      "published_at": 1796713481.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "相比之下「游戏」。IT之家 12 月 8 日消息，史克威尔艾尼克斯（SE）昨天在美国官网表示，另有 8 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "c5141a79eeeef1f3"
+    ],
+    "refs": [
+     {
+      "id": "c5141a79eeeef1f3",
+      "title": "最终幻想 14》游戏 Mac 版将原生支持苹果芯片，摆脱 Rosetta 2",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/038/912.htm",
+      "published_at": 1796737770.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "XR",
+      "desc": "扩展现实，VR、AR、MR 的统称"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "HBM",
+      "desc": "高带宽内存，把多层内存堆叠起来给 AI 芯片喂数据，缓解带宽瓶颈"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 608
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-08 00:00",
+  "end": "2026-12-09 00:00"
+ }
+}
