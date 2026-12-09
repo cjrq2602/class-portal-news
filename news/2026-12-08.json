@@ -1,8 +1,35 @@
 {
  "date": "2026-12-08",
- "generated_at": 1796744437.077244,
- "count": 355,
+ "generated_at": 1796780550.4600658,
+ "count": 363,
  "items": [
+  {
+   "id": "01bed1aa1f3c2221",
+   "source": "TechCrunch",
+   "title": "Nvidia keeps finding out about chip diversion from journalists",
+   "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+   "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+   "published_at": 1796744860.0,
+   "published_bj": "2026-12-08 23:47"
+  },
+  {
+   "id": "54b6ddd02efa3a55",
+   "source": "TechCrunch",
+   "title": "Roblox brings its AI game-creation tool Build to the US",
+   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
+   "published_at": 1796744468.0,
+   "published_bj": "2026-12-08 23:41"
+  },
+  {
+   "id": "ead7525dd49186ba",
+   "source": "IT之家",
+   "title": "又一关键特性补齐：华为鸿蒙 HarmonyOS 7.0.0.130 版本新增“通过蓝牙共享网络”功能",
+   "url": "https://www.ithome.com/1/038/946.htm",
+   "summary": "IT之家 12 月 8 日消息，据华为官方团队“MateP 手机软件维护”披露，Mate XTs 非凡大师、Mate X7 系列、Mate 80 系列、Pura X Max 系列、Pura 90 系列机型 HarmonyOS 7.0.0.130 版本升级不限量开放，新增 AI 快捷栏等功能。 ▲ IT之家开箱：华为 Mate 80 Pro Max 风驰版图赏 IT之家在实测过程中发现，新版本又补齐了一项关键特性 —— 新增“通过蓝牙共享网络”功能 。 该功能支持手机与其他设备在无 Wi‑Fi 或有线连接情况下共享互联网连接， 只需双方开启蓝牙、完成配对，并在热点设备上启用“通过蓝牙共享网络”即",
+   "published_at": 1796744465.0,
+   "published_bj": "2026-12-08 23:41"
+  },
   {
    "id": "9ff6231c5f00d615",
    "source": "InfoQ中文",
@@ -11,6 +38,24 @@
    "summary": "点击查看原文>",
    "published_at": 1796744267.0,
    "published_bj": "2026-12-08 23:37"
+  },
+  {
+   "id": "ce7746e5ea99af74",
+   "source": "IT之家",
+   "title": "Suno 支持 YouTube 限制 AI 音乐参与 Premium 订阅分成，引发用户强烈不满",
+   "url": "https://www.ithome.com/1/038/945.htm",
+   "summary": "IT之家 12 月 8 日消息，据外媒 TechRadar 报道，AI 音乐创作平台 Suno 最近公开支持 YouTube 限制 AI 生成音乐参与 Premium 订阅收入分成， 引发大量用户不满 ， 部分用户甚至威胁停止使用 Suno 。 据IT之家此前报道 ，YouTube 本月通过官方博客宣布，完全由 AI 生成的音乐将无法获得 YouTube Premium 订阅收入分成，上传这些歌曲的用户也因此无法从中获利。 随后 Suno 首席产品官 Jack Brody 等高管表示 ，公司认同 YouTube 新政策的初衷，称音乐盈利模式应该以奖励人类的艺术才华和创造力为核心。音乐的盈利能力",
+   "published_at": 1796743998.0,
+   "published_bj": "2026-12-08 23:33"
+  },
+  {
+   "id": "b3cda8a37b21819e",
+   "source": "IT之家",
+   "title": "400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周",
+   "url": "https://www.ithome.com/1/038/944.htm",
+   "summary": "北京时间 12 月 8 日消息，美国印第安纳州霍巴特一处亚马逊数据中心需要五台变压器，为配套变电站供电。但每趟运输的车辆和设备总重约 80 万磅，合 400 美制短吨、约 363 吨，是美国一辆合法卡车 8 万磅总重上限的十倍。州交通部门对沿途桥梁的承重能力提出疑虑，原定 11 月中旬开始的运输因此推迟。 变压器用于调整电压，让电网输送的电力适合数据中心及配套设施使用。据《芝加哥论坛报》报道，五台设备原计划从公用事业公司 NIPSCO 在瓦尔帕莱索的铁路支线卸下，分五批运往霍巴特工地，每批预计占用道路 4 至 6 小时。 波特县委员会 10 月 27 日有条件批准了一份道路使用协议，要求 NI",
+   "published_at": 1796743929.0,
+   "published_bj": "2026-12-08 23:32"
   },
   {
    "id": "2c379a2c4fa30dd3",
@@ -319,6 +364,15 @@
    "published_bj": "2026-12-08 22:34"
   },
   {
+   "id": "488f595a9e1e98dc",
+   "source": "IT之家",
+   "title": "Steam 周销榜：《战锤 40K：战争黎明 4》登顶，《GTA 5》依然在榜",
+   "url": "https://www.ithome.com/1/038/924.htm",
+   "summary": "IT之家 12 月 8 日消息，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 1 日 - 2026 年 12 月 8 日，剔除免费游戏）。 本周，新发售的《战锤 40K：战争黎明 4》反超上周冠军《赛博朋克 2077》登顶全球榜首，PvPvE 射击新作《HUNGER》首次上榜即跻身前六。 全球榜单： 《战锤 40K：战争黎明 4》 《赛博朋克 2077》 《荒野大镖客：救赎 2》 《勇者斗恶龙怪物仙境 4 枯木国的碧安卡与芙萝拉》 《EA SPORTS FC 27》 《HUNGER》 《战锤 40K：暗潮》 《GTA 5 增强版》 《泥土小镇》（Dirt Town）",
+   "published_at": 1796740384.0,
+   "published_bj": "2026-12-08 22:33"
+  },
+  {
    "id": "4bf8380c4591fe2c",
    "source": "cnBeta",
    "title": "微软改进Windows 11睡眠机制：笔记本电脑唤醒更快 同时减少电池无谓消耗",
@@ -370,6 +424,15 @@
    "url": "https://www.solidot.org/story?sid=86115",
    "summary": "曾经多次泄露军事机密的《战争雷霆》论坛宣布关闭。《战争雷霆》开发商 Gaijin Entertainment 称，在线环境始终在变，在游戏开发早期专门的论坛是玩家在网上进行交流的主要方式。最近几年情况发生了变化，官方论坛正逐渐被更快捷的网络交流方式所取代。现在是时候做出改变了。它宣布用 Discord 取代论坛进行游戏讨论。从 12 月 28 日起，《战争雷霆》官方论坛将转为只读模式；2 月 8 日之后论坛将彻底关闭，届时所有数据包括帖子、评论和私信都将被删除。",
    "published_at": 1796739906.0,
+   "published_bj": "2026-12-08 22:25"
+  },
+  {
+   "id": "2993f84210d9cc69",
+   "source": "Hacker News",
+   "title": "Ask HN: I'm burned out",
+   "url": "https://news.ycombinator.com/item?id=50808749",
+   "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't k",
+   "published_at": 1796739902.0,
    "published_bj": "2026-12-08 22:25"
   },
   {
@@ -479,6 +542,15 @@
    "summary": "IT之家 12 月 8 日消息，比亚迪集团-品牌及公关处总经理李云飞昨日发文， 介绍了比亚迪社保缴纳情况 。 比亚迪为现有百万员工（含产线操作工）全员缴纳五险一金，根据内部薪酬数据统计， 2025 年比亚迪为员工缴纳社会保险费超过 200 亿元 ，其中基本养老保险超 130 亿元。公司此举也受到了国家税务总局的高度认可！可以说，社保才是打工人最硬的底气！ IT之家注意到，比亚迪股份有限公司执行副总裁何志奇今日发文，谈及了“比亚迪去年为员工缴纳社保超 200 亿”这一话题： 企业发展的根，是人 。百万员工，从一线产线伙伴到研发、职能同事，全员足额缴纳五险一金，是百万个家庭养老、医疗的托底。 我们",
    "published_at": 1796738548.0,
    "published_bj": "2026-12-08 22:02"
+  },
+  {
+   "id": "7ae979f21ef1b2dc",
+   "source": "Hacker News",
+   "title": "Every infra tool eventually hosts a Minecraft server",
+   "url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+   "summary": "Article URL: https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/ Comments URL: https://news.ycombinator.com/item?id=50808399 Points: 57 # Comments: 9",
+   "published_at": 1796738493.0,
+   "published_bj": "2026-12-08 22:01"
   },
   {
    "id": "68a88d824a936bf3",
