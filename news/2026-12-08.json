@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
- "generated_at": 1796819051.1815603,
- "count": 363,
+ "generated_at": 1796826284.697353,
+ "count": 364,
  "items": [
   {
    "id": "01bed1aa1f3c2221",
@@ -919,6 +919,15 @@
    "url": "https://www.ithome.com/1/038/863.htm",
    "summary": "IT之家 12 月 8 日消息，OpenAI 正在调整 ChatGPT 的回复方式，修复此前因“减少用户姓名使用频率”而出现的矫枉过正问题。 OpenAI 开发者 Justin Bleuel 今日在 X 上发文称，公司正在逐步推出一项修复，让 ChatGPT 能够在对话中重新自然地使用用户姓名。 今年 9 月，有部分用户抱怨，ChatGPT 几乎每次回复都会在开头称呼他们的名字，显得有些刻意。OpenAI 随后要求模型尽量避免使用用户姓名，但调整后的效果似乎走向了另一个极端。 11 月下旬 GPT-6.2 发布后，有 X 用户反映，即使 ChatGPT 已经记住自己的姓名和偏好设置，在连续进行",
    "published_at": 1796730211.0,
+   "published_bj": "2026-12-08 19:43"
+  },
+  {
+   "id": "a47c393f195c1a59",
+   "source": "Hacker News",
+   "title": "Local LLM development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "summary": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 425 # Comments: 371",
+   "published_at": 1796730209.0,
    "published_bj": "2026-12-08 19:43"
   },
   {

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-09",
- "generated_at": 1796819051.1766732,
- "count": 245,
+ "generated_at": 1796826284.692973,
+ "count": 281,
  "items": [
   {
    "id": "60f8d4733d28a575",
@@ -31,6 +31,24 @@
    "published_bj": "2026-12-09 23:00"
   },
   {
+   "id": "a64b842b693a5f5e",
+   "source": "IT之家",
+   "title": "HTC 宣布 12 月 31 日关闭官方 BL 解锁服务，15 岁的 HTCdev 将停止运营",
+   "url": "https://www.ithome.com/1/039/529.htm",
+   "summary": "IT之家 12 月 9 日消息，HTC（宏达国际电子）宣布将于 2026 年 12 月 31 日正式关闭 HTCdev 官方服务，结束这项已经运营约 15 年的开发者平台服务。其中，备受 Android 爱好者关注的官方 Bootloader 解锁功能也将随之停止。 HTC 在 HTCdev 官网发布的通知中确认，平台将于上述日期停止运营，但没有说明关闭原因，也未公布替代服务方案。 HTCdev 于 2011 年 8 月上线，推出时正值 HTC 智能手机业务处于重要发展阶段，Android 第三方 ROM 开发生态也较为活跃。该平台曾向开发者提供内核源码、二进制文件以及 OpenSense S",
+   "published_at": 1796825737.0,
+   "published_bj": "2026-12-09 22:15"
+  },
+  {
+   "id": "08820a72ae9550b8",
+   "source": "IT之家",
+   "title": "谷歌推出企业版 Gemini 智能体：支持 OpenAI、Anthropic 模型，可自动选择底层 AI",
+   "url": "https://www.ithome.com/1/039/527.htm",
+   "summary": "IT之家 12 月 9 日消息，谷歌面向企业用户推出的 Gemini 智能体于当地时间 12 月 9 日在全球正式推出。除了可以使用谷歌模型，用户还可以调用 OpenAI 和 Anthropic 的模型。 Gemini 智能体于今年 10 月首次公布，它可以在云端处理多步骤任务，员工合上笔记本电脑后，智能体仍会在云端继续工作。谷歌将该智能体直接嵌入 Workspace（谷歌的办公协作套件，包括 Gmail、文档、表格等应用）。该智能体还能连接 Microsoft 365、Salesforce、Slack 等企业软件。 模型方面，OpenAI 模型将从下周开始以预览形式提供。同时可用的还有谷歌自",
+   "published_at": 1796825292.0,
+   "published_bj": "2026-12-09 22:08"
+  },
+  {
    "id": "4db2ade9ae6fb8b3",
    "source": "InfoQ中文",
    "title": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
@@ -49,6 +67,33 @@
    "published_bj": "2026-12-09 22:07"
   },
   {
+   "id": "92bd7cd6ff0a26b2",
+   "source": "IT之家",
+   "title": "被微软 XBOX 剥离五个月后，《午夜以南》游戏 IP 将由奥巴马夫妇的公司改编为电视剧",
+   "url": "https://www.ithome.com/1/039/526.htm",
+   "summary": "IT之家 12 月 9 日消息，在被微软 XBOX 剥离五个月后，Compulsion Games 于 12 月 9 日在 X 宣布， 《午夜以南》将改编为电视剧 。 此次改编的合作方有两家， 一家是奥巴马夫妇的制片公司 Higher Ground ，另一家 Undisputed Cinema 由导演 Gina Prince-Bythewood 与 Reggie Rock Bythewood 合办；导演 Prince-Bythewood 与编剧 Greg Rucka 共同担任本片的执行制片。 《午夜以南》改编电视剧的导演与编剧此前早有合作： 导演 Prince-Bythewood 曾执导过《永",
+   "published_at": 1796824977.0,
+   "published_bj": "2026-12-09 22:02"
+  },
+  {
+   "id": "9d32688ceeb0effb",
+   "source": "IT之家",
+   "title": "华擎 Z790 主板 BIOS 更新微码至 0x138：为英特尔 Raptor Lake Next-S 新处理器提供优化支持",
+   "url": "https://www.ithome.com/1/039/525.htm",
+   "summary": "IT之家 12 月 9 日消息，华擎（ASRock）昨日为旗下 Z790 Pro RS 和 Z790 Pro RS WiFi 主板推出了新版 BIOS，更新 CPU 微码至 0x138，并提供了对“即将推出的处理器”的优化支持。 很显然，此次更新与英特尔即将推出的 Raptor Lake Next-S 桌面处理器有关，意味着部分现有 LGA 1700 主板将继续支持新款处理器。 根据华擎官网公布的信息，Z790 Pro RS 主板的新 BIOS 版本为 20.03，Z790 Pro RS WiFi 主板对应版本为 18.03，两个版本均于当地时间 12 月 8 日发布。更新内容包括升级 CPU",
+   "published_at": 1796824970.0,
+   "published_bj": "2026-12-09 22:02"
+  },
+  {
+   "id": "22a3a23dd1b09ae6",
+   "source": "IT之家",
+   "title": "近 70 部电影定档：2026 年贺岁档票房破 5 亿，《复仇者联盟 5》《泥面人》《魔法秘境》暂列前三",
+   "url": "https://www.ithome.com/1/039/524.htm",
+   "summary": "IT之家 12 月 9 日消息，据猫眼专业版数据，2026 年贺岁档（11 月 27 日-12 月 31 日）总票房破 5 亿元， 《复仇者联盟 5》《泥面人》《魔法秘境》暂列贺岁档票房榜前三位 。 截至目前， 2026 年贺岁档有近 70 部新片定档 ，档期观影人次超千万，放映场次超 635 万场。IT之家注意到， 2026 年度电影总票房也已突破 327 亿元 。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！",
+   "published_at": 1796824831.0,
+   "published_bj": "2026-12-09 22:00"
+  },
+  {
    "id": "cf3df3904cfeba49",
    "source": "InfoQ中文",
    "title": "DigitalOcean MicroVM 正式可用：通过隔离、可恢复的虚拟机简化智能体工作流",
@@ -58,6 +103,159 @@
    "published_bj": "2026-12-09 22:00"
   },
   {
+   "id": "9520dc81d7d02b10",
+   "source": "TechCrunch",
+   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+   "published_at": 1796824800.0,
+   "published_bj": "2026-12-09 22:00"
+  },
+  {
+   "id": "324239231f43d0de",
+   "source": "TechCrunch",
+   "title": "Rivian’s answer to Tesla FSD unlocks an investment from Uber",
+   "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+   "summary": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their hands off the wheel as their vehicle navigates city streets and highways.",
+   "published_at": 1796824800.0,
+   "published_bj": "2026-12-09 22:00"
+  },
+  {
+   "id": "0f7e7f739025c622",
+   "source": "IT之家",
+   "title": "法拉第未来申请纳斯达克听证会：12 月 15 日审议最高 80 合 1 反向拆股，贾跃亭工资按加州最低标准执行",
+   "url": "https://www.ithome.com/1/039/521.htm",
+   "summary": "IT之家 12 月 9 日消息，法拉第未来刚刚发布公告，回应纳斯达克退市通知，并披露了申请听证会、恢复上市合规及业务战略调整等最新进展。 FF 表示，恢复纳斯达克持续上市标准合规是当前首要任务，正在推进相关计划，并认为能够按照计划执行。 据介绍，公司已在 12 月 7 日截止日期前向纳斯达克听证委员会提交听证申请。在听证委员会作出决定之前，公司的普通股将继续在纳斯达克交易。收到退市通知本身并不意味着股票交易立即停止。 此前，法拉第未来于 11 月 30 日收到纳斯达克上市资格部门通知。由于公司普通股收盘买入价连续 30 个交易日低于每股 1 美元，不符合纳斯达克上市规则 5550 (a)(2)",
+   "published_at": 1796823466.0,
+   "published_bj": "2026-12-09 21:37"
+  },
+  {
+   "id": "110d93c36071cefd",
+   "source": "IT之家",
+   "title": "张雪考虑两三年内聘请 CEO 或 COO：自己专注产品，目标年产百万台摩托车",
+   "url": "https://www.ithome.com/1/039/520.htm",
+   "summary": "IT之家 12 月 9 日消息，张雪机车创始人张雪 12 月 8 日现身广东佛山顺德美的空调总部大楼，出席张雪机车和美的合作签约仪式。 据第一财经日报报道，张雪在接受采访时表示，张雪机车的摩托车从累计产量达 10 万台到 未来四年后要年产 100 万台 ，最大瓶颈在自己的系统管理能力，他最想向美的集团董事长兼总裁方洪波请教的是公司治理的方法。 张雪说：“可能是老板本身的能力。因为在十万台体量的时候，我完全可以驾驭，但是当百万台的时候（就难说）。刚才我问美的有多少人，说有二十万人，把我吓死了。 我管两千人都累死了 。” 张雪认为，自己需要突破的天花板是系统管理能力。“我计划去挖一个牛逼（厉害）的",
+   "published_at": 1796823262.0,
+   "published_bj": "2026-12-09 21:34"
+  },
+  {
+   "id": "cae5d9946d8ff2bb",
+   "source": "IT之家",
+   "title": "中国科学院报告研判 123 个科学研究前沿：AI 成为贯穿性主题",
+   "url": "https://www.ithome.com/1/039/519.htm",
+   "summary": "IT之家 12 月 9 日消息，据新华社，《2026 研究前沿》与《2026 研究前沿热度指数》今日在京发布。该报告由中国科学院科技战略咨询研究院、中国科学院文献情报中心与科睿唯安联合完成，今年是双方连续第 13 年合作发布该系列报告。 报告从科睿唯安 ESI 数据库的 14337 个研究前沿中，遴选出 110 个热点前沿与 13 个新兴前沿，合计 123 个，覆盖 11 个大学科领域，整体呈现出人工智能赋能科学研究、健康领域精准化、能源领域绿色化、观测设施大型化以及治理方式计算化等特点。 具体来看，报告覆盖农业科学、植物学和动物学，生态与环境科学，地球科学，临床医学，生物科学，化学与材料科学",
+   "published_at": 1796822956.0,
+   "published_bj": "2026-12-09 21:29"
+  },
+  {
+   "id": "017873f1a83b75c3",
+   "source": "cnBeta",
+   "title": "微星再陷安全风波：会员系统疑遭未经授权访问 有用户称账户出现来自俄罗斯的异常登录",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590070.htm",
+   "summary": "台湾个人电脑硬件厂商微星（MSI）正再度面临网络安全问题。该公司已证实，其会员服务系统出现可疑活动，可能涉及客户数据，目前正就潜在安全漏洞展开调查。至少有一名微星账户持有人报告称，其账户出现了来自俄罗斯的未经授权登录。 阅读全文",
+   "published_at": 1796822464.0,
+   "published_bj": "2026-12-09 21:21"
+  },
+  {
+   "id": "97608da3370d7eb7",
+   "source": "IT之家",
+   "title": "IBM 与亚马逊 AWS 官宣联手：帮助企业部署 AI 智能体，应对量子风险",
+   "url": "https://www.ithome.com/1/039/517.htm",
+   "summary": "IT之家 12 月 9 日消息，IBM 公司今日发布公告，宣布与亚马逊 AWS 成立 IBM AWS 转型团队（IATG）， 助力企业规模化部署经认证的 AI 智能体并应对量子风险 。 该团队整合了经 IBM 认证的 AI 智能体、核心系统现代化、面向受监管行业的 AI 驱动业务流程，以及由前置部署的工程单元提供的 IBM 后量子密码（PQC）服务。 IBM 官方表示，各组织正在投入 AI 转型，但其关键业务数据和上下文仍大量存在于支撑业务的核心应用中，与需要这些数据的 AI 系统相隔离。当组织将这些数据与 AI 系统连接起来时，他们不仅必须考虑如何当前保障其安全， 还必须考虑如何防范未来可能",
+   "published_at": 1796822412.0,
+   "published_bj": "2026-12-09 21:20"
+  },
+  {
+   "id": "bc42ec4853db3613",
+   "source": "IT之家",
+   "title": "大疆云台新品 12 月 17 日发布",
+   "url": "https://www.ithome.com/1/039/516.htm",
+   "summary": "IT之家 12 月 9 日消息，大疆 DJI 云台新品预热，确认将于 12 月 17 日 20:00 发布，slogan 为“好上手，跟拍更拿手”。 IT之家届时将为大家带来详细报道，敬请期待。 相关阅读： 《 消息称大疆 12 月中下旬或迎来第二波涨价，涉运动相机和无人机 》",
+   "published_at": 1796822177.0,
+   "published_bj": "2026-12-09 21:16"
+  },
+  {
+   "id": "3f0840793df372d9",
+   "source": "cnBeta",
+   "title": "英国的社交媒体禁令可能波及150个网站 其中包括YouTube、Twitch和Discord",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590068.htm",
+   "summary": "英国拟于2027年5月26日起，对16岁以下未成年人实施迄今最严格的社交媒体禁令。根据英国政府公布的规则，Facebook、X、Instagram、Reddit、Snapchat、TikTok、Threads、YouTube和Twitch等主流平台预计都将受到限制，而Discord和Pinterest也将被纳入禁令范围，尽管澳大利亚此前的类似措施曾对这两项服务予以豁免。 阅读全文",
+   "published_at": 1796822040.0,
+   "published_bj": "2026-12-09 21:14"
+  },
+  {
+   "id": "a0569e50f14a5b39",
+   "source": "cnBeta",
+   "title": "TikTok成为澳大利亚16岁以下社交媒体禁令实施以来首家被罚款的公司",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590066.htm",
+   "summary": "TikTok成为澳大利亚16岁以下社交媒体禁令实施以来首家被罚款的公司。澳大利亚网络安全监管机构eSafety指控TikTok未按要求提交文件，这些文件是调查其是否采取足够措施阻止未成年人使用平台所需。该公司被处以36.4万澳元罚款，约合18.4万英镑或23.98万美元。 阅读全文",
+   "published_at": 1796821970.0,
+   "published_bj": "2026-12-09 21:12"
+  },
+  {
+   "id": "b0bf5070330af1d7",
+   "source": "IT之家",
+   "title": "微软前员工普卢默谈《扫雷》等 Windows 经典游戏设计初衷：教用户如何点鼠标右键",
+   "url": "https://www.ithome.com/1/039/515.htm",
+   "summary": "IT之家 12 月 9 日消息，微软前员工、Windows 任务管理器开发者大卫 · 普卢默昨天在 X 平台透露，当年 Windows 系统内置的每一款游戏，其实都有开发者的小巧思。 普卢默表示， 《扫雷》的设计初衷是“教会你的妈妈如何点鼠标右键” ；《纸牌》游戏实际上是想教用户如何拖动鼠标。 IT之家注意到，《红心大战》的真正目的是展示 Windows for Workgroups 网络功能。IT之家了解到，本作最早于 1992 年随 Windows for Workgroups 3.11 一同推出。这是 Windows 3.1 的网络功能升级版本，《红心大战》展示了其中的 NetDDE 协",
+   "published_at": 1796821912.0,
+   "published_bj": "2026-12-09 21:11"
+  },
+  {
+   "id": "82b6737a01a9adc1",
+   "source": "cnBeta",
+   "title": "Google量子计算机将进驻麻省理工学院校园",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590064.htm",
+   "summary": "Google量子AI部门12月9日宣布，与麻省理工学院达成其首个商业化的现场部署量子计算协议。根据这项多年期协议，麻省理工学院将首次购买一台先进商业量子计算系统的专用现场使用权。该系统将由Google量子AI负责建设、部署、运营和持续支持，安装于麻省理工学院位于马萨诸塞州剑桥市的新建量子系统实验室，安装工作将于明年启动。 阅读全文",
+   "published_at": 1796821900.0,
+   "published_bj": "2026-12-09 21:11"
+  },
+  {
+   "id": "ac21267dc096cb16",
+   "source": "IT之家",
+   "title": "消息称华为星芒 OSTA O1 Pro 手机销量破万，首发价 5499 元起",
+   "url": "https://www.ithome.com/1/039/514.htm",
+   "summary": "IT之家 12 月 9 日消息，长期关注国内手机市场份额的博主 @RD观测 今日曝光了华为子品牌星芒手机的销量最新数据： 截至 2026 W48（11.23-11.29）子系 SO-OSTA OSTA O1 Pro 约 1.24 万 参考IT之家此前报道， 华为全新子品牌星芒于 11 月 20 日发布首款机型 OSTA O1 Pro ，12GB+256GB 版本首发价 5499 元，顶配 16GB+1TB 首发 8799 元。 新机提供星芒紫、星云白、星空黑三款配色；配备一块 6.39 英寸 16:9.5 比例 1.5K LTPS 直屏；后置 200Mp 1/1.28\" RYYB 主摄 + 5",
+   "published_at": 1796821789.0,
+   "published_bj": "2026-12-09 21:09"
+  },
+  {
+   "id": "b8d612b20342d97c",
+   "source": "cnBeta",
+   "title": "新研究改写全球最富稀土矿床之一的两亿年地质史",
+   "url": "https://www.cnbeta.com.tw/articles/science/1590062.htm",
+   "summary": "澳大利亚科学家对全球最富稀土矿床之一的研究提出，该矿床的形成可能源于二十多亿年前古大陆的裂解，而非此前认为的深部地幔热柱活动。这一发现挑战了长期以来的地质成因解释，也可能为寻找被忽视的稀土资源提供新线索。 阅读全文",
+   "published_at": 1796821773.0,
+   "published_bj": "2026-12-09 21:09"
+  },
+  {
+   "id": "d5fb876f098e3c86",
+   "source": "IT之家",
+   "title": "谷歌最新研究：13 台量子计算机协同计算，理论上 21 秒即可破解比特币私钥",
+   "url": "https://www.ithome.com/1/039/513.htm",
+   "summary": "IT之家 12 月 9 日消息，谷歌量子 AI 团队于当地时间 12 月 8 日发布的一篇研究论文显示，通过量子网络连接 13 台容错量子计算机，理论上可以将破解比特币所使用的椭圆曲线私钥的时间缩短至约 21 秒。 研究人员估算，这一方案能够将比特币交易确认前遭遇量子攻击的成功概率从 61.4% 提高至 96.6%。 这篇题为《Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies》（在多数加密货币区块时间内攻击椭圆曲线密码学）论文的作者包括谷歌量子人工智能团队",
+   "published_at": 1796821757.0,
+   "published_bj": "2026-12-09 21:09"
+  },
+  {
+   "id": "0f1e511e7dc8f417",
+   "source": "cnBeta",
+   "title": "全球干旱正日益同步发生 科学家警告粮食与水资源风险正在上升",
+   "url": "https://www.cnbeta.com.tw/articles/science/1590060.htm",
+   "summary": "一项新研究显示，自2000年以来，严重干旱正越来越多地在多个相距遥远、但气候上相互关联的地区同时发生。这种“全球同步干旱”可能削弱各国通过国际贸易弥补粮食减产的能力，进而推高粮价、加剧水资源紧张，并威胁生态系统与经济稳定。 阅读全文",
+   "published_at": 1796821667.0,
+   "published_bj": "2026-12-09 21:07"
+  },
+  {
+   "id": "397e8611845086f5",
+   "source": "cnBeta",
+   "title": "苹果就欧盟20亿美元音乐流媒体罚款案出庭上诉",
+   "url": "https://www.cnbeta.com.tw/articles/music/1590058.htm",
+   "summary": "苹果就欧盟20亿美元音乐流媒体罚款案出庭上诉，称未对用户或竞争对手造成可信损害，罚款过于严苛。这场围绕App Store规则与音乐流媒体市场主导地位的诉讼，已持续约八年，法院预计将在未来作出裁决。 阅读全文",
+   "published_at": 1796821376.0,
+   "published_bj": "2026-12-09 21:02"
+  },
+  {
    "id": "ce473b68c153bc15",
    "source": "InfoQ中文",
    "title": "从 XCTest 迁到 Swift Testing：1 万个测试，Depop 让 AI 跑流程，脚本做转换",
@@ -65,6 +263,123 @@
    "summary": "点击查看原文>",
    "published_at": 1796821200.0,
    "published_bj": "2026-12-09 21:00"
+  },
+  {
+   "id": "8cde2602241185c5",
+   "source": "IT之家",
+   "title": "工业母机搬上书桌：国产桌面五轴机床降至万元级，精度达 0.01 毫米",
+   "url": "https://www.ithome.com/1/039/512.htm",
+   "summary": "IT之家 12 月 9 日消息，机床被称作工业母机，是制造机器的机器；而高端五轴数控机床，被誉为工业皇冠上的明珠。随着系统集成升级，五轴数控机床已经能被压缩到桌面级，且成本大幅下行。 据央视财经今日报道，传统工业级五轴数控机床单价普遍在数十万至上百万元，对供电、地基和厂房空间均有严格要求。桌面机型将加工能力压缩至工作台尺度，国内主流消费级五轴产品售价集中在四万至六万元，部分入门级三轴或四轴桌面 CNC 机型已降至万元左右。 价格下降并未以加工能力的完全牺牲为代价。当前国产桌面五轴机型普遍配备 1.5kW 高速主轴与自动换刀系统，重复定位精度可达 0.01 毫米，并融合了探针自动找正与 AI 辅",
+   "published_at": 1796821167.0,
+   "published_bj": "2026-12-09 20:59"
+  },
+  {
+   "id": "3ff2953255e0ad12",
+   "source": "IT之家",
+   "title": "策略游戏《罗马帝国》时隔近 20 年迎来正统续作，2027 年发售",
+   "url": "https://www.ithome.com/1/039/510.htm",
+   "summary": "IT之家 12 月 9 日消息，《罗马帝国》(Imperium Romanum) 是一款 2008 年发行的策略游戏。其原计划中的续作于同年公布，但那部作品最终选择了《Grand Ages: Rome》这个名字。 而在 2026 年，原版《罗马帝国》的发行方和 IP 拥有者 Kalypso 宣布复兴这一经典 IP： 由 Glinda 开发的《罗马帝国 II》将于 2027 年正式上市 。 《罗马帝国 II》以古罗马崛起至鼎盛时期为背景，是一款融合战术战斗元素的历史城市建设游戏。玩家将掌控一座城市的发展，把它从小小的聚落建设成繁荣的地中海大都市。 IT之家了解到，该作游戏内容涵盖 6 大家族、1",
+   "published_at": 1796820989.0,
+   "published_bj": "2026-12-09 20:56"
+  },
+  {
+   "id": "3d7a998e3bd2959b",
+   "source": "IT之家",
+   "title": "世界首创：15 国心外科专家到华科大取经，像削菠萝一样切心脏，不停跳、不开胸",
+   "url": "https://www.ithome.com/1/039/509.htm",
+   "summary": "IT之家 12 月 9 日消息，华中科技大学今日发文，华中科技大学同济医学院附属同济医院团队研发世界首创技术，颠覆了 66 年的传统术式。 11 月 29 日，第 32 届全俄心血管外科医生大会现场，莫斯科的巴库列夫国家心血管外科中心报告厅内，同济医院心脏大血管外科副主任医师李睿分享了一套用于治疗肥厚型心肌病的创新术式 ——“ 经心尖心脏不停跳室间隔心肌切除术 ”（俗称“心肌旋切术”）。 肥厚型心肌病（以下简称“肥心病”）是一种遗传性心脏病，是青少年和运动员猝死的主要诱因，全球患者超过 2000 万，我国保守估计在 300 万至 700 万之间。患者心脏会随着年龄“增肥”，到了青春期或成年早期",
+   "published_at": 1796820718.0,
+   "published_bj": "2026-12-09 20:51"
+  },
+  {
+   "id": "7eb584b738e7825d",
+   "source": "IT之家",
+   "title": "都是戏别当真：中核集团谈挖穿地球项目可行性，《流浪地球》导演郭帆连发三个“别”",
+   "url": "https://www.ithome.com/1/039/508.htm",
+   "summary": "IT之家 12 月 9 日消息，国产科幻大片《流浪地球》官方微博今日发布了《流浪地球 3》首支片段 ——「蚂蚁」，为第三部的故事带来更多关键线索。预告里，直插地心的发动机成功刷屏出圈。 中核集团官方微博今日也发文，参与了“挖穿地球项目可行性研究”话题的讨论： 《流浪地球 3》刚发的“蚂蚁”片段里，南极冰原上那个地心发动机的巨大入口，像把雪原撕开一道机械深渊，层层钢铁直直往地心扎下去。看完脑子里又冒出那个老问题：现实里，咱们到底能不能把地球挖穿？ 先看个数：地球半径约 6371 公里， 人类最深井才 12 公里出头 ，连地球半径的千分之二都不到 —— 相当于苹果皮都没削透。越往下越热越压，万米井",
+   "published_at": 1796820625.0,
+   "published_bj": "2026-12-09 20:50"
+  },
+  {
+   "id": "6b14c0c52258bffa",
+   "source": "IT之家",
+   "title": "群联 11 月营收创同期新高，2027 年 AI 与服务器相关需求依旧强劲",
+   "url": "https://www.ithome.com/1/039/507.htm",
+   "summary": "IT之家 12 月 9 日消息，群联近日公布 11 月合并营收 302.16 亿新台币 （IT之家注：现汇率约合 61.07 亿元人民币） ，环比减少 4.17%，同比增长 330.32%，创同期新高。 群联累计 2026 年 1-11 月合并营收 2,566.77 亿新台币 （现汇率约合 518.74 亿元人民币） ，同比增长 301.36%，创下历年同期新高。 群联 CEO 潘健成表示， 2027 年 AI 与服务器相关需求依旧强劲 ， 企业级 SSD 相关需求依旧供不应求 。 此外，群联将把握零售市场相对低迷的时机，根据客户需求与市场状况，在适当时点审慎提升库存水位，提前做好供应链准备，",
+   "published_at": 1796820220.0,
+   "published_bj": "2026-12-09 20:43"
+  },
+  {
+   "id": "9d11887793dc7fc1",
+   "source": "IT之家",
+   "title": "华擎幻影电竞显示器上新：34\" 1500R WQHD 200Hz 双模、27\" QHD 240Hz",
+   "url": "https://www.ithome.com/1/039/505.htm",
+   "summary": "IT之家 12 月 9 日消息，华擎 (ASRock) 今日宣布推出三款幻影电竞 (Phantom Gaming) 系列显示器新品，分别为 PG34QSR、PG27QSH 与 PG27QSL。 ▲ PG34QSR PG34QSR 采用 34\" 1500R VA 面板，支持 WQHD 200Hz / WHD 400Hz 双模切换，亮度 450nits， 获得 VESA DisplayHDR 400 认证 ，色域 90% DCI-P3，集成 2 个 2W 扬声器。 ▲ PG27QSH PG27QSH 与 PG27QSL 则均采用 27\" QHD 240Hz IPS 面板，亮度 350nits，色域",
+   "published_at": 1796820017.0,
+   "published_bj": "2026-12-09 20:40"
+  },
+  {
+   "id": "1d40eafe8b4e5d75",
+   "source": "IT之家",
+   "title": "事关每家电费：电能表计量智慧管理工作指南发布，要求建立唯一电子档案和追溯管理",
+   "url": "https://www.ithome.com/1/039/504.htm",
+   "summary": "IT之家 12 月 9 日消息，据央视新闻今日报道，市场监管总局印发《电能表计量智慧管理工作指南》，为供电企业开展电表计量智慧管理、各地市场监管部门实施智慧监管提供工作指引，从基本信息、属地管理、用量分析、状态预警、问题销号等五个维度，建立生产、检定、管理、使用的“五维四级”责任体系， 推动电表计量管理向“事前预防、动态管控、闭环处置”转变 。 电表计量准不准直接关系每家每户的电费。它是列入《实施强制管理的计量器具目录》的工作计量器具，监管方式为型式批准和强制检定。近年来，随着物联网、大数据、人工智能等技术发展，电能表加快向智能化、数字化演进，也为远程监管、预警防控提供了条件。 《指南》明确，",
+   "published_at": 1796819770.0,
+   "published_bj": "2026-12-09 20:36"
+  },
+  {
+   "id": "e02db77b99368aed",
+   "source": "Hacker News",
+   "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+   "url": "https://arxiv.org/abs/2612.13694",
+   "summary": "Article URL: https://arxiv.org/abs/2612.13694 Comments URL: https://news.ycombinator.com/item?id=50821821 Points: 16 # Comments: 5",
+   "published_at": 1796819653.0,
+   "published_bj": "2026-12-09 20:34"
+  },
+  {
+   "id": "08a80e54c78f04b0",
+   "source": "IT之家",
+   "title": "原地踏步？消息称三星 Galaxy Z Flip9 小折叠仍使用 1000 万像素前摄",
+   "url": "https://www.ithome.com/1/039/503.htm",
+   "summary": "IT之家 12 月 9 日消息，据科技媒体 SammyGuru 报道，三星正在为即将推出的 Galaxy Z Flip9 小折叠手机测试 1000 万像素前置摄像头。目前其他技术细节尚不清楚，但摄像头的像素数似乎没有变化。 IT之家注意到，三星从 2020 年的初代 Galaxy Z Flip 发布以来，就一直为小折叠机型采用 10MP 前摄。Galaxy Z Flip 8 更换了传感器、改进了图像拍摄技术，但多年来摄像头分辨率始终没有改变。 不过，小折叠手机还有折叠后的形态。用户可以使用后置摄像头自拍、录像。因此三星可能觉得，继续使用 10MP CMOS 不会对用户造成太大影响。 至于其他摄",
+   "published_at": 1796819543.0,
+   "published_bj": "2026-12-09 20:32"
+  },
+  {
+   "id": "160e4af25a75e2b8",
+   "source": "IT之家",
+   "title": "小鹏集团副总裁于涛回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常",
+   "url": "https://www.ithome.com/1/039/502.htm",
+   "summary": "IT之家 12 月 9 日消息，小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日发文回应了 BIS 新规对于小鹏的影响： 图灵 AI 芯片强大的端侧算力是 AI 大模型实现本地化部署 ，在复杂多变的物理世界场景中输出可靠决策的基石。 小鹏率先建立了行业领先的芯片研发设计能力，不仅在芯片设计阶段就充分考虑了合规要求，并且能够根据监管规则动态调整。我们早在一年多前就推进了相关申请， 这一代小鹏图灵芯片 T100 以及下一代芯片 T200 都已经获得了 BIS 的 CCATS 分类认证 。 得益于提前规划与合规准备， 目前图灵芯片的生产与供应链一切正常 ，支撑我们的交付量逆势高速增长，为更多车主带",
+   "published_at": 1796819457.0,
+   "published_bj": "2026-12-09 20:30"
+  },
+  {
+   "id": "301e821c6b2ef48a",
+   "source": "IT之家",
+   "title": "摩托罗拉确认将在产品导入 Pantone 2027 年度代表色“水漾蓝”，双方延长并扩大合作",
+   "url": "https://www.ithome.com/1/039/501.htm",
+   "summary": "IT之家 12 月 9 日消息，联想 (Lenovo) 旗下 Motorola（摩托罗拉）当地时间 8 日确认，将在明年探索 Pantone 2027 年度代表色 PANTONE 14-4812“水漾蓝”在科技领域的应用。 双方宣布续签并拓展双方的战略合作伙伴关系，合作期限延长至 2028 年。本次合作也将 不再局限于摩托罗拉 智能手机和配件，而是涵盖联想笔记本电脑、平板电脑、台式电脑。 联想表示，在 IFA 2026 上推出 IdeaPad Vibe 笔记本电脑系列和 IdeaCentre AIO i 一体机电脑，均采用 Pantone 色彩研究所的色彩洞察进行研发。",
+   "published_at": 1796819331.0,
+   "published_bj": "2026-12-09 20:28"
+  },
+  {
+   "id": "8b19a3c4ff119958",
+   "source": "IT之家",
+   "title": "美国电玩零售商 GameStop 清仓 4710 枚比特币投资，浮亏达 20%",
+   "url": "https://www.ithome.com/1/039/500.htm",
+   "summary": "IT之家 12 月 9 日消息，据游戏媒体 Kotaku 今天报道，美国电玩零售商 GameStop 已经卖掉了去年购入的比特币，并因此蒙受巨大损失。 据报道，GameStop 于 2025 年 5 月花费 5 亿美元 （IT之家注：现汇率约合 33.42 亿元人民币） ，购入 4710 枚比特币。许多投资者对此举感到困惑，GameStop 股价也随之下跌，但公司仍坚持宣布：“董事会已一致批准更新投资政策，将比特币纳入公司资金储备资产。” 如今，GameStop 已经将这 4710 枚比特币全部卖出，套现仅 3.287 亿美元 （现汇率约合 21.97 亿元人民币） ，相比去年买入的价格低了 ",
+   "published_at": 1796818822.0,
+   "published_bj": "2026-12-09 20:20"
+  },
+  {
+   "id": "e4815353572402d1",
+   "source": "IT之家",
+   "title": "吉利银河 M8 正式上市：宁德时代电芯 + 激光雷达千里浩瀚 H5，限时价 16.98-21.58 万元",
+   "url": "https://www.ithome.com/1/039/498.htm",
+   "summary": "IT之家 12 月 9 日消息，吉利银河 M8 今日正式上市，共推出 4 款配置，官方市场指导价 17.98 万至 22.58 万元，限时先享指导价 16.98 万至 21.58 万元。IT之家汇总如下： 230 两驱激光版指导价 17.98 万元，先享价 16.98 万元； 360 两驱激光版 18.98 万元、17.98 万元； 360 两驱旗舰版 19.98 万元、18.98 万元； 330 三电机四驱旗舰 + 版 22.58 万元、21.58 万元。 新车定位“长续航旗舰大五座 SUV”，搭载插混系统，纯电续航最高 360km，满油满电综合续航最高 1560km。 其外观延续银河 M9",
+   "published_at": 1796818791.0,
+   "published_bj": "2026-12-09 20:19"
   },
   {
    "id": "b89eb27d10e4c302",
@@ -1802,6 +2117,15 @@
    "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/ Comments URL: https://news.ycombinator.com/item?id=50814250 Points: 65 # Comments: 20",
    "published_at": 1796762377.0,
    "published_bj": "2026-12-09 04:39"
+  },
+  {
+   "id": "46547f84dfcce326",
+   "source": "Hacker News",
+   "title": "The Unruh effect, without the acceleration",
+   "url": "https://physics.aps.org/articles/pdf/10.1103/Physics.19.160",
+   "summary": "Article URL: https://physics.aps.org/articles/pdf/10.1103/Physics.19.160 Comments URL: https://news.ycombinator.com/item?id=50814216 Points: 10 # Comments: 1",
+   "published_at": 1796762202.0,
+   "published_bj": "2026-12-09 04:36"
   },
   {
    "id": "3826dc1c4f6f1459",
