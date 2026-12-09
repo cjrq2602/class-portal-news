@@ -1,0 +1,330 @@
+{
+ "type": "today",
+ "date": "2026-12-09",
+ "window": {
+  "start_ts": 1796745600.0,
+  "end_ts": 1796778000.0
+ },
+ "generated_at": 1796819054.5557702,
+ "generator": "action",
+ "news_count": 26,
+ "keywords": [
+  "宣布",
+  "安全",
+  "亿元",
+  "国家",
+  "消费",
+  "ai",
+  "一轮",
+  "中央",
+  "人民",
+  "何筑"
+ ],
+ "points": [
+  {
+   "text": "【安全】近年来，居民消费持续升级，大家选购商品越来越看重品质、智能、绿色、个性化",
+   "keyword": "安全",
+   "news_ids": [
+    "3af2e3bb35e14887"
+   ],
+   "refs": [
+    {
+     "id": "3af2e3bb35e14887",
+     "title": "消费品国家标准升级工作方案发布 如何筑牢质量安全防线？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745262.shtml",
+     "published_at": 1796777572.0
+    }
+   ]
+  },
+  {
+   "text": "【宣布】中新社圣保罗12月8日电 (记者 林春茵)巴西财政部下属的国库局8日宣布，将首次在中国债券市场发行人民币计价的主权债券(熊猫债)，计划募集资金最",
+   "keyword": "宣布",
+   "news_ids": [
+    "3aed5c6d163d1638"
+   ],
+   "refs": [
+    {
+     "id": "3aed5c6d163d1638",
+     "title": "巴西宣布首次在华发行熊猫债 拟募资50亿元人民币",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745250.shtml",
+     "published_at": 1796775069.0
+    }
+   ]
+  },
+  {
+   "text": "【北方】中新网12月9日电 据中央气象台网站消息，昨日，陕西、山西、河南、安徽等地出现雨雪天气，江南、华南等地出现明显降温",
+   "keyword": "北方",
+   "news_ids": [
+    "2cdf6c2b9a0b6cfc"
+   ],
+   "refs": [
+    {
+     "id": "2cdf6c2b9a0b6cfc",
+     "title": "中央气象台：华南等地有较强降雨 新一轮冷空气将影响北方地区",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745258.shtml",
+     "published_at": 1796776787.0
+    }
+   ]
+  },
+  {
+   "text": "一条招聘家教的信息，能在想兼职的大学生那里卖个好价钱——这本该是一门互利互惠的生意",
+   "keyword": "",
+   "news_ids": [
+    "82f53616ddee470a"
+   ],
+   "refs": [
+    {
+     "id": "82f53616ddee470a",
+     "title": "廉价”的家教服务 昂贵的中介信息",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745261.shtml",
+     "published_at": 1796777109.0
+    }
+   ]
+  },
+  {
+   "text": "一加热就起火！这些东西千万别放进微波炉",
+   "keyword": "",
+   "news_ids": [
+    "9cabbf266bf5e62b"
+   ],
+   "refs": [
+    {
+     "id": "9cabbf266bf5e62b",
+     "title": "一加热就起火！这些东西千万别放进微波炉",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745260.shtml",
+     "published_at": 1796776957.0
+    }
+   ]
+  },
+  {
+   "text": "连日来，中国厨师梁杰财在纽约遇袭身亡案引发广泛关注",
+   "keyword": "",
+   "news_ids": [
+    "fa6dbaf4c953a2f6"
+   ],
+   "refs": [
+    {
+     "id": "fa6dbaf4c953a2f6",
+     "title": "谷爱凌、刘亦菲、杨紫琼、王嘉尔、周杰伦、吴彦祖、林书豪等，为梁杰财发声",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745257.shtml",
+     "published_at": 1796775830.0
+    }
+   ]
+  },
+  {
+   "text": "來看NASA超強大的南希·格雷斯·羅曼太空望遠鏡拍攝的首批宇宙影像",
+   "keyword": "",
+   "news_ids": [
+    "fbf15e51eeaeda77"
+   ],
+   "refs": [
+    {
+     "id": "fbf15e51eeaeda77",
+     "title": "美國 NASA 新太空望遠鏡首批圖像曝光",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1796775618.0
+    }
+   ]
+  },
+  {
+   "text": "2025年南南集装箱贸易增速居全球主要集装箱贸易航线之首——",
+   "keyword": "",
+   "news_ids": [
+    "ed9b43450600ad8b"
+   ],
+   "refs": [
+    {
+     "id": "ed9b43450600ad8b",
+     "title": "全球集装箱为何“南来南往”？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745254.shtml",
+     "published_at": 1796775596.0
+    }
+   ]
+  },
+  {
+   "text": "中新网12月9日电 据中国海警微信公众号消息，中国海警局新闻发言人就日渔船非法进入中国钓鱼岛及其附属岛屿领海发表谈话",
+   "keyword": "",
+   "news_ids": [
+    "52e24adf8c37009a"
+   ],
+   "refs": [
+    {
+     "id": "52e24adf8c37009a",
+     "title": "中国海警驱离日非法进入我钓鱼岛领海船只",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745253.shtml",
+     "published_at": 1796775220.0
+    }
+   ]
+  },
+  {
+   "text": "第十六届中国航展",
+   "keyword": "",
+   "news_ids": [
+    "d7876d921c848157"
+   ],
+   "refs": [
+    {
+     "id": "d7876d921c848157",
+     "title": "歼-35A真机最新实拍！明星装备带你解锁全新空战模式",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745243.shtml",
+     "published_at": 1796773044.0
+    }
+   ]
+  },
+  {
+   "text": "中新网12月9日电 当地时间8日，俄罗斯外交部网站发布通报表示，俄方7日向日本驻俄罗斯大使馆提出强烈抗议，反对日本计划2026年年底前在北海道上",
+   "keyword": "",
+   "news_ids": [
+    "7834256763b17e29"
+   ],
+   "refs": [
+    {
+     "id": "7834256763b17e29",
+     "title": "俄罗斯强烈抗议：日本拟在北海道部署导弹绝不可接受",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745239.shtml",
+     "published_at": 1796771644.0
+    }
+   ]
+  },
+  {
+   "text": "中新网12月9日电 据路透社报道，阿富汗国防部当地时间9日称，阿军方对巴基斯坦俾路支省努什基地区发动报复性空袭，作为对巴基斯坦军方空袭阿富汗尼姆",
+   "keyword": "",
+   "news_ids": [
+    "f763203f4be3ec37"
+   ],
+   "refs": [
+    {
+     "id": "f763203f4be3ec37",
+     "title": "阿富汗国防部：对巴基斯坦境内目标发动报复性空袭",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745234.shtml",
+     "published_at": 1796769060.0
+    }
+   ]
+  },
+  {
+   "text": "梁傑財下班乘搭地鐵回家途中遭三名青少年襲擊，當中包括一名12歲男童",
+   "keyword": "",
+   "news_ids": [
+    "2c9760fd97f0e62c"
+   ],
+   "refs": [
+    {
+     "id": "2c9760fd97f0e62c",
+     "title": "紐約中國移民廚師梁傑財遇害案，目前已知的細節",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1796757269.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-09 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 26 条新闻，来自 3 家媒体。把标题放在一起看，讨论主要集中在 安全、AI 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "安全",
+    "text": "先看「安全」。近年来，居民消费持续升级，大家选购商品越来越看重品质、智能、绿色，另有 6 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "3af2e3bb35e14887"
+    ],
+    "refs": [
+     {
+      "id": "3af2e3bb35e14887",
+      "title": "消费品国家标准升级工作方案发布 如何筑牢质量安全防线？",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745262.shtml",
+      "published_at": 1796777572.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "财政",
+    "text": "与此同时「财政」。中新网12月9日电 美国财政部网站当地时间8日发布新闻稿称，美国财政部外国资产控制办公室宣布对一个全球非法运输协助网络实施制裁，目标包括与伊朗相关网络有关联的个人，另有 6 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "610d068f8cb57525"
+    ],
+    "refs": [
+     {
+      "id": "610d068f8cb57525",
+      "title": "涉及石油 美国财政部宣布针对伊朗新制裁",
+      "source": "中新网要闻",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745236.shtml",
+      "published_at": 1796770233.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "中央气象台",
+    "text": "另一个值得注意的方向是「中央气象台」。中新网12月9日电 据中央气象台网站消息，昨日，陕西、山西、河南、安徽等地出现雨雪天气，江南，另有 1 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "2cdf6c2b9a0b6cfc"
+    ],
+    "refs": [
+     {
+      "id": "2cdf6c2b9a0b6cfc",
+      "title": "中央气象台：华南等地有较强降雨 新一轮冷空气将影响北方地区",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745258.shtml",
+      "published_at": 1796776787.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "廉价”的家教服务 昂贵的中介信息",
+    "text": "相比之下「廉价”的家教服务 昂贵的中介信息」。一条招聘家教的信息，能在想兼职的大学生那里卖个好价钱——这本该是一门互利互惠的生意…。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "82f53616ddee470a"
+    ],
+    "refs": [
+     {
+      "id": "82f53616ddee470a",
+      "title": "廉价”的家教服务 昂贵的中介信息",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745261.shtml",
+      "published_at": 1796777109.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 安全 和 AI 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 608
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-09 00:00",
+  "end": "2026-12-09 09:00"
+ }
+}

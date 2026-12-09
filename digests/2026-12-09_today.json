@@ -1,0 +1,382 @@
+{
+ "type": "today",
+ "date": "2026-12-09",
+ "window": {
+  "start_ts": 1796745600.0,
+  "end_ts": 1796778000.0
+ },
+ "generated_at": 1796819054.4099295,
+ "generator": "action",
+ "news_count": 85,
+ "keywords": [
+  "ai",
+  "to",
+  "模型",
+  "the",
+  "发布",
+  "推出",
+  "anthropic",
+  "banana",
+  "nano",
+  "google"
+ ],
+ "points": [
+  {
+   "text": "【ai】北京试点智驾专属车险，魅族发布魅蓝 30 等",
+   "keyword": "ai",
+   "news_ids": [
+    "75119c878a898e7d"
+   ],
+   "refs": [
+    {
+     "id": "75119c878a898e7d",
+     "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+     "source": "少数派",
+     "url": "https://sspai.com/post/120249",
+     "published_at": 1796776259.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 9 日消息，苹果研究人员开发了一个名为 FastFrames 的全新 AI 视频生成模型，旨在实现与 AI 生成视频的实时交",
+   "keyword": "ai",
+   "news_ids": [
+    "47334febe16e4994"
+   ],
+   "refs": [
+    {
+     "id": "47334febe16e4994",
+     "title": "苹果推出 FastFrames 实验模型，让 AI 生成视频支持低延迟实时交互",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/969.htm",
+     "published_at": 1796774167.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Microsoft on Tuesday warned that AI has already gotten so out of control",
+   "keyword": "ai",
+   "news_ids": [
+    "f84d838e30937ccc"
+   ],
+   "refs": [
+    {
+     "id": "f84d838e30937ccc",
+     "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+     "published_at": 1796771211.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】When you imagine an employee joining a company or a business, they under",
+   "keyword": "ai",
+   "news_ids": [
+    "3826dc1c4f6f1459"
+   ],
+   "refs": [
+    {
+     "id": "3826dc1c4f6f1459",
+     "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+     "published_at": 1796761933.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 9 日消息，随着外界对 AI 可能被武器化的担忧不断加剧，Anthropic 已决定禁止用户使用 Claude 来研究广泛使",
+   "keyword": "ai",
+   "news_ids": [
+    "39b6521be42d4faf"
+   ],
+   "refs": [
+    {
+     "id": "39b6521be42d4faf",
+     "title": "Anthropic 收紧安全策略，禁止用户利用 Claude 研究通用加密标准的漏洞",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/955.htm",
+     "published_at": 1796770041.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】设计软件公司Canva于12月8日发布了一款名为Cora的全新AI助手",
+   "keyword": "ai",
+   "news_ids": [
+    "7a0759c3a80b9a6b"
+   ],
+   "refs": [
+    {
+     "id": "7a0759c3a80b9a6b",
+     "title": "Canva推出全新AI助手Cora 有效协调各类设计工具",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589948.htm",
+     "published_at": 1796759825.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 9 日消息，受内存及其他零部件价格上涨的影响，全球智能手机市场增速放缓",
+   "keyword": "ai",
+   "news_ids": [
+    "482d4e6d54fe6a12"
+   ],
+   "refs": [
+    {
+     "id": "482d4e6d54fe6a12",
+     "title": "Nothing 推出其首款 AI 设备 Ear (note)：199 美元耳机支持会议录音转录",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/957.htm",
+     "published_at": 1796771100.0
+    }
+   ]
+  },
+  {
+   "text": "【to】Anthropic has introduced guardrails designed to stop Claude users from r",
+   "keyword": "to",
+   "news_ids": [
+    "e9f97d47f88b8bd4"
+   ],
+   "refs": [
+    {
+     "id": "e9f97d47f88b8bd4",
+     "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+     "published_at": 1796759107.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 9 日消息，关于索尼停止生产 PlayStation 游戏光盘的计划，目前出现了新的细节",
+   "keyword": "发布",
+   "news_ids": [
+    "c1562a538255b100"
+   ],
+   "refs": [
+    {
+     "id": "c1562a538255b100",
+     "title": "消息称索尼 PlayStation 确定新游戏光盘订单截止日：2027 年 12 月 1 日",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/974.htm",
+     "published_at": 1796775468.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 9 日消息，当地时间 8 日，据外媒 Automotive News 报道，奥迪计划在德国 再裁员 12500 人，并大幅削",
+   "keyword": "",
+   "news_ids": [
+    "b5dc6bf40e0e2702"
+   ],
+   "refs": [
+    {
+     "id": "b5dc6bf40e0e2702",
+     "title": "奥迪拟在德国裁员 1.25 万人，员工怒斥“这是毁灭行动”",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/968.htm",
+     "published_at": 1796773585.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 9 日消息，苹果当地时间 12 月 8 日更新了其自助维修商店（Self Service Repair Store），为多款",
+   "keyword": "",
+   "news_ids": [
+    "34e291152bdb9bb0"
+   ],
+   "refs": [
+    {
+     "id": "34e291152bdb9bb0",
+     "title": "苹果自助维修商店更新：妙控配件、PROLED XDR MacBook Pro 等上线维修备件",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/963.htm",
+     "published_at": 1796772517.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 9 日消息，据路透社报道，英国计划禁止未满 16 岁人群使用社交媒体，涉及的平台或将涵盖 TikTok 到 Pinteres",
+   "keyword": "",
+   "news_ids": [
+    "ce967a6e5a817309"
+   ],
+   "refs": [
+    {
+     "id": "ce967a6e5a817309",
+     "title": "英国青少年社媒禁令将涵盖 200 个平台，若想豁免就得移除“成瘾”功能",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/960.htm",
+     "published_at": 1796771735.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 9 日消息，当地时间周二，音乐视频平台 Vevo 宣布将于 2027 年停止运营",
+   "keyword": "",
+   "news_ids": [
+    "a3bf3ef8e0885057"
+   ],
+   "refs": [
+    {
+     "id": "a3bf3ef8e0885057",
+     "title": "运营 17 年，音乐视频平台 Vevo 宣布将于 2027 年关停",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/956.htm",
+     "published_at": 1796770524.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://newcriterion",
+   "keyword": "",
+   "news_ids": [
+    "66c93714ddd137e1"
+   ],
+   "refs": [
+    {
+     "id": "66c93714ddd137e1",
+     "title": "On Czech Cubist architecture",
+     "source": "Hacker News",
+     "url": "https://newcriterion.com/article/czech-please/",
+     "published_at": 1796761094.0
+    }
+   ]
+  },
+  {
+   "text": "一项针对 iPhone Duo 的长期折叠耐久测试正逼近百万次开合里程碑",
+   "keyword": "",
+   "news_ids": [
+    "590f933c0aaf3fd9"
+   ],
+   "refs": [
+    {
+     "id": "590f933c0aaf3fd9",
+     "title": "iPhone Duo折叠测试接近百万次 铰链与屏幕仍可正常工作",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589942.htm",
+     "published_at": 1796759511.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-09 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 85 条新闻，来自 6 家媒体。把标题放在一起看，讨论主要集中在 AI、模型、游戏 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。北京试点智驾专属车险，另有 17 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "75119c878a898e7d"
+    ],
+    "refs": [
+     {
+      "id": "75119c878a898e7d",
+      "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+      "source": "少数派",
+      "url": "https://sspai.com/post/120249",
+      "published_at": 1796776259.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "模型",
+    "text": "与此同时「模型」。IT之家 12 月 9 日消息，苹果研究人员开发了一个名为 FastFrames 的全新 AI 视频生成模型，另有 21 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "47334febe16e4994"
+    ],
+    "refs": [
+     {
+      "id": "47334febe16e4994",
+      "title": "苹果推出 FastFrames 实验模型，让 AI 生成视频支持低延迟实时交互",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/038/969.htm",
+      "published_at": 1796774167.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "标准",
+    "text": "另一个值得注意的方向是「标准」。IT之家 12 月 9 日消息，随着外界对 AI 可能被武器化的担忧不断加剧，另有 3 条消息指向同一话题。安全事件频繁出现说明攻击面还在扩大，普通用户能做的仍然是把补丁和二次验证当成日常。",
+    "news_ids": [
+     "39b6521be42d4faf"
+    ],
+    "refs": [
+     {
+      "id": "39b6521be42d4faf",
+      "title": "Anthropic 收紧安全策略，禁止用户利用 Claude 研究通用加密标准的漏洞",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/038/955.htm",
+      "published_at": 1796770041.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "推出",
+    "text": "相比之下「推出」。设计软件公司Canva于12月8日发布了一款名为Cora的全新AI助手…，另有 2 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "7a0759c3a80b9a6b"
+    ],
+    "refs": [
+     {
+      "id": "7a0759c3a80b9a6b",
+      "title": "Canva推出全新AI助手Cora 有效协调各类设计工具",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589948.htm",
+      "published_at": 1796759825.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "LLM",
+      "desc": "大语言模型，主打文字理解与生成，是「大模型」的同义词"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     },
+     {
+      "term": "供应链",
+      "desc": "从原材料、零部件到成品交付的整条协作链条"
+     },
+     {
+      "term": "大模型",
+      "desc": "参数量巨大的神经网络，靠海量文本训练出语言理解与生成能力"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 模型 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 580
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-09 00:00",
+  "end": "2026-12-09 09:00"
+ }
+}
