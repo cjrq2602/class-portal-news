@@ -1,0 +1,366 @@
+{
+ "type": "today",
+ "date": "2026-12-10",
+ "window": {
+  "start_ts": 1796832000.0,
+  "end_ts": 1796864400.0
+ },
+ "generated_at": 1796915215.7872183,
+ "generator": "action",
+ "news_count": 62,
+ "keywords": [
+  "ai",
+  "to",
+  "the",
+  "in",
+  "new",
+  "windows",
+  "openai",
+  "with",
+  "for",
+  "its"
+ ],
+ "points": [
+  {
+   "text": "【ai】The expansion will put Muse in front of more people in a format that alr",
+   "keyword": "ai",
+   "news_ids": [
+    "71560a4e713ada6a"
+   ],
+   "refs": [
+    {
+     "id": "71560a4e713ada6a",
+     "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+     "published_at": 1796838619.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】A neolab says it will go deep inside neural networks to understand how g",
+   "keyword": "ai",
+   "news_ids": [
+    "574d5a06275bace9"
+   ],
+   "refs": [
+    {
+     "id": "574d5a06275bace9",
+     "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+     "published_at": 1796851042.0
+    }
+   ]
+  },
+  {
+   "text": "【to】A leaked Apple sales training video and data from independent inventory ",
+   "keyword": "to",
+   "news_ids": [
+    "792cd038ca455a46"
+   ],
+   "refs": [
+    {
+     "id": "792cd038ca455a46",
+     "title": "You might be able to get an iPhone Duo for the holidays after all",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+     "published_at": 1796847686.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】OpenAI公布了与日本汽车制造商马自达的最新合作成果",
+   "keyword": "ai",
+   "news_ids": [
+    "f2e4837d6725a611"
+   ],
+   "refs": [
+    {
+     "id": "f2e4837d6725a611",
+     "title": "OpenAI联手马自达用AI优化汽车设计：16个智能体协作使整车风阻降低9.3%",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590142.htm",
+     "published_at": 1796856658.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】After raising $750 million in seven months, Exa, the search engine for A",
+   "keyword": "ai",
+   "news_ids": [
+    "4802036e79b84b4e"
+   ],
+   "refs": [
+    {
+     "id": "4802036e79b84b4e",
+     "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+     "published_at": 1796843483.0
+    }
+   ]
+  },
+  {
+   "text": "【new】Anthropic is also releasing a curated page of public artifacts",
+   "keyword": "new",
+   "news_ids": [
+    "558e16ae234bebce"
+   ],
+   "refs": [
+    {
+     "id": "558e16ae234bebce",
+     "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+     "published_at": 1796842800.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://sec",
+   "keyword": "",
+   "news_ids": [
+    "6c82ac904177089d"
+   ],
+   "refs": [
+    {
+     "id": "6c82ac904177089d",
+     "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+     "source": "Hacker News",
+     "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+     "published_at": 1796861433.0
+    }
+   ]
+  },
+  {
+   "text": "海外成人网站Pornhub在自家的调查与分析博客上发布了《2026年度回顾》",
+   "keyword": "",
+   "news_ids": [
+    "79d01a1c32cb8e23"
+   ],
+   "refs": [
+    {
+     "id": "79d01a1c32cb8e23",
+     "title": "GTA》超越《原神》 登顶P站年度游戏搜索榜",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/game/1590138.htm",
+     "published_at": 1796856638.0
+    }
+   ]
+  },
+  {
+   "text": "总部位于美国得克萨斯州的初创公司Aalo Atomics计划像其他行业生产卡车或预制房屋那样，在装配线上制造核反应堆，再用平板卡车运往需要的地方",
+   "keyword": "",
+   "news_ids": [
+    "fa8b79d34059b9e9"
+   ],
+   "refs": [
+    {
+     "id": "fa8b79d34059b9e9",
+     "title": "核能行业的新思路：像造卡车一样造反应堆 而不是建巨型工程",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1590136.htm",
+     "published_at": 1796856438.0
+    }
+   ]
+  },
+  {
+   "text": "在全球等待英伟达推迟发布的财报之际，这家公司悄然对其高管薪酬做出了一个出人意料的调整",
+   "keyword": "",
+   "news_ids": [
+    "d1d756e5e0b722c1"
+   ],
+   "refs": [
+    {
+     "id": "d1d756e5e0b722c1",
+     "title": "英伟达将CEO黄仁勋年薪降至1美元",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590134.htm",
+     "published_at": 1796856405.0
+    }
+   ]
+  },
+  {
+   "text": "电影《刺猬索尼克4》将于2027年3月19日上映，成为该系列首部登陆IMAX的作品",
+   "keyword": "",
+   "news_ids": [
+    "8117c6e54de4c806"
+   ],
+   "refs": [
+    {
+     "id": "8117c6e54de4c806",
+     "title": "电影《刺猬索尼克4》定档明年3月19日 将成系列首部IMAX电影",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/movie/1590130.htm",
+     "published_at": 1796850718.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://radar",
+   "keyword": "",
+   "news_ids": [
+    "ca90dd1c94964e7c"
+   ],
+   "refs": [
+    {
+     "id": "ca90dd1c94964e7c",
+     "title": "NET Framework flaw lets unauthenticated attackers run code",
+     "source": "Hacker News",
+     "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+     "published_at": 1796850184.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "a90b9a857665213f"
+   ],
+   "refs": [
+    {
+     "id": "a90b9a857665213f",
+     "title": "Plants That Live Off Fungi",
+     "source": "Hacker News",
+     "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+     "published_at": 1796848176.0
+    }
+   ]
+  },
+  {
+   "text": "市场研究机构Omdia的最新报告显示，内存等零部件成本上涨正持续挤压入门级PC的生存空间，并推动整体产品价格走高",
+   "keyword": "",
+   "news_ids": [
+    "934683788ce02279"
+   ],
+   "refs": [
+    {
+     "id": "934683788ce02279",
+     "title": "美国PC出货量预计将在2027年跌破6000万台",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590126.htm",
+     "published_at": 1796846153.0
+    }
+   ]
+  },
+  {
+   "text": "在昨日举行的富国银行科技、媒体与电信大会上，英特尔介绍了其内部制程节点的需求状况及运营安排",
+   "keyword": "",
+   "news_ids": [
+    "fd4bcaf1690cc383"
+   ],
+   "refs": [
+    {
+     "id": "fd4bcaf1690cc383",
+     "title": "Intel 3工艺产能持续吃紧 正将部分18A产线转为Intel 3生产",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590124.htm",
+     "published_at": 1796846089.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-10 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 62 条新闻，来自 5 家媒体。把标题放在一起看，讨论主要集中在 AI 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。Google量子人工智能（Google Quantum AI）的一篇新论文估算，一台未来的超导量子计算机大约只需21秒即可还原secp256k1私钥，另有 17 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "ee548661c54780a0"
+    ],
+    "refs": [
+     {
+      "id": "ee548661c54780a0",
+      "title": "Google量子AI论文估算：未来量子计算机约21秒即可还原比特币私钥",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1590102.htm",
+      "published_at": 1796832982.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "开发",
+    "text": "与此同时「开发」。英国电影和电视艺术学院（BAFTA）在接受VGC采访时表示，游戏在开发过程中使用生成式AI，另有 8 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "ff3f107958f126b1"
+    ],
+    "refs": [
+     {
+      "id": "ff3f107958f126b1",
+      "title": "BAFTA游戏奖不会仅因开发中使用生成式AI取消参评资格",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/game/1590128.htm",
+      "published_at": 1796850688.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "另一个值得注意的方向是「游戏」。海外成人网站Pornhub在自家的调查与分析博客上发布了《2026年度回顾》…。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "79d01a1c32cb8e23"
+    ],
+    "refs": [
+     {
+      "id": "79d01a1c32cb8e23",
+      "title": "GTA》超越《原神》 登顶P站年度游戏搜索榜",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/game/1590138.htm",
+      "published_at": 1796856638.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "行业",
+    "text": "相比之下「行业」。总部位于美国得克萨斯州的初创公司Aalo Atomics计划像其他行业生产卡车或预制房屋那样，在装配线上制造核反应堆。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "fa8b79d34059b9e9"
+    ],
+    "refs": [
+     {
+      "id": "fa8b79d34059b9e9",
+      "title": "核能行业的新思路：像造卡车一样造反应堆 而不是建巨型工程",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/science/1590136.htm",
+      "published_at": 1796856438.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "整体看，这个时段的新闻还处在「消息多、结论少」的阶段，与其急着下判断，不如盯住接下来一两周有没有可验证的后续动作。"
+   }
+  ],
+  "word_count": 549
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-10 00:00",
+  "end": "2026-12-10 09:00"
+ }
+}
