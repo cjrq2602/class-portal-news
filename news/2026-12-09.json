@@ -1,8 +1,62 @@
 {
  "date": "2026-12-09",
- "generated_at": 1796826284.692973,
- "count": 281,
+ "generated_at": 1796879671.3678617,
+ "count": 296,
  "items": [
+  {
+   "id": "299da3b19016c9aa",
+   "source": "cnBeta",
+   "title": "世界最小胶片相机问世 体积比回形针还小却能拍摄真实照片",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590090.htm",
+   "summary": "澳大利亚艺术教师兼学校图书管理员卢克·法泽卡斯（Luke Fazekas）打造出一款名为“Pocket Obscura”的针孔胶片相机。这台相机体积不足一立方英寸，长度比一枚回形针还短，现已获得吉尼斯世界纪录认证，成为全球最小的胶片相机。 阅读全文",
+   "published_at": 1796831532.0,
+   "published_bj": "2026-12-09 23:52"
+  },
+  {
+   "id": "f253b37c04e66015",
+   "source": "cnBeta",
+   "title": "苹果法国研发中心揭秘：iPhone影像与空间感知技术的重要幕后",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590088.htm",
+   "summary": "苹果近日向外界展示了其在法国的研发工作，重点介绍了位于格勒诺布尔的格勒诺布尔技术中心。该中心专注于光学技术研发，是iPhone相机传感器、镜头和激光系统等关键部件的重要研发基地。 阅读全文",
+   "published_at": 1796831501.0,
+   "published_bj": "2026-12-09 23:51"
+  },
+  {
+   "id": "7525a8529d174a8f",
+   "source": "cnBeta",
+   "title": "全球个人音频设备市场在2026年第三季度整体下滑 但耳机需求强劲增长",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590086.htm",
+   "summary": "根据市场研究机构Omdia发布的最新数据，2026年第三季度全球个人音频设备市场出货量同比下降3.5%。不过，市场内部表现明显分化：入门级真无线立体声（TWS）耳机的疲软拖累了整体规模，而无线耳机的出货量却同比大幅增长17.1%，显示出消费者需求正在向更高端、更注重功能的产品转移。 阅读全文",
+   "published_at": 1796831188.0,
+   "published_bj": "2026-12-09 23:46"
+  },
+  {
+   "id": "24df4798002ead00",
+   "source": "cnBeta",
+   "title": "三星推出磁吸便携固态硬盘P7 Wanderer 最高读取速度达每秒4000MB",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590084.htm",
+   "summary": "三星发布了一款面向手机、平板电脑和笔记本电脑的磁性便携固态硬盘P7 Wanderer。该产品内置磁性环，可直接吸附在兼容设备背面，同时具备最高每秒4000MB的顺序读取速度和最高每秒3800MB的写入速度。美国市场售价尚未公布，但从欧洲定价来看，这款产品并不便宜。 阅读全文",
+   "published_at": 1796831070.0,
+   "published_bj": "2026-12-09 23:44"
+  },
+  {
+   "id": "63ec65c68cbfd74e",
+   "source": "cnBeta",
+   "title": "CIA开始向美国科技企业通报有关中国AI发展的机密情报和分析",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590082.htm",
+   "summary": "CIA开始向OpenAI、Anthropic、Google等企业通报有关中国A发展的机密情报和分析。这一做法打破了美国情报机构数十年来不向私营企业移交外国商业秘密的传统政策，也显示出人工智能已成为国家安全竞争的核心领域。据《华盛顿邮报》报道，一名现任美国官员和两名前官员证实了该项目的存在。一名前官员表示，CIA为此专门组建了一个新的内部部门来负责这项工作。 阅读全文",
+   "published_at": 1796830870.0,
+   "published_bj": "2026-12-09 23:41"
+  },
+  {
+   "id": "55427a8e69da0364",
+   "source": "cnBeta",
+   "title": "法拉利CEO将设计遭批评归咎于“Luce”车型的涂装",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590080.htm",
+   "summary": "法拉利首席执行官贝内代托·维尼亚表示，Luce电动车的发布配色，尤其是浅蓝色，是这款车今年初引发巨大争议的主要原因。他在接受意大利媒体《太阳报》采访时承认：“我们搞错了，就是这样。” 阅读全文",
+   "published_at": 1796830734.0,
+   "published_bj": "2026-12-09 23:38"
+  },
   {
    "id": "60f8d4733d28a575",
    "source": "InfoQ中文",
@@ -11,6 +65,24 @@
    "summary": "点击查看原文>",
    "published_at": 1796830636.0,
    "published_bj": "2026-12-09 23:37"
+  },
+  {
+   "id": "22a09fb9f8e614bc",
+   "source": "cnBeta",
+   "title": "Megaspeed否认授权邵树伟代表公司行事 称其从未担任员工",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590078.htm",
+   "summary": "新加坡科技公司Megaspeed于12月9日表示，该公司从未授权中国商人邵树伟（Shuwei Shao）以任何身份代表公司行事。此前，美国司法部指控邵树伟与这家新加坡企业合作，将英伟达技术转移至中国，涉嫌违反美国出口法律。 阅读全文",
+   "published_at": 1796830611.0,
+   "published_bj": "2026-12-09 23:36"
+  },
+  {
+   "id": "f10e096b6ec26cda",
+   "source": "cnBeta",
+   "title": "Google推出Gemini Minis：彩色“小助手”将进入Workspace",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590076.htm",
+   "summary": "Google于本周三宣布对其面向企业的Gemini产品进行重大升级，并推出名为“Minis”的全新AI子智能体。这些助手采用彩色、类似小圆块的可爱形象，能够在Google Workspace内的各类应用中与用户协作，帮助其完成日常任务。用户只需通过简单的提示词，即可将工作委派给这些Minis。 阅读全文",
+   "published_at": 1796830102.0,
+   "published_bj": "2026-12-09 23:28"
   },
   {
    "id": "d5158875410189e7",
@@ -22,6 +94,15 @@
    "published_bj": "2026-12-09 23:25"
   },
   {
+   "id": "b152051e7576753f",
+   "source": "TechCrunch",
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+   "published_at": 1796829926.0,
+   "published_bj": "2026-12-09 23:25"
+  },
+  {
    "id": "1034369966c8a47f",
    "source": "InfoQ中文",
    "title": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
@@ -29,6 +110,33 @@
    "summary": "点击查看原文>",
    "published_at": 1796828400.0,
    "published_bj": "2026-12-09 23:00"
+  },
+  {
+   "id": "aba0941529ff181f",
+   "source": "cnBeta",
+   "title": "NAND闪存现货价格单周暴跌逾20% 卖家开始急于清库存",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590074.htm",
+   "summary": "在经历数月因人工智能需求推动而居高不下的SSD价格后，个人电脑用户终于迎来一丝谨慎乐观的信号。市场研究机构TrendForce最新发布的存储现货价格报告显示，NAND闪存现货价格再度大幅下跌，财务压力不断加大，正迫使卖家加速抛售积压库存。 阅读全文",
+   "published_at": 1796828096.0,
+   "published_bj": "2026-12-09 22:54"
+  },
+  {
+   "id": "323c55723db479e4",
+   "source": "cnBeta",
+   "title": "英特尔预计2027年全球PC出货量将再度下滑两位数",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590072.htm",
+   "summary": "在昨日举行的富国银行科技、媒体与电信大会上，英特尔全球财务与投资者关系部门企业副总裁约翰·皮策表示，公司内部预测显示，2027年全球PC消费量将下降约10%。这将是继今年约12%的降幅之后，PC市场连续第二年出现两位数下滑，总出货量也将降至新的低点。 阅读全文",
+   "published_at": 1796828004.0,
+   "published_bj": "2026-12-09 22:53"
+  },
+  {
+   "id": "a4083642b2ab2c57",
+   "source": "TechCrunch",
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "summary": "Google has launched its own breed of cute little AI helpers.",
+   "published_at": 1796826600.0,
+   "published_bj": "2026-12-09 22:30"
   },
   {
    "id": "a64b842b693a5f5e",
@@ -65,6 +173,15 @@
    "summary": "点击查看原文>",
    "published_at": 1796825265.0,
    "published_bj": "2026-12-09 22:07"
+  },
+  {
+   "id": "dc02ab534f94f8bb",
+   "source": "Solidot",
+   "title": "Valve 更新 Steam 客户端支持后量子加密",
+   "url": "https://www.solidot.org/story?sid=86128",
+   "summary": "Valve 公司对 NSA 以及 AI 公司发出的警告和建议迅速做出反应，它释出了 Steam 客户端的 Beta 版本，主要变化是更新了加密算法，在持久客户端连接中支持后量子 ML-KEM 密钥交换算法。这是进行中的 Steam 向后量子密码学过渡工作的一部分。NSA 建议加快过渡到后量子加密算法，原因可能是广泛使用的椭圆曲线加密算法存在弱点。",
+   "published_at": 1796825179.0,
+   "published_bj": "2026-12-09 22:06"
   },
   {
    "id": "92bd7cd6ff0a26b2",
@@ -121,6 +238,15 @@
    "published_bj": "2026-12-09 22:00"
   },
   {
+   "id": "85d4d99e5d54bb94",
+   "source": "Solidot",
+   "title": "纽约时报起诉 SpaceX 以阻止 Grok 实时窃取其新闻",
+   "url": "https://www.solidot.org/story?sid=86126",
+   "summary": "《纽约时报》起诉 SpaceX，指控其聊天机器人 Grok 实时窃取其新闻并重构文章，以损害《纽约时报》的利益留住 X 平台用户。SpaceX CEO 马斯克（Elon Musk）今年早些时候在 X 上曾公开指责 Anthropic 大规模窃取训练数据，而当马斯克承认自己的公司在做同样的事时辩解说“至少不会表现得自鸣得意、道貌岸然或虚伪”。《纽约时报》还指控 Grok 帮助用户绕过付费墙。《纽约时报》曾就此事向 SpaceXSI 发出警告，但情况未发生任何改变。它的测试显示，Grok 会毫不犹豫生成“逐字照搬时报内容、对其进行高度概括，或模仿其风格”的输出。它寻求 SpaceXSI 交出其利用",
+   "published_at": 1796824589.0,
+   "published_bj": "2026-12-09 21:56"
+  },
+  {
    "id": "0f7e7f739025c622",
    "source": "IT之家",
    "title": "法拉第未来申请纳斯达克听证会：12 月 15 日审议最高 80 合 1 反向拆股，贾跃亭工资按加州最低标准执行",
@@ -128,6 +254,15 @@
    "summary": "IT之家 12 月 9 日消息，法拉第未来刚刚发布公告，回应纳斯达克退市通知，并披露了申请听证会、恢复上市合规及业务战略调整等最新进展。 FF 表示，恢复纳斯达克持续上市标准合规是当前首要任务，正在推进相关计划，并认为能够按照计划执行。 据介绍，公司已在 12 月 7 日截止日期前向纳斯达克听证委员会提交听证申请。在听证委员会作出决定之前，公司的普通股将继续在纳斯达克交易。收到退市通知本身并不意味着股票交易立即停止。 此前，法拉第未来于 11 月 30 日收到纳斯达克上市资格部门通知。由于公司普通股收盘买入价连续 30 个交易日低于每股 1 美元，不符合纳斯达克上市规则 5550 (a)(2)",
    "published_at": 1796823466.0,
    "published_bj": "2026-12-09 21:37"
+  },
+  {
+   "id": "349b526029c1a9c7",
+   "source": "Solidot",
+   "title": "科学家发现炎症的隐蔽关闭开关",
+   "url": "https://www.solidot.org/story?sid=86125",
+   "summary": "炎症是人体免疫防御的关键部分，有助于抵抗感染、应对损伤和启动组织修复。但是当这种保护性反应持续时间过长时会损害健康组织，导致关节炎、心脏病和糖尿病等疾病。人体如何从对抗威胁过渡到促进恢复？根据发表在《Nature Communications》期刊上的一项研究，科学家发现名为 epoxy-oxylipins 的脂肪分子起到了免疫系统天然刹车的作用。研究结果表明，增强这种天然刹车机制有助于提供一种在不全面抑制免疫系统的情况下控制有害炎症的方法。在实验中，研究人员招募了 48 名健康志愿者，将少量紫外线杀死的 E. coli 细菌注射到前臂，引发短暂的炎症反应。然后注射能抑制自然分解 epoxy-",
+   "published_at": 1796823284.0,
+   "published_bj": "2026-12-09 21:34"
   },
   {
    "id": "110d93c36071cefd",
