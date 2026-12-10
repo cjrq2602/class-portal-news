@@ -1,0 +1,366 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-09",
+ "window": {
+  "start_ts": 1796745600.0,
+  "end_ts": 1796832000.0
+ },
+ "generated_at": 1796882982.687048,
+ "generator": "action",
+ "news_count": 139,
+ "keywords": [
+  "中国",
+  "发布",
+  "宣布",
+  "举行",
+  "亿元",
+  "安全",
+  "合作",
+  "非法",
+  "海南",
+  "消费"
+ ],
+ "points": [
+  {
+   "text": "【中国】海关总署今天发布的最新数据显示，2026 年前 11 个月，我国货物贸易进出口总值 49.8 万亿元，同比增长 20.8%",
+   "keyword": "中国",
+   "news_ids": [
+    "8a29b8cd4f4ef576"
+   ],
+   "refs": [
+    {
+     "id": "8a29b8cd4f4ef576",
+     "title": "外贸连续9月超过4万亿元，中国制造惠及世界",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745333.shtml",
+     "published_at": 1796782612.0
+    }
+   ]
+  },
+  {
+   "text": "【中国】爱吃虾饺、烧卖，会用粤语点菜的“洋女婿”费利伦博士9日向中国新闻网“新闻会客厅”分享道，自己现在在澳门科技大学可持续发展研究所任助理教授",
+   "keyword": "中国",
+   "news_ids": [
+    "3e95fbaf0f198467"
+   ],
+   "refs": [
+    {
+     "id": "3e95fbaf0f198467",
+     "title": "爱吃虾饺、会说粤语的“洋女婿”：中国这20年来发展太快了，在这里你会感觉很安全丨新闻会客厅",
+     "source": "中新网即时",
+     "url": "http://www.chinanews.com.cn/sh/shipin/2026/12-09/news1077369.shtml",
+     "published_at": 1796825610.0
+    }
+   ]
+  },
+  {
+   "text": "【中国】中新社北京12月9日电 中国海警局9日消息，中国海警局新闻发言人姜略表示，12月8日，日“瑞宝丸”号渔船不顾中方一再劝阻和警告，非法进入中国钓鱼",
+   "keyword": "中国",
+   "news_ids": [
+    "9382a3db72961140"
+   ],
+   "refs": [
+    {
+     "id": "9382a3db72961140",
+     "title": "中国海警依法驱离日非法进入中国钓鱼岛领海船只",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745263.shtml",
+     "published_at": 1796778641.0
+    }
+   ]
+  },
+  {
+   "text": "【非法】中新网12月9日电 据公安部微信公众号消息，2026年1月，公安部指挥湖北、陕西、广东、山东等省公安机关成功侦破缪某等人非法经营案，抓获犯罪嫌疑",
+   "keyword": "非法",
+   "news_ids": [
+    "05565e3a962fb778"
+   ],
+   "refs": [
+    {
+     "id": "05565e3a962fb778",
+     "title": "公安机关成功摧毁一个向境外非法销售敏感化学品违法犯罪网络",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745273.shtml",
+     "published_at": 1796778959.0
+    }
+   ]
+  },
+  {
+   "text": "日本多地與香港機場一度無法自動辦理旅客報到（值機），其中單是日本航空公司（JAL）已有過百航班取消，超過1.4萬旅客受影響",
+   "keyword": "",
+   "news_ids": [
+    "bd665de4ec2a8299"
+   ],
+   "refs": [
+    {
+     "id": "bd665de4ec2a8299",
+     "title": "航空旅客管理軟件 Amadeus 故障波及香港日本 影響上萬旅客",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/cm62p6j8el7qo/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1796818207.0
+    }
+   ]
+  },
+  {
+   "text": "梁傑財表弟受訪時表示，梁傑財一直努力工作、償還債務，「他的生活正開始變好，卻被奪走了生命」",
+   "keyword": "",
+   "news_ids": [
+    "abfbe7c09683f8a5"
+   ],
+   "refs": [
+    {
+     "id": "abfbe7c09683f8a5",
+     "title": "中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/ckgj3p0l48xxo/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1796810001.0
+    }
+   ]
+  },
+  {
+   "text": "德國薩克森—安哈特州選出極右翼另類選擇黨（AfD）州長，主流政黨防火牆破裂，總理默茨（梅爾茨）警告該國面臨深刻的轉折",
+   "keyword": "",
+   "news_ids": [
+    "eebbc5eeec56ca6e"
+   ],
+   "refs": [
+    {
+     "id": "eebbc5eeec56ca6e",
+     "title": "二戰以來德國首次選出極右翼州政府",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/cxq6ep023944o/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1796803047.0
+    }
+   ]
+  },
+  {
+   "text": "被控猛踩死者頸部的男童，可能會比與他同案被告提早許多重獲自由",
+   "keyword": "",
+   "news_ids": [
+    "664bbdd75572d49b"
+   ],
+   "refs": [
+    {
+     "id": "664bbdd75572d49b",
+     "title": "為何兩名被控謀殺梁傑財的紐約青少年，命運可能截然不同？",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/cm868d77yldlo/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1796790315.0
+    }
+   ]
+  },
+  {
+   "text": "将违法认定标准、处罚裁量尺度逐一细化成文",
+   "keyword": "",
+   "news_ids": [
+    "6507a1292654f750"
+   ],
+   "refs": [
+    {
+     "id": "6507a1292654f750",
+     "title": "趋同交易有了基准 惩治内幕交易与“老鼠仓”新规拟出台",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745394.shtml",
+     "published_at": 1796786822.0
+    }
+   ]
+  },
+  {
+   "text": "随着秋招的持续推进，“求职陪跑”类服务悄然走俏",
+   "keyword": "",
+   "news_ids": [
+    "fb9100ee7b7c949e"
+   ],
+   "refs": [
+    {
+     "id": "fb9100ee7b7c949e",
+     "title": "求职陪跑”类服务悄然走俏，如何让行业守好规矩",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745310.shtml",
+     "published_at": 1796781127.0
+    }
+   ]
+  },
+  {
+   "text": "近日，疑似杨幂在外逛街时被网友偶遇，原相机镜头捕捉到的她有颈部前倾姿态，相关话题迅速登上热搜，也引发了网友关于“上交叉综合征”的广泛讨论",
+   "keyword": "",
+   "news_ids": [
+    "2b911cb2f5b82d69"
+   ],
+   "refs": [
+    {
+     "id": "2b911cb2f5b82d69",
+     "title": "脖子前倾”是个预警信号 上交叉综合征引发热议，医生给出自测方法",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/jk/2026/12-09/10745299.shtml",
+     "published_at": 1796780434.0
+    }
+   ]
+  },
+  {
+   "text": "A股开盘：超4000只个股飘绿，三大指数集体低开",
+   "keyword": "",
+   "news_ids": [
+    "b906eb50b45aa572"
+   ],
+   "refs": [
+    {
+     "id": "b906eb50b45aa572",
+     "title": "A股开盘：超4000只个股飘绿，三大指数集体低开",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745296.shtml",
+     "published_at": 1796780256.0
+    }
+   ]
+  },
+  {
+   "text": "年近九旬的张老太将房产赠与两个子女，盼得晚年照料，但房屋过户之后却因家庭矛盾，女儿长期疏于看望、照料老人",
+   "keyword": "",
+   "news_ids": [
+    "dc15faa86ce298a4"
+   ],
+   "refs": [
+    {
+     "id": "dc15faa86ce298a4",
+     "title": "九旬母亲起诉女儿要求撤销房屋赠与 法院：支持，受赠人未充分履行赡养义务",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745291.shtml",
+     "published_at": 1796780012.0
+    }
+   ]
+  },
+  {
+   "text": "同框2026｜从展台到街头，机器人又解锁了哪些新技能？",
+   "keyword": "",
+   "news_ids": [
+    "3c3d9cfa65de611e"
+   ],
+   "refs": [
+    {
+     "id": "3c3d9cfa65de611e",
+     "title": "同框2026｜从展台到街头，机器人又解锁了哪些新技能？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213366.shtml",
+     "published_at": 1796779858.0
+    }
+   ]
+  },
+  {
+   "text": "同框2026｜镜头定格下那些跨越山海的相遇",
+   "keyword": "",
+   "news_ids": [
+    "a293a1cc1f7c8300"
+   ],
+   "refs": [
+    {
+     "id": "a293a1cc1f7c8300",
+     "title": "同框2026｜镜头定格下那些跨越山海的相遇",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213350.shtml",
+     "published_at": 1796779296.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-09 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 139 条新闻，来自 3 家媒体。把标题放在一起看，讨论主要集中在 安全、AI 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "制造",
+    "text": "先看「制造」。海关总署今天发布的最新数据显示，2026 年前 11 个月，我国货物贸易进出口总值 49.8 万亿元，另有 100 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "8a29b8cd4f4ef576"
+    ],
+    "refs": [
+     {
+      "id": "8a29b8cd4f4ef576",
+      "title": "外贸连续9月超过4万亿元，中国制造惠及世界",
+      "source": "中新网要闻",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745333.shtml",
+      "published_at": 1796782612.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "安全",
+    "text": "与此同时「安全」。爱吃虾饺、烧卖，会用粤语点菜的“洋女婿”费利伦博士9日向中国新闻网“新闻会客厅”分享道，另有 12 条消息指向同一话题。这类问题很少是单点失误，更常见的是权限设计和应急流程一起出了漏洞。",
+    "news_ids": [
+     "3e95fbaf0f198467"
+    ],
+    "refs": [
+     {
+      "id": "3e95fbaf0f198467",
+      "title": "爱吃虾饺、会说粤语的“洋女婿”：中国这20年来发展太快了，在这里你会感觉很安全丨新闻会客厅",
+      "source": "中新网即时",
+      "url": "http://www.chinanews.com.cn/sh/shipin/2026/12-09/news1077369.shtml",
+      "published_at": 1796825610.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "中国海警依法驱离日非法进入中国钓",
+    "text": "另一个值得注意的方向是「中国海警依法驱离日非法进入中国钓」。中新社北京12月9日电 中国海警局9日消息，中国海警局新闻发言人姜略表示，12月8日，日“瑞宝丸”号渔船不顾中方一再劝阻和警告，非法进入中国钓鱼岛及其附属岛屿领海，另有 3 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "9382a3db72961140"
+    ],
+    "refs": [
+     {
+      "id": "9382a3db72961140",
+      "title": "中国海警依法驱离日非法进入中国钓鱼岛领海船只",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745263.shtml",
+      "published_at": 1796778641.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "网络",
+    "text": "相比之下「网络」。中新网12月9日电 据公安部微信公众号消息，2026年1月，公安部指挥湖北、陕西、广东、山东等省公安机关成功侦破缪某等人非法经营案，抓获犯罪嫌疑人25名，另有 3 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "05565e3a962fb778"
+    ],
+    "refs": [
+     {
+      "id": "05565e3a962fb778",
+      "title": "公安机关成功摧毁一个向境外非法销售敏感化学品违法犯罪网络",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745273.shtml",
+      "published_at": 1796778959.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "粤港澳大湾区",
+      "desc": "香港、澳门与珠三角九市共建的世界级城市群战略"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 安全 和 AI 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 671
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-09 00:00",
+  "end": "2026-12-10 00:00"
+ }
+}

@@ -1,8 +1,17 @@
 {
  "date": "2026-12-10",
- "generated_at": 1796879671.364885,
- "count": 138,
+ "generated_at": 1796882979.4974964,
+ "count": 162,
  "items": [
+  {
+   "id": "fed0dace7a1b7cd0",
+   "source": "InfoQ中文",
+   "title": "Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+   "url": "https://www.infoq.cn/article/CNexhxQG6zPA3WLMQH6K?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1796911200.0,
+   "published_bj": "2026-12-10 22:00"
+  },
   {
    "id": "67d0aa562c4d6706",
    "source": "InfoQ中文",
@@ -94,6 +103,204 @@
    "published_bj": "2026-12-10 16:00"
   },
   {
+   "id": "944df718c05f1567",
+   "source": "cnBeta",
+   "title": "Google向7款工具开放AI Ultra账号登录 可直接调用Google提供的模型服务",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590168.htm",
+   "summary": "针对用户广泛要求的在其他智能体或编码工具中使用订阅额度，Google日前宣布启动为期 30 天的试点计划，允许 Google AI Ultra 个人订阅用户直接登录 7 款指定工具并使用先进模型。 阅读全文",
+   "published_at": 1796882700.0,
+   "published_bj": "2026-12-10 14:05"
+  },
+  {
+   "id": "9cf30d14eb3eb5a0",
+   "source": "cnBeta",
+   "title": "奇招降温：玩家叠十四层导热垫接触机箱侧板 M.2固态硬盘温度骤降36摄氏度",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590166.htm",
+   "summary": "多数装机爱好者通常会被告知不要叠加导热垫，但一位Reddit网友偏偏反其道而行之。用户Acciunt在r/pcmasterrace板块分享了这次特别的导热垫改造经历：他在一块安装在主板背面的M.2固态硬盘上，足足叠了十四层导热垫。 阅读全文",
+   "published_at": 1796882637.0,
+   "published_bj": "2026-12-10 14:03"
+  },
+  {
+   "id": "c633c19f808c55b3",
+   "source": "cnBeta",
+   "title": "微软重写Windows 95时代“运行”对话框 Windows 11界面现代化再进一步",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590164.htm",
+   "summary": "Windows 11正迎来新一轮界面革新。微软在2026年12月的补丁星期二更新KB5135566中，向运行25H2和26H2版本的普通电脑推送了基于WinUI 3的全新“运行”对话框。不过，用户安装更新后按下Win加R键，大概率仍会看到旧的Win32版本，因为新界面采取选择加入的方式，微软正分批开启这一功能。 阅读全文",
+   "published_at": 1796882210.0,
+   "published_bj": "2026-12-10 13:56"
+  },
+  {
+   "id": "2b4df2ddcb4ff153",
+   "source": "IT之家",
+   "title": "精粤推出 B850I NIGHT DEVIL WIFI 主板：黑红配色主题设计，699 元",
+   "url": "https://www.ithome.com/1/039/759.htm",
+   "summary": "IT之家 12 月 10 日消息，精粤 (JGINYUE) 今日宣布推出 B850I NIGHT DEVIL WIFI 主板。这一型号与此前的 B850I SNOW DREAM WIFI 硬件配置相同，但 采用了黑红配色主题设计 ，价格为 699 元。 该主板搭载 8+2+1 相供电；支持 DDR5-8000+ 内存超频；拥有 PCIe Gen5 ×16 插槽； 提供 3 个 M.2 PCIe 插槽 （1 个正面 Gen5 ×4、2 个反面 Gen4 ×4）和 2 个 SATA III 接口；配备联发科技 MT7902 无线网卡。 其后置 I/O 包括 2.5GbE RJ45、 OCuLink",
+   "published_at": 1796882196.0,
+   "published_bj": "2026-12-10 13:56"
+  },
+  {
+   "id": "03314faac64a8cd9",
+   "source": "IT之家",
+   "title": "95℃ 高温洗烘 +180° 平躺：追觅守护家 1.0 洗地机 799 元清仓（15 天免费试用）",
+   "url": "https://www.ithome.com/1/039/758.htm",
+   "summary": "追觅守护家 1.0 洗地机日常售价为 1044.44 元，支持 28000Pa 飓风吸 +95℃ 高温洗烘 +180° 恒动平躺。 今日京东换新补贴立减 141 元，叠加 9 折优惠券（ 点此领取 ），到手价为 799 元： 京东 追觅 守护家 1.0 洗地机 洗拖吸一体 券后 799 元 领 9 折券 下单享 6 期免息，折合每月仅需约 133.16 元。 支持 15 天免费试用服务，拆封使用了可退，用脏用旧了可退，不满意随时退，免收来回运费。 整机 2 年质保（含电池 + 电机）。 具体参数如下： 京东 追觅 守护家 1.0 洗地机 洗拖吸一体 券后 799 元 领 9 折券",
+   "published_at": 1796882164.0,
+   "published_bj": "2026-12-10 13:56"
+  },
+  {
+   "id": "7f14698b3411b916",
+   "source": "cnBeta",
+   "title": "OpenAI为ChatGPT新增暴力风险干预机制 测试中相关消息减少43%",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590162.htm",
+   "summary": "OpenAI近日公布了ChatGPT的一系列全新安全防护措施，用于介入那些&quot;持续表现出对暴力令人担忧的兴趣&quot;的对话。这些干预手段包括在聊天中自动发出警告、主动结束对话，以及暂停用户的账户访问权限。OpenAI称，在测试中，启用这些保护措施的账户所发送的、被判定为&quot;可能对他人构成伤害风险&quot;的消息数量减少了43%。 阅读全文",
+   "published_at": 1796881951.0,
+   "published_bj": "2026-12-10 13:52"
+  },
+  {
+   "id": "6a997d7710692eb7",
+   "source": "cnBeta",
+   "title": "荷兰银行业制定极端网络攻击应急预案：每日限取250欧元 断网72小时后政府开设国营超市",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590160.htm",
+   "summary": "面对日益严峻的网络攻击威胁，荷兰正在为可能出现的系统性崩溃做准备。荷兰中央银行（DNB）近日警告，网络攻击应被视为对该国经济的潜在威胁。作为回应，荷兰银行业已着手制定一项新的应急预案，以确保即使在针对金融机构的最严重攻击发生时，民众仍能维持基本生活。 阅读全文",
+   "published_at": 1796881927.0,
+   "published_bj": "2026-12-10 13:52"
+  },
+  {
+   "id": "926bd855c3e30f2a",
+   "source": "cnBeta",
+   "title": "英伟达在10-Q报告中发出多项业务风险警告 问题已从潜在转为现实",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590158.htm",
+   "summary": "英伟达于周三向美国证券交易委员会提交了推迟发布的季度10-Q报告。正如外界预期，报告中的风险因素部分篇幅庞大。本季度英伟达共列出11项重要风险警告，而上一季度仅为3项。更值得关注的是，部分风险的措辞和披露细节已经发生变化，从描述潜在问题转为承认现有问题。 阅读全文",
+   "published_at": 1796881856.0,
+   "published_bj": "2026-12-10 13:50"
+  },
+  {
+   "id": "611f75f7e3d50923",
+   "source": "IT之家",
+   "title": "微软 12 月更新修复 SQL Server 问题，曾承认 10 月 Win11 更新拖慢性能",
+   "url": "https://www.ithome.com/1/039/756.htm",
+   "summary": "IT之家 12 月 10 日消息，科技媒体 bleepingcomputer 昨日（12 月 9 日）发布博文，报道称微软更新官方支持文档， 确认 12 月 Windows 11 更新已修复 SQL Server 性能问题。 IT之家援引微软官方文档信息，微软承认部分 Windows 11 用户安装 10 月 13 日发布的 KB5127648 更新后，为 SQL Server 链接服务器查询而创建的连接，在查询完成后可能仍保持打开状态。随着执行更多查询，与外部数据库的连接可能会不断累积，长时间运行后，这可能会降低服务器性能。 微软周二确认，安装 2026 年 12 月累积更新后，问题已得到解",
+   "published_at": 1796881745.0,
+   "published_bj": "2026-12-10 13:49"
+  },
+  {
+   "id": "25ccbbd9d907315b",
+   "source": "cnBeta",
+   "title": "12美分“蝴蝶芯片”问世：仿生薄膜破裂机制让空气病毒检测灵敏度提升百倍",
+   "url": "https://www.cnbeta.com.tw/articles/science/1590156.htm",
+   "summary": "科学家从蝴蝶饮水的方式中获得灵感，开发出一种硬币大小的微型空气采样装置。它无需泵、电池或外部电源，单个一次性装置成本最低仅约12美分，却能以远超传统设备的灵敏度捕捉空气中的病毒、农药和其他污染物。相关研究由中国科学院理化技术研究所完成，成果发表于《美国国家科学院院刊》。 阅读全文",
+   "published_at": 1796881695.0,
+   "published_bj": "2026-12-10 13:48"
+  },
+  {
+   "id": "b5dd4090bb2b1597",
+   "source": "cnBeta",
+   "title": "微小的设计改动有望让红外相机大幅降价",
+   "url": "https://www.cnbeta.com.tw/articles/science/1590154.htm",
+   "summary": "美国芝加哥大学的一支化学家团队通过一种出人意料的简单设计思路，让高性能红外传感器的大规模低成本制造成为可能。研究人员没有像传统方案那样把传感器各层材料上下堆叠，而是将它们并排排列，从而绕开了长期困扰红外成像的一个关键障碍。相关成果于11月27日发表在《自然·光子学》杂志上。 阅读全文",
+   "published_at": 1796881656.0,
+   "published_bj": "2026-12-10 13:47"
+  },
+  {
+   "id": "195112b90851152b",
+   "source": "IT之家",
+   "title": "因检测到“可疑活动”，日本国税厅官网暂停服务",
+   "url": "https://www.ithome.com/1/039/755.htm",
+   "summary": "IT之家 12 月 10 日消息，当地时间 12 月 9 日晚上 11 时后，日本国税厅宣布官方网站暂时停止服务，电子申报系统 e-Tax 的综合门户网站“e-Tax 主页”也无法访问。 当地时间今天（10 日）上午 10 时许，日本国税厅公布的原因是 检测到了可疑通信 ，目前正对设备进行维护。 不过，纳税申报表制作工具和网页版 e-Tax 软件仍可使用。用户可以通过替代页面提供的直达链接登录系统、制作申报表。受到影响的是国税厅官网和 e-Tax 网站上的信息内容，各项工具的 FAQ 目前均无法查看。 在正式停止服务之前，日本国税厅网站从 9 日上午起就出现了部分站内搜索结果无法正常显示的情况",
+   "published_at": 1796881624.0,
+   "published_bj": "2026-12-10 13:47"
+  },
+  {
+   "id": "39b254f91b784681",
+   "source": "IT之家",
+   "title": "Slimbook 发布第 3 代 EVO 笔记本电脑，搭载 AMD 锐龙 AI 9 HX 470 处理器",
+   "url": "https://www.ithome.com/1/039/754.htm",
+   "summary": "IT之家 12 月 10 日消息，西班牙 Linux 兼容硬件制造商 Slimbook 当地时间昨日宣布推出第 3 代 EVO 笔记本电脑。其基于 AMD 锐龙 AI 9 HX 470 处理器，提供 14\" / 15.3\" 双版本。 IT之家了解到，上代 EVO 笔电采用的是 AMD 锐龙 AI 9 365 处理器，这意味着第三代产品 在 CPU、GPU、NPU 性能上实现了小幅而全面的升级 。 第三代 EVO 采用铝合金机身，配备 2 个 DDR5 SO-DIMM 内存插槽、2 个 M.2 PCIe Gen4 NVMe SSD 盘位，提供丰富的扩展性。 14\" 机型配备 2880×1800 ",
+   "published_at": 1796881293.0,
+   "published_bj": "2026-12-10 13:41"
+  },
+  {
+   "id": "cb26cb68b4610b13",
+   "source": "cnBeta",
+   "title": "“发光”的脑细胞揭示疱疹病毒如何增加阿尔茨海默病风险",
+   "url": "https://www.cnbeta.com.tw/articles/science/1590152.htm",
+   "summary": "科学家正逐渐确认，引起常见唇疱疹的病毒与阿尔茨海默病之间存在某种关联，但两者究竟如何联系，仍是一个未解之谜。 美国塔夫茨大学和达特茅斯学院的研究人员在实验室中观察到脑细胞“发光”的现象后提出，这种病毒可能促使神经元过度消耗能量，从而将其推入应激状态。 阅读全文",
+   "published_at": 1796881160.0,
+   "published_bj": "2026-12-10 13:39"
+  },
+  {
+   "id": "cf2f075d3331c7fb",
+   "source": "cnBeta",
+   "title": "iOS 27.3下周登场：Safari垂直标签、自适应深色模式与全新健康应用齐亮相",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590150.htm",
+   "summary": "苹果计划在下周正式推送iOS 27.3系统更新，这将是iOS 27自发布以来规模最大的一次版本升级，带来多项此前在9月发布会上预告的新功能。苹果已于12月7日向开发者推送27.3的候选版本，正式版最早可能于12月14日（周一）上线，同系列的其他系统更新也将同步推出。 阅读全文",
+   "published_at": 1796881062.0,
+   "published_bj": "2026-12-10 13:37"
+  },
+  {
+   "id": "1b39dff2436fa994",
+   "source": "IT之家",
+   "title": "台积电 2026 年 11 月营收 5619.07 亿新台币，同比增长 63.5%",
+   "url": "https://www.ithome.com/1/039/752.htm",
+   "summary": "IT之家 12 月 10 日消息，台积电 12 月 10 日公布的数据显示，公司 2026 年 11 月营收为 5,619.1 亿新台币 （IT之家注：现汇率约合 1,136.74 亿元人民币） ，上年同期为 3,436.1 亿新台币 （现汇率约合 695.12 亿元人民币） ，同比增幅约为 63.5%，延续了强劲的增长势头。 从增量来看，单月营收较上年同期增加约 2,183 亿新台币 （现汇率约合 441.62 亿元人民币） 。在人工智能与高性能计算领域的持续拉动下，全球市场对先进制程芯片的需求依然旺盛。 业界普遍认为，随着 AI 服务器、数据中心及高端智能终端对先进制程产能的需求不断攀升，",
+   "published_at": 1796880887.0,
+   "published_bj": "2026-12-10 13:34"
+  },
+  {
+   "id": "1e23494148c29d48",
+   "source": "cnBeta",
+   "title": "英特尔Core Ultra 9 4950K跑分曝光 多核性能超过AMD 9950X约13%",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590148.htm",
+   "summary": "英特尔目前正在开发 Nova Lake-S 系列桌面处理器，现在 Intel Core Ultra 9 4950K 处理器的早期基准测试已经曝光。按照基准测试中的数据，这颗 28 核心的工程样品在 Geekbench 5 中的多核得分比 AMD RYZEN 9 9950X 高约 13.4%，比 Intel Core Ultra 9 285K 高约 5.3%。 阅读全文",
+   "published_at": 1796880861.0,
+   "published_bj": "2026-12-10 13:34"
+  },
+  {
+   "id": "cb7b82234596401a",
+   "source": "cnBeta",
+   "title": "HTC关闭运营15年的开发者网站 部分老HTC设备将无法申请BL解锁",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590146.htm",
+   "summary": "HTC 日前发布公告称，其开发者网站 HTCdev 将在 2026 年 12 月 31 日停止运营。该网站提供部分 HTC 设备的 BL 官方解锁服务，停止运营后尚未解锁的设备可能无法再通过官方渠道解锁。 阅读全文",
+   "published_at": 1796880824.0,
+   "published_bj": "2026-12-10 13:33"
+  },
+  {
+   "id": "d7601ba153b5c7a4",
+   "source": "cnBeta",
+   "title": "开源路由系统OpenWrt宣布缩短版本支持周期 新大版本发布后旧版立即停止维护",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590144.htm",
+   "summary": "开源路由系统 OpenWrt 项目组日前宣布缩短稳定版的安全支持周期，以后每个大版本只维护到下个大版本发布，项目仅同时为 1 个稳定版系列和主开发分支提供安全维护。 阅读全文",
+   "published_at": 1796880784.0,
+   "published_bj": "2026-12-10 13:33"
+  },
+  {
+   "id": "4d45218d7fc08531",
+   "source": "IT之家",
+   "title": "微软 DirectX 12 神经渲染实测：新接口让游戏 AI 推理最高提速 9.6 倍",
+   "url": "https://www.ithome.com/1/039/750.htm",
+   "summary": "IT之家 12 月 10 日消息，基准测试软件 Evolve 的开发商 Traverse Research 于 12 月 7 日发布报告，测试了微软 DirectX 12 着色器模型 6.10 版本中引入的“线性代数”（LinAlg）接口， 结果显示在 AI 神经网络推理这一环节，相比较传统方式，新接口最高可以提升 9.6 倍。 IT之家注：“线性代数”是微软 DirectX 12 新增的接口， 随 1.621 版 Agility SDK 和 6.10 版着色器模型（Shader Model）一同发布 ，让游戏在着色器里直接调用显卡的专用矩阵运算硬件，去跑神经网络。 神经网络的核心是大量矩阵乘",
+   "published_at": 1796880397.0,
+   "published_bj": "2026-12-10 13:26"
+  },
+  {
+   "id": "99552f92077dc010",
+   "source": "Hacker News",
+   "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+   "url": "https://awill.co/uwb-pt1",
+   "summary": "an introduction to magical technology known as ultra-wideband(uwb). Comments URL: https://news.ycombinator.com/item?id=50833907 Points: 5 # Comments: 2",
+   "published_at": 1796880376.0,
+   "published_bj": "2026-12-10 13:26"
+  },
+  {
+   "id": "42d557af80adc432",
+   "source": "IT之家",
+   "title": "再战热力追踪：开发者翻新 28 年前《极品飞车 3》游戏，4K 画质重温警匪追逐",
+   "url": "https://www.ithome.com/1/039/749.htm",
+   "summary": "IT之家 12 月 10 日消息，科技媒体 computerbase 昨日（12 月 9 日）发布博文，介绍由开发者 Onur Büyükçağlar 打造的开源项目， 全面升级《极品飞车 3：热力追踪》游戏体验。 IT之家注：《极品飞车 3：热力追踪》（Need for Speed III: Hot Pursuit）是 EA 旗下极品飞车系列的第三部正作，1998 年发售（距今约 28 年），主打跑车竞速与警匪追逐。 开发者通过调用 Claude AI 模型，以 VEG 的 Modern Patch 1.6.1 为基础， 让这款 1998 年的经典赛车游戏支持 4K、力反馈方向盘，还能在 P",
+   "published_at": 1796879335.0,
+   "published_bj": "2026-12-10 13:08"
+  },
+  {
    "id": "433a0de6098f5803",
    "source": "IT之家",
    "title": "消息称小米正研发代号 Leeds 的新机，将首发高通 Firewheel AI 协处理器",
@@ -110,6 +317,15 @@
    "summary": "IT之家 12 月 10 日消息，比亚迪仰望汽车宣布，今天（10 日），全球玩家都可以在《Gran Turismo 7（GT 赛车 7 / 跑车浪漫旅 7）》中，驾驭仰望 U9X。这台 503.17km/h 纪录超跑，以极致空气动力学，把地表极速力量带到 GT 赛道。 仰望 U9X 是全球最快极速量产车。据IT之家了解，今年 11 月，仰望 U9X 在阿布扎比公共道路进行极速挑战， 以 503.17km/h 的成绩再创全球极速新纪录 。 延伸阅读 仰望 U9X（U9 Xtreme）是比亚迪旗下仰望品牌的性能旗舰。其 503.17km/h 纪录于 2026 年 11 月 1 日在阿布扎比 Al ",
    "published_at": 1796877833.0,
    "published_bj": "2026-12-10 12:43"
+  },
+  {
+   "id": "59760001e566c6c2",
+   "source": "Hacker News",
+   "title": "Run iOS 27 as an App on Android",
+   "url": "https://github.com/tiann/iDroid",
+   "summary": "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 28 # Comments: 4",
+   "published_at": 1796877550.0,
+   "published_bj": "2026-12-10 12:39"
   },
   {
    "id": "3cf915863dd748b7",

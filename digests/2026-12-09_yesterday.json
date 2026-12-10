@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-09",
+ "window": {
+  "start_ts": 1796745600.0,
+  "end_ts": 1796832000.0
+ },
+ "generated_at": 1796882982.5342143,
+ "generator": "action",
+ "news_count": 296,
+ "keywords": [
+  "ai",
+  "推出",
+  "发布",
+  "智能",
+  "to",
+  "模型",
+  "支持",
+  "the",
+  "中国",
+  "三星"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 9 日消息，苹果研究人员开发了一个名为 FastFrames 的全新 AI 视频生成模型，旨在实现与 AI 生成视频的实时交",
+   "keyword": "ai",
+   "news_ids": [
+    "47334febe16e4994"
+   ],
+   "refs": [
+    {
+     "id": "47334febe16e4994",
+     "title": "苹果推出 FastFrames 实验模型，让 AI 生成视频支持低延迟实时交互",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/038/969.htm",
+     "published_at": 1796774167.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 9 日消息，谷歌面向企业用户推出的 Gemini 智能体于当地时间 12 月 9 日在全球正式推出",
+   "keyword": "ai",
+   "news_ids": [
+    "08820a72ae9550b8"
+   ],
+   "refs": [
+    {
+     "id": "08820a72ae9550b8",
+     "title": "谷歌推出企业版 Gemini 智能体：支持 OpenAI、Anthropic 模型，可自动选择底层 AI",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/039/527.htm",
+     "published_at": 1796825292.0
+    }
+   ]
+  },
+  {
+   "text": "【推出】三星发布了一款面向手机、平板电脑和笔记本电脑的磁性便携固态硬盘P7 Wanderer",
+   "keyword": "推出",
+   "news_ids": [
+    "24df4798002ead00"
+   ],
+   "refs": [
+    {
+     "id": "24df4798002ead00",
+     "title": "三星推出磁吸便携固态硬盘P7 Wanderer 最高读取速度达每秒4000MB",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590084.htm",
+     "published_at": 1796831070.0
+    }
+   ]
+  },
+  {
+   "text": "【推出】IT之家 12 月 9 日消息，小米汽车 App 今日在 iOS 端推出 2.11.2 版本升级， 宣布适配苹果 iPhone Duo 机型 ",
+   "keyword": "推出",
+   "news_ids": [
+    "7f527a09f6fc756e"
+   ],
+   "refs": [
+    {
+     "id": "7f527a09f6fc756e",
+     "title": "小米汽车 App 苹果 iOS 端推 2.11.2 版本升级，官宣适配 iPhone Duo",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/039/316.htm",
+     "published_at": 1796805345.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】The YC-backed startup lets AI agents sign themselves up for phone number",
+   "keyword": "ai",
+   "news_ids": [
+    "b152051e7576753f"
+   ],
+   "refs": [
+    {
+     "id": "b152051e7576753f",
+     "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+     "published_at": 1796829926.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】在经历数月因人工智能需求推动而居高不下的SSD价格后，个人电脑用户终于迎来一丝谨慎乐观的信号",
+   "keyword": "发布",
+   "news_ids": [
+    "aba0941529ff181f"
+   ],
+   "refs": [
+    {
+     "id": "aba0941529ff181f",
+     "title": "NAND闪存现货价格单周暴跌逾20% 卖家开始急于清库存",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590074.htm",
+     "published_at": 1796828096.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 12 月 9 日消息，微软前员工、Windows 任务管理器开发者大卫 · 普卢默昨天在 X 平台透露，当年 Windows 系统内置",
+   "keyword": "游戏",
+   "news_ids": [
+    "b0bf5070330af1d7"
+   ],
+   "refs": [
+    {
+     "id": "b0bf5070330af1d7",
+     "title": "微软前员工普卢默谈《扫雷》等 Windows 经典游戏设计初衷：教用户如何点鼠标右键",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/039/515.htm",
+     "published_at": 1796821912.0
+    }
+   ]
+  },
+  {
+   "text": "澳大利亚艺术教师兼学校图书管理员卢克·法泽卡斯（Luke Fazekas）打造出一款名为“Pocket Obscura”的针孔胶片相机",
+   "keyword": "",
+   "news_ids": [
+    "299da3b19016c9aa"
+   ],
+   "refs": [
+    {
+     "id": "299da3b19016c9aa",
+     "title": "世界最小胶片相机问世 体积比回形针还小却能拍摄真实照片",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590090.htm",
+     "published_at": 1796831532.0
+    }
+   ]
+  },
+  {
+   "text": "从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+   "keyword": "",
+   "news_ids": [
+    "d5158875410189e7"
+   ],
+   "refs": [
+    {
+     "id": "d5158875410189e7",
+     "title": "从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/w5ANeToYmfJ3vmkF2WGJ?utm_source=rss&utm_medium=article",
+     "published_at": 1796829931.0
+    }
+   ]
+  },
+  {
+   "text": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+   "keyword": "",
+   "news_ids": [
+    "1034369966c8a47f"
+   ],
+   "refs": [
+    {
+     "id": "1034369966c8a47f",
+     "title": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr?utm_source=rss&utm_medium=article",
+     "published_at": 1796828400.0
+    }
+   ]
+  },
+  {
+   "text": "在昨日举行的富国银行科技、媒体与电信大会上，英特尔全球财务与投资者关系部门企业副总裁约翰·皮策表示，公司内部预测显示，2027年全球PC消费量将",
+   "keyword": "",
+   "news_ids": [
+    "323c55723db479e4"
+   ],
+   "refs": [
+    {
+     "id": "323c55723db479e4",
+     "title": "英特尔预计2027年全球PC出货量将再度下滑两位数",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590072.htm",
+     "published_at": 1796828004.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 9 日消息，HTC（宏达国际电子）宣布将于 2026 年 12 月 31 日正式关闭 HTCdev 官方服务，结束这项已经运",
+   "keyword": "",
+   "news_ids": [
+    "a64b842b693a5f5e"
+   ],
+   "refs": [
+    {
+     "id": "a64b842b693a5f5e",
+     "title": "HTC 宣布 12 月 31 日关闭官方 BL 解锁服务，15 岁的 HTCdev 将停止运营",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/039/529.htm",
+     "published_at": 1796825737.0
+    }
+   ]
+  },
+  {
+   "text": "炎症是人体免疫防御的关键部分，有助于抵抗感染、应对损伤和启动组织修复",
+   "keyword": "",
+   "news_ids": [
+    "349b526029c1a9c7"
+   ],
+   "refs": [
+    {
+     "id": "349b526029c1a9c7",
+     "title": "科学家发现炎症的隐蔽关闭开关",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86125",
+     "published_at": 1796823284.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 9 日消息，张雪机车创始人张雪 12 月 8 日现身广东佛山顺德美的空调总部大楼，出席张雪机车和美的合作签约仪式",
+   "keyword": "",
+   "news_ids": [
+    "110d93c36071cefd"
+   ],
+   "refs": [
+    {
+     "id": "110d93c36071cefd",
+     "title": "张雪考虑两三年内聘请 CEO 或 COO：自己专注产品，目标年产百万台摩托车",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/039/520.htm",
+     "published_at": 1796823262.0
+    }
+   ]
+  },
+  {
+   "text": "英国拟于2027年5月26日起，对16岁以下未成年人实施迄今最严格的社交媒体禁令",
+   "keyword": "",
+   "news_ids": [
+    "3f0840793df372d9"
+   ],
+   "refs": [
+    {
+     "id": "3f0840793df372d9",
+     "title": "英国的社交媒体禁令可能波及150个网站 其中包括YouTube、Twitch和Discord",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590068.htm",
+     "published_at": 1796822040.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-09 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 296 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、模型、安全 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 9 日消息，苹果研究人员开发了一个名为 FastFrames 的全新 AI 视频生成模型，另有 123 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "47334febe16e4994"
+    ],
+    "refs": [
+     {
+      "id": "47334febe16e4994",
+      "title": "苹果推出 FastFrames 实验模型，让 AI 生成视频支持低延迟实时交互",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/038/969.htm",
+      "published_at": 1796774167.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "推出",
+    "text": "与此同时「推出」。IT之家 12 月 9 日消息，谷歌面向企业用户推出的 Gemini 智能体于当地时间 12 月 9 日在全球正式推出…，另有 13 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "08820a72ae9550b8"
+    ],
+    "refs": [
+     {
+      "id": "08820a72ae9550b8",
+      "title": "谷歌推出企业版 Gemini 智能体：支持 OpenAI、Anthropic 模型，可自动选择底层 AI",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/039/527.htm",
+      "published_at": 1796825292.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "硬盘",
+    "text": "另一个值得注意的方向是「硬盘」。三星发布了一款面向手机、平板电脑和笔记本电脑的磁性便携固态硬盘P7 Wanderer…，另有 35 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "24df4798002ead00"
+    ],
+    "refs": [
+     {
+      "id": "24df4798002ead00",
+      "title": "三星推出磁吸便携固态硬盘P7 Wanderer 最高读取速度达每秒4000MB",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1590084.htm",
+      "published_at": 1796831070.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "版本",
+    "text": "相比之下「版本」。IT之家 12 月 9 日消息，小米汽车 App 今日在 iOS 端推出 2.11.2 版本升级，另有 24 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "7f527a09f6fc756e"
+    ],
+    "refs": [
+     {
+      "id": "7f527a09f6fc756e",
+      "title": "小米汽车 App 苹果 iOS 端推 2.11.2 版本升级，官宣适配 iPhone Duo",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/039/316.htm",
+      "published_at": 1796805345.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "LLM",
+      "desc": "大语言模型，主打文字理解与生成，是「大模型」的同义词"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     },
+     {
+      "term": "数字孪生",
+      "desc": "给现实中的设备或系统建一个实时同步的虚拟副本"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 模型 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 662
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-09 00:00",
+  "end": "2026-12-10 00:00"
+ }
+}
