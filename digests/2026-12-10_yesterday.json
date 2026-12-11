@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-10",
+ "window": {
+  "start_ts": 1796832000.0,
+  "end_ts": 1796918400.0
+ },
+ "generated_at": 1796975912.4558995,
+ "generator": "action",
+ "news_count": 315,
+ "keywords": [
+  "ai",
+  "发布",
+  "支持",
+  "小米",
+  "pro",
+  "to",
+  "中国",
+  "推出",
+  "智能",
+  "the"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 10 日现场消息，在今晚的发布会上，全新小米 AI 眼镜 Pro 正式登场，号称“第一人称 Vlog 相机”“主动式随身 A",
+   "keyword": "ai",
+   "news_ids": [
+    "2207182768aaa9ae"
+   ],
+   "refs": [
+    {
+     "id": "2207182768aaa9ae",
+     "title": "2799 元小米 AI 眼镜 Pro 发布：1/2.76″大底传感器、支持 4K 全场景录制",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/040/115.htm",
+     "published_at": 1796903569.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 10 日消息，《控制：共振》游戏今日迎来 1.5 版本更新",
+   "keyword": "发布",
+   "news_ids": [
+    "faa651a6b27daebf"
+   ],
+   "refs": [
+    {
+     "id": "faa651a6b27daebf",
+     "title": "控制：共振》游戏更新 1.5 版本：新增拍照模式、剧情模型，PS5 版支持 QSSR",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/040/190.htm",
+     "published_at": 1796916748.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Pei said that Nothing is not an AI-native company yet in its processes a",
+   "keyword": "ai",
+   "news_ids": [
+    "e52f22eedd2cdb61"
+   ],
+   "refs": [
+    {
+     "id": "e52f22eedd2cdb61",
+     "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+     "published_at": 1796868000.0
+    }
+   ]
+  },
+  {
+   "text": "【to】The Charge with Uber feature lets drivers find available chargers, compa",
+   "keyword": "to",
+   "news_ids": [
+    "dc8c17f8807549d4"
+   ],
+   "refs": [
+    {
+     "id": "dc8c17f8807549d4",
+     "title": "Uber launches EV charging features to get more drivers to go electric",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
+     "published_at": 1796907600.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】据彭博社报道， OpenAI正在测试一项功能，允许其AI智能体Dots代表用户拨打外呼电话",
+   "keyword": "ai",
+   "news_ids": [
+    "59a7d89c239a2c3b"
+   ],
+   "refs": [
+    {
+     "id": "59a7d89c239a2c3b",
+     "title": "OpenAI测试新功能：AI智能体代用户拨打电话",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590188.htm",
+     "published_at": 1796886436.0
+    }
+   ]
+  },
+  {
+   "text": "根据发表在《自然》期刊上的一项研究，惠比特犬、腊肠犬等现代欧洲犬的遗传谱系出现在约 1000 年前",
+   "keyword": "",
+   "news_ids": [
+    "a445163ebfe0e37f"
+   ],
+   "refs": [
+    {
+     "id": "a445163ebfe0e37f",
+     "title": "很多现代犬源于千年前",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86137",
+     "published_at": 1796917919.0
+    }
+   ]
+  },
+  {
+   "text": "日欧合作水星探测计划 BepiColombo 的日本探测器“澪”（MIO）与 ESA 探测器“MPO”已成功分离",
+   "keyword": "",
+   "news_ids": [
+    "1a50994be026c441"
+   ],
+   "refs": [
+    {
+     "id": "1a50994be026c441",
+     "title": "BepiColombo 项目的两个探测器成功分离",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86136",
+     "published_at": 1796916519.0
+    }
+   ]
+  },
+  {
+   "text": "Google近日公布了Google Home与Gemini for Home的双周更新内容",
+   "keyword": "",
+   "news_ids": [
+    "592fee30b9fd68fc"
+   ],
+   "refs": [
+    {
+     "id": "592fee30b9fd68fc",
+     "title": "Google为家庭版Gemini加入记忆功能 语音助手可记住并随时调取个人细节",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590262.htm",
+     "published_at": 1796915259.0
+    }
+   ]
+  },
+  {
+   "text": "柯达宣布重新生产微缩胶片，希望以这种完全脱离网络的传统介质，为重要档案提供一份黑客无法触及的备份",
+   "keyword": "",
+   "news_ids": [
+    "7b49c94d6bdf5918"
+   ],
+   "refs": [
+    {
+     "id": "7b49c94d6bdf5918",
+     "title": "柯达重启微缩胶片生产 用传统介质“离线备份”抵御黑客威胁数字世界",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590258.htm",
+     "published_at": 1796915042.0
+    }
+   ]
+  },
+  {
+   "text": "在东京举行的日本开源峰会上，Linux 基金会宣布了负责维护面向太空任务的发行版 Space Grade Linux 的同名基金会",
+   "keyword": "",
+   "news_ids": [
+    "a403b43249bce915"
+   ],
+   "refs": [
+    {
+     "id": "a403b43249bce915",
+     "title": "Linux 基金会宣布面向太空的发行版 Space Grade Linux",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86135",
+     "published_at": 1796914485.0
+    }
+   ]
+  },
+  {
+   "text": "据开发文件，摩根大通位于伦敦的新总部将采用巨型玻璃幕墙金字塔设计，拥有独特的三角形外立面，并将成为金丝雀码头金融区的标志性建筑",
+   "keyword": "",
+   "news_ids": [
+    "881c671546da85af"
+   ],
+   "refs": [
+    {
+     "id": "881c671546da85af",
+     "title": "摩根大通拟在伦敦建造巨型玻璃金字塔",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590252.htm",
+     "published_at": 1796914333.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "3723bbc6425fd01c"
+   ],
+   "refs": [
+    {
+     "id": "3723bbc6425fd01c",
+     "title": "FBI hack hit more than 100k people, including judges, White House staff",
+     "source": "Hacker News",
+     "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+     "published_at": 1796913073.0
+    }
+   ]
+  },
+  {
+   "text": "Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+   "keyword": "",
+   "news_ids": [
+    "fed0dace7a1b7cd0"
+   ],
+   "refs": [
+    {
+     "id": "fed0dace7a1b7cd0",
+     "title": "Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/CNexhxQG6zPA3WLMQH6K?utm_source=rss&utm_medium=article",
+     "published_at": 1796911200.0
+    }
+   ]
+  },
+  {
+   "text": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+   "keyword": "",
+   "news_ids": [
+    "67d0aa562c4d6706"
+   ],
+   "refs": [
+    {
+     "id": "67d0aa562c4d6706",
+     "title": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/WWjEM1e1DwkN2rurjtje?utm_source=rss&utm_medium=article",
+     "published_at": 1796907600.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://github",
+   "keyword": "",
+   "news_ids": [
+    "81f821f5168380cb"
+   ],
+   "refs": [
+    {
+     "id": "81f821f5168380cb",
+     "title": "Qwen-SVG",
+     "source": "Hacker News",
+     "url": "https://github.com/QwenLM/Qwen-SVG",
+     "published_at": 1796907021.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-10 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 315 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、模型、游戏 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 10 日现场消息，在今晚的发布会上，全新小米 AI 眼镜 Pro 正式登场，号称“第一人称 Vlog 相机”“主动式随身 AI 入口”，另有 235 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "2207182768aaa9ae"
+    ],
+    "refs": [
+     {
+      "id": "2207182768aaa9ae",
+      "title": "2799 元小米 AI 眼镜 Pro 发布：1/2.76″大底传感器、支持 4K 全场景录制",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/115.htm",
+      "published_at": 1796903569.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "模型",
+    "text": "与此同时「模型」。IT之家 12 月 10 日消息，《控制，另有 5 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "faa651a6b27daebf"
+    ],
+    "refs": [
+     {
+      "id": "faa651a6b27daebf",
+      "title": "控制：共振》游戏更新 1.5 版本：新增拍照模式、剧情模型，PS5 版支持 QSSR",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/190.htm",
+      "published_at": 1796916748.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "从包豪斯运动到 Windows",
+    "text": "另一个值得注意的方向是「从包豪斯运动到 Windows」。IT之家 12 月 10 日消息，大卫 ·V· 金博尔（David V. Kimball）现已正式公布微软 Metro UI 纪录片《Metro：The Documentary》，另有 8 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "8d4a59909aa87cc3"
+    ],
+    "refs": [
+     {
+      "id": "8d4a59909aa87cc3",
+      "title": "从包豪斯运动到 Windows Phone：微软 Metro UI 设计纪录片正式公布",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/192.htm",
+      "published_at": 1796917093.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "用户",
+    "text": "相比之下「用户」。据彭博社报道， OpenAI正在测试一项功能，另有 3 条消息指向同一话题。消费电子的看点不在参数堆叠，而在这些参数能不能变成日常可感知的体验差异。",
+    "news_ids": [
+     "59a7d89c239a2c3b"
+    ],
+    "refs": [
+     {
+      "id": "59a7d89c239a2c3b",
+      "title": "OpenAI测试新功能：AI智能体代用户拨打电话",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1590188.htm",
+      "published_at": 1796886436.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "IPO",
+      "desc": "首次公开募股，公司第一次把股票卖给公众并上市"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     },
+     {
+      "term": "供应链",
+      "desc": "从原材料、零部件到成品交付的整条协作链条"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 模型 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 652
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-10 00:00",
+  "end": "2026-12-11 00:00"
+ }
+}
