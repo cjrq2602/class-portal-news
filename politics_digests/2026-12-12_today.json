@@ -1,0 +1,33 @@
+{
+ "type": "today",
+ "date": "2026-12-12",
+ "window": {
+  "start_ts": 1797004800.0,
+  "end_ts": 1797037200.0
+ },
+ "generated_at": 1797005314.0339477,
+ "generator": "action",
+ "news_count": 0,
+ "keywords": [],
+ "points": [],
+ "article": {
+  "title": "2026-12-12 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 0 条新闻，来自 0 家媒体。整体没有压倒性的单一主线，更像是几条线索并行推进。"
+   },
+   {
+    "kind": "outlook",
+    "text": "整体看，这个时段的新闻还处在「消息多、结论少」的阶段，与其急着下判断，不如盯住接下来一两周有没有可验证的后续动作。"
+   }
+  ],
+  "word_count": 103
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-12 00:00",
+  "end": "2026-12-12 09:00"
+ }
+}

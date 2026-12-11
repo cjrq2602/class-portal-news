@@ -1,0 +1,70 @@
+{
+ "type": "today",
+ "date": "2026-12-12",
+ "window": {
+  "start_ts": 1797004800.0,
+  "end_ts": 1797037200.0
+ },
+ "generated_at": 1797005313.9498146,
+ "generator": "action",
+ "news_count": 1,
+ "keywords": [
+  "nationalizing",
+  "clearances",
+  "security",
+  "trouble",
+  "drugs",
+  "with",
+  "and",
+  "sex",
+  "the",
+  "ai"
+ ],
+ "points": [
+  {
+   "text": "【security】Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "keyword": "security",
+   "news_ids": [
+    "a1900974085388ad"
+   ],
+   "refs": [
+    {
+     "id": "a1900974085388ad",
+     "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+     "published_at": 1797005106.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-12 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 1 条新闻，来自 1 家媒体。把标题放在一起看，讨论主要集中在 AI 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "整体看，这个时段的新闻还处在「消息多、结论少」的阶段，与其急着下判断，不如盯住接下来一两周有没有可验证的后续动作。"
+   }
+  ],
+  "word_count": 117
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-12 00:00",
+  "end": "2026-12-12 09:00"
+ }
+}
