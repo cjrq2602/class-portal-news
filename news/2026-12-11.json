@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
- "generated_at": 1797062761.1888616,
- "count": 301,
+ "generated_at": 1797089078.4513252,
+ "count": 302,
  "items": [
   {
    "id": "310db739a6aa59d8",
@@ -20,6 +20,15 @@
    "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 199 # Comments: 94",
    "published_at": 1797004635.0,
    "published_bj": "2026-12-11 23:57"
+  },
+  {
+   "id": "0a5f212cbe1ad3fd",
+   "source": "Hacker News",
+   "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+   "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
+   "summary": "Article URL: https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/ Comments URL: https://news.ycombinator.com/item?id=50854813 Points: 12 # Comments: 1",
+   "published_at": 1797004572.0,
+   "published_bj": "2026-12-11 23:56"
   },
   {
    "id": "8dd47dfef309df0b",
