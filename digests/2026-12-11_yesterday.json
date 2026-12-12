@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-11",
+ "window": {
+  "start_ts": 1796918400.0,
+  "end_ts": 1797004800.0
+ },
+ "generated_at": 1797062762.8343022,
+ "generator": "action",
+ "news_count": 301,
+ "keywords": [
+  "ai",
+  "游戏",
+  "to",
+  "发布",
+  "月",
+  "模型",
+  "tga",
+  "推出",
+  "支持",
+  "系统"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 11 日消息，据路透社报道，当地时间 10 日，凯捷研究院发布的一项调查显示，尽管 82% 的大型企业认为 AI 增强了黑客",
+   "keyword": "ai",
+   "news_ids": [
+    "f1a68733aac20e66"
+   ],
+   "refs": [
+    {
+     "id": "f1a68733aac20e66",
+     "title": "新研究：仅十分之一大型企业用先进 AI 模型做网络安全防护",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/040/431.htm",
+     "published_at": 1796969649.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 11 日消息，据《科创板日报》今日报道，可灵 AI 全新 4.5 preview 模型已启动超前内测，或将于近期正式上线",
+   "keyword": "ai",
+   "news_ids": [
+    "b40626b19c120330"
+   ],
+   "refs": [
+    {
+     "id": "b40626b19c120330",
+     "title": "消息称快手可灵 AI 全新 4.5 preview 模型已启动超前内测，支持 45 秒画面内容直出",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/040/748.htm",
+     "published_at": 1796992810.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】The AI assistant is expanding its reach through a Google partnership tha",
+   "keyword": "ai",
+   "news_ids": [
+    "d18a131fee6a5113"
+   ],
+   "refs": [
+    {
+     "id": "d18a131fee6a5113",
+     "title": "Instinct brings its AI agent to Google Messages with RCS support",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+     "published_at": 1796920795.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 12 月 11 日消息，游戏《LUFONA: Lior's Nocturne》（露芙娜：隐光夜曲）于本届 TGA 正式公开",
+   "keyword": "游戏",
+   "news_ids": [
+    "334787dbf3898005"
+   ],
+   "refs": [
+    {
+     "id": "334787dbf3898005",
+     "title": "三上真司 Unbound 开发：动作解谜冒险游戏《露芙娜：隐光夜曲》2027 年发行",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/040/536.htm",
+     "published_at": 1796977571.0
+    }
+   ]
+  },
+  {
+   "text": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+   "keyword": "",
+   "news_ids": [
+    "021b83f7f629b438"
+   ],
+   "refs": [
+    {
+     "id": "021b83f7f629b438",
+     "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article",
+     "published_at": 1797003436.0
+    }
+   ]
+  },
+  {
+   "text": "最近发表在《Molecular Psychiatry》和《Neuron》的两项研究调查了低温刺激/寒冷暴露对情绪的影响",
+   "keyword": "",
+   "news_ids": [
+    "5db5c6c71af37db6"
+   ],
+   "refs": [
+    {
+     "id": "5db5c6c71af37db6",
+     "title": "寒冷的天气有助于缓解忧郁症",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86147",
+     "published_at": 1797001828.0
+    }
+   ]
+  },
+  {
+   "text": "NASA 火星轨道器 Mars Odyssey 燃料耗尽，结束了逾 25 年的轨道探测任务，它创下环绕地球以外天体运行时间最长的飞行器纪录",
+   "keyword": "",
+   "news_ids": [
+    "e904950587ffb299"
+   ],
+   "refs": [
+    {
+     "id": "e904950587ffb299",
+     "title": "NASA 火星轨道器燃料耗尽，结束 25 年的任务",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86146",
+     "published_at": 1796999460.0
+    }
+   ]
+  },
+  {
+   "text": "美国半导体产业正面临严重的人才短缺，而这场人才争夺战正在直接冲击三星在美国的先进制程布局",
+   "keyword": "",
+   "news_ids": [
+    "50396eeb7cb803e3"
+   ],
+   "refs": [
+    {
+     "id": "50396eeb7cb803e3",
+     "title": "三星美国2纳米计划遇阻 台积电与特斯拉掀起抢人大战",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590406.htm",
+     "published_at": 1796997949.0
+    }
+   ]
+  },
+  {
+   "text": "美国联邦存款保险公司（FDIC）董事会于周四批准了一项最终规则，以落实《美国稳定币国家创新指导与建立法案》（简称GENIUS法案），使其监管框架",
+   "keyword": "",
+   "news_ids": [
+    "93f3692f99eb950c"
+   ],
+   "refs": [
+    {
+     "id": "93f3692f99eb950c",
+     "title": "FDIC董事会通过GENIUS法案最终实施细则 为支付型稳定币建立监管框架",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590404.htm",
+     "published_at": 1796997903.0
+    }
+   ]
+  },
+  {
+   "text": "据路透社报道，一项最新调查显示，欧洲各国在是否允许特斯拉自动驾驶软件上路的问题上意见分裂",
+   "keyword": "",
+   "news_ids": [
+    "a87db0032c80371a"
+   ],
+   "refs": [
+    {
+     "id": "a87db0032c80371a",
+     "title": "欧盟关键投票临近 民众对特斯拉自动驾驶技术分歧明显",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590402.htm",
+     "published_at": 1796997834.0
+    }
+   ]
+  },
+  {
+   "text": "知名爆料者Ice Universe近日在微博上透露，苹果未来的iPhone 21可能配备一种被称为“隐私岛”的新设计，能够防止他人在侧面角度看到",
+   "keyword": "",
+   "news_ids": [
+    "814b56fb8971c1e3"
+   ],
+   "refs": [
+    {
+     "id": "814b56fb8971c1e3",
+     "title": "iPhone 21或引入“隐私岛” 可防止旁人偷窥屏幕内容",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590400.htm",
+     "published_at": 1796997521.0
+    }
+   ]
+  },
+  {
+   "text": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+   "keyword": "",
+   "news_ids": [
+    "c14b0c895c89c67e"
+   ],
+   "refs": [
+    {
+     "id": "c14b0c895c89c67e",
+     "title": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/VMW1G42rGAsSGtdYRTVc?utm_source=rss&utm_medium=article",
+     "published_at": 1796996175.0
+    }
+   ]
+  },
+  {
+   "text": "15 分钟上限维持八年后，亚马逊云科技将 Lambda 超时时间翻倍至 30 分钟",
+   "keyword": "",
+   "news_ids": [
+    "a74c78a4e4c55388"
+   ],
+   "refs": [
+    {
+     "id": "a74c78a4e4c55388",
+     "title": "15 分钟上限维持八年后，亚马逊云科技将 Lambda 超时时间翻倍至 30 分钟",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/7mDsOA8sCtsF7eDufzbR?utm_source=rss&utm_medium=article",
+     "published_at": 1796994000.0
+    }
+   ]
+  },
+  {
+   "text": "这座相当于六层楼高的隔音墙旨在减少马斯克位于密西西比州的数据中心所产生的各种机械运转声、嗡鸣声、电子提示音和金属碰撞声",
+   "keyword": "",
+   "news_ids": [
+    "aa247dc541834b2e"
+   ],
+   "refs": [
+    {
+     "id": "aa247dc541834b2e",
+     "title": "马斯克将在数据中心周围建造64英尺高的隔音墙 以解决噪音问题",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590392.htm",
+     "published_at": 1796990836.0
+    }
+   ]
+  },
+  {
+   "text": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+   "keyword": "",
+   "news_ids": [
+    "10112774814bb055"
+   ],
+   "refs": [
+    {
+     "id": "10112774814bb055",
+     "title": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/zDUe7WeAdyrHDvUH3O98?utm_source=rss&utm_medium=article",
+     "published_at": 1796990400.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-11 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 301 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、模型 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 11 日消息，据路透社报道，当地时间 10 日，凯捷研究院发布的一项调查显示，尽管 82% 的大型企业认为 AI 增强了黑客的攻击能力，另有 187 条消息指向同一话题。安全事件频繁出现说明攻击面还在扩大，普通用户能做的仍然是把补丁和二次验证当成日常。",
+    "news_ids": [
+     "f1a68733aac20e66"
+    ],
+    "refs": [
+     {
+      "id": "f1a68733aac20e66",
+      "title": "新研究：仅十分之一大型企业用先进 AI 模型做网络安全防护",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/431.htm",
+      "published_at": 1796969649.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "模型",
+    "text": "与此同时「模型」。IT之家 12 月 11 日消息，据《科创板日报》今日报道，可灵 AI 全新 4.5 preview 模型已启动超前内测，另有 43 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "b40626b19c120330"
+    ],
+    "refs": [
+     {
+      "id": "b40626b19c120330",
+      "title": "消息称快手可灵 AI 全新 4.5 preview 模型已启动超前内测，支持 45 秒画面内容直出",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/748.htm",
+      "published_at": 1796992810.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "另一个值得注意的方向是「游戏」。IT之家 12 月 11 日消息，游戏《LUFONA: Lior's Nocturne》（露芙娜，另有 1 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "334787dbf3898005"
+    ],
+    "refs": [
+     {
+      "id": "334787dbf3898005",
+      "title": "三上真司 Unbound 开发：动作解谜冒险游戏《露芙娜：隐光夜曲》2027 年发行",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/536.htm",
+      "published_at": 1796977571.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "Agent",
+    "text": "相比之下「Agent」。业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验…。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "021b83f7f629b438"
+    ],
+    "refs": [
+     {
+      "id": "021b83f7f629b438",
+      "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+      "source": "InfoQ中文",
+      "url": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article",
+      "published_at": 1797003436.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "AR",
+      "desc": "增强现实，把虚拟图像叠加到真实世界画面上"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "HBM",
+      "desc": "高带宽内存，把多层内存堆叠起来给 AI 芯片喂数据，缓解带宽瓶颈"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 653
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-11 00:00",
+  "end": "2026-12-12 00:00"
+ }
+}
