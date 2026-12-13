@@ -1,0 +1,350 @@
+{
+ "type": "today",
+ "date": "2026-12-13",
+ "window": {
+  "start_ts": 1797091200.0,
+  "end_ts": 1797123600.0
+ },
+ "generated_at": 1797171163.5762289,
+ "generator": "action",
+ "news_count": 50,
+ "keywords": [
+  "ai",
+  "openai",
+  "the",
+  "游戏",
+  "anthropic",
+  "华为",
+  "智能",
+  "项目",
+  "and",
+  "for"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 13 日消息，在对 AWS 环境进行安全评估时，AI 智能体被电子游戏“带偏”了",
+   "keyword": "ai",
+   "news_ids": [
+    "1557005a68bca77f"
+   ],
+   "refs": [
+    {
+     "id": "1557005a68bca77f",
+     "title": "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/070.htm",
+     "published_at": 1797118649.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 13 日消息，美国得克萨斯州的一个监管机构发现，在申请接入电网的 429 个数据中心中，有 286 个尚未找到客户，占申请总",
+   "keyword": "ai",
+   "news_ids": [
+    "68248a5aefd58266"
+   ],
+   "refs": [
+    {
+     "id": "68248a5aefd58266",
+     "title": "美国得州三分之二拟建数据中心暂无客户，“幽灵”AI 项目或推高居民电价",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/068.htm",
+     "published_at": 1797117952.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 13 日消息，据 TechCrunch 报道，上周，两名前安全员工（分别来自 Anthropic 和 OpenAI）宣布，计",
+   "keyword": "ai",
+   "news_ids": [
+    "5c799c343e70b822"
+   ],
+   "refs": [
+    {
+     "id": "5c799c343e70b822",
+     "title": "OpenAI、Anthropic 前安全团队成员呼吁立法，以约束前沿 AI 研发",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/079.htm",
+     "published_at": 1797120635.0
+    }
+   ]
+  },
+  {
+   "text": "【the】Article URL: https://math",
+   "keyword": "the",
+   "news_ids": [
+    "df6cb57127585ddd"
+   ],
+   "refs": [
+    {
+     "id": "df6cb57127585ddd",
+     "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+     "source": "Hacker News",
+     "url": "https://math.mit.edu/~drew/erh/",
+     "published_at": 1797115726.0
+    }
+   ]
+  },
+  {
+   "text": "【the】Article URL: https://science",
+   "keyword": "the",
+   "news_ids": [
+    "2bd5e58d06879449"
+   ],
+   "refs": [
+    {
+     "id": "2bd5e58d06879449",
+     "title": "I found re-used images in Alzheimer's papers",
+     "source": "Hacker News",
+     "url": "https://science.caseyhandmer.com/alzheimers/",
+     "published_at": 1797111888.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://blogs",
+   "keyword": "",
+   "news_ids": [
+    "4e0a4631043dab41"
+   ],
+   "refs": [
+    {
+     "id": "4e0a4631043dab41",
+     "title": "Installing PWA just became way easier",
+     "source": "Hacker News",
+     "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+     "published_at": 1797121300.0
+    }
+   ]
+  },
+  {
+   "text": "Google今年 5 月曾预告Android Auto 将迎来一次大规模界面改版，外界一度将其称为 Cielo，但这一名称是否会正式沿用尚不确定",
+   "keyword": "",
+   "news_ids": [
+    "04725698c43701bb"
+   ],
+   "refs": [
+    {
+     "id": "04725698c43701bb",
+     "title": "Android Auto 全新界面开启限量测试：采用叠层设计并首次加入浅色模式",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590542.htm",
+     "published_at": 1797116247.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://github",
+   "keyword": "",
+   "news_ids": [
+    "8c06efd7ca0da982"
+   ],
+   "refs": [
+    {
+     "id": "8c06efd7ca0da982",
+     "title": "BMDS – Bare Metal Do Stuff",
+     "source": "Hacker News",
+     "url": "https://github.com/jthwho/bmds",
+     "published_at": 1797113865.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "c899576c12343e82"
+   ],
+   "refs": [
+    {
+     "id": "c899576c12343e82",
+     "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+     "source": "Hacker News",
+     "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+     "published_at": 1797109984.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://github",
+   "keyword": "",
+   "news_ids": [
+    "292af3cbcc0f4cec"
+   ],
+   "refs": [
+    {
+     "id": "292af3cbcc0f4cec",
+     "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+     "source": "Hacker News",
+     "url": "https://github.com/Pauli1Go/a12z-linux",
+     "published_at": 1797107619.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://pet-the-cat",
+   "keyword": "",
+   "news_ids": [
+    "48cf02646750bdb4"
+   ],
+   "refs": [
+    {
+     "id": "48cf02646750bdb4",
+     "title": "Cat Petting Simulator",
+     "source": "Hacker News",
+     "url": "https://pet-the-cat.pages.dev/",
+     "published_at": 1797106767.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "2d5ec6148e320fdb"
+   ],
+   "refs": [
+    {
+     "id": "2d5ec6148e320fdb",
+     "title": "Introducing Powercore | Tesla Megapack",
+     "source": "Hacker News",
+     "url": "https://www.youtube.com/watch?v=ttP8a-bwyMs",
+     "published_at": 1797101629.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://fzakaria",
+   "keyword": "",
+   "news_ids": [
+    "49eb002fe2d42d59"
+   ],
+   "refs": [
+    {
+     "id": "49eb002fe2d42d59",
+     "title": "QEMU is wasting your time",
+     "source": "Hacker News",
+     "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+     "published_at": 1797097928.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "c8a62d92f7b73df2"
+   ],
+   "refs": [
+    {
+     "id": "c8a62d92f7b73df2",
+     "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+     "source": "Hacker News",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+     "published_at": 1797097367.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-13 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 50 条新闻，来自 5 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、安全 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 13 日消息，在对 AWS 环境进行安全评估时，另有 19 条消息指向同一话题。安全事件频繁出现说明攻击面还在扩大，普通用户能做的仍然是把补丁和二次验证当成日常。",
+    "news_ids": [
+     "1557005a68bca77f"
+    ],
+    "refs": [
+     {
+      "id": "1557005a68bca77f",
+      "title": "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/070.htm",
+      "published_at": 1797118649.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "数据中心",
+    "text": "与此同时「数据中心」。IT之家 12 月 13 日消息，美国得克萨斯州的一个监管机构发现，在申请接入电网的 429 个数据中心中，有 286 个尚未找到客户，另有 11 条消息指向同一话题。规则一旦落地，短期会抬高合规成本，中期则会把不合规的玩家清出场，头部反而受益。",
+    "news_ids": [
+     "68248a5aefd58266"
+    ],
+    "refs": [
+     {
+      "id": "68248a5aefd58266",
+      "title": "美国得州三分之二拟建数据中心暂无客户，“幽灵”AI 项目或推高居民电价",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/068.htm",
+      "published_at": 1797117952.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "安全",
+    "text": "另一个值得注意的方向是「安全」。IT之家 12 月 13 日消息，据 TechCrunch 报道，上周，两名前安全员工（分别来自 Anthropic 和 OpenAI）宣布，另有 2 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "5c799c343e70b822"
+    ],
+    "refs": [
+     {
+      "id": "5c799c343e70b822",
+      "title": "OpenAI、Anthropic 前安全团队成员呼吁立法，以约束前沿 AI 研发",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/079.htm",
+      "published_at": 1797120635.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "测试",
+    "text": "相比之下「测试」。Google今年 5 月曾预告Android Auto 将迎来一次大规模界面改版，外界一度将其称为 Cielo。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "04725698c43701bb"
+    ],
+    "refs": [
+     {
+      "id": "04725698c43701bb",
+      "title": "Android Auto 全新界面开启限量测试：采用叠层设计并首次加入浅色模式",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1590542.htm",
+      "published_at": 1797116247.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 628
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-13 00:00",
+  "end": "2026-12-13 09:00"
+ }
+}
