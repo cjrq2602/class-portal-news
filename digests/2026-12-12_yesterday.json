@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-12",
+ "window": {
+  "start_ts": 1797004800.0,
+  "end_ts": 1797091200.0
+ },
+ "generated_at": 1797142690.2912607,
+ "generator": "action",
+ "news_count": 269,
+ "keywords": [
+  "ai",
+  "openai",
+  "微软",
+  "发布",
+  "美国",
+  "推出",
+  "gpt-6",
+  "公司",
+  "手机",
+  "游戏"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 12 日消息，由全球超过 75 名密码学研究人员联署的公开声明于昨日（12 月 11 日）发布， 呼吁 Anthropic ",
+   "keyword": "ai",
+   "news_ids": [
+    "8a2f8220468cff34"
+   ],
+   "refs": [
+    {
+     "id": "8a2f8220468cff34",
+     "title": "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/040/900.htm",
+     "published_at": 1797055659.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 12 日消息，OpenAI 高管蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 12 日）在 X 平台",
+   "keyword": "ai",
+   "news_ids": [
+    "a1970807d4732edc"
+   ],
+   "refs": [
+    {
+     "id": "a1970807d4732edc",
+     "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/040/897.htm",
+     "published_at": 1797053451.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 12 日消息，据韩媒《每日经济新闻》12 月 10 日报道，三星电子美国得州奥斯汀、泰勒工厂正面临资深工程师流失，特斯拉、台",
+   "keyword": "ai",
+   "news_ids": [
+    "3803bf78a66af9f2"
+   ],
+   "refs": [
+    {
+     "id": "3803bf78a66af9f2",
+     "title": "消息称特斯拉 20 万美元年薪挖角三星工程师，底薪高出近 70%",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/045.htm",
+     "published_at": 1797082725.0
+    }
+   ]
+  },
+  {
+   "text": "【推出】IT之家 12 月 12 日消息，消息源 @i冰宇宙 发文，透露苹果有望在 2028 年推出的 iPhone 21 Pro 系列上引入“隐私显示",
+   "keyword": "推出",
+   "news_ids": [
+    "b7e667916fec633e"
+   ],
+   "refs": [
+    {
+     "id": "b7e667916fec633e",
+     "title": "消息称苹果将在后年 iPhone 21 Pro 手机中带来隐私显示屏功能，可仅针对屏幕特定区域启用",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/040/837.htm",
+     "published_at": 1797042764.0
+    }
+   ]
+  },
+  {
+   "text": "【推出】IT之家 12 月 12 日消息，真我 realme 副总裁、全球营销总裁徐起于 12 月 9 日在 X 上公布了 realme 真我全新品牌 ",
+   "keyword": "推出",
+   "news_ids": [
+    "f03be66a7ea098ae"
+   ],
+   "refs": [
+    {
+     "id": "f03be66a7ea098ae",
+     "title": "聚焦游戏赛道：realme 真我推出全新品牌口号“Own Your Game”",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/040/966.htm",
+     "published_at": 1797063253.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Dario Amodei，Anthropic的联合创始人兼CEO，当下全球AI竞赛的核心玩家",
+   "keyword": "ai",
+   "news_ids": [
+    "d3bb84426e246b58"
+   ],
+   "refs": [
+    {
+     "id": "d3bb84426e246b58",
+     "title": "Anthropic CEO的百度往事：简历差点被扔 为争论文“一作”惹众怒 与吴恩达争执后出走",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590496.htm",
+     "published_at": 1797062050.0
+    }
+   ]
+  },
+  {
+   "text": "【微软】IT之家 12 月 12 日消息，微软计划将部分运行 Windows 10、Windows Server 2019 和 Windows Serv",
+   "keyword": "微软",
+   "news_ids": [
+    "f4c11c23bae30811"
+   ],
+   "refs": [
+    {
+     "id": "f4c11c23bae30811",
+     "title": "微软停止向 Win10 用户推送 Microsoft 365 新功能，并计划回滚至 2608 版",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/048.htm",
+     "published_at": 1797086406.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】如果你以为自己的游戏电脑能跑出几百帧就已经够快，那开发者埃利奥特·阿利奇（Elliot Arledge）显然把标准提到了另一个层级",
+   "keyword": "游戏",
+   "news_ids": [
+    "4ef7e4f10f2d2810"
+   ],
+   "refs": [
+    {
+     "id": "4ef7e4f10f2d2810",
+     "title": "开发者从零重写《反恐精英2》 单块英伟达显卡实现94.5万帧速",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/game/1590530.htm",
+     "published_at": 1797084947.0
+    }
+   ]
+  },
+  {
+   "text": "根据发表在《PLOS Neglected Tropical Diseases》期刊上的一项研究，参加音乐节等大型活动的人为减少被蚊子叮咬，可能需",
+   "keyword": "",
+   "news_ids": [
+    "6888cb73c16f0387"
+   ],
+   "refs": [
+    {
+     "id": "6888cb73c16f0387",
+     "title": "在音乐节上蚊子对缺少责任感的人更感兴趣",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86150",
+     "published_at": 1797091156.0
+    }
+   ]
+  },
+  {
+   "text": "传感器在自然界和人造世界中都发挥着巨大价值，它们能持续提供关于周围环境的海量数据，从人体内部到地球上最寒冷的荒原，甚至充气式太空舱的结构完整性",
+   "keyword": "",
+   "news_ids": [
+    "7cb08d578fe49b69"
+   ],
+   "refs": [
+    {
+     "id": "7cb08d578fe49b69",
+     "title": "蛛网结构让机器人触觉传感器准确率提升22%",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1590534.htm",
+     "published_at": 1797090934.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "299de35448ec1b1d"
+   ],
+   "refs": [
+    {
+     "id": "299de35448ec1b1d",
+     "title": "Southern Ocean nears ominous shell-dissolving threshold",
+     "source": "Hacker News",
+     "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+     "published_at": 1797090261.0
+    }
+   ]
+  },
+  {
+   "text": "灯塔水母（Turritopsis dohrnii）当遭遇环境压力或自身衰老时，成年的水母体会停止正常生命进程，身体萎缩并变成一个包囊，最终重新生",
+   "keyword": "",
+   "news_ids": [
+    "724cc94e7612cae7"
+   ],
+   "refs": [
+    {
+     "id": "724cc94e7612cae7",
+     "title": "科学家揭示灯塔水母返老还童的秘密",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86149",
+     "published_at": 1797089367.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://wherewelive",
+   "keyword": "",
+   "news_ids": [
+    "3b9b500a4513e700"
+   ],
+   "refs": [
+    {
+     "id": "3b9b500a4513e700",
+     "title": "Where We Live, and Where We Don't",
+     "source": "Hacker News",
+     "url": "https://wherewelive.bogachev.fr/",
+     "published_at": 1797088230.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 12 日消息，德国马克斯 · 普朗克多学科科学研究所与哥廷根大学的研究人员近日实现了一项量子物理领域的新突破：首次在实验中实",
+   "keyword": "",
+   "news_ids": [
+    "e3091fd949094425"
+   ],
+   "refs": [
+    {
+     "id": "e3091fd949094425",
+     "title": "科学家首次实现自由电子与光子之间的量子纠缠",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/052.htm",
+     "published_at": 1797087905.0
+    }
+   ]
+  },
+  {
+   "text": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+   "keyword": "",
+   "news_ids": [
+    "c349deb5d3b76e65"
+   ],
+   "refs": [
+    {
+     "id": "c349deb5d3b76e65",
+     "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article",
+     "published_at": 1797087600.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-12 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 269 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、手机、游戏 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 12 日消息，由全球超过 75 名密码学研究人员联署的公开声明于昨日（12 月 11 日）发布，另有 159 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "8a2f8220468cff34"
+    ],
+    "refs": [
+     {
+      "id": "8a2f8220468cff34",
+      "title": "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/900.htm",
+      "published_at": 1797055659.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "发布",
+    "text": "与此同时「发布」。IT之家 12 月 12 日消息，OpenAI 高管蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 12 日）在 X 平台发布推文，另有 12 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "a1970807d4732edc"
+    ],
+    "refs": [
+     {
+      "id": "a1970807d4732edc",
+      "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/897.htm",
+      "published_at": 1797053451.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "电池",
+    "text": "另一个值得注意的方向是「电池」。IT之家 12 月 12 日消息，据博主 @数码闲聊站 今日爆料，荣耀 Power3 搭载 14000mAh 电池并非终点，另有 3 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "c0324d8f299eb4bb"
+    ],
+    "refs": [
+     {
+      "id": "c0324d8f299eb4bb",
+      "title": "消息称荣耀 2027 年 15000mAh± 电池已启动量产可行性评估",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/047.htm",
+      "published_at": 1797084418.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "隐私",
+    "text": "相比之下「隐私」。IT之家 12 月 12 日消息，消息源 @i冰宇宙 发文，透露苹果有望在 2028 年推出的 iPhone 21 Pro 系列上引入“隐私显示屏”特性，另有 3 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "b7e667916fec633e"
+    ],
+    "refs": [
+     {
+      "id": "b7e667916fec633e",
+      "title": "消息称苹果将在后年 iPhone 21 Pro 手机中带来隐私显示屏功能，可仅针对屏幕特定区域启用",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/837.htm",
+      "published_at": 1797042764.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "IPO",
+      "desc": "首次公开募股，公司第一次把股票卖给公众并上市"
+     },
+     {
+      "term": "LLM",
+      "desc": "大语言模型，主打文字理解与生成，是「大模型」的同义词"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 手机 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 707
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-12 00:00",
+  "end": "2026-12-13 00:00"
+ }
+}
