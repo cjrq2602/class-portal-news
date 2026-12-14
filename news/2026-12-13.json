@@ -1,7 +1,7 @@
 {
  "date": "2026-12-13",
- "generated_at": 1797228806.4107912,
- "count": 235,
+ "generated_at": 1797252859.9103694,
+ "count": 238,
  "items": [
   {
    "id": "e79b0cdb40cb2487",
@@ -1354,6 +1354,15 @@
    "published_bj": "2026-12-13 12:10"
   },
   {
+   "id": "ec2ebf4589abe22b",
+   "source": "Hacker News",
+   "title": "A guide through civil court for people who show up alone",
+   "url": "https://free.law/justice-initiatives/litigant-portal/",
+   "summary": "Article URL: https://free.law/justice-initiatives/litigant-portal/ Comments URL: https://news.ycombinator.com/item?id=50872748 Points: 192 # Comments: 57",
+   "published_at": 1797134915.0,
+   "published_bj": "2026-12-13 12:08"
+  },
+  {
    "id": "1ca259f491cb37a2",
    "source": "IT之家",
    "title": "七彩虹推出 iGame X870E VULCAN X OC V14 主板：黑火神改款，强化内存超频",
@@ -1370,6 +1379,15 @@
    "summary": "IT之家 12 月 13 日消息，据国家网络安全通报中心通报，近日，TeamViewer 披露了一项严重安全漏洞（CVE-2026-125690）， 攻击者无需身份认证即可通过网络在受影响的设备上执行任意代码 。 国家网络安全通报中心提到，TeamViewer 远程控制软件在全球部署广泛， 常用于远程运维场景，极易成为网络攻击的重点目标 。IT之家附漏洞安全风险分析、风险防范建议如下： 一、漏洞安全风险分析 （一）漏洞位于客户端，影响终端数量庞大。该漏洞影响 TeamViewer Remote、Tensor 和 ONE 三条客户端产品线， 涵盖 Windows、macOS、Linux 桌面端（",
    "published_at": 1797134059.0,
    "published_bj": "2026-12-13 11:54"
+  },
+  {
+   "id": "59c1b8ab9db4f24f",
+   "source": "Hacker News",
+   "title": "Opus and Sonnet keep breaking written rules in skills",
+   "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+   "summary": "Article URL: https://ajaychavda.com/blog/turn-off-superpowers-frontier-models Comments URL: https://news.ycombinator.com/item?id=50872677 Points: 241 # Comments: 173",
+   "published_at": 1797134006.0,
+   "published_bj": "2026-12-13 11:53"
   },
   {
    "id": "af2ed750f3c1ea93",
@@ -1919,6 +1937,15 @@
    "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 451 # Comments: 207",
    "published_at": 1797111888.0,
    "published_bj": "2026-12-13 05:44"
+  },
+  {
+   "id": "207d083579dd2262",
+   "source": "Hacker News",
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "summary": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 638 # Comments: 208",
+   "published_at": 1797110318.0,
+   "published_bj": "2026-12-13 05:18"
   },
   {
    "id": "c899576c12343e82",
