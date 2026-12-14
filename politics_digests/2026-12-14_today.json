@@ -1,0 +1,366 @@
+{
+ "type": "today",
+ "date": "2026-12-14",
+ "window": {
+  "start_ts": 1797177600.0,
+  "end_ts": 1797210000.0
+ },
+ "generated_at": 1797261626.1345744,
+ "generator": "action",
+ "news_count": 36,
+ "keywords": [
+  "习近",
+  "地震",
+  "近平",
+  "中国",
+  "抵达",
+  "迈阿",
+  "阿密",
+  "二十",
+  "会宁",
+  "发生"
+ ],
+ "points": [
+  {
+   "text": "【近平】习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+   "keyword": "近平",
+   "news_ids": [
+    "7248f369d3087841"
+   ],
+   "refs": [
+    {
+     "id": "7248f369d3087841",
+     "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213908.shtml",
+     "published_at": 1797191169.0
+    }
+   ]
+  },
+  {
+   "text": "【地震】中新网12月14日电 据中国地震局微信公众号消息，据中国地震台网正式测定，2026年12月14日5时13分，在甘肃白银市会宁县(北纬35.79度",
+   "keyword": "地震",
+   "news_ids": [
+    "1b891dd4d0a9aa44"
+   ],
+   "refs": [
+    {
+     "id": "1b891dd4d0a9aa44",
+     "title": "甘肃白银市会宁县发生5.8级地震 中国地震局启动三级应急响应",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748067.shtml",
+     "published_at": 1797204800.0
+    }
+   ]
+  },
+  {
+   "text": "【以军】中新网12月14日电 据《以色列时报》报道，当地时间13日，以色列国防军对加沙地带发起空袭，造成6名巴勒斯坦人死亡、另有多人受伤",
+   "keyword": "以军",
+   "news_ids": [
+    "50a14c719e29898c"
+   ],
+   "refs": [
+    {
+     "id": "50a14c719e29898c",
+     "title": "以军空袭加沙地带 已造成7人死亡",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748062.shtml",
+     "published_at": 1797203522.0
+    }
+   ]
+  },
+  {
+   "text": "本报见习记者 王凤宇 全媒体记者 李微",
+   "keyword": "",
+   "news_ids": [
+    "e430782c062e8d8c"
+   ],
+   "refs": [
+    {
+     "id": "e430782c062e8d8c",
+     "title": "复合业态经营场所违规接纳未成年人，该由谁来管？",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748081.shtml",
+     "published_at": 1797208587.0
+    }
+   ]
+  },
+  {
+   "text": "英國首相貝安德告訴記者，他不會離場抗議，而是繼續與會，並譴責俄羅斯入侵烏克蘭",
+   "keyword": "",
+   "news_ids": [
+    "82aa14ff9919940c"
+   ],
+   "refs": [
+    {
+     "id": "82aa14ff9919940c",
+     "title": "貝安德稱若普京透過影片參加G20峰會 他將提出公開譴責",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/cvde10d11lppo/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1797208132.0
+    }
+   ]
+  },
+  {
+   "text": "中新网12月14日电 据伊朗媒体当地时间14日报道，伊朗军队表示，一架美军MQ-9无人机在霍尔木兹海峡以东空域被击落",
+   "keyword": "",
+   "news_ids": [
+    "4e998d98f002bb07"
+   ],
+   "refs": [
+    {
+     "id": "4e998d98f002bb07",
+     "title": "伊朗军队宣布击落一架美军MQ-9无人机",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748064.shtml",
+     "published_at": 1797203775.0
+    }
+   ]
+  },
+  {
+   "text": "近些年，“提升数字素养”成为教育领域的普遍关切",
+   "keyword": "",
+   "news_ids": [
+    "6c8fc6ea0cde1c85"
+   ],
+   "refs": [
+    {
+     "id": "6c8fc6ea0cde1c85",
+     "title": "什么样的思政教师不会被AI替代",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/edu/2026/12-14/10748063.shtml",
+     "published_at": 1797203622.0
+    }
+   ]
+  },
+  {
+   "text": "河南开封的马行街，是当地有名的美食街",
+   "keyword": "",
+   "news_ids": [
+    "5bd582ddb88139c3"
+   ],
+   "refs": [
+    {
+     "id": "5bd582ddb88139c3",
+     "title": "一碗胡辣汤里，是历史为我们留下的日常",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/life/2026/12-14/10748061.shtml",
+     "published_at": 1797203512.0
+    }
+   ]
+  },
+  {
+   "text": "旅德侨界与德国友人共同缅怀约翰·拉贝",
+   "keyword": "",
+   "news_ids": [
+    "37c350f7096fa05a"
+   ],
+   "refs": [
+    {
+     "id": "37c350f7096fa05a",
+     "title": "旅德侨界与德国友人共同缅怀约翰·拉贝",
+     "source": "中新网即时",
+     "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213917.shtml",
+     "published_at": 1797202715.0
+    }
+   ]
+  },
+  {
+   "text": "中新网12月14日电 当地时间12月13日，联合国秘书长古特雷斯通过发言人就塞尔维亚军工厂爆炸事件发表声明",
+   "keyword": "",
+   "news_ids": [
+    "9d59a2467719210f"
+   ],
+   "refs": [
+    {
+     "id": "9d59a2467719210f",
+     "title": "塞军工厂爆炸事故遇难人数升至14人 古特雷斯发声",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748058.shtml",
+     "published_at": 1797202315.0
+    }
+   ]
+  },
+  {
+   "text": "WTT香港总决赛：巴西选手雨果·卡尔德拉诺夺男单冠军",
+   "keyword": "",
+   "news_ids": [
+    "83dc59d18e82c943"
+   ],
+   "refs": [
+    {
+     "id": "83dc59d18e82c943",
+     "title": "WTT香港总决赛：巴西选手雨果·卡尔德拉诺夺男单冠军",
+     "source": "中新网即时",
+     "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213915.shtml",
+     "published_at": 1797202190.0
+    }
+   ]
+  },
+  {
+   "text": "随着新雪季到来，冰雪运动热度持续走高",
+   "keyword": "",
+   "news_ids": [
+    "ed036685c24d6e38"
+   ],
+   "refs": [
+    {
+     "id": "ed036685c24d6e38",
+     "title": "冰雪热带火“冷装备” 国产滑雪手套订单已排至2027年",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748054.shtml",
+     "published_at": 1797201989.0
+    }
+   ]
+  },
+  {
+   "text": "12月14日新闻早报",
+   "keyword": "",
+   "news_ids": [
+    "6fde6af7f87e7d18"
+   ],
+   "refs": [
+    {
+     "id": "6fde6af7f87e7d18",
+     "title": "12月14日新闻早报",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/iframe/2026/12-14/10748053.shtml",
+     "published_at": 1797201887.0
+    }
+   ]
+  },
+  {
+   "text": "日前，国家广播电视总局《有线广播电视运营服务管理规定》《交互式网络电视运营服务管理暂行规定》正式施行",
+   "keyword": "",
+   "news_ids": [
+    "49581196699cd4df"
+   ],
+   "refs": [
+    {
+     "id": "49581196699cd4df",
+     "title": "新规实施后开机广告并未消失，“一键看电视”还有哪些门槛？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748052.shtml",
+     "published_at": 1797201661.0
+    }
+   ]
+  },
+  {
+   "text": "中新社巴黎12月13日电 (记者 李洋)法国戛纳市长戴维·利斯纳尔当地时间13日在里昂正式启动总统竞选活动，全面投入2027年总统选举",
+   "keyword": "",
+   "news_ids": [
+    "a526f1ffbbbab30d"
+   ],
+   "refs": [
+    {
+     "id": "a526f1ffbbbab30d",
+     "title": "法国戛纳市长利斯纳尔正式启动总统竞选活动",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748044.shtml",
+     "published_at": 1797197637.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-14 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 36 条新闻，来自 3 家媒体。整体没有压倒性的单一主线，更像是几条线索并行推进。"
+   },
+   {
+    "kind": "section",
+    "heading": "集团",
+    "text": "先看「集团」。习近平抵达迈阿密出席二十国集团领导人第二十一次峰会…，另有 5 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "7248f369d3087841"
+    ],
+    "refs": [
+     {
+      "id": "7248f369d3087841",
+      "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213908.shtml",
+      "published_at": 1797191169.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "突破",
+    "text": "与此同时「突破」。奥运争光计划纲要(2026-2035年)》发布…，另有 9 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "f4dd797db4c1667b"
+    ],
+    "refs": [
+     {
+      "id": "f4dd797db4c1667b",
+      "title": "中国竞技体育从“重点突破”到“全面均衡”",
+      "source": "中新网要闻",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748078.shtml",
+      "published_at": 1797207646.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "以军空袭加沙地带 已造成7人死亡",
+    "text": "另一个值得注意的方向是「以军空袭加沙地带 已造成7人死亡」。中新网12月14日电 据《以色列时报》报道，当地时间13日，以色列国防军对加沙地带发起空袭，造成6名巴勒斯坦人死亡，另有 2 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "50a14c719e29898c"
+    ],
+    "refs": [
+     {
+      "id": "50a14c719e29898c",
+      "title": "以军空袭加沙地带 已造成7人死亡",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748062.shtml",
+      "published_at": 1797203522.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "复合业态经营场所违规接纳未成年人",
+    "text": "相比之下「复合业态经营场所违规接纳未成年人」。本报见习记者 王凤宇 全媒体记者 李微…。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "e430782c062e8d8c"
+    ],
+    "refs": [
+     {
+      "id": "e430782c062e8d8c",
+      "title": "复合业态经营场所违规接纳未成年人，该由谁来管？",
+      "source": "中新网要闻",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748081.shtml",
+      "published_at": 1797208587.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "无人机",
+      "desc": "不需要机上飞行员、靠远程或自主控制的飞行器"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "整体看，这个时段的新闻还处在「消息多、结论少」的阶段，与其急着下判断，不如盯住接下来一两周有没有可验证的后续动作。"
+   }
+  ],
+  "word_count": 494
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-14 00:00",
+  "end": "2026-12-14 09:00"
+ }
+}
