@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-13",
+ "window": {
+  "start_ts": 1797091200.0,
+  "end_ts": 1797177600.0
+ },
+ "generated_at": 1797228807.9925234,
+ "generator": "action",
+ "news_count": 235,
+ "keywords": [
+  "ai",
+  "游戏",
+  "发布",
+  "智能",
+  "华为",
+  "元",
+  "美国",
+  "openai",
+  "中国",
+  "开发"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 13 日消息，据外媒 The Decoder 报道，英国人工智能安全研究所（AISI）近日发布首批《前沿 AI 模型安全开发",
+   "keyword": "ai",
+   "news_ids": [
+    "7d5ee9d95e1e4eea"
+   ],
+   "refs": [
+    {
+     "id": "7d5ee9d95e1e4eea",
+     "title": "英国人工智能安全研究所发布首批《前沿 AI 模型安全开发技术指南》，面向社会征求意见",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/085.htm",
+     "published_at": 1797122527.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 13 日消息，博主 Dylan Barket 于前天发布一段视频，配文称“Cybercab 被一只猫咪‘挟持’”，视频展示了",
+   "keyword": "发布",
+   "news_ids": [
+    "f41a5c2a58cbc953"
+   ],
+   "refs": [
+    {
+     "id": "f41a5c2a58cbc953",
+     "title": "特斯拉 Cybercab 自动驾驶出租车在美国迈阿密遭猫咪拦停，马斯克回应“改进措施筹备中”",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/178.htm",
+     "published_at": 1797148014.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 12 月 13 日消息，类魂游戏《堕落之主 2》近日开始预购",
+   "keyword": "游戏",
+   "news_ids": [
+    "ca62662f5f922af8"
+   ],
+   "refs": [
+    {
+     "id": "ca62662f5f922af8",
+     "title": "类魂游戏《堕落之主 2》预购冲到 Steam 国区热销榜前 40，开发商感谢中国玩家",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/257.htm",
+     "published_at": 1797174793.0
+    }
+   ]
+  },
+  {
+   "text": "【元】IT之家 12 月 13 日消息，大我 Bigme 此前推出了彩墨屏阅读器 B6 Pro，本周官方又推出了黑白墨水屏版本， 售价 1999 元 ",
+   "keyword": "元",
+   "news_ids": [
+    "c260fb3c7219029d"
+   ],
+   "refs": [
+    {
+     "id": "c260fb3c7219029d",
+     "title": "大我 Bigme 推出 4G 通话阅读器 B6 Pro 黑白墨水屏版：6 英寸、300PPI，1999 元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/221.htm",
+     "published_at": 1797156583.0
+    }
+   ]
+  },
+  {
+   "text": "【华为】IT之家 12 月 13 日消息，长期关注国内手机市场份额的博主 @RD观测 今日分享了华为折叠屏手机的销量情况：截至 2026 W48（IT之",
+   "keyword": "华为",
+   "news_ids": [
+    "047356101fe3bfe3"
+   ],
+   "refs": [
+    {
+     "id": "047356101fe3bfe3",
+     "title": "消息称华为 Pura X Max 阔折叠手机销量突破 130 万台，定价 10,999 元起",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/229.htm",
+     "published_at": 1797159022.0
+    }
+   ]
+  },
+  {
+   "text": "【美国】IT之家 12 月 13 日消息，据汽车媒体 WardsAuto 前天报道，大众汽车正在评估，其在中国研发的大尺寸电动车型是否适合在北美生产、销",
+   "keyword": "美国",
+   "news_ids": [
+    "95fee28b21605bad"
+   ],
+   "refs": [
+    {
+     "id": "95fee28b21605bad",
+     "title": "曝大众汽车拟借中国技术重振美国业务，评估北美生产中国研发的电动车型",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/241.htm",
+     "published_at": 1797166180.0
+    }
+   ]
+  },
+  {
+   "text": "【the】Article URL: https://iforgot",
+   "keyword": "the",
+   "news_ids": [
+    "4cad337cbfa4c89f"
+   ],
+   "refs": [
+    {
+     "id": "4cad337cbfa4c89f",
+     "title": "Apple's password reset is offline with error 503",
+     "source": "Hacker News",
+     "url": "https://iforgot.apple.com/",
+     "published_at": 1797165447.0
+    }
+   ]
+  },
+  {
+   "text": "帕金森病患者越早得到诊断，就能越早开始接受有助于控制病情发展的治疗",
+   "keyword": "",
+   "news_ids": [
+    "faa4d05cdb2169b9"
+   ],
+   "refs": [
+    {
+     "id": "faa4d05cdb2169b9",
+     "title": "PRIMS独立系统实现帕金森病即时客观评估",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1590610.htm",
+     "published_at": 1797177096.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://jyn",
+   "keyword": "",
+   "news_ids": [
+    "a4c339caccc4dcdb"
+   ],
+   "refs": [
+    {
+     "id": "a4c339caccc4dcdb",
+     "title": "Rust Needs to Decentralize",
+     "source": "Hacker News",
+     "url": "https://jyn.dev/rust-needs-to-decentralize/",
+     "published_at": 1797176795.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 13 日消息，今晚刚刚结束的 2026《CS2》PGL 新加坡 Major 决赛中，FURIA 黑豹以 3:1 的比分战胜 ",
+   "keyword": "",
+   "news_ids": [
+    "94da19523b1d9322"
+   ],
+   "refs": [
+    {
+     "id": "94da19523b1d9322",
+     "title": "CS2》新加坡 Major 2026 决赛：黑豹 3:1 Navi 队史首夺 Major 冠军",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/256.htm",
+     "published_at": 1797174135.0
+    }
+   ]
+  },
+  {
+   "text": "AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京",
+   "keyword": "",
+   "news_ids": [
+    "4229a115e7b4287a"
+   ],
+   "refs": [
+    {
+     "id": "4229a115e7b4287a",
+     "title": "AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/k8Pa7iX4G8FVdmioRy9p?utm_source=rss&utm_medium=article",
+     "published_at": 1797174000.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 13 日消息，据四川广安市司法局官方公众号“法治广安”，近日，广安市前锋区人民法院审结一起信息网络买卖合同纠纷案",
+   "keyword": "",
+   "news_ids": [
+    "af2ece4b28637944"
+   ],
+   "refs": [
+    {
+     "id": "af2ece4b28637944",
+     "title": "货不对板：高中生花 3286 元买“i9 级处理器”电脑、使用卡顿严重，法院判决商家全额退款并赔偿",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/254.htm",
+     "published_at": 1797173034.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 13 日消息，荣耀平板与 IOT 产品领域总经理 @荣耀全场景利用哥 昨天在微博发文，晒出荣耀 X10 Note“阔直板”平",
+   "keyword": "",
+   "news_ids": [
+    "e7298e364470b461"
+   ],
+   "refs": [
+    {
+     "id": "e7298e364470b461",
+     "title": "荣耀 X10 Note 保护套亮相：自带支架、手写笔槽",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/253.htm",
+     "published_at": 1797172798.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://david",
+   "keyword": "",
+   "news_ids": [
+    "7a19c3f3bc83b250"
+   ],
+   "refs": [
+    {
+     "id": "7a19c3f3bc83b250",
+     "title": "First steps on a new server",
+     "source": "Hacker News",
+     "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+     "published_at": 1797172094.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://github",
+   "keyword": "",
+   "news_ids": [
+    "03e69458fb6b320e"
+   ],
+   "refs": [
+    {
+     "id": "03e69458fb6b320e",
+     "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+     "source": "Hacker News",
+     "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+     "published_at": 1797171980.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-13 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 235 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、开发 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 13 日消息，据外媒 The Decoder 报道，英国人工智能安全研究所（AISI）近日发布首批《前沿 AI 模型安全开发技术指南》，另有 138 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "7d5ee9d95e1e4eea"
+    ],
+    "refs": [
+     {
+      "id": "7d5ee9d95e1e4eea",
+      "title": "英国人工智能安全研究所发布首批《前沿 AI 模型安全开发技术指南》，面向社会征求意见",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/085.htm",
+      "published_at": 1797122527.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "驾驶",
+    "text": "与此同时「驾驶」。IT之家 12 月 13 日消息，博主 Dylan Barket 于前天发布一段视频，配文称“Cybercab 被一只猫咪‘挟持’”，另有 7 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "f41a5c2a58cbc953"
+    ],
+    "refs": [
+     {
+      "id": "f41a5c2a58cbc953",
+      "title": "特斯拉 Cybercab 自动驾驶出租车在美国迈阿密遭猫咪拦停，马斯克回应“改进措施筹备中”",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/178.htm",
+      "published_at": 1797148014.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "另一个值得注意的方向是「游戏」。IT之家 12 月 13 日消息，另有 3 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "ca62662f5f922af8"
+    ],
+    "refs": [
+     {
+      "id": "ca62662f5f922af8",
+      "title": "类魂游戏《堕落之主 2》预购冲到 Steam 国区热销榜前 40，开发商感谢中国玩家",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/257.htm",
+      "published_at": 1797174793.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "推出",
+    "text": "相比之下「推出」。IT之家 12 月 13 日消息，大我 Bigme 此前推出了彩墨屏阅读器 B6 Pro，本周官方又推出了黑白墨水屏版本，另有 2 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "c260fb3c7219029d"
+    ],
+    "refs": [
+     {
+      "id": "c260fb3c7219029d",
+      "title": "大我 Bigme 推出 4G 通话阅读器 B6 Pro 黑白墨水屏版：6 英寸、300PPI，1999 元",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/221.htm",
+      "published_at": 1797156583.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     },
+     {
+      "term": "智能驾驶",
+      "desc": "车辆辅助甚至替代人完成驾驶操作，按自动化程度分为 L0 到 L5"
+     },
+     {
+      "term": "无人机",
+      "desc": "不需要机上飞行员、靠远程或自主控制的飞行器"
+     },
+     {
+      "term": "大模型",
+      "desc": "参数量巨大的神经网络，靠海量文本训练出语言理解与生成能力"
+     },
+     {
+      "term": "光伏",
+      "desc": "把太阳光直接转成电能的技术，也就是太阳能发电"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 661
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-13 00:00",
+  "end": "2026-12-14 00:00"
+ }
+}
