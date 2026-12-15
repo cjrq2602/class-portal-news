@@ -1,8 +1,35 @@
 {
  "date": "2026-12-16",
- "generated_at": 1797337876.3919508,
- "count": 6,
+ "generated_at": 1797364960.4085453,
+ "count": 43,
  "items": [
+  {
+   "id": "2eafff02dafc61d4",
+   "source": "InfoQ中文",
+   "title": "把 AI 塞进原有的研发流程，就能提效吗？",
+   "url": "https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797376552.0,
+   "published_bj": "2026-12-16 07:15"
+  },
+  {
+   "id": "ad7693318873657f",
+   "source": "InfoQ中文",
+   "title": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+   "url": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797366622.0,
+   "published_bj": "2026-12-16 04:30"
+  },
+  {
+   "id": "b98d30a480b0303f",
+   "source": "InfoQ中文",
+   "title": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+   "url": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797366290.0,
+   "published_bj": "2026-12-16 04:24"
+  },
   {
    "id": "6df7fc3f63548d27",
    "source": "InfoQ中文",
@@ -11,6 +38,42 @@
    "summary": "点击查看原文>",
    "published_at": 1797364494.0,
    "published_bj": "2026-12-16 03:54"
+  },
+  {
+   "id": "b97a1b6d00ce3850",
+   "source": "TechCrunch",
+   "title": "AI agents are running into a busywork problem",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+   "published_at": 1797364131.0,
+   "published_bj": "2026-12-16 03:48"
+  },
+  {
+   "id": "e6a37eec055f7a9c",
+   "source": "Hacker News",
+   "title": "A Public Acme CA That Signs with ML-DSA – Smallstep",
+   "url": "https://pqc.step.toys/",
+   "summary": "Article URL: https://pqc.step.toys/ Comments URL: https://news.ycombinator.com/item?id=50909648 Points: 8 # Comments: 1",
+   "published_at": 1797363608.0,
+   "published_bj": "2026-12-16 03:40"
+  },
+  {
+   "id": "4f185cc0f9cbeb35",
+   "source": "cnBeta",
+   "title": "研究发现部分狒狒可能像人类一样享受学习本身",
+   "url": "https://www.cnbeta.com.tw/articles/science/1590950.htm",
+   "summary": "长期以来，科学家通过让猴子解决谜题换取食物来研究它们的智力，但很难判断猴子真正感兴趣的是解谜本身，还是仅仅为了获得食物。一项针对狒狒的新实验显示，人类的一些灵长类近亲可能确实会把学习本身当作一种奖赏。 阅读全文",
+   "published_at": 1797363098.0,
+   "published_bj": "2026-12-16 03:31"
+  },
+  {
+   "id": "b2cfc8f7717d181b",
+   "source": "cnBeta",
+   "title": "Meta旗下Muse人工智能助手推出Windows桌面版",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590948.htm",
+   "summary": "Meta旗下备受关注的AI智能体Muse现已正式登陆Windows平台。用户可以直接从微软应用商店下载这款桌面应用，与Meta的Muse助手进行对话。Meta最早在10月就预告了Windows版Muse的到来，而此次正式上线距离该公司9月推出Mac版应用已过去数月。值得一提的是，Mac版是在Muse本体发布仅一周多后问世的。 阅读全文",
+   "published_at": 1797363035.0,
+   "published_bj": "2026-12-16 03:30"
   },
   {
    "id": "71ea85e9f1ef8a60",
@@ -22,6 +85,15 @@
    "published_bj": "2026-12-16 03:30"
   },
   {
+   "id": "ed616b5dcfec1728",
+   "source": "cnBeta",
+   "title": "Google Gemini for Mac向所有用户免费开放电脑操作功能",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590946.htm",
+   "summary": "Google近日更新了Mac版Gemini应用，将原本需要付费订阅的“电脑操作”功能向免费用户开放，并新增多项Mac应用集成。此举被视为对OpenAI前一天推出ChatGPT语音控制Mac工具“Skydive”的回应。 阅读全文",
+   "published_at": 1797362942.0,
+   "published_bj": "2026-12-16 03:29"
+  },
+  {
    "id": "a2c2fa705e7ab847",
    "source": "InfoQ中文",
    "title": "淘天 SRE Agent：长程任务后训练实践｜AICon北京",
@@ -29,6 +101,24 @@
    "summary": "点击查看原文>",
    "published_at": 1797362400.0,
    "published_bj": "2026-12-16 03:20"
+  },
+  {
+   "id": "19c0c1ec5dc8b77f",
+   "source": "Hacker News",
+   "title": "OpenPilot 1.0",
+   "url": "https://blog.comma.ai/openpilot1.0/",
+   "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 89 # Comments: 22",
+   "published_at": 1797362076.0,
+   "published_bj": "2026-12-16 03:14"
+  },
+  {
+   "id": "ef0d8876609ed03b",
+   "source": "cnBeta",
+   "title": "肯尼迪机场滑行道两架客机发生碰撞",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590944.htm",
+   "summary": "周二凌晨，以色列航空一架客机在纽约肯尼迪国际机场撞上达美航空旗下一架飞机的机尾，这是美国大型机场近期一连串地面事故中的又一起。纽约市消防局表示，当地时间凌晨 0 时 45 分，大量应急与消防人员赶赴滑行道事故现场。 阅读全文",
+   "published_at": 1797361987.0,
+   "published_bj": "2026-12-16 03:13"
   },
   {
    "id": "ff9abeb409e197a8",
@@ -49,6 +139,69 @@
    "published_bj": "2026-12-16 02:58"
   },
   {
+   "id": "22bc3f8996d43583",
+   "source": "TechCrunch",
+   "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+   "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
+   "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
+   "published_at": 1797360914.0,
+   "published_bj": "2026-12-16 02:55"
+  },
+  {
+   "id": "6dea953db6955498",
+   "source": "Hacker News",
+   "title": "Meta is ripping books apart to scan them in bid to catch up with competitors",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+   "summary": "Article URL: https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523 Comments URL: https://news.ycombinator.com/item?id=50908952 Points: 24 # Comments: 12",
+   "published_at": 1797360276.0,
+   "published_bj": "2026-12-16 02:44"
+  },
+  {
+   "id": "06283de107ece961",
+   "source": "TechCrunch",
+   "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+   "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+   "summary": "The fund will value Stripe at $159 billion.",
+   "published_at": 1797360244.0,
+   "published_bj": "2026-12-16 02:44"
+  },
+  {
+   "id": "52ef18090eaa8c7c",
+   "source": "Hacker News",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/ Comments URL: https://news.ycombinator.com/item?id=50908817 Points: 14 # Comments: 3",
+   "published_at": 1797359768.0,
+   "published_bj": "2026-12-16 02:36"
+  },
+  {
+   "id": "7f140cf4c702f6dc",
+   "source": "IT之家",
+   "title": "苹果 visionOS 27.4 开发者预览版 Beta 发布",
+   "url": "https://www.ithome.com/1/042/521.htm",
+   "summary": "IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g），本次更新距离上次发布 Beta/RC 间隔 8 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 visionOS 27 发布历史： 2026-12-15：visionOS 27.3 (24N311) 2026-12-08：visionOS 27.3 RC (24N310) 2026-12-0",
+   "published_at": 1797358539.0,
+   "published_bj": "2026-12-16 02:15"
+  },
+  {
+   "id": "d1d0352fb225ac66",
+   "source": "IT之家",
+   "title": "苹果 macOS 27.4 开发者预览版 Beta 发布",
+   "url": "https://www.ithome.com/1/042/520.htm",
+   "summary": "IT之家 12 月 16 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.4 开发者预览版 Beta 更新（内部版本号：26D5036g），本次更新距离上次发布 Beta/RC 间隔 8 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册&nbsp; Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS 历史固件下载大全： 《 苹果 iOS / iPadO",
+   "published_at": 1797358539.0,
+   "published_bj": "2026-12-16 02:15"
+  },
+  {
+   "id": "9fd0dc18a23d49d5",
+   "source": "IT之家",
+   "title": "苹果 iOS/iPadOS 27.4 开发者预览版 Beta 发布",
+   "url": "https://www.ithome.com/1/042/519.htm",
+   "summary": "【 点此直达升级教程 】 IT之家 12 月 16 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.4 开发者预览版 Beta 更新（内部版本号：24D5036h），本次更新距离上次发布 Beta/RC 间隔 8 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册&nbsp; Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS ",
+   "published_at": 1797358538.0,
+   "published_bj": "2026-12-16 02:15"
+  },
+  {
    "id": "acc927005c4a6a87",
    "source": "InfoQ中文",
    "title": "美团企业级 Agent 平台实践：从手脑分离到人机协作",
@@ -56,6 +209,186 @@
    "summary": "点击查看原文>",
    "published_at": 1797358493.0,
    "published_bj": "2026-12-16 02:14"
+  },
+  {
+   "id": "3886975ef59cfb20",
+   "source": "IT之家",
+   "title": "苹果 watchOS 27.4 开发者预览版 Beta 发布",
+   "url": "https://www.ithome.com/1/042/518.htm",
+   "summary": "【 点此直达升级教程 】 IT之家 12 月 16 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.4 开发者预览版 Beta 更新（内部版本号：24S5531e），本次更新距离上次发布 Beta/RC 间隔 8 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册&nbsp; Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS 历史固件下",
+   "published_at": 1797358444.0,
+   "published_bj": "2026-12-16 02:14"
+  },
+  {
+   "id": "e8377d30013aeab3",
+   "source": "cnBeta",
+   "title": "Google发布Lyria 4音乐生成模型 可生成五分钟曲目",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590942.htm",
+   "summary": "Google DeepMind今年一直在持续改进其Lyria系列音乐生成模型。今年2月，Google推出Lyria 3，可生成30秒的曲目，并能借助Nano Banana制作自定义封面图。3月，Google发布Lyria 3 Pro，将曲目时长提升至三分钟，为用户提供更多创作控制与定制选项。 阅读全文",
+   "published_at": 1797357819.0,
+   "published_bj": "2026-12-16 02:03"
+  },
+  {
+   "id": "33a55ee4eb72d15f",
+   "source": "Hacker News",
+   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+   "url": "https://news.ycombinator.com/item?id=50908326",
+   "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone",
+   "published_at": 1797357729.0,
+   "published_bj": "2026-12-16 02:02"
+  },
+  {
+   "id": "d658f6014aacd372",
+   "source": "Hacker News",
+   "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+   "url": "https://github.com/rfgplk/fibmalloc",
+   "summary": "Article URL: https://github.com/rfgplk/fibmalloc Comments URL: https://news.ycombinator.com/item?id=50907779 Points: 83 # Comments: 22",
+   "published_at": 1797355583.0,
+   "published_bj": "2026-12-16 01:26"
+  },
+  {
+   "id": "f59f1580c9cb07b8",
+   "source": "TechCrunch",
+   "title": "Tesla gets green light to sell its assisted driving software across the EU",
+   "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+   "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+   "published_at": 1797355556.0,
+   "published_bj": "2026-12-16 01:25"
+  },
+  {
+   "id": "5b4aeae596709236",
+   "source": "Hacker News",
+   "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+   "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+   "summary": "Article URL: https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/ Comments URL: https://news.ycombinator.com/item?id=50907564 Points: 26 # Comments: 15",
+   "published_at": 1797354708.0,
+   "published_bj": "2026-12-16 01:11"
+  },
+  {
+   "id": "ce507c9e61ac922e",
+   "source": "cnBeta",
+   "title": "20周年纪念机型设计再传新说法 iPhone 20 Pro或采用钛金属相机模组",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590940.htm",
+   "summary": "据爆料者定焦数码透露，苹果正在考虑为特别版iPhone 20 Pro采用钛金属相机模组，以取代全玻璃背板设计。该爆料者在微博上表示，苹果目前倾向于将玻璃背板与钛金属相机模组相结合，而此前曾考虑在机身背面整体使用曲面玻璃。 阅读全文",
+   "published_at": 1797354261.0,
+   "published_bj": "2026-12-16 01:04"
+  },
+  {
+   "id": "022aff7ac09ed18b",
+   "source": "cnBeta",
+   "title": "维基百科硬件成本翻倍上涨 AI机器人流量让运营雪上加霜",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590938.htm",
+   "summary": "维基媒体基金会近日表示，受内存及其他零部件持续短缺引发的价格上涨影响，过去一年其硬件成本已增至原来的三倍。该基金会目前每年用于硬件采购的支出达到1300万美元，而此前几年这一数字仅为400万至500万美元，这还不包括其他运营成本。 阅读全文",
+   "published_at": 1797354209.0,
+   "published_bj": "2026-12-16 01:03"
+  },
+  {
+   "id": "517b1d003e690293",
+   "source": "TechCrunch",
+   "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+   "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+   "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra.",
+   "published_at": 1797353453.0,
+   "published_bj": "2026-12-16 00:50"
+  },
+  {
+   "id": "74659903505a44d3",
+   "source": "Solidot",
+   "title": "死亡星系周围仍然有大量气体",
+   "url": "https://www.solidot.org/story?sid=86177",
+   "summary": "天文学家在目前已知最早停止形成恒星的星系周围，发现了大量可用来形成新恒星的气体。这个名为 RUBIES-UDS-QG-z7 的星系，在宇宙诞生仅约 7 亿年时，就已造出大量恒星，迅速成长为一个大质量星系，却又早早停了下来。天文学家把这类星系称为静止星系，也常形容它们已经死亡。然而阿塔卡玛大型毫米及次毫米波阵列（ALMA）的观测显示，这个星系附近仍有充足的造星原料，就像一间堆满柴火的房间，火却已经熄灭了。既然还有原料，为什么造不出新恒星？恒星要诞生，气体得先在重力作用下聚集，变得足够稠密。但 ALMA 发现，大部分气体都散布在星系外围一片巨大的气体云中。从星系中心算起，这片气体云向外延伸的距离约",
+   "published_at": 1797353422.0,
+   "published_bj": "2026-12-16 00:50"
+  },
+  {
+   "id": "70f1cc7060bacff2",
+   "source": "Solidot",
+   "title": "超强厄尔尼诺对中国 2027 年的气候意味着什么",
+   "url": "https://www.solidot.org/story?sid=86176",
+   "summary": "正在发生的超强厄尔尼诺事件对中国 2027 年的气候意味着什么？厄尔尼诺发生时，赤道中东太平洋海表温度异常升高，海洋向大气释放更多热量，会对全球变暖起到“火上浇油”的作用。厄尔尼诺释放热量需要一定时间，全球平均气温对厄尔尼诺的响应通常存在3-6个月的滞后，因此当厄尔尼诺事件在年底达到峰值时，全球平均温度异常的峰值会在次年出现。对于中国而言，需要关注 2026 年冬季的气温，由于冬季风减弱使得南部地区水汽输送条件改善，在寒潮天气来临时，可能会导致冰冻雨雪灾害。而更大的风险是 2027 年夏季，在超强厄尔尼诺事件的次年，中国长江流域洪涝风险会大幅增加。例如 1982/1983 年、1997/199",
+   "published_at": 1797353114.0,
+   "published_bj": "2026-12-16 00:45"
+  },
+  {
+   "id": "0af88245e1731ff8",
+   "source": "Hacker News",
+   "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+   "url": "https://kybersql.com/whitepaper",
+   "summary": "Article URL: https://kybersql.com/whitepaper Comments URL: https://news.ycombinator.com/item?id=50907117 Points: 29 # Comments: 6",
+   "published_at": 1797352920.0,
+   "published_bj": "2026-12-16 00:42"
+  },
+  {
+   "id": "09c48574fc86a015",
+   "source": "Hacker News",
+   "title": "Sprites 2",
+   "url": "https://docs.fly.io/sprites/sprites-2/overview",
+   "summary": "Article URL: https://docs.fly.io/sprites/sprites-2/overview Comments URL: https://news.ycombinator.com/item?id=50906969 Points: 64 # Comments: 31",
+   "published_at": 1797352373.0,
+   "published_bj": "2026-12-16 00:32"
+  },
+  {
+   "id": "161638e55b779b8c",
+   "source": "Hacker News",
+   "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "summary": "Article URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes Comments URL: https://news.ycombinator.com/item?id=50906936 Points: 97 # Comments: 67",
+   "published_at": 1797352249.0,
+   "published_bj": "2026-12-16 00:30"
+  },
+  {
+   "id": "062cb8db4781fe1c",
+   "source": "Hacker News",
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/",
+   "summary": "Article URL: https://jo3-l.dev/posts/chonky-sdk/ Comments URL: https://news.ycombinator.com/item?id=50906767 Points: 101 # Comments: 38",
+   "published_at": 1797351564.0,
+   "published_bj": "2026-12-16 00:19"
+  },
+  {
+   "id": "4ba8843f2ab08cae",
+   "source": "TechCrunch",
+   "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+   "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+   "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+   "published_at": 1797350867.0,
+   "published_bj": "2026-12-16 00:07"
+  },
+  {
+   "id": "dc0f1ad20d7f96f5",
+   "source": "Solidot",
+   "title": "韩国全民 AI 服务启用第一天故障频发",
+   "url": "https://www.solidot.org/story?sid=86175",
+   "summary": "韩国政府携手民企推出的全民人工智能（AI）服务“大家的 AI”启用首日便出现故障。“大家的 AI”由政府携手电信运营商 SK 电讯、韩国电信（KT）以及 IT 巨头 Kakao 联合推出，15 日上午 10 时正式上线。三家公司提供该服务的平台当天均一度出现故障，故障类型包括答案生成有误、信息搜索功能失灵、访问不畅、卡顿等。“大家的 AI”为免费服务，用户可通过手机应用、电话、短信、电视等多种方式使用该服务。",
+   "published_at": 1797350814.0,
+   "published_bj": "2026-12-16 00:06"
+  },
+  {
+   "id": "b629ec2dbfb64488",
+   "source": "cnBeta",
+   "title": "苹果或将于三月底启动iPhone 18、18e及Air 2量产",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590936.htm",
+   "summary": "苹果计划在2027年春季推出iPhone 18、iPhone 18e以及新一代iPhone Air，三款新机的试产即将开始，大规模量产预计将在2027年3月底前启动。 阅读全文",
+   "published_at": 1797350780.0,
+   "published_bj": "2026-12-16 00:06"
+  },
+  {
+   "id": "de79c9adc91589eb",
+   "source": "Hacker News",
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 1081 # Comments: 508",
+   "published_at": 1797350612.0,
+   "published_bj": "2026-12-16 00:03"
+  },
+  {
+   "id": "1d5bd1f95cad5f01",
+   "source": "IT之家",
+   "title": "漫威电影《复仇者联盟 5》今日上映：预售破 3 亿，口碑两极分化",
+   "url": "https://www.ithome.com/1/042/514.htm",
+   "summary": "IT之家 12 月 16 日消息，漫威新片《复仇者联盟 5：毁灭之日》今日在中国内地正式上映，比北美提前两天。 据灯塔专业版实时数据，截至 12 月 15 日 21 时 14 分，该片预售总票房突破 3 亿元。城市票房方面，上海、北京、广州、成都、深圳、杭州位居前列。 IT之家此前报道，该影片将于 12 月 16 日上午 9 时起片，没有零点场，制式覆盖 2D、3D、CINITY、IMAX、中国巨幕与杜比影院。中国内地是全球唯一可观看 IMAX 版本的市场。 首波社交媒体口碑解禁后，评价呈现两极分化。好评多围绕小罗伯特 · 唐尼饰演的毁灭博士展开，有影评人认为其角色塑造“比花了十年时间打造的灭",
+   "published_at": 1797350400.0,
+   "published_bj": "2026-12-16 00:00"
   }
  ]
 }
