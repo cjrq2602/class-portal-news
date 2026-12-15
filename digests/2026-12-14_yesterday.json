@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-14",
+ "window": {
+  "start_ts": 1797177600.0,
+  "end_ts": 1797264000.0
+ },
+ "generated_at": 1797337877.8633783,
+ "generator": "action",
+ "news_count": 297,
+ "keywords": [
+  "ai",
+  "发布",
+  "手机",
+  "服务",
+  "汽车",
+  "月",
+  "游戏",
+  "苹果",
+  "the",
+  "推出"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 14 日消息，德国电信计划从明天起，面向所有移动通信套餐用户推出“Magenta AI Assistant”功能，支持实时翻",
+   "keyword": "ai",
+   "news_ids": [
+    "5803bfd02e3e6e1d"
+   ],
+   "refs": [
+    {
+     "id": "5803bfd02e3e6e1d",
+     "title": "德国电信推出通话 AI 翻译功能：支持 17 种语言、免费至明年 6 月",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/751.htm",
+     "published_at": 1797247170.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Article URL: https://www",
+   "keyword": "ai",
+   "news_ids": [
+    "6673436cef2e9845"
+   ],
+   "refs": [
+    {
+     "id": "6673436cef2e9845",
+     "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+     "source": "Hacker News",
+     "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+     "published_at": 1797250810.0
+    }
+   ]
+  },
+  {
+   "text": "【月】2026年12月14日，宏碁日本宣布，Predator品牌首款掌上游戏PC Predator Atlas 8将于12月21日在日本发售",
+   "keyword": "月",
+   "news_ids": [
+    "a6d897f6c63272dc"
+   ],
+   "refs": [
+    {
+     "id": "a6d897f6c63272dc",
+     "title": "宏碁首款Predator游戏掌机Atlas 8将于12月21日在日本上市",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/game/1590740.htm",
+     "published_at": 1797250044.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 14 日消息，同德（Palit）今日发布旗下首款迷你主机",
+   "keyword": "发布",
+   "news_ids": [
+    "ef6e8cb7ca036f78"
+   ],
+   "refs": [
+    {
+     "id": "ef6e8cb7ca036f78",
+     "title": "同德推出旗下首款迷你主机：RTX Spark N1X 芯片",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/041/809.htm",
+     "published_at": 1797261538.0
+    }
+   ]
+  },
+  {
+   "text": "Think Tasks, Not Tokens：重新思考 Agent 时代的云计算",
+   "keyword": "",
+   "news_ids": [
+    "25e23a82ccc6bc94"
+   ],
+   "refs": [
+    {
+     "id": "25e23a82ccc6bc94",
+     "title": "Think Tasks, Not Tokens：重新思考 Agent 时代的云计算",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1?utm_source=rss&utm_medium=article",
+     "published_at": 1797263901.0
+    }
+   ]
+  },
+  {
+   "text": "一亿年前北美大陆曾出现过一种家猫大小的鳄鱼",
+   "keyword": "",
+   "news_ids": [
+    "085134b048303549"
+   ],
+   "refs": [
+    {
+     "id": "085134b048303549",
+     "title": "一亿年前北美出现过一种猫咪大小的鳄鱼",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86165",
+     "published_at": 1797261799.0
+    }
+   ]
+  },
+  {
+   "text": "一个持续生长了 6 万代的细菌群落进化出了更快的分裂速度，并获得了一些出人意料的适应快节奏生长的特性",
+   "keyword": "",
+   "news_ids": [
+    "36562a6de0872ee8"
+   ],
+   "refs": [
+    {
+     "id": "36562a6de0872ee8",
+     "title": "科学家培育大肠杆菌 6 万代",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86164",
+     "published_at": 1797260795.0
+    }
+   ]
+  },
+  {
+   "text": "沙特阿卜杜拉国王科技大学的研究人员研发出一种新织物材料 Anti-B",
+   "keyword": "",
+   "news_ids": [
+    "d6ba04e219e9447c"
+   ],
+   "refs": [
+    {
+     "id": "d6ba04e219e9447c",
+     "title": "新织物材料能在热浪下使皮肤降温最高 12 C",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86163",
+     "published_at": 1797260279.0
+    }
+   ]
+  },
+  {
+   "text": "90+社区、3500万行代码：昇腾开源生态迈入原生共建阶段",
+   "keyword": "",
+   "news_ids": [
+    "84706e58afedd54d"
+   ],
+   "refs": [
+    {
+     "id": "84706e58afedd54d",
+     "title": "90+社区、3500万行代码：昇腾开源生态迈入原生共建阶段",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/TisUOum0V9NGDBEu0dbO?utm_source=rss&utm_medium=article",
+     "published_at": 1797258815.0
+    }
+   ]
+  },
+  {
+   "text": "Uber 使用 AutoClean 清理百万行过期代码与 16000 个功能开关",
+   "keyword": "",
+   "news_ids": [
+    "b2d40f46f0371f69"
+   ],
+   "refs": [
+    {
+     "id": "b2d40f46f0371f69",
+     "title": "Uber 使用 AutoClean 清理百万行过期代码与 16000 个功能开关",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/9Nwh0qZx6xvoM3O5tq1V?utm_source=rss&utm_medium=article",
+     "published_at": 1797256800.0
+    }
+   ]
+  },
+  {
+   "text": "在向客户送样并完成HBM4E内存试产之后，三星正准备全面启动大规模量产",
+   "keyword": "",
+   "news_ids": [
+    "b5ce0c1dae54ad20"
+   ],
+   "refs": [
+    {
+     "id": "b5ce0c1dae54ad20",
+     "title": "三星HBM4E内存将于2027年3月量产 进度大幅提前",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590754.htm",
+     "published_at": 1797254447.0
+    }
+   ]
+  },
+  {
+   "text": "一块已经服役超过14年的SATA固态硬盘，最近在网络上引发了硬件爱好者的关注",
+   "keyword": "",
+   "news_ids": [
+    "1c8db11a03277cbf"
+   ],
+   "refs": [
+    {
+     "id": "1c8db11a03277cbf",
+     "title": "一块用了14年的OCZ固态硬盘仍未“退休”：累计写入33TB 健康度仍显示100%",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590750.htm",
+     "published_at": 1797253515.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://api-docs",
+   "keyword": "",
+   "news_ids": [
+    "63118ae8f3775ec4"
+   ],
+   "refs": [
+    {
+     "id": "63118ae8f3775ec4",
+     "title": "DeepSeek-v4.1-Flash-1214",
+     "source": "Hacker News",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+     "published_at": 1797252017.0
+    }
+   ]
+  },
+  {
+   "text": "在经历 14 个月的熊市之后，比特币的知名投资者选择了退出",
+   "keyword": "",
+   "news_ids": [
+    "63dcb265d8182c75"
+   ],
+   "refs": [
+    {
+     "id": "63dcb265d8182c75",
+     "title": "比特币的知名投资者纷纷退出",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86161",
+     "published_at": 1797251295.0
+    }
+   ]
+  },
+  {
+   "text": "海洋覆盖地球约七成表面，海水与大气之间始终在进行气体交换",
+   "keyword": "",
+   "news_ids": [
+    "9da13c1077f77c37"
+   ],
+   "refs": [
+    {
+     "id": "9da13c1077f77c37",
+     "title": "研究发现海洋的“呼吸”远比想象复杂",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1590746.htm",
+     "published_at": 1797250307.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-14 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 297 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、手机、游戏 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 14 日消息，德国电信计划从明天起，面向所有移动通信套餐用户推出“Magenta AI Assistant”功能，另有 240 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "5803bfd02e3e6e1d"
+    ],
+    "refs": [
+     {
+      "id": "5803bfd02e3e6e1d",
+      "title": "德国电信推出通话 AI 翻译功能：支持 17 种语言、免费至明年 6 月",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/751.htm",
+      "published_at": 1797247170.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "FF正式出售整车业务及资产 将A",
+    "text": "与此同时「FF正式出售整车业务及资产 将A」。Faraday Future宣布，公司基于对AI递归时代到来的判断，计划整体出售整车业务和相关资产，正式退出整车制造业务，另有 14 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "f55c4240af069892"
+    ],
+    "refs": [
+     {
+      "id": "f55c4240af069892",
+      "title": "FF正式出售整车业务及资产 将All in三大业务和机器人",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1590668.htm",
+      "published_at": 1797229594.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "另一个值得注意的方向是「游戏」。2026年12月14日，宏碁日本宣布，Predator品牌首款掌上游戏PC Predator Atlas 8将于12月21日在日本发售…，另有 4 条消息指向同一话题。融资和估值只能说明市场情绪，能不能兑现，还要看下一两个季度的收入和留存。",
+    "news_ids": [
+     "a6d897f6c63272dc"
+    ],
+    "refs": [
+     {
+      "id": "a6d897f6c63272dc",
+      "title": "宏碁首款Predator游戏掌机Atlas 8将于12月21日在日本上市",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/game/1590740.htm",
+      "published_at": 1797250044.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "主机",
+    "text": "相比之下「主机」。IT之家 12 月 14 日消息，同德（Palit）今日发布旗下首款迷你主机…。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "ef6e8cb7ca036f78"
+    ],
+    "refs": [
+     {
+      "id": "ef6e8cb7ca036f78",
+      "title": "同德推出旗下首款迷你主机：RTX Spark N1X 芯片",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/809.htm",
+      "published_at": 1797261538.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "HBM",
+      "desc": "高带宽内存，把多层内存堆叠起来给 AI 芯片喂数据，缓解带宽瓶颈"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "Robotaxi",
+      "desc": "无人驾驶出租车，车里没有司机，靠自动驾驶系统接单运营"
+     },
+     {
+      "term": "IPO",
+      "desc": "首次公开募股，公司第一次把股票卖给公众并上市"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 手机 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 659
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-14 00:00",
+  "end": "2026-12-15 00:00"
+ }
+}

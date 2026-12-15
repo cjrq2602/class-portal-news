@@ -1,8 +1,53 @@
 {
  "date": "2026-12-16",
- "generated_at": 1797331033.9789348,
- "count": 1,
+ "generated_at": 1797337876.3919508,
+ "count": 6,
  "items": [
+  {
+   "id": "6df7fc3f63548d27",
+   "source": "InfoQ中文",
+   "title": "Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
+   "url": "https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797364494.0,
+   "published_bj": "2026-12-16 03:54"
+  },
+  {
+   "id": "71ea85e9f1ef8a60",
+   "source": "InfoQ中文",
+   "title": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+   "url": "https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797363000.0,
+   "published_bj": "2026-12-16 03:30"
+  },
+  {
+   "id": "a2c2fa705e7ab847",
+   "source": "InfoQ中文",
+   "title": "淘天 SRE Agent：长程任务后训练实践｜AICon北京",
+   "url": "https://www.infoq.cn/article/ojduPqwIxM1HjQeBp1i9?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797362400.0,
+   "published_bj": "2026-12-16 03:20"
+  },
+  {
+   "id": "ff9abeb409e197a8",
+   "source": "InfoQ中文",
+   "title": "成为 Snowflake Data Superhero 的三年，我收获了什么",
+   "url": "https://www.infoq.cn/article/vJ1acY2yMZXMZTCwHRwG?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797361856.0,
+   "published_bj": "2026-12-16 03:10"
+  },
+  {
+   "id": "4ee36b801d1f611f",
+   "source": "InfoQ中文",
+   "title": "ToolCall 不是授权：工具型 Agent 执行边界的工程化落地｜AICon北京",
+   "url": "https://www.infoq.cn/article/5igVpV8F7lXED71fRVYC?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797361092.0,
+   "published_bj": "2026-12-16 02:58"
+  },
   {
    "id": "acc927005c4a6a87",
    "source": "InfoQ中文",
