@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-15",
+ "window": {
+  "start_ts": 1797264000.0,
+  "end_ts": 1797350400.0
+ },
+ "generated_at": 1797406741.1004012,
+ "generator": "action",
+ "news_count": 284,
+ "keywords": [
+  "ai",
+  "智能",
+  "推出",
+  "苹果",
+  "发布",
+  "元",
+  "openai",
+  "the",
+  "to",
+  "and"
+ ],
+ "points": [
+  {
+   "text": "【ai】苹果正式发布HomePod Software 27.3软件更新，为第二代HomePod mini智能音箱引入Siri AI功能",
+   "keyword": "ai",
+   "news_ids": [
+    "604a691fac424743"
+   ],
+   "refs": [
+    {
+     "id": "604a691fac424743",
+     "title": "苹果为HomePod mini 2推出Siri AI 老款智能音箱无缘升级",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590870.htm",
+     "published_at": 1797320846.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 15 日消息，谷歌宣布向全球面向 Android 和 iOS 平台用户免费开放 Gemini Live 的高级 AI 智能体",
+   "keyword": "ai",
+   "news_ids": [
+    "822d1bc32b815b53"
+   ],
+   "refs": [
+    {
+     "id": "822d1bc32b815b53",
+     "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/042/492.htm",
+     "published_at": 1797347028.0
+    }
+   ]
+  },
+  {
+   "text": "【推出】IT之家 12 月 15 日消息，苹果今日宣布为 Apple Music 正式推出「自拍自唱」功能，用户在跟唱部分歌曲时，可以通过 iPhone",
+   "keyword": "推出",
+   "news_ids": [
+    "a858fd1b7cd52752"
+   ],
+   "refs": [
+    {
+     "id": "a858fd1b7cd52752",
+     "title": "苹果 Apple Music 推出「自拍自唱」功能：用 iPhone 一边 K 歌一边录视频",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/042/491.htm",
+     "published_at": 1797347007.0
+    }
+   ]
+  },
+  {
+   "text": "【智能】IT之家 12 月 15 日消息，长期关注国内手机市场份额的博主 @RD观测 今日爆料，截至 2026 年第 49 周（11 月 30 日-12",
+   "keyword": "智能",
+   "news_ids": [
+    "611b91313b835492"
+   ],
+   "refs": [
+    {
+     "id": "611b91313b835492",
+     "title": "消息称华为 Pura 90 系列手机销量突破 200 万台",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/042/402.htm",
+     "published_at": 1797332659.0
+    }
+   ]
+  },
+  {
+   "text": "【智能】据Counterpoint Research预测，搭载回收（翻新）内存芯片的智能手机将从小幅市场迅速成长",
+   "keyword": "智能",
+   "news_ids": [
+    "bc7fae1d6d05ee97"
+   ],
+   "refs": [
+    {
+     "id": "bc7fae1d6d05ee97",
+     "title": "内存短缺迫使手机厂商削减成本 翻新芯片已装入上千万部智能手机",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590922.htm",
+     "published_at": 1797347049.0
+    }
+   ]
+  },
+  {
+   "text": "【推出】IT之家 12 月 15 日消息，九州风神现已在京东上架 CH170 PLUS UES 机箱，该产品遵循 Intel UES 机箱规范打造，提供",
+   "keyword": "推出",
+   "news_ids": [
+    "6c0a658d2dc706da"
+   ],
+   "refs": [
+    {
+     "id": "6c0a658d2dc706da",
+     "title": "九州风神推出 CH170 PLUS UES 机箱：双侧板快拆设计，349 元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/042/473.htm",
+     "published_at": 1797343190.0
+    }
+   ]
+  },
+  {
+   "text": "【功能】IT之家 12 月 15 日消息，华为今日面向 Mate 80 系列手机推送了鸿蒙 HarmonyOS 7.0.0.130 SP6/SP8 Pa",
+   "keyword": "功能",
+   "news_ids": [
+    "fb920aedaaa5416a"
+   ],
+   "refs": [
+    {
+     "id": "fb920aedaaa5416a",
+     "title": "华为 Mate 80 系列手机推鸿蒙 7“130”版本补丁包，实测下放 3D 动态照片功能",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/042/440.htm",
+     "published_at": 1797334371.0
+    }
+   ]
+  },
+  {
+   "text": "【openai】IT之家 12 月 15 日消息，甲骨文近日召开 2027 财年第二季度财报电话会议，该公司联席 CEO Clay Magouyrk 透露，位于",
+   "keyword": "openai",
+   "news_ids": [
+    "891a29106205286e"
+   ],
+   "refs": [
+    {
+     "id": "891a29106205286e",
+     "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/042/490.htm",
+     "published_at": 1797346902.0
+    }
+   ]
+  },
+  {
+   "text": "【to】Article URL: https://twitter",
+   "keyword": "to",
+   "news_ids": [
+    "a8112b2e8950638a"
+   ],
+   "refs": [
+    {
+     "id": "a8112b2e8950638a",
+     "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+     "source": "Hacker News",
+     "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+     "published_at": 1797349598.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 15 日消息，路透社报道称，市场研究公司 Omdia 高级首席分析师 MS Song 在当地时间今日于韩国首尔举行的一场论坛",
+   "keyword": "",
+   "news_ids": [
+    "c6dc2222ee69ccda"
+   ],
+   "refs": [
+    {
+     "id": "c6dc2222ee69ccda",
+     "title": "Omdia：通用 DRAM 内存价格将在 2028 年转跌 12%，2029 年再跌 30%",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/042/512.htm",
+     "published_at": 1797349468.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://arxiv",
+   "keyword": "",
+   "news_ids": [
+    "a3b33b2334a2d945"
+   ],
+   "refs": [
+    {
+     "id": "a3b33b2334a2d945",
+     "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+     "source": "Hacker News",
+     "url": "https://arxiv.org/abs/2612.19018",
+     "published_at": 1797349466.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 15 日消息，塔防游戏《植物大战僵尸 2》官方今日宣布， 本作的鸿蒙版本将于 12 月 16 日上线 ，号称“还是原来的味道",
+   "keyword": "",
+   "news_ids": [
+    "a6665edcf87c113a"
+   ],
+   "refs": [
+    {
+     "id": "a6665edcf87c113a",
+     "title": "塔防游戏《植物大战僵尸 2》鸿蒙版官宣明日上线，号称“还是原来的味道”",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/042/511.htm",
+     "published_at": 1797348882.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://github",
+   "keyword": "",
+   "news_ids": [
+    "12c41a6042be22b9"
+   ],
+   "refs": [
+    {
+     "id": "12c41a6042be22b9",
+     "title": "ZRuby: A Ruby Implementation in Zig",
+     "source": "Hacker News",
+     "url": "https://github.com/tenderlove/zruby",
+     "published_at": 1797348665.0
+    }
+   ]
+  },
+  {
+   "text": "在CES 2027正式开幕之前，三星对外披露了其下一代UFS 5.0闪存存储的完整技术规格",
+   "keyword": "",
+   "news_ids": [
+    "85d82c1f73d206ee"
+   ],
+   "refs": [
+    {
+     "id": "85d82c1f73d206ee",
+     "title": "三星公布UFS 5.0存储技术细节：顺序读取速度达10.8GB/s 功耗降低40%",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590934.htm",
+     "published_at": 1797348492.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 15 日消息，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 8 日 - 2026 年 12 月 ",
+   "keyword": "",
+   "news_ids": [
+    "64bcb418e3aa01dc"
+   ],
+   "refs": [
+    {
+     "id": "64bcb418e3aa01dc",
+     "title": "Steam 新一周游戏销量榜：《酒鬼女神的酒诡》登顶，《GTA 5 增强版》依然在榜",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/042/496.htm",
+     "published_at": 1797348057.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-15 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 284 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、手机 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。苹果正式发布HomePod Software 27.3软件更新，另有 191 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "604a691fac424743"
+    ],
+    "refs": [
+     {
+      "id": "604a691fac424743",
+      "title": "苹果为HomePod mini 2推出Siri AI 老款智能音箱无缘升级",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1590870.htm",
+      "published_at": 1797320846.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "功能",
+    "text": "与此同时「功能」。IT之家 12 月 15 日消息，谷歌宣布向全球面向 Android 和 iOS 平台用户免费开放 Gemini Live 的高级 AI 智能体功能，另有 7 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "822d1bc32b815b53"
+    ],
+    "refs": [
+     {
+      "id": "822d1bc32b815b53",
+      "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/042/492.htm",
+      "published_at": 1797347028.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "推出",
+    "text": "另一个值得注意的方向是「推出」。IT之家 12 月 15 日消息，苹果今日宣布为 Apple Music 正式推出「自拍自唱」功能，用户在跟唱部分歌曲时，可以通过 iPhone 前置摄像头录制自己的演唱视频，另有 6 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "a858fd1b7cd52752"
+    ],
+    "refs": [
+     {
+      "id": "a858fd1b7cd52752",
+      "title": "苹果 Apple Music 推出「自拍自唱」功能：用 iPhone 一边 K 歌一边录视频",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/042/491.htm",
+      "published_at": 1797347007.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "手机",
+    "text": "相比之下「手机」。IT之家 12 月 15 日消息，长期关注国内手机市场份额的博主 @RD观测 今日爆料，截至 2026 年第 49 周（11 月 30 日-12 月 6 日），另有 3 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "611b91313b835492"
+    ],
+    "refs": [
+     {
+      "id": "611b91313b835492",
+      "title": "消息称华为 Pura 90 系列手机销量突破 200 万台",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/042/402.htm",
+      "published_at": 1797332659.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "LLM",
+      "desc": "大语言模型，主打文字理解与生成，是「大模型」的同义词"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "IPO",
+      "desc": "首次公开募股，公司第一次把股票卖给公众并上市"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 手机 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 710
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-15 00:00",
+  "end": "2026-12-16 00:00"
+ }
+}
