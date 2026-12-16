@@ -5,22 +5,38 @@
   "start_ts": 1797350400.0,
   "end_ts": 1797382800.0
  },
- "generated_at": 1797364961.9372714,
+ "generated_at": 1797422838.6269937,
  "generator": "action",
- "news_count": 43,
+ "news_count": 78,
  "keywords": [
   "ai",
-  "发布",
-  "agent",
-  "and",
-  "发者",
-  "开发",
+  "to",
   "苹果",
-  "beta",
-  "the",
-  "者预"
+  "and",
+  "openai",
+  "发布",
+  "智能",
+  "agent",
+  "by",
+  "发者"
  ],
  "points": [
+  {
+   "text": "【ai】IT之家 12 月 16 日消息，OpenAI 工程师 @samirism 昨日（12 月 15 日）在 X 平台发布推文，称应用户反馈需求，更",
+   "keyword": "ai",
+   "news_ids": [
+    "83e21a6536372ded"
+   ],
+   "refs": [
+    {
+     "id": "83e21a6536372ded",
+     "title": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/042/545.htm",
+     "published_at": 1797380061.0
+    }
+   ]
+  },
   {
    "text": "【ai】Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
    "keyword": "ai",
@@ -38,8 +54,24 @@
    ]
   },
   {
-   "text": "【发布】IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版",
-   "keyword": "发布",
+   "text": "【to】https://web",
+   "keyword": "to",
+   "news_ids": [
+    "0430eec26bd5626b"
+   ],
+   "refs": [
+    {
+     "id": "0430eec26bd5626b",
+     "title": "We call upon Congress to protect open source and open-weight A.I.",
+     "source": "Hacker News",
+     "url": "https://openintelligence.foundation/protect-open-models/",
+     "published_at": 1797381417.0
+    }
+   ]
+  },
+  {
+   "text": "【苹果】IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版",
+   "keyword": "苹果",
    "news_ids": [
     "7f140cf4c702f6dc"
    ],
@@ -54,34 +86,114 @@
    ]
   },
   {
-   "text": "【and】The streaming service is also introducing new audiobook subscriptions fo",
-   "keyword": "and",
+   "text": "【ai】IT之家 12 月 16 日消息，在当地时间 12 月 14 日发布的一篇篇幅较长的 Command Line 博客文章中，微软详细解释了他们是",
+   "keyword": "ai",
    "news_ids": [
-    "22bc3f8996d43583"
+    "0a373735b5d277fc"
    ],
    "refs": [
     {
-     "id": "22bc3f8996d43583",
-     "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
-     "published_at": 1797360914.0
+     "id": "0a373735b5d277fc",
+     "title": "微软推出多款小型 AI 模型：人脸模型仅 200KB，实现实时低清视频流本地超分辨率修复",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/042/549.htm",
+     "published_at": 1797381065.0
     }
    ]
   },
   {
-   "text": "【agent】从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
-   "keyword": "agent",
+   "text": "IT之家 12 月 16 日消息，美国得克萨斯州州长 Greg Abbott 当地时间昨日宣布， 台积电已选择在该州 Brazos 县建设新的半",
+   "keyword": "",
    "news_ids": [
-    "71ea85e9f1ef8a60"
+    "5c7079839f7dbc03"
    ],
    "refs": [
     {
-     "id": "71ea85e9f1ef8a60",
-     "title": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
-     "source": "InfoQ中文",
-     "url": "https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G?utm_source=rss&utm_medium=article",
-     "published_at": 1797363000.0
+     "id": "5c7079839f7dbc03",
+     "title": "美国得克萨斯州州长官宣台积电 226 亿美元晶圆厂落地该州 Brazos 县",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/042/554.htm",
+     "published_at": 1797382174.0
+    }
+   ]
+  },
+  {
+   "text": "据《纽约时报》、路透社等媒体报道，美国食品药品监督管理局（FDA）当地时间12月15日宣布， 批准美国医疗科技公司GRAIL旗下多癌种血液筛查产",
+   "keyword": "",
+   "news_ids": [
+    "c7590812f699ca13"
+   ],
+   "refs": [
+    {
+     "id": "c7590812f699ca13",
+     "title": "FDA批准美国医疗科技公司GRAIL旗下多癌种血液筛查产品Galleri上市",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1590962.htm",
+     "published_at": 1797375220.0
+    }
+   ]
+  },
+  {
+   "text": "GTA6》发售还不到一个月，中国几家最大的直播平台就停止了这款游戏的直播",
+   "keyword": "",
+   "news_ids": [
+    "f0ca37ee80558074"
+   ],
+   "refs": [
+    {
+     "id": "f0ca37ee80558074",
+     "title": "GTA6》直播在大陆受限 六家平台受查时均未见开播",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/movie/1590956.htm",
+     "published_at": 1797375152.0
+    }
+   ]
+  },
+  {
+   "text": "HBO重拍的《哈利·波特》剧集还有几周就要开播",
+   "keyword": "",
+   "news_ids": [
+    "492cbb858df59c1b"
+   ],
+   "refs": [
+    {
+     "id": "492cbb858df59c1b",
+     "title": "HBO新版《哈利波特》第二季已在制作 后续或将单本原著拆成多季",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/movie/1590954.htm",
+     "published_at": 1797375117.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "f9e55c5c8b439294"
+   ],
+   "refs": [
+    {
+     "id": "f9e55c5c8b439294",
+     "title": "Statement on Blacklight Findings",
+     "source": "Hacker News",
+     "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+     "published_at": 1797369696.0
+    }
+   ]
+  },
+  {
+   "text": "PlayGround.ru援引Reddit用户avrona的说法称，希捷在保修期内为他恢复数据时，把他那块稀有的收藏版FireCuda 520《",
+   "keyword": "",
+   "news_ids": [
+    "bbcdfcd30758130d"
+   ],
+   "refs": [
+    {
+     "id": "bbcdfcd30758130d",
+     "title": "用户称希捷处置送修的《赛博朋克2077》限量固态硬盘并拒赔",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1590952.htm",
+     "published_at": 1797368999.0
     }
    ]
   },
@@ -98,22 +210,6 @@
      "source": "cnBeta",
      "url": "https://www.cnbeta.com.tw/articles/science/1590950.htm",
      "published_at": 1797363098.0
-    }
-   ]
-  },
-  {
-   "text": "Google近日更新了Mac版Gemini应用，将原本需要付费订阅的“电脑操作”功能向免费用户开放，并新增多项Mac应用集成",
-   "keyword": "",
-   "news_ids": [
-    "ed616b5dcfec1728"
-   ],
-   "refs": [
-    {
-     "id": "ed616b5dcfec1728",
-     "title": "Google Gemini for Mac向所有用户免费开放电脑操作功能",
-     "source": "cnBeta",
-     "url": "https://www.cnbeta.com.tw/articles/tech/1590946.htm",
-     "published_at": 1797362942.0
     }
    ]
   },
@@ -164,102 +260,6 @@
      "published_at": 1797359768.0
     }
    ]
-  },
-  {
-   "text": "天文学家在目前已知最早停止形成恒星的星系周围，发现了大量可用来形成新恒星的气体",
-   "keyword": "",
-   "news_ids": [
-    "74659903505a44d3"
-   ],
-   "refs": [
-    {
-     "id": "74659903505a44d3",
-     "title": "死亡星系周围仍然有大量气体",
-     "source": "Solidot",
-     "url": "https://www.solidot.org/story?sid=86177",
-     "published_at": 1797353422.0
-    }
-   ]
-  },
-  {
-   "text": "正在发生的超强厄尔尼诺事件对中国 2027 年的气候意味着什么？厄尔尼诺发生时，赤道中东太平洋海表温度异常升高，海洋向大气释放更多热量，会对全球",
-   "keyword": "",
-   "news_ids": [
-    "70f1cc7060bacff2"
-   ],
-   "refs": [
-    {
-     "id": "70f1cc7060bacff2",
-     "title": "超强厄尔尼诺对中国 2027 年的气候意味着什么",
-     "source": "Solidot",
-     "url": "https://www.solidot.org/story?sid=86176",
-     "published_at": 1797353114.0
-    }
-   ]
-  },
-  {
-   "text": "Article URL: https://kybersql",
-   "keyword": "",
-   "news_ids": [
-    "0af88245e1731ff8"
-   ],
-   "refs": [
-    {
-     "id": "0af88245e1731ff8",
-     "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
-     "source": "Hacker News",
-     "url": "https://kybersql.com/whitepaper",
-     "published_at": 1797352920.0
-    }
-   ]
-  },
-  {
-   "text": "Article URL: https://docs",
-   "keyword": "",
-   "news_ids": [
-    "09c48574fc86a015"
-   ],
-   "refs": [
-    {
-     "id": "09c48574fc86a015",
-     "title": "Sprites 2",
-     "source": "Hacker News",
-     "url": "https://docs.fly.io/sprites/sprites-2/overview",
-     "published_at": 1797352373.0
-    }
-   ]
-  },
-  {
-   "text": "Article URL: https://github",
-   "keyword": "",
-   "news_ids": [
-    "de79c9adc91589eb"
-   ],
-   "refs": [
-    {
-     "id": "de79c9adc91589eb",
-     "title": "Researcher releases iOS zero-day after no response from Apple",
-     "source": "Hacker News",
-     "url": "https://github.com/lostfnm/hotd0g",
-     "published_at": 1797350612.0
-    }
-   ]
-  },
-  {
-   "text": "IT之家 12 月 16 日消息，漫威新片《复仇者联盟 5：毁灭之日》今日在中国内地正式上映，比北美提前两天",
-   "keyword": "",
-   "news_ids": [
-    "1d5bd1f95cad5f01"
-   ],
-   "refs": [
-    {
-     "id": "1d5bd1f95cad5f01",
-     "title": "漫威电影《复仇者联盟 5》今日上映：预售破 3 亿，口碑两极分化",
-     "source": "IT之家",
-     "url": "https://www.ithome.com/1/042/514.htm",
-     "published_at": 1797350400.0
-    }
-   ]
   }
  ],
  "article": {
@@ -267,12 +267,29 @@
   "paragraphs": [
    {
     "kind": "lead",
-    "text": "今天共收录 43 条新闻，来自 6 家媒体。把标题放在一起看，讨论主要集中在 AI、Agent、开发 这几个方向上，其余消息更像是零散补充。"
+    "text": "今天共收录 78 条新闻，来自 6 家媒体。把标题放在一起看，讨论主要集中在 AI、Agent、开发 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 16 日消息，OpenAI 工程师 @samirism 昨日（12 月 15 日）在 X 平台发布推文，称应用户反馈需求，更新 dotmail 功能，另有 22 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "83e21a6536372ded"
+    ],
+    "refs": [
+     {
+      "id": "83e21a6536372ded",
+      "title": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/042/545.htm",
+      "published_at": 1797380061.0
+     }
+    ]
    },
    {
     "kind": "section",
     "heading": "Agent",
-    "text": "先看「Agent」。Android App 接入 AI Agent 没那么简单，另有 15 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "text": "与此同时「Agent」。Android App 接入 AI Agent 没那么简单，另有 10 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
     "news_ids": [
      "6df7fc3f63548d27"
     ],
@@ -289,7 +306,7 @@
    {
     "kind": "section",
     "heading": "开发",
-    "text": "与此同时「开发」。IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g），另有 7 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "text": "另一个值得注意的方向是「开发」。IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g），另有 8 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
     "news_ids": [
      "7f140cf4c702f6dc"
     ],
@@ -305,35 +322,18 @@
    },
    {
     "kind": "section",
-    "heading": "架构",
-    "text": "另一个值得注意的方向是「架构」。从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京…，另有 2 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "heading": "模型",
+    "text": "相比之下「模型」。IT之家 12 月 16 日消息，在当地时间 12 月 14 日发布的一篇篇幅较长的 Command Line 博客文章中，另有 1 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
     "news_ids": [
-     "71ea85e9f1ef8a60"
+     "0a373735b5d277fc"
     ],
     "refs": [
      {
-      "id": "71ea85e9f1ef8a60",
-      "title": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
-      "source": "InfoQ中文",
-      "url": "https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G?utm_source=rss&utm_medium=article",
-      "published_at": 1797363000.0
-     }
-    ]
-   },
-   {
-    "kind": "section",
-    "heading": "研究",
-    "text": "相比之下「研究」。长期以来，科学家通过让猴子解决谜题换取食物来研究它们的智力，但很难判断猴子真正感兴趣的是解谜本身。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
-    "news_ids": [
-     "4f185cc0f9cbeb35"
-    ],
-    "refs": [
-     {
-      "id": "4f185cc0f9cbeb35",
-      "title": "研究发现部分狒狒可能像人类一样享受学习本身",
-      "source": "cnBeta",
-      "url": "https://www.cnbeta.com.tw/articles/science/1590950.htm",
-      "published_at": 1797363098.0
+      "id": "0a373735b5d277fc",
+      "title": "微软推出多款小型 AI 模型：人脸模型仅 200KB，实现实时低清视频流本地超分辨率修复",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/042/549.htm",
+      "published_at": 1797381065.0
      }
     ]
    },
@@ -351,6 +351,14 @@
      {
       "term": "IPO",
       "desc": "首次公开募股，公司第一次把股票卖给公众并上市"
+     },
+     {
+      "term": "晶圆",
+      "desc": "制造芯片用的硅片，一块晶圆上会切出大量芯片"
+     },
+     {
+      "term": "推理",
+      "desc": "模型根据输入算出输出的过程；日常语境里也指模型的逻辑思考能力"
      }
     ]
    },
@@ -359,7 +367,7 @@
     "text": "把这几条放在一起看，最值得跟踪的是 AI 和 Agent 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
    }
   ],
-  "word_count": 611
+  "word_count": 696
  },
  "ai_enhanced": false,
  "schema": 1,
