@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "generated_at": 1797539047.4072402,
- "count": 49,
+ "generated_at": 1797541139.726254,
+ "count": 52,
  "items": [
   {
    "id": "cb6a4298dc8a14ab",
@@ -20,6 +20,24 @@
    "summary": "点击查看原文>",
    "published_at": 1797550787.0,
    "published_bj": "2026-12-18 07:39"
+  },
+  {
+   "id": "7713a5175fc3c36f",
+   "source": "TechCrunch",
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+   "published_at": 1797541118.0,
+   "published_bj": "2026-12-18 04:58"
+  },
+  {
+   "id": "2be2bb76251f5821",
+   "source": "TechCrunch",
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+   "published_at": 1797540749.0,
+   "published_bj": "2026-12-18 04:52"
   },
   {
    "id": "86cad3794529bbeb",
@@ -218,6 +236,15 @@
    "summary": "Claude can also now live translate a conversation with another person",
    "published_at": 1797530408.0,
    "published_bj": "2026-12-18 02:00"
+  },
+  {
+   "id": "ef02622c7d459bf4",
+   "source": "Hacker News",
+   "title": "Ask HN: How should I securely shred documents now?",
+   "url": "https://news.ycombinator.com/item?id=50939678",
+   "summary": "Is there a straightforward way to shred or destroy documents at home now? Comments URL: https://news.ycombinator.com/item?id=50939678 Points: 19 # Comments: 34",
+   "published_at": 1797530291.0,
+   "published_bj": "2026-12-18 01:58"
   },
   {
    "id": "dae39507343588c9",

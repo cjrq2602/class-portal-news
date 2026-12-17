@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at": 1797539047.410596,
+ "generated_at": 1797541139.729265,
  "count": 400,
  "items": [
   {
@@ -184,6 +184,15 @@
    "published_bj": "2026-12-17 23:08"
   },
   {
+   "id": "d0dacdf3f8289933",
+   "source": "Hacker News",
+   "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+   "url": "https://www.impulselabs.ai/",
+   "summary": "Hi HN, I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, ",
+   "published_at": 1797520085.0,
+   "published_bj": "2026-12-17 23:08"
+  },
+  {
    "id": "d834d3c11b09764e",
    "source": "IT之家",
    "title": "莲花全球首款超混 SUV 超跑车型 For Me Scura 开启交付，限量 66 台",
@@ -301,6 +310,15 @@
    "published_bj": "2026-12-17 22:31"
   },
   {
+   "id": "6d9d9b28e387c86f",
+   "source": "Hacker News",
+   "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+   "url": "https://openii.gs/",
+   "summary": "This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren't documented or even intended to be used as ROM entry points. The general estimation is that you'd need about a million 1984 dollars, a dozen ",
+   "published_at": 1797517876.0,
+   "published_bj": "2026-12-17 22:31"
+  },
+  {
    "id": "caf0e4f07fed6a36",
    "source": "TechCrunch",
    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
@@ -407,6 +425,15 @@
    "summary": "Article URL: https://lwn.net/Articles/1102738/ Comments URL: https://news.ycombinator.com/item?id=50935927 Points: 28 # Comments: 10",
    "published_at": 1797516394.0,
    "published_bj": "2026-12-17 22:06"
+  },
+  {
+   "id": "d87bbb7f5e374831",
+   "source": "Hacker News",
+   "title": "BX3D Engine for NES",
+   "url": "https://www.bxfoundry.com/bx3d/",
+   "summary": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 13 # Comments: 0",
+   "published_at": 1797516339.0,
+   "published_bj": "2026-12-17 22:05"
   },
   {
    "id": "e11c566b8b3fbb1d",
@@ -1568,6 +1595,15 @@
    "summary": "IT之家 12 月 17 日消息，漫威新片《复仇者联盟 5：毁灭之日》已于昨日在中国内地正式上映，比北美提前两天。据猫眼专业版实时数据，本片票房已破 3 亿。 IT之家注意到，本片昨日豆瓣开分 6.3， 今日却直接下跌至了 6.0 ，与此前“制作过于粗糙引发观看热潮”的国产动画电影《牛来》处于同一分数线。 值得一提的是， 这也是漫威《复仇者联盟》系列电影的最低分 。在此之前，《复仇者联盟 2：奥创纪元》以 7.5 为系列最低。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！",
    "published_at": 1797492594.0,
    "published_bj": "2026-12-17 15:29"
+  },
+  {
+   "id": "a4657022a7f9d222",
+   "source": "Hacker News",
+   "title": "Bumbition – An alternative route to success in life",
+   "url": "https://www.noahpinion.blog/p/bumbition",
+   "summary": "Article URL: https://www.noahpinion.blog/p/bumbition Comments URL: https://news.ycombinator.com/item?id=50932152 Points: 66 # Comments: 41",
+   "published_at": 1797492062.0,
+   "published_bj": "2026-12-17 15:21"
   },
   {
    "id": "d3956d7b5ff59679",
@@ -3566,42 +3602,6 @@
    "summary": "三星周三官宣，计划将德州投资上限提升至 1330 亿美元，追加新建三座晶圆厂。 这家韩国芯片厂商表示，新工厂将生产 2nm 及更先进制程芯片 。这三座新厂是三星美国造芯战略的重大加码。此前三星已经在德州泰勒推进两座先进晶圆厂。五年前三星启动泰勒前两座工厂规划，这是三星首次在美国本土建设先进制程芯片产能。其中一号厂现已投产；二号厂正在施工，目标 2030 年实现量产。 阅读全文",
    "published_at": 1797437577.0,
    "published_bj": "2026-12-17 00:12"
-  },
-  {
-   "id": "581e84f474767706",
-   "source": "cnBeta",
-   "title": "民主党法案：完成乌克兰星链相关调查前 暂停SpaceX联邦政府资金",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1591092.htm",
-   "summary": "由加州众议员萨姆・利卡尔多牵头的民主党议员，于周三在众议院提交法案。在联邦政府完成对乌克兰地区 星链（Starlink）、星盾（Starshield）服务受限事件 调查之前，该法案将冻结 SpaceX 新增联邦政府资金，同时暂停联邦航空管理局（FAA）、联邦通信委员会（FCC）向其核发新牌照。 阅读全文",
-   "published_at": 1797437565.0,
-   "published_bj": "2026-12-17 00:12"
-  },
-  {
-   "id": "2b953e4dbd5a4e99",
-   "source": "Hacker News",
-   "title": "Some final thoughts for the students in my grad programming languages class",
-   "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-   "summary": "Article URL: https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/ Comments URL: https://news.ycombinator.com/item?id=50921576 Points: 67 # Comments: 34",
-   "published_at": 1797437136.0,
-   "published_bj": "2026-12-17 00:05"
-  },
-  {
-   "id": "e9f6b37563a9329e",
-   "source": "TechCrunch",
-   "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
-   "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
-   "summary": "That can fund a lot of nuclear weapons.",
-   "published_at": 1797437027.0,
-   "published_bj": "2026-12-17 00:03"
-  },
-  {
-   "id": "6d7b28a59751e57d",
-   "source": "Hacker News",
-   "title": "Gemini Titanium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 598 # Comments: 287",
-   "published_at": 1797437008.0,
-   "published_bj": "2026-12-17 00:03"
   }
  ]
 }
