@@ -1,8 +1,53 @@
 {
  "date": "2026-12-18",
- "generated_at": 1797501920.0989442,
- "count": 4,
+ "generated_at": 1797525713.3389375,
+ "count": 16,
  "items": [
+  {
+   "id": "cb6a4298dc8a14ab",
+   "source": "InfoQ中文",
+   "title": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+   "url": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797551289.0,
+   "published_bj": "2026-12-18 07:48"
+  },
+  {
+   "id": "e925dff5c4460f52",
+   "source": "InfoQ中文",
+   "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+   "url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797550787.0,
+   "published_bj": "2026-12-18 07:39"
+  },
+  {
+   "id": "86cad3794529bbeb",
+   "source": "InfoQ中文",
+   "title": "1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？",
+   "url": "https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797540668.0,
+   "published_bj": "2026-12-18 04:51"
+  },
+  {
+   "id": "823553eed72a9660",
+   "source": "InfoQ中文",
+   "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+   "url": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797538998.0,
+   "published_bj": "2026-12-18 04:23"
+  },
+  {
+   "id": "962dbbfd3b1cbba8",
+   "source": "InfoQ中文",
+   "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+   "url": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797538582.0,
+   "published_bj": "2026-12-18 04:16"
+  },
   {
    "id": "5aef51c1ac3e34d7",
    "source": "InfoQ中文",
@@ -31,6 +76,42 @@
    "published_bj": "2026-12-18 01:08"
   },
   {
+   "id": "4e1a5a9a6c5efe91",
+   "source": "cnBeta",
+   "title": "英特尔14A制程有望2028年量产 陈立武执行力助代工业务稳住阵脚",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591274.htm",
+   "summary": "据广发证券分析师Jeff Pu最新判断，英特尔的14A芯片制造工艺有望按计划在2028年实现量产。与此同时，主要依赖14A和18A两大制程的英特尔代工业务，在首席执行官陈立武（Lip-Bu Tan）的执行力以及整体技术进展带动下，表现依然稳健。Pu的这一看法，与英特尔管理层近几个月多次对14A技术表达乐观态度、并因此更新监管披露文件的做法相一致。 阅读全文",
+   "published_at": 1797525168.0,
+   "published_bj": "2026-12-18 00:32"
+  },
+  {
+   "id": "7ca5cc06d18cf6c3",
+   "source": "cnBeta",
+   "title": "迪拜空中出租车完成首飞 机场到码头45分钟车程缩短至10分钟",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591272.htm",
+   "summary": "迪拜国际机场是全球国际旅客吞吐量最大的机场，高峰期从机场打车前往迪拜码头最多需要45分钟。Joby Aviation希望把这段通勤缩短为10分钟的空中飞行。12月14日，该公司的电动空中出租车在两座专为城市交通网络从头建造的垂直起降场之间完成首次飞行。 阅读全文",
+   "published_at": 1797524902.0,
+   "published_bj": "2026-12-18 00:28"
+  },
+  {
+   "id": "92200a1d142c14a2",
+   "source": "cnBeta",
+   "title": "VirtualBox或将迎来新生 前开发团队酝酿以新名称延续项目",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591270.htm",
+   "summary": "本周早些时候有消息称，甲骨文（Oracle）可能正在放弃 VirtualBox，原因是公司似乎裁撤了大部分开发团队成员，而该项目在 GitHub 仓库上的活动也寥寥无几。如今，曾参与该项目的开发者们提出了一种可能：将这个大部分开源的软件分支（fork）出来，以新的名称继续开发。 阅读全文",
+   "published_at": 1797524840.0,
+   "published_bj": "2026-12-18 00:27"
+  },
+  {
+   "id": "51500be1330b8b1b",
+   "source": "cnBeta",
+   "title": "可在无隐私指示灯的情况下调用摄像头的iPhone漏洞已被修复",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591268.htm",
+   "summary": "一项最新公开的研究显示，苹果此前修复的一个 iPhone 漏洞，曾允许应用在未经用户许可、且不点亮隐私指示灯的情况下，获取实时摄像头画面。苹果已于 10 月 26 日通过 iOS 27.2 更新修复该漏洞，该版本包含 130 多项安全修复。安全研究员穆斯塔法·卡拉普（Mustafa Calap）于 12 月 15 日公布了其研究成果。 阅读全文",
+   "published_at": 1797524118.0,
+   "published_bj": "2026-12-18 00:15"
+  },
+  {
    "id": "392c6c5c46436479",
    "source": "InfoQ中文",
    "title": "从 AI 试点到销售实效：营收管理者视角下的 Expedition 2026 回顾 ｜ 技术趋势",
@@ -38,6 +119,33 @@
    "summary": "点击查看原文>",
    "published_at": 1797524109.0,
    "published_bj": "2026-12-18 00:15"
+  },
+  {
+   "id": "111a7bc310b931ce",
+   "source": "IT之家",
+   "title": "PHP 8.6.1 等五大版本同步更新：修复多个高危漏洞",
+   "url": "https://www.ithome.com/1/043/786.htm",
+   "summary": "IT之家 12 月 18 日消息，PHP 团队于 12 月 17 日发布多项安全更新，包括 PHP 8.2.37、8.3.38、8.4.29、8.5.14 和 8.6.1，涉及目前受支持的多个 PHP 分支。 本次更新主要修复安全漏洞，官方建议所有相关版本用户尽快升级。 根据 PHP 官方公告，此次更新属于安全版本发布，共修复 15 个 CVE 安全漏洞，其中包含多个被评定为严重（Critical）等级的问题。其中，严重级别漏洞涉及多个关键组件： Apache 模块 ：修复内部重定向期间发生的释放后使用（Use-After-Free）漏洞，以及被包含脚本异常终止后可能引发的内存破坏问题。 My",
+   "published_at": 1797523839.0,
+   "published_bj": "2026-12-18 00:10"
+  },
+  {
+   "id": "085be3a3d23b147d",
+   "source": "Hacker News",
+   "title": "Mistral 5 Flash and Nano",
+   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+   "summary": "Article URL: https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7 Comments URL: https://news.ycombinator.com/item?id=50937919 Points: 62 # Comments: 18",
+   "published_at": 1797523510.0,
+   "published_bj": "2026-12-18 00:05"
+  },
+  {
+   "id": "92547a34eee669a6",
+   "source": "TechCrunch",
+   "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+   "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+   "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+   "published_at": 1797523200.0,
+   "published_bj": "2026-12-18 00:00"
   }
  ]
 }
