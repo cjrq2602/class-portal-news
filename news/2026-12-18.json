@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "generated_at": 1797525713.3389375,
- "count": 16,
+ "generated_at": 1797539047.4072402,
+ "count": 49,
  "items": [
   {
    "id": "cb6a4298dc8a14ab",
@@ -40,6 +40,15 @@
    "published_bj": "2026-12-18 04:23"
   },
   {
+   "id": "08e25f0f447e6b8b",
+   "source": "cnBeta",
+   "title": "共和党罕见倒戈 美国国会推翻特朗普对爱泼斯坦文件公开法案的否决",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591290.htm",
+   "summary": "继众议院之后，美国参议院也以压倒性多数票推翻了特朗普对旨在公开爱泼斯坦案文件的法案的否决。这两场接连迅速举行的表决，是共和党掌控的国会在明年控制权移交民主党之前采取的最后几项行动之一，否决被推翻对于特朗普无疑是沉重打击。过去两年，特朗普对共和党议员拥有非同寻常的支配力，并经常通过动员支持者向持不同意见的议员施压来惩罚他们。 阅读全文",
+   "published_at": 1797538839.0,
+   "published_bj": "2026-12-18 04:20"
+  },
+  {
    "id": "962dbbfd3b1cbba8",
    "source": "InfoQ中文",
    "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
@@ -49,6 +58,204 @@
    "published_bj": "2026-12-18 04:16"
   },
   {
+   "id": "9541d6a451966a8a",
+   "source": "TechCrunch",
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+   "published_at": 1797537341.0,
+   "published_bj": "2026-12-18 03:55"
+  },
+  {
+   "id": "c718b4e092862568",
+   "source": "cnBeta",
+   "title": "鲁特尼克听证会未现“确凿证据” 英伟达股价飙升带动美股反弹",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591288.htm",
+   "summary": "美国股市周四强劲反弹，交易员认为，美国商务部长霍华德·卢特尼克在参议院接受的两党质询，并未让英伟达相关丑闻进一步升级 。道琼斯指数上涨940点，涨幅约2%；标普500指数上涨2.8%；纳斯达克综合指数大涨3.7%。 阅读全文",
+   "published_at": 1797536793.0,
+   "published_bj": "2026-12-18 03:46"
+  },
+  {
+   "id": "cfe16ab1ce06b9d9",
+   "source": "Hacker News",
+   "title": "macOS Binaries for FFmpeg",
+   "url": "https://github.com/jauderho/ffmpeg4apple",
+   "summary": "Article URL: https://github.com/jauderho/ffmpeg4apple Comments URL: https://news.ycombinator.com/item?id=50941241 Points: 9 # Comments: 5",
+   "published_at": 1797535924.0,
+   "published_bj": "2026-12-18 03:32"
+  },
+  {
+   "id": "870c311c03adf863",
+   "source": "TechCrunch",
+   "title": "Small pipes could be a big business—if Autofac can automate it",
+   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The nex",
+   "published_at": 1797535832.0,
+   "published_bj": "2026-12-18 03:30"
+  },
+  {
+   "id": "a9edc37c714d8b05",
+   "source": "cnBeta",
+   "title": "CERN科学家逼近“上帝粒子”最深藏的秘密之一",
+   "url": "https://www.cnbeta.com.tw/articles/science/1591286.htm",
+   "summary": "物理学家在捕捉一种极为罕见的希格斯玻色子衰变方面取得重大进展，这一衰变或许有助于回答一个关于物质如何获得质量的根本问题。研究人员预计，每5000个希格斯玻色子衰变，只有一个会产生一对称为μ子的粒子。要发现这一罕见事件格外困难，因为欧洲核子研究中心（CERN）大型强子对撞机（LHC）上的其他过程会以高出数千倍的频率产生完全相同的μ子对。 阅读全文",
+   "published_at": 1797535350.0,
+   "published_bj": "2026-12-18 03:22"
+  },
+  {
+   "id": "8de5bae42b923f73",
+   "source": "cnBeta",
+   "title": "零售DDR5价格持续上涨 服务器内存现货价却大幅回落",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591284.htm",
+   "summary": "近几个月来，关于DRAM内存价格的报道出现了相互矛盾的说法，这并非没有原因。一方面，有报告指出DDR5价格仍在攀升；另一方面，也有迹象显示部分领域的价格已经开始下跌。这种分歧的关键，在于服务器内存与消费级零售内存所处的市场环节并不相同。 阅读全文",
+   "published_at": 1797534882.0,
+   "published_bj": "2026-12-18 03:14"
+  },
+  {
+   "id": "0de93726acf3fdbe",
+   "source": "cnBeta",
+   "title": "Mistral发布两款开放权重模型 与中国开源方案能力相当",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591282.htm",
+   "summary": "法国人工智能初创公司Mistral于周四发布了两款新的开放权重模型——Mistral Nano和Mistral Flash 5。该公司科学副总裁皮埃尔·斯托克表示，后者与中国AI巨头DeepSeek本周早些时候发布的最新模型性能相当。斯托克对媒体表示，这两款模型显著推进了开放权重模型的前沿，以这样的模型规模所能达到的智能水平前所未有。 阅读全文",
+   "published_at": 1797534841.0,
+   "published_bj": "2026-12-18 03:14"
+  },
+  {
+   "id": "27aadaf093c9fb78",
+   "source": "cnBeta",
+   "title": "Google财经推出专属iOS应用",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591280.htm",
+   "summary": "Google本周四宣布，正式为iPhone推出专属的Google财经（Google Finance）iOS应用，将人工智能驱动的金融研究功能带到苹果手机平台。此前，Google已于今年6月推出Android版Google财经应用。 阅读全文",
+   "published_at": 1797534772.0,
+   "published_bj": "2026-12-18 03:12"
+  },
+  {
+   "id": "4bbf7d69f862a15e",
+   "source": "cnBeta",
+   "title": "苹果不再为iPhone 6s Plus与iPhone XS Max提供维修服务",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591278.htm",
+   "summary": "苹果公司于本周四更新了其“经典与停产产品”清单，正式将 iPhone 6s Plus 和 iPhone XS Max 两款机型列为停产产品，这意味着它们将不再享有任何维修服务资格。 阅读全文",
+   "published_at": 1797534690.0,
+   "published_bj": "2026-12-18 03:11"
+  },
+  {
+   "id": "4cf8c670f3206472",
+   "source": "cnBeta",
+   "title": "iPhone 20 或采用陶瓷部件与钛金属新设计",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591276.htm",
+   "summary": "据最新爆料，苹果为 iPhone 诞生二十周年准备的纪念机型，设计可能不止于曲面玻璃，该公司据称已在测试陶瓷部件。消息称，这款二十周年纪念版 iPhone 可能采用陶瓷组件，并且测试线上已有整机完成组装。同一消息源还表示，iPhone 20 Pro 系列正朝着玻璃与钛金属结合的设计方向演进。 阅读全文",
+   "published_at": 1797534658.0,
+   "published_bj": "2026-12-18 03:10"
+  },
+  {
+   "id": "d112686b601f5b5b",
+   "source": "Hacker News",
+   "title": "Mojo v1.3.0 Release",
+   "url": "https://mojolang.org/releases/v1.3.0/",
+   "summary": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 31 # Comments: 8",
+   "published_at": 1797534151.0,
+   "published_bj": "2026-12-18 03:02"
+  },
+  {
+   "id": "fd215ec8d41f32f0",
+   "source": "TechCrunch",
+   "title": "Google Finance lands on iPhone with a dedicated iOS app",
+   "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+   "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+   "published_at": 1797534089.0,
+   "published_bj": "2026-12-18 03:01"
+  },
+  {
+   "id": "60f6d0bf6df524d8",
+   "source": "Hacker News",
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 316 # Comments: 145",
+   "published_at": 1797532437.0,
+   "published_bj": "2026-12-18 02:33"
+  },
+  {
+   "id": "612d2974d8d745b8",
+   "source": "Hacker News",
+   "title": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
+   "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
+   "summary": "Article URL: https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high Comments URL: https://news.ycombinator.com/item?id=50940265 Points: 85 # Comments: 11",
+   "published_at": 1797532256.0,
+   "published_bj": "2026-12-18 02:30"
+  },
+  {
+   "id": "17568df32b4dbc41",
+   "source": "TechCrunch",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+   "published_at": 1797532177.0,
+   "published_bj": "2026-12-18 02:29"
+  },
+  {
+   "id": "db1f4ec0adbfbe9f",
+   "source": "TechCrunch",
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+   "published_at": 1797530975.0,
+   "published_bj": "2026-12-18 02:09"
+  },
+  {
+   "id": "c546a99b71d15370",
+   "source": "TechCrunch",
+   "title": "Meta’s Muse wants to be the voice of your app",
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "summary": "The same model powering Muse's voice interactions is now available to developers.",
+   "published_at": 1797530431.0,
+   "published_bj": "2026-12-18 02:00"
+  },
+  {
+   "id": "bd0d84afdbe053dd",
+   "source": "TechCrunch",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "summary": "Claude can also now live translate a conversation with another person",
+   "published_at": 1797530408.0,
+   "published_bj": "2026-12-18 02:00"
+  },
+  {
+   "id": "dae39507343588c9",
+   "source": "Hacker News",
+   "title": "1Password autofill leaked name, email and partial card numbers",
+   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+   "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 114 # Comments: 65",
+   "published_at": 1797529422.0,
+   "published_bj": "2026-12-18 01:43"
+  },
+  {
+   "id": "9bc695d798965b9c",
+   "source": "TechCrunch",
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+   "published_at": 1797529377.0,
+   "published_bj": "2026-12-18 01:42"
+  },
+  {
+   "id": "ed8f6b8830bc3246",
+   "source": "Hacker News",
+   "title": "Technical analysis of the November 2026 security incident",
+   "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+   "summary": "Article URL: https://1password.com/blog/security-incident-technical-analysis-nov-2026 Comments URL: https://news.ycombinator.com/item?id=50939388 Points: 140 # Comments: 116",
+   "published_at": 1797529240.0,
+   "published_bj": "2026-12-18 01:40"
+  },
+  {
+   "id": "4c35cbff2509a66b",
+   "source": "IT之家",
+   "title": "我国光学信息处理和二元光学领域的主要奠基人之一金国藩院士逝世，享年 97 岁",
+   "url": "https://www.ithome.com/1/043/787.htm",
+   "summary": "IT之家 12 月 18 日消息，清华大学昨晚对外发布讣告，中国工程院院士、我国著名的光学工程专家、教育家，我国光学仪器、光学信息处理和二元光学领域的主要奠基人之一，清华大学精密仪器系教授金国藩同志，因病医治无效，于 2026 年 12 月 17 日 19 时 10 分在北京逝世， 享年 97 岁 。 讣告提到，金国藩院士于 1929 年 1 月 7 日出生于辽宁沈阳，籍贯浙江绍兴。1946 年至 1950 年就读于北京大学工学院机械系，获学士学位，毕业后留校任教。1952 年进入清华大学工作，历任机械制造系助教、讲师、副教授，1983 年晋升教授，1994 年当选中国工程院院士。1965 年",
+   "published_at": 1797529064.0,
+   "published_bj": "2026-12-18 01:37"
+  },
+  {
    "id": "5aef51c1ac3e34d7",
    "source": "InfoQ中文",
    "title": "多技术产品、百万量级配置如何自动化对比？工行软开研发测试环境一致性“三层架构”对比拆解",
@@ -56,6 +263,15 @@
    "summary": "点击查看原文>",
    "published_at": 1797528781.0,
    "published_bj": "2026-12-18 01:33"
+  },
+  {
+   "id": "00379189e56d6ffe",
+   "source": "TechCrunch",
+   "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+   "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+   "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+   "published_at": 1797528600.0,
+   "published_bj": "2026-12-18 01:30"
   },
   {
    "id": "c5d2e2ff9d16f956",
@@ -74,6 +290,87 @@
    "summary": "点击查看原文>",
    "published_at": 1797527308.0,
    "published_bj": "2026-12-18 01:08"
+  },
+  {
+   "id": "93e2a800899c0420",
+   "source": "Hacker News",
+   "title": "Go 1.28 Release Candidate is released",
+   "url": "https://go.dev/doc/go1.28",
+   "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 89 # Comments: 47",
+   "published_at": 1797527298.0,
+   "published_bj": "2026-12-18 01:08"
+  },
+  {
+   "id": "7ed67d92baa32bd8",
+   "source": "Hacker News",
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 286 # Comments: 147",
+   "published_at": 1797527134.0,
+   "published_bj": "2026-12-18 01:05"
+  },
+  {
+   "id": "042130397a501449",
+   "source": "Hacker News",
+   "title": "The Shrinking Half-Life of an Inference Advantage",
+   "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+   "summary": "Article URL: https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage Comments URL: https://news.ycombinator.com/item?id=50938821 Points: 40 # Comments: 4",
+   "published_at": 1797526938.0,
+   "published_bj": "2026-12-18 01:02"
+  },
+  {
+   "id": "1a01b2d144f043ac",
+   "source": "Hacker News",
+   "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+   "url": "https://tasklet.ai/careers/customer-success-engineer",
+   "summary": "Article URL: https://tasklet.ai/careers/customer-success-engineer Comments URL: https://news.ycombinator.com/item?id=50938786 Points: 0 # Comments: 0",
+   "published_at": 1797526814.0,
+   "published_bj": "2026-12-18 01:00"
+  },
+  {
+   "id": "0b9515242d9291bf",
+   "source": "TechCrunch",
+   "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+   "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+   "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+   "published_at": 1797526800.0,
+   "published_bj": "2026-12-18 01:00"
+  },
+  {
+   "id": "13c020c2e1cc4537",
+   "source": "TechCrunch",
+   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+   "published_at": 1797526800.0,
+   "published_bj": "2026-12-18 01:00"
+  },
+  {
+   "id": "eb7367eba127c685",
+   "source": "TechCrunch",
+   "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+   "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+   "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
+   "published_at": 1797526623.0,
+   "published_bj": "2026-12-18 00:57"
+  },
+  {
+   "id": "2ecc452818ca2969",
+   "source": "Hacker News",
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "summary": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 333 # Comments: 157",
+   "published_at": 1797525943.0,
+   "published_bj": "2026-12-18 00:45"
+  },
+  {
+   "id": "69c4ec16656a13b0",
+   "source": "Hacker News",
+   "title": "WebKit Features for Safari 27.3",
+   "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+   "summary": "Article URL: https://webkit.org/blog/18661/webkit-features-for-safari-27-3/ Comments URL: https://news.ycombinator.com/item?id=50938459 Points: 64 # Comments: 39",
+   "published_at": 1797525627.0,
+   "published_bj": "2026-12-18 00:40"
   },
   {
    "id": "4e1a5a9a6c5efe91",

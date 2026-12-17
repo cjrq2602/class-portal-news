@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at": 1797525713.3417082,
+ "generated_at": 1797539047.410596,
  "count": 400,
  "items": [
   {
@@ -679,6 +679,15 @@
    "published_bj": "2026-12-17 20:18"
   },
   {
+   "id": "01ec177054167490",
+   "source": "Hacker News",
+   "title": "UK House of Lords to be replaced with elected Senate",
+   "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+   "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 70 # Comments: 48",
+   "published_at": 1797509521.0,
+   "published_bj": "2026-12-17 20:12"
+  },
+  {
    "id": "725f86dea1776603",
    "source": "IT之家",
    "title": "《恋与深空》回应实习生泄密：保留追究法律责任的权利，呼吁玩家拒绝传播",
@@ -1036,6 +1045,15 @@
    "url": "https://www.ithome.com/1/043/587.htm",
    "summary": "IT之家 12 月 17 日消息，据中国汽车工业协会今日公布数据，11 月，新能源汽车新车销量达到汽车新车总销量的 66.4%，新能源汽车国内销量占比逐月提升，新能源汽车出口占比连续六个月超过 50%。 IT之家附主要内容如下： 2026 年 11 月，新能源汽车产销分别完成 210.9 万辆和 205 万辆， 同比分别增长 12.2% 和 12.5% 。 2026 年 1-11 月，新能源汽车产销分别完成 1661.8 万辆和 1646.1 万辆，同比分别增长 11.5% 和 11.4%。 2026 年 11 月，新能源汽车国内销量 148.9 万辆，环比增长 11.6%，同比下降 2.2%",
    "published_at": 1797499834.0,
+   "published_bj": "2026-12-17 17:30"
+  },
+  {
+   "id": "c3e57bffc8dddb91",
+   "source": "Hacker News",
+   "title": "Sergey Brin's remaking of Google",
+   "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+   "summary": "https://archive.ph/2jPQK Comments URL: https://news.ycombinator.com/item?id=50933214 Points: 15 # Comments: 6",
+   "published_at": 1797499801.0,
    "published_bj": "2026-12-17 17:30"
   },
   {
@@ -3584,24 +3602,6 @@
    "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 598 # Comments: 287",
    "published_at": 1797437008.0,
    "published_bj": "2026-12-17 00:03"
-  },
-  {
-   "id": "94729d6fbb7ef44d",
-   "source": "IT之家",
-   "title": "AMD 发布 26.12.1 肾上腺素驱动：新增微软 DXCGC 支持，修复使命召唤等游戏崩溃问题",
-   "url": "https://www.ithome.com/1/043/182.htm",
-   "summary": "IT之家 12 月 17 日消息，AMD 现已发布 Adrenalin Edition 26.12.1 WHQL 正式版显卡驱动，面向 Windows 10 / 11 64 位系统（21H2 及以上版本），覆盖 Radeon RX 9000 / 7000 / 6000 / 5000 系列桌面与移动显卡、Radeon PRO 专业卡，以及带核显的锐龙系列 APU。 IT之家附官方下载地址（ whql-amd-software-adrenalin-edition-26.12.1-win11-c.exe ）。 新特性与游戏支持 新增对微软 DirectX Compute Graph Compiler",
-   "published_at": 1797436872.0,
-   "published_bj": "2026-12-17 00:01"
-  },
-  {
-   "id": "78c8e8efbef1eec2",
-   "source": "Hacker News",
-   "title": "What's using all my System Data on iOS?",
-   "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-   "summary": "Article URL: https://sebastian.io/blog/tracking-ios-storage-system-data Comments URL: https://news.ycombinator.com/item?id=50921498 Points: 46 # Comments: 12",
-   "published_at": 1797436810.0,
-   "published_bj": "2026-12-17 00:00"
   }
  ]
 }
