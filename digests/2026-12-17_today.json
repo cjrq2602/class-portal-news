@@ -1,0 +1,382 @@
+{
+ "type": "today",
+ "date": "2026-12-17",
+ "window": {
+  "start_ts": 1797436800.0,
+  "end_ts": 1797469200.0
+ },
+ "generated_at": 1797490509.4884396,
+ "generator": "action",
+ "news_count": 93,
+ "keywords": [
+  "ai",
+  "the",
+  "in",
+  "发布",
+  "gemini",
+  "google",
+  "to",
+  "and",
+  "on",
+  "模型"
+ ],
+ "points": [
+  {
+   "text": "【ai】在经历数月落后于OpenAI和Anthropic之后，Google近段时间保持着每隔几周就推出新AI模型的节奏",
+   "keyword": "ai",
+   "news_ids": [
+    "ad5b7357b40844f4"
+   ],
+   "refs": [
+    {
+     "id": "ad5b7357b40844f4",
+     "title": "Google发布Gemini Titanium 迄今最强AI网络安全模型",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591108.htm",
+     "published_at": 1797440857.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Astronomy professor Josh Bloom has built an AI-friendly platform that al",
+   "keyword": "ai",
+   "news_ids": [
+    "e4e7f223f11f65d9"
+   ],
+   "refs": [
+    {
+     "id": "e4e7f223f11f65d9",
+     "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI a",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+     "published_at": 1797453608.0
+    }
+   ]
+  },
+  {
+   "text": "【in】Article URL: https://www",
+   "keyword": "in",
+   "news_ids": [
+    "6c8a997f6fd60ce4"
+   ],
+   "refs": [
+    {
+     "id": "6c8a997f6fd60ce4",
+     "title": "CU scientists discover first new land mammal from the US in 8 decades",
+     "source": "Hacker News",
+     "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+     "published_at": 1797464736.0
+    }
+   ]
+  },
+  {
+   "text": "【google】Google's first dedicated frontier cyber model boasts significant powers ",
+   "keyword": "google",
+   "news_ids": [
+    "56c39458a52e7185"
+   ],
+   "refs": [
+    {
+     "id": "56c39458a52e7185",
+     "title": "Google launches Titanium, its first dedicated frontier cyber model",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+     "published_at": 1797458471.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 17 日消息，今天（17 日）上午，据新华社报道，吉林大学物理学院刘广韬和黄晓丽两个科研团队在氢基超导研究领域取得进展，分别",
+   "keyword": "",
+   "news_ids": [
+    "fb3b13f4aa3da9f3"
+   ],
+   "refs": [
+    {
+     "id": "fb3b13f4aa3da9f3",
+     "title": "观测到约-3℃ 超导转变，我国科研团队实现氢基超导新突破",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/043/210.htm",
+     "published_at": 1797467639.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 17 日消息，当地时间 14 日，瑞士奢侈腕表品牌欧米茄披露，网络犯罪分子利用第三方软件组件的漏洞访问了客户数据，导致最早可",
+   "keyword": "",
+   "news_ids": [
+    "cb3f89892f87022d"
+   ],
+   "refs": [
+    {
+     "id": "cb3f89892f87022d",
+     "title": "瑞士奢侈腕表品牌欧米茄遭数据泄露，最早 9 年前的客户信息面临风险",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/043/209.htm",
+     "published_at": 1797466974.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 17 日消息，在《光环》系列迎来重大变革之际，Halo Studios 负责人皮埃尔 · 欣策（Pierre Hintze）",
+   "keyword": "",
+   "news_ids": [
+    "d6ffb044c2795a80"
+   ],
+   "refs": [
+    {
+     "id": "d6ffb044c2795a80",
+     "title": "光环》系列迎重大人事变动：Halo Studios 负责人 Pierre Hintze 离职，Bungie 老将加盟新作开发",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/043/205.htm",
+     "published_at": 1797466084.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 17 日消息，据路透社报道，美国司法部发言人及知情人士透露，该部门一套紧急警报系统 遭一名或多名黑客入侵 ",
+   "keyword": "",
+   "news_ids": [
+    "b751b81f801062d9"
+   ],
+   "refs": [
+    {
+     "id": "b751b81f801062d9",
+     "title": "美国司法部遭黑客入侵，“正逐步淘汰”的旧系统中招",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/043/203.htm",
+     "published_at": 1797465510.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 17 日消息，特斯拉刚刚在奥斯汀以北的得克萨斯州朗德洛克（Round Rock）地区暂停了 Robotaxi（自动驾驶出租车",
+   "keyword": "",
+   "news_ids": [
+    "33936a975feacc8f"
+   ],
+   "refs": [
+    {
+     "id": "33936a975feacc8f",
+     "title": "Cybercab 撞上高速公路护栏，特斯拉暂停得州一地区的 Robotaxi 服务",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/043/202.htm",
+     "published_at": 1797465416.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 17 日消息，据彭博社马克 · 古尔曼报道，苹果正在缩减其售价 31,999 元起的 Vision Pro 头显的销售规模",
+   "keyword": "",
+   "news_ids": [
+    "f11e97cab28eab90"
+   ],
+   "refs": [
+    {
+     "id": "f11e97cab28eab90",
+     "title": "消息称苹果大幅收缩 Vision Pro 业务：门店库存紧张，开发团队裁员，重心转向智能眼镜",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/043/201.htm",
+     "published_at": 1797464959.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 17 日消息，澳大利亚最大连锁超市伍尔沃思集团遭遇网络攻击，业务陷入瘫痪",
+   "keyword": "",
+   "news_ids": [
+    "f07fd41c44bdf152"
+   ],
+   "refs": [
+    {
+     "id": "f07fd41c44bdf152",
+     "title": "网络攻击致业务瘫痪，澳超市巨头伍尔沃思 CEO 称线上服务恢复还需数周",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/043/197.htm",
+     "published_at": 1797463797.0
+    }
+   ]
+  },
+  {
+   "text": "IT早报”时间，大家好，现在是 2026 年 12 月 17 日星期四，今天的重要科技资讯有： 1. 特朗普：美国愿向中国出口更多芯片 据央视新",
+   "keyword": "",
+   "news_ids": [
+    "967f97838ba1612f"
+   ],
+   "refs": [
+    {
+     "id": "967f97838ba1612f",
+     "title": "IT早报 1217：特朗普称美愿对华出口更多芯片；GPT-6.3 Astra 20 分钟还原碎纸；比亚迪第三代秦 PLUS EV 9.69 万起上市...",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/043/195.htm",
+     "published_at": 1797463446.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 17 日消息，据路透社报道，意大利于当地时间周三正式禁止 13 岁以下儿童拥有社交媒体账号",
+   "keyword": "",
+   "news_ids": [
+    "16b5ab0930c13f98"
+   ],
+   "refs": [
+    {
+     "id": "16b5ab0930c13f98",
+     "title": "意大利禁止 13 岁以下儿童拥有社交媒体账号，15 岁起方可独立注册",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/043/191.htm",
+     "published_at": 1797462915.0
+    }
+   ]
+  },
+  {
+   "text": "Ribbit Capital has three new investment vehicles, each with a $500 milli",
+   "keyword": "",
+   "news_ids": [
+    "80d9c5cd869d7b9d"
+   ],
+   "refs": [
+    {
+     "id": "80d9c5cd869d7b9d",
+     "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+     "published_at": 1797460804.0
+    }
+   ]
+  },
+  {
+   "text": "长期以来，黄金开采者一直使用有毒的水银来提炼黄金，而如今，一种更安全的替代方案正在浮现：镓",
+   "keyword": "",
+   "news_ids": [
+    "9a64831e5e76c753"
+   ],
+   "refs": [
+    {
+     "id": "9a64831e5e76c753",
+     "title": "工程师用液态金属和阳光从旧电子产品中回收95%的黄金",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1591122.htm",
+     "published_at": 1797460472.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-17 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 93 条新闻，来自 6 家媒体。把标题放在一起看，讨论主要集中在 AI、模型、游戏 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。在经历数月落后于OpenAI和Anthropic之后，另有 35 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "ad5b7357b40844f4"
+    ],
+    "refs": [
+     {
+      "id": "ad5b7357b40844f4",
+      "title": "Google发布Gemini Titanium 迄今最强AI网络安全模型",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591108.htm",
+      "published_at": 1797440857.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "IPO",
+    "text": "与此同时「IPO」。IT之家 12 月 17 日消息，据《The Information》当地时间周三报道，OpenAI 高管曾讨论过最早在 2 月下旬提交 IPO 文件，另有 28 条消息指向同一话题。资本动作往往领先产品一年，值得盯的不是金额，而是钱最后花向了算力、场景还是补贴。",
+    "news_ids": [
+     "dc7aa2757367dad1"
+    ],
+    "refs": [
+     {
+      "id": "dc7aa2757367dad1",
+      "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件，冲刺春季上市",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/194.htm",
+      "published_at": 1797463276.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "突破",
+    "text": "另一个值得注意的方向是「突破」。IT之家 12 月 17 日消息，今天（17 日）上午，据新华社报道，吉林大学物理学院刘广韬和黄晓丽两个科研团队在氢基超导研究领域取得进展，分别独立观测到 270K（IT之家注。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "fb3b13f4aa3da9f3"
+    ],
+    "refs": [
+     {
+      "id": "fb3b13f4aa3da9f3",
+      "title": "观测到约-3℃ 超导转变，我国科研团队实现氢基超导新突破",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/210.htm",
+      "published_at": 1797467639.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "风险",
+    "text": "相比之下「风险」。IT之家 12 月 17 日消息，当地时间 14 日，瑞士奢侈腕表品牌欧米茄披露，网络犯罪分子利用第三方软件组件的漏洞访问了客户数据。对企业而言，安全投入平时看不见产出，出事时却是唯一能兜底的东西。",
+    "news_ids": [
+     "cb3f89892f87022d"
+    ],
+    "refs": [
+     {
+      "id": "cb3f89892f87022d",
+      "title": "瑞士奢侈腕表品牌欧米茄遭数据泄露，最早 9 年前的客户信息面临风险",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/209.htm",
+      "published_at": 1797466974.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Robotaxi",
+      "desc": "无人驾驶出租车，车里没有司机，靠自动驾驶系统接单运营"
+     },
+     {
+      "term": "IPO",
+      "desc": "首次公开募股，公司第一次把股票卖给公众并上市"
+     },
+     {
+      "term": "零日漏洞",
+      "desc": "厂商还不知道、因而暂时没有补丁的安全缺陷"
+     },
+     {
+      "term": "开源",
+      "desc": "源代码公开，允许他人查看、修改并再分发"
+     },
+     {
+      "term": "晶圆",
+      "desc": "制造芯片用的硅片，一块晶圆上会切出大量芯片"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 模型 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 647
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-17 00:00",
+  "end": "2026-12-17 09:00"
+ }
+}
