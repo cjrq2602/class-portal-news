@@ -1,8 +1,80 @@
 {
  "date": "2026-12-19",
- "generated_at": 1797615942.0730698,
- "count": 14,
+ "generated_at": 1797625489.42676,
+ "count": 26,
  "items": [
+  {
+   "id": "826715a6a5f02a72",
+   "source": "TechCrunch",
+   "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+   "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+   "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+   "published_at": 1797622150.0,
+   "published_bj": "2026-12-19 03:29"
+  },
+  {
+   "id": "d77fdce31b50ed86",
+   "source": "Hacker News",
+   "title": "M 7.1 – East of Hokkaido, Japan",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+   "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 93 # Comments: 19",
+   "published_at": 1797619692.0,
+   "published_bj": "2026-12-19 02:48"
+  },
+  {
+   "id": "65651db9a042f5bb",
+   "source": "cnBeta",
+   "title": "美国政府将Megaspeed印尼子公司列入贸易黑名单",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591478.htm",
+   "summary": "特朗普政府周五将新加坡云计算公司Megaspeed的一家印度尼西亚子公司列入贸易黑名单，同时被列入的还有数十家其他企业。此举旨在打击向中国走私芯片的行为，而当前英伟达正深陷一起丑闻。 阅读全文",
+   "published_at": 1797619013.0,
+   "published_bj": "2026-12-19 02:36"
+  },
+  {
+   "id": "29bae67b75fd5519",
+   "source": "cnBeta",
+   "title": "三十年前Windows曾被装进口袋 2MB内存、两节AA电池可用数周",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591476.htm",
+   "summary": "很多人很难想象，1996年市面上已经可以买到搭载Windows CE的手持设备，而且内存只有2MB。用户可以在这样的设备上使用Pocket Word等应用，回到办公室后再切换到需要8MB内存才能运行的Windows 95电脑上继续工作。换言之，当时一台桌面电脑的最低内存需求，是这台口袋设备的三倍多。 阅读全文",
+   "published_at": 1797618988.0,
+   "published_bj": "2026-12-19 02:36"
+  },
+  {
+   "id": "c187355c77429c3d",
+   "source": "Hacker News",
+   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 117 # Comments: 20",
+   "published_at": 1797618059.0,
+   "published_bj": "2026-12-19 02:20"
+  },
+  {
+   "id": "fa145f170cb5bf92",
+   "source": "Hacker News",
+   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+   "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+   "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 50 # Comments: 21",
+   "published_at": 1797617817.0,
+   "published_bj": "2026-12-19 02:16"
+  },
+  {
+   "id": "98992d9d7e56b093",
+   "source": "Hacker News",
+   "title": "Anna's Archive Torrent Swarm Triage",
+   "url": "https://project-elyx.github.io/ATor/",
+   "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 426 # Comments: 153",
+   "published_at": 1797617161.0,
+   "published_bj": "2026-12-19 02:06"
+  },
+  {
+   "id": "178395be3df40292",
+   "source": "Hacker News",
+   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+   "url": "https://github.com/emberian/swarmholler",
+   "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and ",
+   "published_at": 1797617076.0,
+   "published_bj": "2026-12-19 02:04"
+  },
   {
    "id": "e357e1b71aff8437",
    "source": "TechCrunch",
@@ -13,6 +85,15 @@
    "published_bj": "2026-12-19 01:04"
   },
   {
+   "id": "8e7641ffb8d3ecd3",
+   "source": "Hacker News",
+   "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+   "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+   "summary": "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 21 # Comments: 14",
+   "published_at": 1797612509.0,
+   "published_bj": "2026-12-19 00:48"
+  },
+  {
    "id": "491c6294ee6ee48b",
    "source": "IT之家",
    "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
@@ -20,6 +101,15 @@
    "summary": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。 该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元 （IT之家注：现汇率约合 10.1 元人民币） 输出：每百万 Tokens 7.5 美元 （现汇率约合 50.3 元人民币） Gemini Helium 拥有 100 万 Tokens 的上下文窗口。与上一代 Gemini Hydrogen 相比，Helium 性能更强、延迟更低、成本更优 ：在默认思考档位下，Helium 达到了 Hydrogen 的最高智能评分",
    "published_at": 1797612378.0,
    "published_bj": "2026-12-19 00:46"
+  },
+  {
+   "id": "4f2825808274a8ec",
+   "source": "Hacker News",
+   "title": "Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 410 # Comments: 362",
+   "published_at": 1797611592.0,
+   "published_bj": "2026-12-19 00:33"
   },
   {
    "id": "4a1231a1875e3bd8",
@@ -76,6 +166,15 @@
    "published_bj": "2026-12-19 00:19"
   },
   {
+   "id": "7b3b8908fe3ebee7",
+   "source": "Hacker News",
+   "title": "Anthropic's Rattle Language",
+   "url": "https://github.com/anthropics/rattle",
+   "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 381 # Comments: 268",
+   "published_at": 1797610501.0,
+   "published_bj": "2026-12-19 00:15"
+  },
+  {
    "id": "5e4d932ecf761fda",
    "source": "cnBeta",
    "title": "ChatGPT Dots登陆iPhone、Mac与Apple Watch 新增三项功能",
@@ -110,6 +209,15 @@
    "summary": "IT之家 12 月 19 日消息，Epic 今日送出的游戏是《速速上菜！》，限免截至 12 月 20 日 0:00。 领取链接： 《速速上菜！》 IT之家附《速速上菜！》游戏简介： 快拉上你的“最佳损友”来《速速上菜》开餐厅啦！ 速速上菜！将混乱厨房和餐厅管理的元素与战略规划和发展相结合，使玩家得以烹饪出一道独一无二又有趣的 Roguelite 菜肴。最多可供四名玩家白手起家打造并经营餐厅，体验包括选择餐盘、购买并放置电器等设备 —— 其中的一些还可被连接起来，帮助您打造超棒的自动化厨房 —— 让它能更好地为客人们服务。玩家还可随意设计他们的餐厅，并能在各个班次间为餐厅拓展和开发 —— 在此过",
    "published_at": 1797609911.0,
    "published_bj": "2026-12-19 00:05"
+  },
+  {
+   "id": "88b13e05fc254519",
+   "source": "Hacker News",
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 299 # Comments: 122",
+   "published_at": 1797609879.0,
+   "published_bj": "2026-12-19 00:04"
   },
   {
    "id": "19b631aba14eaa39",

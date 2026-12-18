@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-18",
+ "window": {
+  "start_ts": 1797523200.0,
+  "end_ts": 1797609600.0
+ },
+ "generated_at": 1797625491.2129207,
+ "generator": "action",
+ "news_count": 369,
+ "keywords": [
+  "ai",
+  "中国",
+  "发布",
+  "推出",
+  "美元",
+  "用户",
+  "iphone",
+  "伟达",
+  "模型",
+  "英伟"
+ ],
+ "points": [
+  {
+   "text": "【ai】12月18日，据彭博社报道， 英伟达正努力消除外界对其以近130亿美元收购Hugging Face一事的疑虑，并承诺维持这一AI平台的中立性",
+   "keyword": "ai",
+   "news_ids": [
+    "72605febaa50bc63"
+   ],
+   "refs": [
+    {
+     "id": "72605febaa50bc63",
+     "title": "130亿美元AI大收购遭质疑 英伟达承诺保持Hugging Face中立性",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591392.htm",
+     "published_at": 1797580627.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Article URL: https://chalmovsky",
+   "keyword": "ai",
+   "news_ids": [
+    "63965699e01f2d82"
+   ],
+   "refs": [
+    {
+     "id": "63965699e01f2d82",
+     "title": "Contabo got pwned. How bad is it? They'd like to know too",
+     "source": "Hacker News",
+     "url": "https://chalmovsky.com/posts/contabo",
+     "published_at": 1797603045.0
+    }
+   ]
+  },
+  {
+   "text": "【中国】IT之家 12 月 18 日消息，2026 年度中国游戏产业年会在上海市徐汇区西岸国际会展中心举办，中国音像与数字出版协会游戏出版工作委员会主任",
+   "keyword": "中国",
+   "news_ids": [
+    "c0ae7964daba6fb4"
+   ],
+   "refs": [
+    {
+     "id": "c0ae7964daba6fb4",
+     "title": "2026 年中国游戏产业报告》发布：市场销售收入 3714.19 亿元、用户规模 6.87 亿均创历史新高",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/314.htm",
+     "published_at": 1797598977.0
+    }
+   ]
+  },
+  {
+   "text": "思科披露了其 Secure Firewall Adaptive Security Appliance (ASA)软件和 Cisco Secure",
+   "keyword": "",
+   "news_ids": [
+    "99bb7d5bbcef1f19"
+   ],
+   "refs": [
+    {
+     "id": "99bb7d5bbcef1f19",
+     "title": "思科 CVSS 10.0 防火墙高危漏洞正被利用",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86209",
+     "published_at": 1797608814.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://developers",
+   "keyword": "",
+   "news_ids": [
+    "1902716fa96808b3"
+   ],
+   "refs": [
+    {
+     "id": "1902716fa96808b3",
+     "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+     "source": "Hacker News",
+     "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+     "published_at": 1797605867.0
+    }
+   ]
+  },
+  {
+   "text": "印度尼西亚苏门答腊岛上的多巴火山是地球上最大的超级火山之一，大约7.5万年前曾发生一次巨型喷发，将约5000立方公里的岩浆喷出地表，释放的二氧化",
+   "keyword": "",
+   "news_ids": [
+    "39354358ac03dc49"
+   ],
+   "refs": [
+    {
+     "id": "39354358ac03dc49",
+     "title": "超级火山地下藏着数百立方公里岩浆 新方法可评估喷发风险",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1591456.htm",
+     "published_at": 1797603527.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://github",
+   "keyword": "",
+   "news_ids": [
+    "68e67545e2ca0578"
+   ],
+   "refs": [
+    {
+     "id": "68e67545e2ca0578",
+     "title": "The Future of Libjpeg-Turbo",
+     "source": "Hacker News",
+     "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+     "published_at": 1797603512.0
+    }
+   ]
+  },
+  {
+   "text": "一项最新研究显示，恢复英国珍贵的温带雨林，可能成为抵御洪水的强大自然屏障",
+   "keyword": "",
+   "news_ids": [
+    "813be694f2f924fb"
+   ],
+   "refs": [
+    {
+     "id": "813be694f2f924fb",
+     "title": "英国被遗忘的温带雨林或成抵抗极端洪水的天然利器",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1591450.htm",
+     "published_at": 1797603273.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://community",
+   "keyword": "",
+   "news_ids": [
+    "6f2c39d6fe1dd648"
+   ],
+   "refs": [
+    {
+     "id": "6f2c39d6fe1dd648",
+     "title": "Using Apple's foundation models in Wolfram Language sessions",
+     "source": "Hacker News",
+     "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+     "published_at": 1797601976.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://murugappan",
+   "keyword": "",
+   "news_ids": [
+    "a09f3ede95da766c"
+   ],
+   "refs": [
+    {
+     "id": "a09f3ede95da766c",
+     "title": "Long Live Anna's Archive",
+     "source": "Hacker News",
+     "url": "https://murugappan.com/long-live-annas-archive/",
+     "published_at": 1797600812.0
+    }
+   ]
+  },
+  {
+   "text": "知情官员透露，布鲁塞尔方面正考虑收紧欧洲影视内容的认定标准，此举或将削弱英国作为好莱坞青睐的国际影视制作中心的地位",
+   "keyword": "",
+   "news_ids": [
+    "8fdf8c9d476fd58c"
+   ],
+   "refs": [
+    {
+     "id": "8fdf8c9d476fd58c",
+     "title": "欧盟整治英国“规则漏洞” 奈飞成为重点监管对象",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/movie/1591444.htm",
+     "published_at": 1797599188.0
+    }
+   ]
+  },
+  {
+   "text": "软件开发人员如何通过夯实基础来提升自我并保持高效",
+   "keyword": "",
+   "news_ids": [
+    "2bf5eb6c5293852c"
+   ],
+   "refs": [
+    {
+     "id": "2bf5eb6c5293852c",
+     "title": "软件开发人员如何通过夯实基础来提升自我并保持高效",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/TMfgGYwhhaUDdyxeTmW7?utm_source=rss&utm_medium=article",
+     "published_at": 1797598800.0
+    }
+   ]
+  },
+  {
+   "text": "Ask HN: Should HN have its own /meet page?",
+   "keyword": "",
+   "news_ids": [
+    "c2a3a5641a82f8f4"
+   ],
+   "refs": [
+    {
+     "id": "c2a3a5641a82f8f4",
+     "title": "Ask HN: Should HN have its own /meet page?",
+     "source": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50950472",
+     "published_at": 1797596718.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "2654e7152eb747aa"
+   ],
+   "refs": [
+    {
+     "id": "2654e7152eb747aa",
+     "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+     "source": "Hacker News",
+     "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+     "published_at": 1797595271.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "6aa42d87c5094252"
+   ],
+   "refs": [
+    {
+     "id": "6aa42d87c5094252",
+     "title": "IP address retention by ISPs approved in Germany",
+     "source": "Hacker News",
+     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+     "published_at": 1797593432.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-18 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 369 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、模型、游戏 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。12月18日，据彭博社报道， 英伟达正努力消除外界对其以近130亿美元收购Hugging Face一事的疑虑，另有 285 条消息指向同一话题。资本动作往往领先产品一年，值得盯的不是金额，而是钱最后花向了算力、场景还是补贴。",
+    "news_ids": [
+     "72605febaa50bc63"
+    ],
+    "refs": [
+     {
+      "id": "72605febaa50bc63",
+      "title": "130亿美元AI大收购遭质疑 英伟达承诺保持Hugging Face中立性",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591392.htm",
+      "published_at": 1797580627.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "与此同时「游戏」。IT之家 12 月 18 日消息，2026 年度中国游戏产业年会在上海市徐汇区西岸国际会展中心举办，另有 4 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "c0ae7964daba6fb4"
+    ],
+    "refs": [
+     {
+      "id": "c0ae7964daba6fb4",
+      "title": "2026 年中国游戏产业报告》发布：市场销售收入 3714.19 亿元、用户规模 6.87 亿均创历史新高",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/314.htm",
+      "published_at": 1797598977.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "漏洞",
+    "text": "另一个值得注意的方向是「漏洞」。思科披露了其 Secure Firewall Adaptive Security Appliance (ASA)软件和 Cisco Secure Firewall Threat D…。这类问题很少是单点失误，更常见的是权限设计和应急流程一起出了漏洞。",
+    "news_ids": [
+     "99bb7d5bbcef1f19"
+    ],
+    "refs": [
+     {
+      "id": "99bb7d5bbcef1f19",
+      "title": "思科 CVSS 10.0 防火墙高危漏洞正被利用",
+      "source": "Solidot",
+      "url": "https://www.solidot.org/story?sid=86209",
+      "published_at": 1797608814.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "风险",
+    "text": "相比之下「风险」。印度尼西亚苏门答腊岛上的多巴火山是地球上最大的超级火山之一，大约7.5万年前曾发生一次巨型喷发，将约5000立方公里的岩浆喷出地表。对企业而言，安全投入平时看不见产出，出事时却是唯一能兜底的东西。",
+    "news_ids": [
+     "39354358ac03dc49"
+    ],
+    "refs": [
+     {
+      "id": "39354358ac03dc49",
+      "title": "超级火山地下藏着数百立方公里岩浆 新方法可评估喷发风险",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/science/1591456.htm",
+      "published_at": 1797603527.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "HBM",
+      "desc": "高带宽内存，把多层内存堆叠起来给 AI 芯片喂数据，缓解带宽瓶颈"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     },
+     {
+      "term": "激光雷达",
+      "desc": "用激光测量距离的传感器，是自动驾驶感知周围环境的重要部件"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 模型 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 644
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-18 00:00",
+  "end": "2026-12-19 00:00"
+ }
+}
