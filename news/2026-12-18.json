@@ -1,8 +1,80 @@
 {
  "date": "2026-12-18",
- "generated_at": 1797541139.726254,
- "count": 52,
+ "generated_at": 1797553426.2506602,
+ "count": 90,
  "items": [
+  {
+   "id": "9277c960ffac96e1",
+   "source": "IT之家",
+   "title": "《巫师 4》总监谈《GTA 6》：确实震撼，我们要懂得取舍、把力气用对地方",
+   "url": "https://www.ithome.com/1/043/813.htm",
+   "summary": "IT之家 12 月 18 日消息，过去一个月，全球游戏开发商看着《GTA 6》，心里都捏了一把汗。《GTA 6》的火爆为虚拟世界的交互性树立了新标杆，同行面临的门槛也随之提高，哪怕他们没有数千名员工，也拿不出《GTA 6》估计超过 10 亿美元 （IT之家注：现汇率约合 67.13 亿元人民币） 的开发预算。 据彭博社 17 日晚间报道，有望达到这一水准的游戏之一，是 CD Projekt Red 即将推出的开放世界奇幻大作《巫师 4》，预计 2028 年发售。 上周，《巫师 4》的两名总监在洛杉矶接受采访时坦言，《GTA 6》着实让他们震撼，但他们并不认为两款游戏会正面交锋。 《巫师 4》叙",
+   "published_at": 1797553259.0,
+   "published_bj": "2026-12-18 08:20"
+  },
+  {
+   "id": "ef8585c04017b854",
+   "source": "IT之家",
+   "title": "开发者成功在苹果 iPhone SE 上运行 iOS 6.1.4：支持 GPU Metal 加速、已放出快捷安装工具",
+   "url": "https://www.ithome.com/1/043/812.htm",
+   "summary": "IT之家 12 月 18 日消息，开发者 Snowdev9909 宣布成功令苹果 iPhone SE 运行 iOS 6.1.4 系统，并实现 GPU Metal 加速，该项目目前已发布在 GitHub，支持 Linux 和 macOS 平台，用户可以自行通过快捷工具将 iOS 6 安装到 iPhone SE 上，IT之家附地址（ https://github.com/KiwiOnGit/SkeuseManager ）。 据介绍，该项目并非直接将 iPhone 5 的 iOS 6 固件移植到 iPhone SE，而是采用了经过大幅修改的 iPhone SE iOS 10.2.1 内核，并搭配从 ",
+   "published_at": 1797553091.0,
+   "published_bj": "2026-12-18 08:18"
+  },
+  {
+   "id": "7e599f04c01e8fea",
+   "source": "IT之家",
+   "title": "微软 Win11 原生应用团队成立不到 9 个月，灵魂人物宣布离职",
+   "url": "https://www.ithome.com/1/043/811.htm",
+   "summary": "IT之家 12 月 18 日消息，科技媒体 Windows Latest 昨日（12 月 17 日）发布博文， 报道称鲁迪 · 胡恩（Rudy Huyn）宣布从微软离职，恐影响 Windows 11 原生 WinUI 生态开发。 IT之家援引博文介绍，胡恩离职前在微软担任合作伙伴架构师（Partner Architect），已工作 7 年多时间。在加入微软前，他是知名的第三方应用开发者，主要为热门社交平台做客户端： 6tag：Instagram 客户端 6snap：Snapchat 客户端 6sec：Vine 客户端 6tin：Tinder 客户端 这些应用在 Windows Phone 时代",
+   "published_at": 1797552703.0,
+   "published_bj": "2026-12-18 08:11"
+  },
+  {
+   "id": "812b4b52f8168241",
+   "source": "IT之家",
+   "title": "曝谷歌曾试图以激进手段向儿童强推 Gemini，要求员工别做“乖孩子”“老好人”",
+   "url": "https://www.ithome.com/1/043/810.htm",
+   "summary": "IT之家 12 月 18 日消息，据彭博社 17 日报道，最新披露的谷歌内部文件显示，谷歌计划向儿童大举推广 AI 聊天机器人 Gemini，激进的推广策略 让部分员工感到不安 。 员工担心，如果保护措施拖慢推广进度，上级就可能会不赞成。 2025 年，谷歌准备 为不满 13 岁的用户默认开启 Gemini 。内部文件显示，部分员工希望在儿童长时间聊天后提醒他们休息，或让家长自行设置使用时长上限。谷歌一名产品管理总监却 担心高层听了这个提议会“恶心得想吐” 。 据美国联邦贸易委员会（FTC）提交的起诉书披露，大约在同一时期，谷歌员工把征求家长同意的环节比作阻碍业务增长的“减速带”。谷歌高管认为",
+   "published_at": 1797552416.0,
+   "published_bj": "2026-12-18 08:06"
+  },
+  {
+   "id": "1158df65448aa220",
+   "source": "IT之家",
+   "title": "消息称因开发延期及供应链问题，OpenAI 智能音箱产品推迟至明年 3 月后发布",
+   "url": "https://www.ithome.com/1/043/809.htm",
+   "summary": "IT之家 12 月 18 日消息，据外媒 The Information 今日援引一名知情人士的消息报道，由于产品开发延期及供应链原因，OpenAI 已推迟旗下智能音箱的发布时间， 新产品最早可能要到 2027 年 3 月或 4 月才能推出 。 过去一年多以来，外界一直有消息称 OpenAI 正在开发一款智能音箱，其预计采用类似甜甜圈的造型，尺寸“与冰球相近”，交互方式类似 ChatGPT 移动应用中的语音模式，但能够调用更先进的模型，实现更加丰富的交互体验，预计售价将超过 300 美元 （IT之家注：现汇率约合 2,014 元人民币） 。 外媒此次还援引另一名消息人士信息，透露 OpenAI",
+   "published_at": 1797552261.0,
+   "published_bj": "2026-12-18 08:04"
+  },
+  {
+   "id": "baf4163ad9134240",
+   "source": "IT之家",
+   "title": "微软确认：缺新版安全启动证书，未来 Win11 大版本恐装不上",
+   "url": "https://www.ithome.com/1/043/808.htm",
+   "summary": "IT之家 12 月 18 日消息，科技媒体 Windows Latest 昨日（12 月 17 日）发布博文，报道称在未来 Windows 11 大版本更新中， 若缺少 Windows UEFI CA 2023 安全启动证书，即便设备符合 Windows 11 安装条件，同样无法正常更新升级。 用于签署旧版启动管理器的 Windows Production PCA 2011 证书已于 2026 年 10 月 19 日过期。微软在 10 月 22 日的支持文档中明确，未来大版本的安装介质将完全移除 2011 年签名的启动文件。 微软此前曾表示，缺少新证书的电脑仍可正常启动，也能继续收到每月更新。",
+   "published_at": 1797551917.0,
+   "published_bj": "2026-12-18 07:58"
+  },
+  {
+   "id": "4f246015df3b16f7",
+   "source": "IT之家",
+   "title": "谷歌 ChromeBook 上线 Apps Lab 早期预览版，可一键安装运行 Linux 桌面应用",
+   "url": "https://www.ithome.com/1/043/807.htm",
+   "summary": "IT之家 12 月 18 日消息，谷歌现已为 Googlebook 推出 Apps Lab 应用早期预览版本，允许用户一键安装运行 Linux 桌面应用，无需再通过 Terminal 终端应用启动 Linux 程序。 Apps Lab 应用在初始化过程中会自动完成 Debian 13 环境的完整安装流程，之后用户可以在应用主页快速搜索、安装运行 Linux 桌面软件，也可以自行安装外部下载的 .deb 软件包。 谷歌还为 App Lap 功能引入硬件 GPU 加速、文件管理器集成、文本和图片剪贴板共享、Android 与 Linux 应用之间拖放文件 1080p 摄像头支持、音频和麦克风支持、",
+   "published_at": 1797551759.0,
+   "published_bj": "2026-12-18 07:55"
+  },
+  {
+   "id": "fb96a37b1826efba",
+   "source": "IT之家",
+   "title": "近 130 亿美元收购引外界疑虑，英伟达承诺将维持 Hugging Face 中立性",
+   "url": "https://www.ithome.com/1/043/806.htm",
+   "summary": "IT之家 12 月 18 日消息，据彭博社今天（18 日）凌晨报道，为打消外界对斥资近 130 亿美元 （IT之家注：现汇率约合 872.55 亿元人民币） 收购 Hugging Face 的疑虑，英伟达承诺将维持后者的中立性。 英伟达企业 AI 产品副总裁贾斯汀 · 博伊塔诺透露，尽管英伟达凭借在全球 AI 芯片市场的主导地位成为美国国会议员关注的焦点，但过去几周，政策制定者与公司沟通的意愿并无变化。 在接受彭博社采访、谈及 Hugging Face 收购计划时，博伊塔诺被问及英伟达在此背景下面临哪些挑战，他回答道：“我觉得，新闻里报道的是一回事，公司的业务照常开展。说到底，关键是让人们信任",
+   "published_at": 1797551493.0,
+   "published_bj": "2026-12-18 07:51"
+  },
   {
    "id": "cb6a4298dc8a14ab",
    "source": "InfoQ中文",
@@ -13,6 +85,33 @@
    "published_bj": "2026-12-18 07:48"
   },
   {
+   "id": "e8f50fed8e5f085b",
+   "source": "IT之家",
+   "title": "谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校及家长关闭学生 AI 搜索权限",
+   "url": "https://www.ithome.com/1/043/805.htm",
+   "summary": "IT之家 12 月 18 日消息，谷歌宣布，将为学校和家长提供更多管理学生 AI 功能的权限，允许他们选择关闭 Google 搜索中的 AI Overview、AI Mode 等功能。作为参考，谷歌此前要求“学校如果希望学生使用 Google 搜索，就必须同时接受相关 AI 功能”。 此次调整与谷歌和美国联邦贸易委员会（FTC）达成的一项和解协议有关。谷歌同意支付 10 亿美元 （IT之家注：现汇率约合 67.12 亿元人民币） ，以解决 FTC 对其 Gemini 及集成在 Google 搜索中的 Gemini 聊天机器人功能的相关指控。 FTC 指出， 谷歌此前默认向 13 岁以下儿童开启",
+   "published_at": 1797551214.0,
+   "published_bj": "2026-12-18 07:46"
+  },
+  {
+   "id": "1aebdab49e228ef0",
+   "source": "IT之家",
+   "title": "10 月已修复：专家披露苹果 iPhone 摄像头隐私漏洞，绿灯不亮照样录",
+   "url": "https://www.ithome.com/1/043/804.htm",
+   "summary": "IT之家 12 月 18 日消息，安全研究员穆斯塔法 · 卡拉普（Mustafa Calap）于 12 月 15 日公开研究，披露了苹果已于今年 10 月修复的安全漏洞细节。 该漏洞追踪编号为 CVE-2026-86990，根源来自苹果 CoreMedia 框架（负责处理音视频）。卡拉普用一个没有任何特殊权限的沙盒测试应用做了演示，显示在未经用户许可的情况下，应用可以获取实时摄像头画面，并且不会点亮隐私指示灯。 IT之家附上相关图片如下： 苹果已在 10 月 26 日发布的 iOS 27.2 中修复该漏洞，并 同时为 iOS / iPadOS 26.7.2、18.7.11、macOS Taho",
+   "published_at": 1797550976.0,
+   "published_bj": "2026-12-18 07:42"
+  },
+  {
+   "id": "a3935c1b8851c18c",
+   "source": "IT之家",
+   "title": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；涉幽灵外卖快手被罚没 4.17 亿...",
+   "url": "https://www.ithome.com/1/043/803.htm",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 18 日星期五，今天的重要科技资讯有： 1. 苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期 苹果更新 Apple 账户规则，中国大陆地区切换需绑定 +86 手机号，新增 90 天换区等待期，2027 年 1 月 21 日起生效，家人共享群组受影响。&gt;&gt; 查看详情 2. 可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线 DeepSeek 近日迎来功能上新，带来了“语音助手”功能，支持陪聊、回答问题、查信息、帮写、帮分析等能力。IT之家实测，DeepSeek“语音助手”功能",
+   "published_at": 1797550875.0,
+   "published_bj": "2026-12-18 07:41"
+  },
+  {
    "id": "e925dff5c4460f52",
    "source": "InfoQ中文",
    "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
@@ -20,6 +119,213 @@
    "summary": "点击查看原文>",
    "published_at": 1797550787.0,
    "published_bj": "2026-12-18 07:39"
+  },
+  {
+   "id": "283180a36eccaacf",
+   "source": "IT之家",
+   "title": "美国国务院疑遭网络攻击，下线部分系统并展开调查",
+   "url": "https://www.ithome.com/1/043/802.htm",
+   "summary": "IT之家 12 月 18 日消息，北京时间今天（18 日）凌晨，路透社披露的美国国务院内部备忘录内容显示，因疑似发生网络安全事件，美国国务院下线了部分系统。 据备忘录披露，国务院网络安全事件响应小组正就此展开调查，受影响的系统在调查和修复期间将保持停用状态。 对于 是否遭到黑客入侵 ，美国国务院没有正面回应，而是提到了微软旗下广泛使用的 Internet 信息服务（IIS）软件上周曝出漏洞后的响应。“我们迅速采取有力措施，部署补丁并增设安全防护措施，保障了国务院的信息安全。” 美国国务院发言人汤米 · 皮戈特也未证实此次事件，仅称正采取措施保障网络系统安全。据皮戈特介绍，世界各地都有人试图入侵",
+   "published_at": 1797550341.0,
+   "published_bj": "2026-12-18 07:32"
+  },
+  {
+   "id": "03e06805e6290fc3",
+   "source": "IT之家",
+   "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
+   "url": "https://www.ithome.com/1/043/801.htm",
+   "summary": "IT之家 12 月 18 日消息，谷歌开发者博客昨日（12 月 17 日）发布博文，宣布携手英伟达、苹果、英特尔公司， 增强跨平台端侧推理运行时 LiteRT，从而让 Gemma 4 在电脑上跑得更快、更省电。 IT之家注：LiteRT 是 Google AI Edge 推出的跨平台端侧推理运行时，能让 AI 模型不必依赖云端，直接在手机、电脑等设备上运行。 LiteRT 与芯片厂商合作，新增了三个桌面加速后端。开发者通过同一套可移植 API 调用它们，不用做厂商专属改写，也不用手动构建引擎。 后端 硬件 主要成绩 TensorRT RTX 英伟达 RTX 显卡 在 RTX 5080 上，64",
+   "published_at": 1797549872.0,
+   "published_bj": "2026-12-18 07:24"
+  },
+  {
+   "id": "84dbb44045536866",
+   "source": "IT之家",
+   "title": "索尼 CEO 十时裕树：暂不急于推进 PS6 世代更替",
+   "url": "https://www.ithome.com/1/043/800.htm",
+   "summary": "IT之家 12 月 18 日消息，尽管近期有传闻称，索尼可能在未来一年左右推出 PlayStation 6，但从公司管理层的表态来看，索尼似乎并不急于推进这一进程。 据外媒 Kotaku 报道，索尼 CEO 十时裕树在公司投资者关系网站近日公布的一次采访中表示， PS5 目前表现非常出色，即使过去经历了多次涨价，消费者仍在持续购买 。截至目前，PS5 全球累计销量已达到 1 亿台，平台用户活跃度也相当高。 十时裕树进一步表示，索尼需要在维持现有用户活跃度的同时，逐步推动主机销量增长， 但目前并没有迫切需要积极推动世代更替或追求新一代硬件普及率的必要 。 外媒称，这一表态让人联想到 PS5 上市",
+   "published_at": 1797549458.0,
+   "published_bj": "2026-12-18 07:17"
+  },
+  {
+   "id": "b12a3b6e3775033b",
+   "source": "IT之家",
+   "title": "代码显示三星正为合作伙伴 POSCO 开发定制 Galaxy Watch Ultra 2 手表，拥有限定户外运动表盘",
+   "url": "https://www.ithome.com/1/043/799.htm",
+   "summary": "IT之家 12 月 18 日消息，外媒 Android Authority 在拆解三星最新 Watch Manager 应用时发现，三星正在为 Galaxy Watch Ultra 2 开发一款 POSCO 特别版机型，相应机型对应一款专属“Ultra Performance POSCO Edition”表盘，主打户外运动场景。 目前，相应版本机型及对应表盘暂未有任何图片曝光，不过 Watch Manager 应用程序中的代码字符串已经透露了部分设计信息。根据相关描述，这款“Ultra Performance POSCO Edition”表盘专为户外运动表现打造，提供 7 个复杂功能组件，并采",
+   "published_at": 1797549158.0,
+   "published_bj": "2026-12-18 07:12"
+  },
+  {
+   "id": "a90c3acd5a7bdd4d",
+   "source": "IT之家",
+   "title": "三星 Galaxy XCover 8 Pro Scan 三防手机渲染图首曝，自带激光扫码枪",
+   "url": "https://www.ithome.com/1/043/798.htm",
+   "summary": "IT之家 12 月 18 日消息，科技媒体 SammyGuru 昨日（12 月 17 日）发布博文，分享了一组渲染图，展示了三星 Galaxy XCover 8 Pro Scan 三防手机。 定位方面，这款手机主要面向仓库、商店和配送场景。机身内置专用激光条码扫描器，同时支持 RFID 与 NFC，可用于库存管理、资产追踪和移动支付。摄像头扫描还能用于文档归档，重度扫描时可加装枪柄式手柄。 在耐用性方面，该机采用加固边角和防滑设计，可承受约 8 英尺（约 2.4 米）高度跌落到钢板上。它同时具备 IP65 与 IP68 双重防护，工作温度范围为零下 20 摄氏度至 50 摄氏度。 其他配置方面",
+   "published_at": 1797548934.0,
+   "published_bj": "2026-12-18 07:08"
+  },
+  {
+   "id": "9fc17ab9ead25f41",
+   "source": "IT之家",
+   "title": "苹果 iPad mini（A20 Pro）获 iFixit 5 分可维修性评分",
+   "url": "https://www.ithome.com/1/043/797.htm",
+   "summary": "IT之家 12 月 18 日消息，维修机构 iFixit 现已发布了苹果 iPad mini（A20 Pro）的完整拆解报告，尽管 iPad 系列过去在 iFixit 的可维修性评分中表现不佳，但这款新品通过改进内部结构和零部件布局，在一定程度上改进了可维修性， 最终获得了 5 分（满分 10 分）的评分，被 iFixit 评价为“相当不错” 。 在拆解过程中，iFixit 的 Sam Goldheart 首先对屏幕周围进行加热，以软化固定胶，再将屏幕取下。随后，她拆除数颗十字螺丝和固定支架，断开屏幕排线。 Sam Goldheart 指出，iPad mini 使用的屏幕胶更接近 iMac 上",
+   "published_at": 1797548588.0,
+   "published_bj": "2026-12-18 07:03"
+  },
+  {
+   "id": "4c3a0ec505f090c0",
+   "source": "IT之家",
+   "title": "标致史上最强车型：E-T16“超级小钢炮”走向量产，805 马力、零百加速 2.5 秒",
+   "url": "https://www.ithome.com/1/043/796.htm",
+   "summary": "IT之家 12 月 18 日消息，汽车媒体 Autocar 昨日（12 月 17 日）发布博文， 报道称标致（Peugeot）已启动 E-T16 的初步开发工作，并着手论证量产的商业可行性。 在今年 10 月召开的巴黎车展上，标致公开展示了 E-T16 概念车， 开创了“超级热门掀背车 / 超级小钢炮”（hyper-hatch）细分市场，官方称是其汽车历史上最强大的车型。 IT之家注：hyper-hatch 由两部分组成： Hot hatch（热门掀背车） ：指小型两厢掀背车的高性能版本，比如标致 208 GTi。 Hyper-hatch（超级掀背车） ：在 hot hatch 之上再加一级，",
+   "published_at": 1797548544.0,
+   "published_bj": "2026-12-18 07:02"
+  },
+  {
+   "id": "3732daed93b64859",
+   "source": "TechCrunch",
+   "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+   "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+   "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+   "published_at": 1797548145.0,
+   "published_bj": "2026-12-18 06:55"
+  },
+  {
+   "id": "0f0eb95de0a514c9",
+   "source": "IT之家",
+   "title": "微软 XBOX 上线“假日福利”，XGP 会员可免费游玩 6 款 B 社游戏部分 DLC",
+   "url": "https://www.ithome.com/1/043/795.htm",
+   "summary": "IT之家 12 月 18 日消息，微软宣布为旗下 6 款 B 社游戏新增 XBOX Game Pass“假日福利”专属权益，涵盖《星空》《毁灭战士：永恒》《掠食》等作品，玩家只要订阅了 XBOX Game Pass 服务，就能免费游玩部分 DLC。 需要注意的是，这些免费 DLC 要求的 XGP 会员级别不一致， 部分 DLC 只需 Essential 会员即可游玩，部分 DLC 需要 Game Pass Ultimate 会员才可游玩 ，IT之家整理具体列表如下： 游戏 DLC 内容 支持的 Game Pass 方案 《星空》 Shattered Space Ultimate、Premium",
+   "published_at": 1797547796.0,
+   "published_bj": "2026-12-18 06:49"
+  },
+  {
+   "id": "a18b58cb222bfb3a",
+   "source": "Hacker News",
+   "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+   "url": "https://github.com/FedNazar/KittenRed",
+   "summary": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 23 # Comments: 5",
+   "published_at": 1797547575.0,
+   "published_bj": "2026-12-18 06:46"
+  },
+  {
+   "id": "6171b14de981bc14",
+   "source": "Hacker News",
+   "title": "Pangram Bounty Claimed",
+   "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+   "summary": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 114 # Comments: 53",
+   "published_at": 1797547568.0,
+   "published_bj": "2026-12-18 06:46"
+  },
+  {
+   "id": "36068571202666bc",
+   "source": "IT之家",
+   "title": "摩托罗拉 Moto G Power 2027 手机渲染图曝光：5000 万主摄、天玑 7300e 芯片",
+   "url": "https://www.ithome.com/1/043/794.htm",
+   "summary": "IT之家 12 月 18 日消息，科技媒体 sammyguru 昨日（12 月 17 日）发布博文， 分享了一组渲染图，展示了摩托罗拉 Moto G Power 2027，该手机上市后可能会和三星的 Galaxy A28 竞争。 外观方面，新机延续了摩托罗拉标志性的织物质感后盖，曝光机型为深蓝配色。后置摄像头模组改为更方正的边框，内含四个圆环，其中一个内嵌闪光灯，周围标识显示主摄为 5000 万像素 Lytia 传感器。 影像方面，除了主摄外，鉴于该手机的定位，该媒体预估后置其他镜头只能满足基本使用。前置摄像头方面，该机采用居中挖孔前置摄像头。IT之家附上相关视频如下： 配置方面，新机搭载联发",
+   "published_at": 1797547514.0,
+   "published_bj": "2026-12-18 06:45"
+  },
+  {
+   "id": "94ffc6a4276952c2",
+   "source": "IT之家",
+   "title": "iPhone 6s Plus / XS Max 两款手机被苹果列入“停产”产品",
+   "url": "https://www.ithome.com/1/043/793.htm",
+   "summary": "IT之家 12 月 18 日消息，根据最新更新的支持文档，苹果公司于昨日（12 月 17 日）正式将 iPhone 6s Plus 和 iPhone XS Max 两款机型正式列入其停产（Obsolete）产品列表。 根据苹果官网介绍，停产产品是指苹果停止发售之日起已超过 7 年的产品。苹果会停止为停产产品提供一切硬件服务，服务提供商也无法为停产产品订购部件。 公开信息显示，iPhone 6s Plus 于 2015 年与 iPhone 6s 一同发布。随着 iPhone XS 系列上市，该机型在美国市场停止销售，但在部分国家地区，苹果一直将其作为低价机型销售至 2019 年。 而 iPhon",
+   "published_at": 1797547282.0,
+   "published_bj": "2026-12-18 06:41"
+  },
+  {
+   "id": "2e500e9da1a1782a",
+   "source": "cnBeta",
+   "title": "Anthropic拟出资1亿美元 请科学家验证AI提出的数百项生物学猜想",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591298.htm",
+   "summary": "12月18日，AI公司Anthropic周四宣布推出 “Claude猜想”（Claude Conjectures）计划 ， 公开由旗下AI模型Claude与人类科学家共同提出的数百项生物学猜想，并将提供最高1亿美元的科研资助，邀请全球科学家开展实验验证。 阅读全文",
+   "published_at": 1797546735.0,
+   "published_bj": "2026-12-18 06:32"
+  },
+  {
+   "id": "dbb2e7e72fe7b305",
+   "source": "Hacker News",
+   "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+   "url": "https://lukstei.com/dsh-plugins/",
+   "summary": "Article URL: https://lukstei.com/dsh-plugins/ Comments URL: https://news.ycombinator.com/item?id=50943885 Points: 22 # Comments: 1",
+   "published_at": 1797546617.0,
+   "published_bj": "2026-12-18 06:30"
+  },
+  {
+   "id": "64fb57201c2c2195",
+   "source": "cnBeta",
+   "title": "索尼CEO十时裕树谈生成式AI：已有团队用它提效 生成内容易趋同",
+   "url": "https://www.cnbeta.com.tw/articles/game/1591296.htm",
+   "summary": "索尼首席执行官Hiroki Totoki在接受金融集团瑞穗证券采访时说，AI有望让内容制作更高效，但用AI做出来的东西能不能流行，是另一回事。GamesRadar作者写道，有些媒体公司的首席执行官似乎把生成式AI当成一根魔法棒，觉得它能凭空变出免费的内容，赚到无穷无尽的钱。相比之下，Totoki对这项技术的判断更谨慎。他对AI简化创作流程的潜力感兴趣，也清楚玩家、电影观众和音乐听众面对的内容已经多得看不过来，仍然想看到创作者留下的个人印记。 阅读全文",
+   "published_at": 1797545875.0,
+   "published_bj": "2026-12-18 06:17"
+  },
+  {
+   "id": "84ad641770d1fdb0",
+   "source": "cnBeta",
+   "title": "索尼称PS5销量已达1亿台 目前无须加快向PS6换代",
+   "url": "https://www.cnbeta.com.tw/articles/game/1591294.htm",
+   "summary": "索尼似乎并不急着从PS5过渡到PS6。索尼首席执行官Hiroki Totoki在与瑞穗证券分析师Yasuo Nakane交谈时透露，PS5已售出1亿台。11月是PS5发售满6周年，玩家也越来越关心索尼对PS6有什么安排。 阅读全文",
+   "published_at": 1797545857.0,
+   "published_bj": "2026-12-18 06:17"
+  },
+  {
+   "id": "dcd7a035c0561cb2",
+   "source": "TechCrunch",
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+   "published_at": 1797545796.0,
+   "published_bj": "2026-12-18 06:16"
+  },
+  {
+   "id": "934095a1c2b68ab9",
+   "source": "cnBeta",
+   "title": "英伟达新商业模式细节浮出水面 拟与云服务商实行GPU租赁收入分成",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591292.htm",
+   "summary": "英伟达开始就一种新商业模式提出定价条款及其他细节。根据这一模式，英伟达将保留美国境外数据中心服务器的所有权，并与云服务商进行收入分成。据熟悉相关讨论的知情人士透露，英伟达寻求云计算公司承诺在这一新模式下使用其最新款Vera Rubin 200芯片数年。营收分成将取决于云服务商向客户收取的价格，通常按GPU的每小时租赁费计算。 阅读全文",
+   "published_at": 1797545787.0,
+   "published_bj": "2026-12-18 06:16"
+  },
+  {
+   "id": "5edc22fefce2a4e7",
+   "source": "Hacker News",
+   "title": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
+   "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050",
+   "summary": "Article URL: https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050 Comments URL: https://news.ycombinator.com/item?id=50942882 Points: 18 # Comments: 2",
+   "published_at": 1797542391.0,
+   "published_bj": "2026-12-18 05:19"
+  },
+  {
+   "id": "ac258186d65fe3f5",
+   "source": "IT之家",
+   "title": "美光科技 2027 财年第一财季 GAAP 净利润 472.11 亿美元，同比暴涨 800.97%",
+   "url": "https://www.ithome.com/1/043/791.htm",
+   "summary": "IT之家 12 月 18 日消息，美光科技今日发布 2027 财年（2026 年 9 月 4 日～2027 年 9 月 2 日）第一财季（2026 年 9 月 4 日～2026 年 12 月 3 日）报告： 营业总收入 ：636.13 亿美元 （IT之家注：现汇率约合 4269.63 亿元人民币） ，同比增长 366.27%，环比增长 17.3% 毛利润 ：551.65 亿美元 （现汇率约合 3702.61 亿元人民币） ，同比增长 621.49%，环比增长 17.26% 毛利率 ：86.7%，同比增长 30.7 个百分点，环比下降 0.1 个百分点 GAAP 净利润 ：472.11 亿美元 ",
+   "published_at": 1797541573.0,
+   "published_bj": "2026-12-18 05:06"
+  },
+  {
+   "id": "6ddbf0ba0860289a",
+   "source": "TechCrunch",
+   "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+   "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+   "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+   "published_at": 1797541428.0,
+   "published_bj": "2026-12-18 05:03"
+  },
+  {
+   "id": "934600e32d252382",
+   "source": "Hacker News",
+   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+   "url": "https://www.workatastartup.com/jobs/131519",
+   "summary": "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629 Points: 0 # Comments: 0",
+   "published_at": 1797541210.0,
+   "published_bj": "2026-12-18 05:00"
   },
   {
    "id": "7713a5175fc3c36f",
@@ -47,6 +353,24 @@
    "summary": "点击查看原文>",
    "published_at": 1797540668.0,
    "published_bj": "2026-12-18 04:51"
+  },
+  {
+   "id": "e25221717a9c7939",
+   "source": "Hacker News",
+   "title": "Keycloak authentication bypass/account takeover vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+   "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 237 # Comments: 53",
+   "published_at": 1797540295.0,
+   "published_bj": "2026-12-18 04:44"
+  },
+  {
+   "id": "65e5d4664583496d",
+   "source": "Hacker News",
+   "title": "Magnolia, a free post-quantum CA operated in Europe",
+   "url": "https://blog.magnolia-ca.eu/hello/",
+   "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 112 # Comments: 11",
+   "published_at": 1797539457.0,
+   "published_bj": "2026-12-18 04:30"
   },
   {
    "id": "823553eed72a9660",
@@ -182,6 +506,15 @@
    "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
    "published_at": 1797534089.0,
    "published_bj": "2026-12-18 03:01"
+  },
+  {
+   "id": "bcf66a5f9df8993d",
+   "source": "IT之家",
+   "title": "Steam 2026 冬季特卖开启：《消逝的光芒 2》《人中之龙：极》等一折优惠，持续至明年 1 月 4 日",
+   "url": "https://www.ithome.com/1/043/790.htm",
+   "summary": "IT之家 12 月 18 日消息，Valve 正式开启 Steam 2026 冬季特卖 ，为 2026 年度收官大促。本次活动自即日起持续至太平洋时间 2027 年 1 月 4 日上午 10 时 （北京时间 1 月 5 日凌晨 2 时），横跨两个完整周末，覆盖整个圣诞与新年假期。 据 Steam 官方公告，本次冬季特卖覆盖商店内各类游戏作品，设有专门的「90% 及以上折扣」专区；同时，官方同步开放 2026 Steam 大奖 的最终投票通道，投票截止太平洋时间 2027 年 1 月 2 日上午 10 时 （北京时间 1 月 3 日凌晨 2 时），获奖名单将在投票结束后即刻公布。 据IT之家此前",
+   "published_at": 1797532824.0,
+   "published_bj": "2026-12-18 02:40"
   },
   {
    "id": "60f6d0bf6df524d8",
@@ -452,6 +785,15 @@
    "summary": "IT之家 12 月 18 日消息，PHP 团队于 12 月 17 日发布多项安全更新，包括 PHP 8.2.37、8.3.38、8.4.29、8.5.14 和 8.6.1，涉及目前受支持的多个 PHP 分支。 本次更新主要修复安全漏洞，官方建议所有相关版本用户尽快升级。 根据 PHP 官方公告，此次更新属于安全版本发布，共修复 15 个 CVE 安全漏洞，其中包含多个被评定为严重（Critical）等级的问题。其中，严重级别漏洞涉及多个关键组件： Apache 模块 ：修复内部重定向期间发生的释放后使用（Use-After-Free）漏洞，以及被包含脚本异常终止后可能引发的内存破坏问题。 My",
    "published_at": 1797523839.0,
    "published_bj": "2026-12-18 00:10"
+  },
+  {
+   "id": "559f5d7d5f86d0f1",
+   "source": "IT之家",
+   "title": "Epic 喜加一：《My Time at Sandrock》游戏免费领取",
+   "url": "https://www.ithome.com/1/043/785.htm",
+   "summary": "IT之家 12 月 18 日消息，Epic 本周送出的游戏是《My Time at Sandrock》，下周送出的游戏待定。 领取链接： 《My Time at Sandrock》 IT之家附《My Time at Sandrock》游戏简介： 《My Time at Sandrock》- 与《波西亚时光》一样，《My Time at Sandrock》的故事发生在一片迷人的末世后土地上。330 年前，这里发生了大灾祸（Day of Calamity），多数现代科技均被摧毁。 你接受邀请，成为了 Sandrock 最新的建造者，将动身前往这片荒芜破败的小镇，用自己的双手和可靠的工具，让社群重返",
+   "published_at": 1797523512.0,
+   "published_bj": "2026-12-18 00:05"
   },
   {
    "id": "085be3a3d23b147d",
