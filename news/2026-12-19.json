@@ -1,8 +1,53 @@
 {
  "date": "2026-12-19",
- "generated_at": 1797625489.42676,
- "count": 26,
+ "generated_at": 1797630038.6736133,
+ "count": 33,
  "items": [
+  {
+   "id": "8219e34365604fc9",
+   "source": "Hacker News",
+   "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+   "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 16 # Comments: 3",
+   "published_at": 1797627416.0,
+   "published_bj": "2026-12-19 04:56"
+  },
+  {
+   "id": "85010d5290963675",
+   "source": "cnBeta",
+   "title": "NASA“PUNCH”任务首次呈现太阳风的3D影像",
+   "url": "https://www.cnbeta.com.tw/articles/science/1591480.htm",
+   "summary": "美国国家航空航天局（NASA）的PUNCH任务近日发布了首批太阳风三维影像，让科学家得以用立体视角观察这股从太阳不断吹向宇宙空间的无形粒子流。研究人员表示，这种三维视野有望帮助人类更准确地预测太阳风暴，从而保护在太空中的宇航员和航天器。 阅读全文",
+   "published_at": 1797627147.0,
+   "published_bj": "2026-12-19 04:52"
+  },
+  {
+   "id": "1efb98957ce754db",
+   "source": "Hacker News",
+   "title": "New versions of CockroachDB are going to be closed source",
+   "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+   "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 19 # Comments: 7",
+   "published_at": 1797627026.0,
+   "published_bj": "2026-12-19 04:50"
+  },
+  {
+   "id": "3dfa055c770e91dd",
+   "source": "TechCrunch",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "published_at": 1797626906.0,
+   "published_bj": "2026-12-19 04:48"
+  },
+  {
+   "id": "ead01374c79b36ba",
+   "source": "Hacker News",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 70 # Comments: 17",
+   "published_at": 1797623838.0,
+   "published_bj": "2026-12-19 03:57"
+  },
   {
    "id": "826715a6a5f02a72",
    "source": "TechCrunch",
@@ -85,6 +130,15 @@
    "published_bj": "2026-12-19 01:04"
   },
   {
+   "id": "143ce9bf332ae650",
+   "source": "Hacker News",
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
+   "url": "https://news.ycombinator.com/item?id=50954030",
+   "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinat",
+   "published_at": 1797613172.0,
+   "published_bj": "2026-12-19 00:59"
+  },
+  {
    "id": "8e7641ffb8d3ecd3",
    "source": "Hacker News",
    "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
@@ -110,6 +164,15 @@
    "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 410 # Comments: 362",
    "published_at": 1797611592.0,
    "published_bj": "2026-12-19 00:33"
+  },
+  {
+   "id": "5a83d30cb88ef55b",
+   "source": "Hacker News",
+   "title": "Ask HN: Intentional Typos on HN?",
+   "url": "https://news.ycombinator.com/item?id=50953555",
+   "summary": "Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard. Recently, I've come across typo",
+   "published_at": 1797611464.0,
+   "published_bj": "2026-12-19 00:31"
   },
   {
    "id": "4a1231a1875e3bd8",
