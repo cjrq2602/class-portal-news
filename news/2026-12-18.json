@@ -1,8 +1,17 @@
 {
  "date": "2026-12-18",
- "generated_at": 1797573212.8048286,
- "count": 172,
+ "generated_at": 1797574748.0987964,
+ "count": 191,
  "items": [
+  {
+   "id": "309940761ce43c69",
+   "source": "InfoQ中文",
+   "title": "Quarkus 4.0 正式发布：升级 Vert.x 5、Hibernate ORM 8，并引入 Quarkus Data 等新功能",
+   "url": "https://www.infoq.cn/article/XaMvsNI5w0wlSpg6XtCo?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797602400.0,
+   "published_bj": "2026-12-18 22:00"
+  },
   {
    "id": "2bf5eb6c5293852c",
    "source": "InfoQ中文",
@@ -40,6 +49,141 @@
    "published_bj": "2026-12-18 18:00"
   },
   {
+   "id": "cf95364f9fa05b47",
+   "source": "cnBeta",
+   "title": "纽约市通过立法限制亚马逊外包配送模式 企业不得再直接控制第三方司机",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591332.htm",
+   "summary": "纽约市议会于当地时间12月17日通过《配送保护法》（Delivery Protection Act），成为美国首个对亚马逊等企业的“最后一公里配送”业务实施专门监管的城市。新法案将限制大型企业对第三方配送承包商及其雇员的直接控制，并要求相关企业取得经营许可、加强配送人员安全培训。亚马逊此前一直反对这项立法，声称新规可能迫使其提高纽约市订单配送费用，每单最多增加5美元。 阅读全文",
+   "published_at": 1797574569.0,
+   "published_bj": "2026-12-18 14:16"
+  },
+  {
+   "id": "4d467c039ea8a18b",
+   "source": "IT之家",
+   "title": "999 → 789 元：苹果 AirPods 5 降噪耳机京东年末发车",
+   "url": "https://www.ithome.com/1/043/995.htm",
+   "summary": "今日京东自营 AirPods 大促加码，AirPods 5 支持主动降噪，官方定价 999 元，长续航 + 无线充电盒版定价 1149 元。 今日 PLUS 国补后低至 789 元 / &nbsp;917 元，此优惠限账号： 京东 Apple AirPods 5 搭配无线充电盒 增强续航 国补后 917 元 直达链接 京东 Apple AirPods 5 支持主动降噪 国补后 789 元 直达链接 AirPods 京东保价 7 天，一周内下单的 PLUS 会员都可保价哦： 点此保价 。 AirPods Pro 3 定价 1899 元，今日京东 PLUS 国补后 1265 元也是好价： 京东 A",
+   "published_at": 1797574502.0,
+   "published_bj": "2026-12-18 14:15"
+  },
+  {
+   "id": "d44506eb44d3cb33",
+   "source": "cnBeta",
+   "title": "一款2014年停产的智能灯开关 如今跑起了《毁灭战士》",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591330.htm",
+   "summary": "2014年，Wink公司推出售价300美元的Relay，将其定位为智能家居的触屏控制中心，设计上可直接安装在墙上替代普通电灯开关。十多年后，有人却让这款开关跑起了《毁灭战士》。由于没有外接手柄，游戏完全依靠用户点击设备4.3英寸触摸屏来操作。 阅读全文",
+   "published_at": 1797574482.0,
+   "published_bj": "2026-12-18 14:14"
+  },
+  {
+   "id": "5ace30de27e21d17",
+   "source": "cnBeta",
+   "title": "微软高管：AI 让软件工程师的工作一年内变得“面目全非”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591328.htm",
+   "summary": "微软 Copilot 业务负责人查尔斯·拉曼纳（Charles Lamanna）近日表示， 如果把一年前一名软件工程师的电脑和今天的摆在一起，两者“看起来毫无相似之处”，从屏幕上的应用到工程师一天的时间分配都完全不同。变化之大，以至于他的团队正在讨论这份工作是否需要一个新的名称。 阅读全文",
+   "published_at": 1797574359.0,
+   "published_bj": "2026-12-18 14:12"
+  },
+  {
+   "id": "fbebdd5c73dcf64f",
+   "source": "IT之家",
+   "title": "Origin Code 扩展产品范围，风扇、液冷先 CES 2027 一步登场",
+   "url": "https://www.ithome.com/1/043/994.htm",
+   "summary": "IT之家 12 月 18 日消息，内存模组制造商 Origin Code 当地时间今日宣布， 该品牌将把产品线扩展至散热风扇、处理器一体式液冷散热器 。这些新品将在 CES 2027 正式展出，并于同月发售。 散热风扇方面，Origin Code 带来了 Vector 120。这一型号 采用 30mm 铝制扇框搭配 LCP（液晶聚合物）扇叶 ，内部采用 3 相 9 槽 12 极电机，配备密封式双套筒混合液压轴承，全方位强化可靠性与耐用性；此外其支持磁吸触点串接。 Vector 120 叶框间隙仅有 0.5mm，最大转速 3050 RPM，最大风量 107 CFM，最大静压 8.5 mmAq，最",
+   "published_at": 1797574192.0,
+   "published_bj": "2026-12-18 14:09"
+  },
+  {
+   "id": "5fe550b3e5718a4b",
+   "source": "cnBeta",
+   "title": "血糖监测手环走红健康人群 科学家担忧据此“控糖”反而吃得更不健康",
+   "url": "https://www.cnbeta.com.tw/articles/science/1591326.htm",
+   "summary": "随着越来越多没有糖尿病的人开始使用连续血糖监测仪（CGM），营养专家开始质疑：这些读数是否真的能可靠地指导健康饮食。对许多想吃得更加健康的人来说，最困难的部分之一，是判断自己做出的改变是否真的有效。比如，你把平时的早餐换成别的食物，发现血糖比前一天升得更少，很容易就此认为自己做了一个更健康的选择。但即便你两天早上吃的是完全相同的早餐，血糖升幅也可能不一样。 阅读全文",
+   "published_at": 1797574126.0,
+   "published_bj": "2026-12-18 14:08"
+  },
+  {
+   "id": "d6108c8e2f276fe6",
+   "source": "IT之家",
+   "title": "摩根大通 CEO 戴蒙：力争明年年中前做好应对量子计算的准备",
+   "url": "https://www.ithome.com/1/043/993.htm",
+   "summary": "IT之家 12 月 18 日消息，AI 正给保护消费者信息的加密技术带来越来越大的威胁。据路透社今天（18 日）下午报道，两名知情人士透露，摩根大通 CEO 杰米 · 戴蒙近日告诉多家银行的 CEO，摩根大通正全力争取 在明年年中前做好应对量子计算的准备 。 12 月，美国国家安全局（NSA）和美国多家科技企业组成的联盟发出紧急警告，银行更换加密技术的压力随之增大。网上银行、即时通信应用和软件更新所依赖的加密技术，许多都沿用了数十年。 量子计算尚处于起步阶段，AI 模型的进步加速了其发展进程。外界担心，传统计算机至今无法破解的经典加密算法， 可能会更早被量子计算机攻克 。 两名知情人士透露，戴",
+   "published_at": 1797574124.0,
+   "published_bj": "2026-12-18 14:08"
+  },
+  {
+   "id": "60f8fdfa3a576e07",
+   "source": "cnBeta",
+   "title": "微小分子改造让mRNA癌症疫苗更精准 动物实验显示可延缓乳腺肿瘤生长",
+   "url": "https://www.cnbeta.com.tw/articles/science/1591324.htm",
+   "summary": "日本九州大学的研究团队近日开发出一种新方法，能让实验性mRNA癌症疫苗更有效地瞄准关键免疫细胞。研究人员在携带mRNA的脂质纳米颗粒上添加了一种合成糖，并在小鼠身上测试了这种新配方。结果显示，当小鼠随后被植入三阴性乳腺癌细胞时，接种新疫苗的小鼠肿瘤生长更慢、存活时间更长，表现优于接受对照配方的小鼠。相关研究已发表在《Advanced Science》期刊上。 阅读全文",
+   "published_at": 1797573975.0,
+   "published_bj": "2026-12-18 14:06"
+  },
+  {
+   "id": "6e2b7822983c5f92",
+   "source": "cnBeta",
+   "title": "科学家将超导温度推至户外可体验的范围",
+   "url": "https://www.cnbeta.com.tw/articles/science/1591322.htm",
+   "summary": "马克斯·普朗克物质结构与动力学研究所团队报告称，他们在一种金属化合物中观察到了超导迹象，而出现这一现象的温度已接近水的冰点。对于通常只在接近绝对零度时才会出现的超导现象而言，这已经算是相当“温暖”的条件。这项发现为“富氢材料家族能够在日常温度下实现零电阻导电”的说法增添了实验证据。 阅读全文",
+   "published_at": 1797573847.0,
+   "published_bj": "2026-12-18 14:04"
+  },
+  {
+   "id": "0d403783b339474c",
+   "source": "cnBeta",
+   "title": "机器人“人造肌肉”实现自我感知 精细动作能力迈上新台阶",
+   "url": "https://www.cnbeta.com.tw/articles/science/1591320.htm",
+   "summary": "长期以来，机器人虽然能完成跳舞、奔跑等动作，却始终难以像人类一样精准控制力量的大小和持续时间。如今，美国宾夕法尼亚大学的研究团队开发出一种能够感知并调节自身收缩程度的人造肌肉，让机器人有望完成更细腻、更协调的动作。这项成果已发表在《先进功能材料》期刊上。 阅读全文",
+   "published_at": 1797573578.0,
+   "published_bj": "2026-12-18 13:59"
+  },
+  {
+   "id": "bb5752ea11c3e500",
+   "source": "cnBeta",
+   "title": "三星Galaxy S27全系再获认证 四款机型将亮相",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591318.htm",
+   "summary": "三星Galaxy S27系列在12月初通过美国FCC认证后，如今又迎来了新一轮认证进展。一位爆料人士在社交平台X上分享了全部四款机型在印度尼西亚TKDN的认证信息，以及Ultra机型在新加坡IMDA的认证记录。 阅读全文",
+   "published_at": 1797573491.0,
+   "published_bj": "2026-12-18 13:58"
+  },
+  {
+   "id": "29bee70aaf0ecea3",
+   "source": "IT之家",
+   "title": "《仁王 3》追加 DLC 第二弹“天草大乱”上线，完整版明年 1 月 28 日发售",
+   "url": "https://www.ithome.com/1/043/991.htm",
+   "summary": "IT之家 12 月 18 日消息，黑暗动作 RPG《仁王 3》昨日上线了以日本“岛原-天草之乱”为历史原型的追加 DLC 第二弹“天草大乱”。 该作包含本体和两部 DLC 的完整版将于 2027 年 1 月 28 日发售 。 在“天草大乱”中，主角竹千代穿越时空 来到一揆军、炼金术师、妖怪、幕府军激战的 1638 年岛原 ，结识一揆军领袖天草四郎、幕府军领袖立花宗茂等角色，一步步踏入岛原的深渊。 这一 DLC 中所有武器类型均追加全新武技，还有大量变化武技、忍术、阴阳术、使役符。此外，该 DLC 还包括规模宏大的终局挑战“修罗战场”，玩家将逐层挑战强敌。",
+   "published_at": 1797573327.0,
+   "published_bj": "2026-12-18 13:55"
+  },
+  {
+   "id": "81bc3b5b4e2e7eb7",
+   "source": "cnBeta",
+   "title": "三星Galaxy S27 Pro尺寸与屏幕规格曝光 定位介于S27与S27+之间",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591316.htm",
+   "summary": "三星下一代 Galaxy S27 系列的产品布局正逐渐清晰。对于喜爱小尺寸直板 Galaxy S 手机、又希望获得更强配置的用户来说，Galaxy S27 Pro 或许正是他们期待已久的答案。不过，正如外界此前所传，Pro 机型的屏幕尺寸将大于标准版，整体定位介于 Galaxy S27 和 Galaxy S27+ 之间。 阅读全文",
+   "published_at": 1797573276.0,
+   "published_bj": "2026-12-18 13:54"
+  },
+  {
+   "id": "6689c6aeda632564",
+   "source": "Solidot",
+   "title": "男子从电竞酒店盗窃逾 70 根内存条",
+   "url": "https://www.solidot.org/story?sid=86200",
+   "summary": "湖北宜城警方破获了一起盗窃电竞酒店电脑内存条案件。因为 AI 热导致内存短缺，目前市场上内存价格几乎称得上天价。报道称，宜城市公安局龙头派出所接到辖区某电竞酒店负责人报警，称店内多台电脑内存条被盗。接警后，民警立即赶赴现场核查。通过调取酒店后台记录，民警发现自 10 月 18 日起，这家电竞酒店多台电脑陆续出现异常。嫌疑人作案手段隐蔽，每次只拆下一根内存条，电脑仍能正常开机使用，导致其盗窃行为长期未被察觉。直至后台发出异常预警，电竞酒店才发现共有 44 台电脑的内存条被盗。办案民警随即梳理线索，发现一名男子多次在酒店开房入住，形迹可疑。经进一步追踪比对，民警迅速锁定嫌疑人信息。警方果断出击，将",
+   "published_at": 1797573263.0,
+   "published_bj": "2026-12-18 13:54"
+  },
+  {
+   "id": "804b6c3a5a97cd0a",
+   "source": "cnBeta",
+   "title": "Booking.com 警告第三方数据泄露 用户个人信息或受影响",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591314.htm",
+   "summary": "在线旅行预订平台 Booking.com 近日披露一起数据泄露事件，事件涉及一家第三方身份验证服务提供商，可能导致部分客户的个人信息被泄露。Booking.com 表示，其自身系统和平台并未受到此次事件影响，目前仍然安全。 阅读全文",
+   "published_at": 1797573179.0,
+   "published_bj": "2026-12-18 13:52"
+  },
+  {
    "id": "c1cf22f35c0e780b",
    "source": "cnBeta",
    "title": "ChatGPT Dots登陆Apple Watch 并支持多款iPhone原生应用",
@@ -47,6 +191,24 @@
    "summary": "今年9月，OpenAI推出了Dots，这是一种全新的常驻式AI智能体，旨在全天候为用户工作。本月早些时候，OpenAI将Dots扩展至全球ChatGPT Plus订阅用户，使其个人AI智能体的入门价格从每月200美元降至20美元。今天，OpenAI宣布对Dots进行多项改进，尤其针对苹果生态用户。 阅读全文",
    "published_at": 1797573128.0,
    "published_bj": "2026-12-18 13:52"
+  },
+  {
+   "id": "e8e51c5ffb93f0fa",
+   "source": "IT之家",
+   "title": "“软件工程师”要成历史了？微软 Copilot AI 负责人称内部正酝酿新职称",
+   "url": "https://www.ithome.com/1/043/990.htm",
+   "summary": "IT之家 12 月 18 日消息，科技媒体 Windows Latest 今天（12 月 18 日）发布博文，报道称微软 Copilot 负责人查尔斯 · 拉曼纳（Charles Lamanna）表示， AI 已彻底改变了软件工程师的工作方式，微软内部正在讨论为该职业起一个新名字。 IT之家附上相关视频如下： 作客 Morning Brew 的《Brew Markets》节目时，拉曼纳称如果把一年前和如今的工程师电脑放在一起对比，所用应用、工作流程和时间分配都截然不同。在效率方面，他称团队在现有产品的功能开发和故障排查上，生产力提升了 3 至 5 倍。 拉曼纳指出在微软团队内部，AI 提升的生",
+   "published_at": 1797573030.0,
+   "published_bj": "2026-12-18 13:50"
+  },
+  {
+   "id": "41cfccc875611093",
+   "source": "IT之家",
+   "title": "上周还宣称“将租用 CES 史上最大展位”：消息称追觅突发退出 CES 2027，主办方被迫紧急重排",
+   "url": "https://www.ithome.com/1/043/989.htm",
+   "summary": "IT之家 12 月 18 日消息，据外媒 The Verge 报道，追觅（Dreame）原计划参加 2027 年国际消费电子展（CES 2027），并曾表示将租用 CES 历史上规模最大的展位。不过， 该公司近日却突然宣布调整参展计划，确认退出本届展会。值得注意的是，追觅上周还曾对外宣传将参加 CES 2027 。 追觅的临时退出似乎已经影响到 CES 的展位安排。该公司原计划在美国拉斯维加斯会议中心中央展厅（Central Hall）占据一处大型展位， 目前主办方美国消费技术协会（CTA）不得不紧急调整展厅布局 。多家参展企业的中央展厅展位编号据称已经发生变化，还有消息人士证实，部分企业正被",
+   "published_at": 1797572835.0,
+   "published_bj": "2026-12-18 13:47"
   },
   {
    "id": "8f8bab8af9c11188",
@@ -128,6 +290,15 @@
    "summary": "据苹果最新发布的支持文档，苹果调整中国大陆账号的换区规则。当账号从其他区转入中国大陆时，需要关联 + 86 号码并接收验证码。成功转入后必须等待 90 天才能再次申请更改区域。 阅读全文",
    "published_at": 1797571998.0,
    "published_bj": "2026-12-18 13:33"
+  },
+  {
+   "id": "d2b3274189973316",
+   "source": "Hacker News",
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "url": "https://github.com/web-casa/divemakeup",
+   "summary": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 13 # Comments: 1",
+   "published_at": 1797571804.0,
+   "published_bj": "2026-12-18 13:30"
   },
   {
    "id": "e1cd5de520855259",
