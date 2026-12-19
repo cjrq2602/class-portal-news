@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "generated_at": 1797712223.591669,
- "count": 290,
+ "generated_at": 1797722980.496656,
+ "count": 293,
  "items": [
   {
    "id": "4af78c8677cda194",
@@ -238,6 +238,15 @@
    "published_bj": "2026-12-19 22:10"
   },
   {
+   "id": "50cfd3c7aa2cf6e8",
+   "source": "Hacker News",
+   "title": "What code looks like when you're blind",
+   "url": "https://quin.fyi/posts/what-code-looks-like.html",
+   "summary": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 136 # Comments: 17",
+   "published_at": 1797689405.0,
+   "published_bj": "2026-12-19 22:10"
+  },
+  {
    "id": "271c9ae74b7bb0dc",
    "source": "cnBeta",
    "title": "微软调整休眠策略:Windows 11 笔记本电量充足时更常瞬间唤醒 电量低时更早休眠",
@@ -406,6 +415,15 @@
    "url": "https://www.ithome.com/1/044/601.htm",
    "summary": "IT之家 12 月 19 日消息，网易《逆水寒》手游今日官宣， 4.2.3 版本将上线双人动作的文字定制功能 。打下几个字，玩家就能为自己和搭子量身定制动作。 打开【动作】→【自定义】→【双人动作】，输入动作描述，智能生成后预览、保存，就能邀请身边的玩家一起演绎。 比如单膝跪地求婚、两人碰头、跳舞，都可以由玩家的创意实现。 此外，完成双人互动和学习任务， 还能解锁【道具】【声音】能力 ，搜到自带道具、音效的趣味双人动作。 还有些双人动作，玩家需要打开声音，才能听出其中的妙处。比如勾选【 搜索包含声音 】，搜一搜“打雷”。雷声响起的瞬间，两人十分默契地同时一跃而起，落地时双双伸出手，紧紧抱住各自",
    "published_at": 1797684470.0,
+   "published_bj": "2026-12-19 20:47"
+  },
+  {
+   "id": "bd84ab9494a08997",
+   "source": "Hacker News",
+   "title": "Pwning the Wii: Contentbomb",
+   "url": "https://layle.me/posts/contentbomb/",
+   "summary": "See also https://layle.me/posts/contentbomb-update/ Comments URL: https://news.ycombinator.com/item?id=50964485 Points: 36 # Comments: 2",
+   "published_at": 1797684433.0,
    "published_bj": "2026-12-19 20:47"
   },
   {
@@ -1487,6 +1505,15 @@
    "summary": "IT之家 12 月 19 日消息，腾讯 WorkBuddy 今天（19 日）宣布，内置模型正式接入阿里的 Qwen4-Max。该模型是最新一代千问大模型，拥有 2.4 万亿参数，具备原生视觉能力，支持百万 token 上下文窗口。 据悉，因资源紧张，当前订阅用户优先调用， 未来有资源会逐步面向所有用户开放 。 IT之家获悉，WorkBuddy 已接入的模型包括不限于 DeepSeek-V4.1-Flash、MiniMax-M4、GLM-5.4、GLM-5.3、Kimi-K3.1-Pro 等。 根据介绍，基于模型架构和训练方案的创新，Qwen4-Max 模型效率更高，在智能体和编程等关键能力项上",
    "published_at": 1797653188.0,
    "published_bj": "2026-12-19 12:06"
+  },
+  {
+   "id": "804fe678d9848e81",
+   "source": "Hacker News",
+   "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+   "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+   "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 124 # Comments: 60",
+   "published_at": 1797652115.0,
+   "published_bj": "2026-12-19 11:48"
   },
   {
    "id": "6459ada4ec65fc9e",

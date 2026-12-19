@@ -1,8 +1,143 @@
 {
  "date": "2026-12-20",
- "generated_at": 1797712223.5896263,
- "count": 24,
+ "generated_at": 1797722980.4949114,
+ "count": 41,
  "items": [
+  {
+   "id": "189f74ada492fdca",
+   "source": "IT之家",
+   "title": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
+   "url": "https://www.ithome.com/1/044/643.htm",
+   "summary": "IT之家 12 月 20 日消息，在 AI 技术突飞猛进、展现出巨大潜力的同时，越来越多的人发出警告，称这些系统可能在不久的将来迅速脱离人类的控制。如今，谷歌旗下 AI 实验室 DeepMind 的一名核心成员也加入了呼吁放缓 AI 研发步伐的行列。 尼尔 · 南达（Neel Nanda）此前是 DeepMind 可解释性研究团队的成员，该团队主要研究 AI 模型的“思维”机制，目标之一是在 AI 的异常行为酿成严重后果之前及时发现问题。如今，南达已辞去职务，希望借此唤起外界对 AI 技术日益加剧的风险的关注。 南达当地时间 12 月 18 日在《卫报》撰文称：“AI 发展得太快了。我认为，可",
+   "published_at": 1797722646.0,
+   "published_bj": "2026-12-20 07:24"
+  },
+  {
+   "id": "44cbd979b082aba2",
+   "source": "IT之家",
+   "title": "智能家居厂商 Shelly 云端服务遭黑客攻击，平台用户账号数据库遭泄露",
+   "url": "https://www.ithome.com/1/044/642.htm",
+   "summary": "IT之家 12 月 20 日消息，智能家居厂商 Shelly 发布公告，称其云端服务 Shelly Cloud 遭遇网络攻击，攻击者可能获取了用户电子邮箱地址以及 Shelly 设备的 IP 地址。 ▲ Shelly 的摄像头产品 综合 Shelly 安全通报，一名身份不明的攻击者于 2026 年 12 月 17 日侵入了公司部分 IT 基础设施，相关设施用于运行 Shelly Cloud 云服务。公司在发现攻击后，于当天及时阻断了未经授权的访问。不过，在此之前， 攻击者已经获得了 Shelly Cloud 账户数据库备份的访问权限 。 此次事件导致 Shelly Cloud 云服务、Shel",
+   "published_at": 1797722541.0,
+   "published_bj": "2026-12-20 07:22"
+  },
+  {
+   "id": "4cd7de2653437885",
+   "source": "IT之家",
+   "title": "魅族 5G 新设备入网：万志强确认为魅族小方块，Powered by FlymeAIOS",
+   "url": "https://www.ithome.com/1/044/641.htm",
+   "summary": "IT之家 12 月 20 日消息，魅族新设备近日完成入网， 相关页面显示其支持 5G 。前星纪魅族中国区 CMO 万志强回应称， 新机为魅族小方块，5G Powered by FlymeAIOS，快量产了 。 参考IT之家此前报道， 在 9 月 2 日的腾讯 WorkBuddy 生态发布会上，魅族 AI 小方块概念机亮相 。据介绍，魅族 AI 小方块概念机搭载基于原生 AI 的 Flyme AIOS，通过深度融合智能交互与 WorkBuddy 云端 AI 工作台核心能力，带来全新 AI 协同办公体验。 另外， 魅族在今年 1 月的 2026 魅友新春会中 公布了魅族 22 Next“AI 小方",
+   "published_at": 1797722506.0,
+   "published_bj": "2026-12-20 07:21"
+  },
+  {
+   "id": "395680dbf7f5d9db",
+   "source": "IT之家",
+   "title": "买断版也逃不过：微软停用 Office 2016 在线视频插入功能",
+   "url": "https://www.ithome.com/1/044/640.htm",
+   "summary": "IT之家 12 月 20 日消息，尽管微软目前主推 Microsoft 365 办公套件，但仍有不少旧版 Office 在使用中，其中就包括将于本月底结束支持的 Office Online Server（OOS）。如今，微软又宣布将停用 Office 2016 的一项功能，此举可能会促使部分用户考虑升级。 此次被砍掉的是买断版 Office 2016 中 Word 2016 和 PowerPoint 2016 的在线视频插入功能。 如果放在几年前，这一做法恐怕会引发不小的争议。毕竟，用户一次性付费购买的是拥有“永久授权”、功能相对固定的 Office 版本。不过，考虑到微软早在 2025 年 ",
+   "published_at": 1797722144.0,
+   "published_bj": "2026-12-20 07:15"
+  },
+  {
+   "id": "aac31e92259ec989",
+   "source": "IT之家",
+   "title": "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾",
+   "url": "https://www.ithome.com/1/044/639.htm",
+   "summary": "IT之家 12 月 20 日消息，据外媒 NPR 报道，美国联邦航空管理局（FAA）一名空中交通管制员 Michael Rejent 近期通过举报人渠道，向美国国会公开批评航空管理局强推的 SMART 人工智能系统效能不佳。 根据披露文件，Michael Rejent 称 SMART 系统给出的建议经常与当地资深专业人员的判断相矛盾，导致一线空管人员难以判断应该采纳哪种方案，并增加了工作中的困惑。 Rejent 的律师在披露文件中表示，Rejent 并不否认 SMART 系统可能具有一定价值，但他认为， FAA 以仓促的方式部署该系统，导致一线空管人员面临更多困惑和额外工作，反而增加了航空出行",
+   "published_at": 1797721864.0,
+   "published_bj": "2026-12-20 07:11"
+  },
+  {
+   "id": "3d6650ca4baf4d9a",
+   "source": "IT之家",
+   "title": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
+   "url": "https://www.ithome.com/1/044/638.htm",
+   "summary": "IT之家 12 月 20 日消息，当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。该应用采用一个拥有 200 亿参数的模型，据该公司介绍，其知识截止日期为 1999 年 12 月 31 日。按设计，它对 21 世纪发生的事情应该一无所知。 据IT之家了解，ChatY2K 的底层模型名为 Relic-Y2K-20B-Chat，隶属于该公司全新推出的 Relic 系列。General Reasoning 表示，将通过 GR API 提供这款系列中规模最小的模型，同时在 Hugging Face 上开放模型",
+   "published_at": 1797721625.0,
+   "published_bj": "2026-12-20 07:07"
+  },
+  {
+   "id": "8caeb19f9434b95b",
+   "source": "IT之家",
+   "title": "大神用 Rust 从零编写 Linux 平台第三方战网客户端 OpenBattlenet：支持《魔兽世界》自动登录、还能语音聊天",
+   "url": "https://www.ithome.com/1/044/637.htm",
+   "summary": "IT之家 12 月 20 日消息，GE-Proton 和 Nobara Linux 开发者 Thomas Crider 现已推出开源项目 OpenBattlenet（openbnet），这是一款专为 Linux 系统打造的原生暴雪战网第三方客户端，旨在替换暴雪官方 Battle.net 桌面启动器，让 Linux 用户无需运行 Windows 版客户端即可下载、安装和更新暴雪游戏。 据介绍，OpenBattlenet 完全使用 Rust 语言从零编写，能够直接与暴雪的内容分发基础设施通信，支持下载、安装及更新游戏。不过，游戏本身仍然需要通过 umu-launcher 和 Proton 运行，以",
+   "published_at": 1797721244.0,
+   "published_bj": "2026-12-20 07:00"
+  },
+  {
+   "id": "ddfb2e1f31201745",
+   "source": "IT之家",
+   "title": "为躲避《GTA 6》更新断网一个月，PS5 玩家突然收到“游戏将在 15 分钟后到期”提示",
+   "url": "https://www.ithome.com/1/044/636.htm",
+   "summary": "IT之家 12 月 20 日消息，支持实体版游戏的玩家一直认为，消费者对数字版游戏的所有权是有条件的。如今，距离《GTA 6》PS5 版发售已过去一个月，围绕 PlayStation 商店数字版游戏授权机制的争议再度浮现。一名 Reddit 用户为了避免游戏自动更新，一直让主机处于离线状态，却突然收到警告，提示自己可能很快就无法继续游玩这款游戏。 Reddit 用户 Pizzapplepine 当地时间 12 月 19 日发帖称，在安装《GTA 6》首日补丁后，便断开了 PS5 的网络连接。近日，他突然收到一条系统提示，称“此游戏或应用将在 15 分钟后到期”。 这名玩家随后将主机重新联网，完",
+   "published_at": 1797720841.0,
+   "published_bj": "2026-12-20 06:54"
+  },
+  {
+   "id": "89d53cca469ae576",
+   "source": "IT之家",
+   "title": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
+   "url": "https://www.ithome.com/1/044/635.htm",
+   "summary": "IT之家 12 月 20 日消息，苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：Siri 智能体建模”（Machine Learning Research Engineer, Siri Agent Modeling）。 苹果在招聘介绍中表示， 入职人员将参与定义 AI 模型如何理解用户请求、进行推理并完成任务，为全球数十亿用户提供服务 。相关工作不仅涉及训练能够执行任务的大语言模型，还需要进一步优化模型的运行速度和效率，使其能够直接在设备本地运行。 从招聘描述来看，这似乎是一项面向未来的技术研发项目，并非苹果目前已经公开推",
+   "published_at": 1797720550.0,
+   "published_bj": "2026-12-20 06:49"
+  },
+  {
+   "id": "a2bbb0f4928d4822",
+   "source": "Hacker News",
+   "title": "Don't Pay Claude API Rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 126 # Comments: 42",
+   "published_at": 1797720427.0,
+   "published_bj": "2026-12-20 06:47"
+  },
+  {
+   "id": "d96c1a295d15015f",
+   "source": "Hacker News",
+   "title": "SSHush – a policy-aware SSH agent",
+   "url": "https://sshu.sh/",
+   "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 9 # Comments: 0",
+   "published_at": 1797719277.0,
+   "published_bj": "2026-12-20 06:27"
+  },
+  {
+   "id": "f3b1766ff56cf104",
+   "source": "TechCrunch",
+   "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+   "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+   "summary": "NYC passed a separate ban on December 12.",
+   "published_at": 1797715602.0,
+   "published_bj": "2026-12-20 05:26"
+  },
+  {
+   "id": "f22afaeb290fc81b",
+   "source": "Hacker News",
+   "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+   "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+   "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 16 # Comments: 1",
+   "published_at": 1797713385.0,
+   "published_bj": "2026-12-20 04:49"
+  },
+  {
+   "id": "ff122d59d8718feb",
+   "source": "cnBeta",
+   "title": "FAA吹哨人称AI系统仓促上线令空管员“困惑又沮丧”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591600.htm",
+   "summary": "美国联邦航空管理局（FAA）的一名空中交通管制员表示，一款名为SMART系统的人工智能工具被“仓促整合”进工作流程，已让他的同事们感到“困惑和沮丧”。 阅读全文",
+   "published_at": 1797713069.0,
+   "published_bj": "2026-12-20 04:44"
+  },
+  {
+   "id": "72ec7f6c8becce1f",
+   "source": "TechCrunch",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "published_at": 1797713008.0,
+   "published_bj": "2026-12-20 04:43"
+  },
   {
    "id": "0895d214a0459d47",
    "source": "TechCrunch",
@@ -11,6 +146,15 @@
    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
    "published_at": 1797710757.0,
    "published_bj": "2026-12-20 04:05"
+  },
+  {
+   "id": "d68b82ee39d45ae0",
+   "source": "Hacker News",
+   "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+   "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+   "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 49 # Comments: 0",
+   "published_at": 1797710521.0,
+   "published_bj": "2026-12-20 04:02"
   },
   {
    "id": "960576e0be172166",
@@ -146,6 +290,15 @@
    "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
    "published_at": 1797700998.0,
    "published_bj": "2026-12-20 01:23"
+  },
+  {
+   "id": "68380be4365e0c53",
+   "source": "Hacker News",
+   "title": "Precision Clock XL",
+   "url": "https://mitxela.com/projects/precision_clock_xl",
+   "summary": "Article URL: https://mitxela.com/projects/precision_clock_xl Comments URL: https://news.ycombinator.com/item?id=50967415 Points: 36 # Comments: 0",
+   "published_at": 1797700526.0,
+   "published_bj": "2026-12-20 01:15"
   },
   {
    "id": "8fd6148a4a183aba",
