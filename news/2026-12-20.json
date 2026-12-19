@@ -1,8 +1,107 @@
 {
  "date": "2026-12-20",
- "generated_at": 1797701315.2150972,
- "count": 6,
+ "generated_at": 1797709075.7259715,
+ "count": 20,
  "items": [
+  {
+   "id": "ee40c94882f803ca",
+   "source": "Hacker News",
+   "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+   "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+   "summary": "Article URL: https://www.youtube.com/watch?v=WBFmvjLVSio Comments URL: https://news.ycombinator.com/item?id=50968618 Points: 10 # Comments: 0",
+   "published_at": 1797706356.0,
+   "published_bj": "2026-12-20 02:52"
+  },
+  {
+   "id": "36af40c531c56c82",
+   "source": "Hacker News",
+   "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific t",
+   "published_at": 1797704970.0,
+   "published_bj": "2026-12-20 02:29"
+  },
+  {
+   "id": "85f7195ca21607d6",
+   "source": "cnBeta",
+   "title": "Anthropic推出类Rust语言Rattle 把形式化验证嵌入构建流程",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591598.htm",
+   "summary": "Anthropic 发布了名为 Rattle 的编程语言。这门语言的语法类似 Rust，并把形式化验证直接纳入构建流程。它可能改变工程团队审查和合并 AI 生成代码的方式。 阅读全文",
+   "published_at": 1797704685.0,
+   "published_bj": "2026-12-20 02:24"
+  },
+  {
+   "id": "e2bbbc278631835c",
+   "source": "cnBeta",
+   "title": "惠普公布2027年笔记本阵容：Nova Lake版EliteBook X三月上市 AMD版ZBook二月先行",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591596.htm",
+   "summary": "在CES 2027开幕前夕，惠普公布了面向2027年的“智能体PC”产品组合。新品包括搭载英特尔酷睿Ultra 4系列处理器的EliteBook X，以及搭载AMD锐龙AI 500系列芯片的ZBook和EliteBook X。惠普本月早些时候已宣布过这一阵容，此次进一步披露了具体规格。 阅读全文",
+   "published_at": 1797704637.0,
+   "published_bj": "2026-12-20 02:23"
+  },
+  {
+   "id": "7e61f0baa76f059e",
+   "source": "Hacker News",
+   "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+   "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+   "summary": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege Comments URL: https://news.ycombinator.com/item?id=50968279 Points: 40 # Comments: 11",
+   "published_at": 1797704610.0,
+   "published_bj": "2026-12-20 02:23"
+  },
+  {
+   "id": "80c9625541a7c24b",
+   "source": "Hacker News",
+   "title": "Capitalism and Inefficient Consumption",
+   "url": "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html",
+   "summary": "Article URL: https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html Comments URL: https://news.ycombinator.com/item?id=50968231 Points: 45 # Comments: 18",
+   "published_at": 1797704364.0,
+   "published_bj": "2026-12-20 02:19"
+  },
+  {
+   "id": "5d69913be59f4633",
+   "source": "TechCrunch",
+   "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+   "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+   "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+   "published_at": 1797703200.0,
+   "published_bj": "2026-12-20 02:00"
+  },
+  {
+   "id": "2be83ddf6a6f057f",
+   "source": "Hacker News",
+   "title": "Brilliant Computer Chip Diné Weaving",
+   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+   "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 42 # Comments: 10",
+   "published_at": 1797703086.0,
+   "published_bj": "2026-12-20 01:58"
+  },
+  {
+   "id": "a5214260652c5703",
+   "source": "Hacker News",
+   "title": "Are we over Electron yet?",
+   "url": "https://areweoverelectronyet.com/",
+   "summary": "Article URL: https://areweoverelectronyet.com/ Comments URL: https://news.ycombinator.com/item?id=50967898 Points: 52 # Comments: 23",
+   "published_at": 1797702721.0,
+   "published_bj": "2026-12-20 01:52"
+  },
+  {
+   "id": "86c9ccaed2dbee72",
+   "source": "Hacker News",
+   "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+   "summary": "Article URL: https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50967791 Points: 77 # Comments: 11",
+   "published_at": 1797702109.0,
+   "published_bj": "2026-12-20 01:41"
+  },
+  {
+   "id": "276a824432a1bf06",
+   "source": "Hacker News",
+   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+   "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+   "summary": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 26 # Comments: 1",
+   "published_at": 1797702093.0,
+   "published_bj": "2026-12-20 01:41"
+  },
   {
    "id": "204639dcafc92ffe",
    "source": "TechCrunch",
@@ -11,6 +110,33 @@
    "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
    "published_at": 1797700998.0,
    "published_bj": "2026-12-20 01:23"
+  },
+  {
+   "id": "8fd6148a4a183aba",
+   "source": "Solidot",
+   "title": "中国开始允许大学师生合规访问 Google 等网站",
+   "url": "https://www.solidot.org/story?sid=86213",
+   "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。这项服务由中国教育部建设管理的“中国教育和科研计算机网”（CERNET）推出，需要师生连接校园网、完成实名认证、下载专用浏览器并通过导航页面，才能正常使用。CERNET 介绍：“服务覆盖学术检索、开源软件、技术社区、人工智能模型等多种科研场景，基本能够满足高校师生大部分常见国际学术科研资源的访问需求。",
+   "published_at": 1797700186.0,
+   "published_bj": "2026-12-20 01:09"
+  },
+  {
+   "id": "ba66d479ef4c5976",
+   "source": "Solidot",
+   "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+   "url": "https://www.solidot.org/story?sid=86212",
+   "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生活问题。她的人生开始每况愈下。Gemini 将 Kimora 抱怨的每一个人都描绘成恶人，导致她选择自我孤立，转而与 Gemini 进行更频繁的互动；这种互动又进一步加深了她的孤立感，进而促使她更依赖 Gemini。这种恶性循环在提升Google AI 资产价值的同时，却彻底毁了 Kimora 的生",
+   "published_at": 1797699762.0,
+   "published_bj": "2026-12-20 01:02"
+  },
+  {
+   "id": "32d543982b358ad2",
+   "source": "Hacker News",
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "summary": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner Comments URL: https://news.ycombinator.com/item?id=50967147 Points: 62 # Comments: 17",
+   "published_at": 1797699496.0,
+   "published_bj": "2026-12-20 00:58"
   },
   {
    "id": "12fd2590588d88a8",

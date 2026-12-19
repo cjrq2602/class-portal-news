@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-19",
+ "window": {
+  "start_ts": 1797609600.0,
+  "end_ts": 1797696000.0
+ },
+ "generated_at": 1797709077.1947632,
+ "generator": "action",
+ "news_count": 290,
+ "keywords": [
+  "ai",
+  "尊界",
+  "anthropic",
+  "发布",
+  "openai",
+  "游戏",
+  "微软",
+  "汽车",
+  "v800",
+  "模型"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 19 日消息，联想百应 AI 主机 D50 已上架京东开启预约，售价显示为 2999 元",
+   "keyword": "ai",
+   "news_ids": [
+    "b09f2bec7de4a2d5"
+   ],
+   "refs": [
+    {
+     "id": "b09f2bec7de4a2d5",
+     "title": "联想百应 AI 主机 D50 发布：AMD R5 3500U、16+500GB 存储，2999 元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/610.htm",
+     "published_at": 1797690118.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 19 日消息，当地时间 18 日，微软宣布，加快为旗下关键产品和服务 部署安全性更高的后量子加密技术 ",
+   "keyword": "ai",
+   "news_ids": [
+    "4a5631d7532df205"
+   ],
+   "refs": [
+    {
+     "id": "4a5631d7532df205",
+     "title": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/372.htm",
+     "published_at": 1797639878.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 19 日消息，Anthropic 于当地时间 12 月 17 日在 GitHub 上开源了一项名为 Rattle 的编程语言",
+   "keyword": "ai",
+   "news_ids": [
+    "000285620986cfbb"
+   ],
+   "refs": [
+    {
+     "id": "000285620986cfbb",
+     "title": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/616.htm",
+     "published_at": 1797691823.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】12月19日，据《纽约时报》科技播客《Hard Fork》最新一期节目报道，该报科技记者科里·温伯格（Cory Weinberg）表示 ，202",
+   "keyword": "ai",
+   "news_ids": [
+    "02d38a2a8a47b8f5"
+   ],
+   "refs": [
+    {
+     "id": "02d38a2a8a47b8f5",
+     "title": "纽约时报记者：中国开源模型“救活”了硅谷大批AI创业公司",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591548.htm",
+     "published_at": 1797668727.0
+    }
+   ]
+  },
+  {
+   "text": "【尊界】12月19日下午消息，工业和信息化部、中央网信办、市场监管总局联合调查组今日发布关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报",
+   "keyword": "尊界",
+   "news_ids": [
+    "ffa9b96e3ab74a98"
+   ],
+   "refs": [
+    {
+     "id": "ffa9b96e3ab74a98",
+     "title": "尊界V800刹车踏板支架断裂调查结果发布后 懂车帝测试负责人发声：“唉”",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591504.htm",
+     "published_at": 1797665857.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Wall Street projects trillion-dollar revenues for Anthropic, even as the",
+   "keyword": "ai",
+   "news_ids": [
+    "3dfa055c770e91dd"
+   ],
+   "refs": [
+    {
+     "id": "3dfa055c770e91dd",
+     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "published_at": 1797626906.0
+    }
+   ]
+  },
+  {
+   "text": "【尊界】12月19日上午消息，尊界于今日启动召回计划，为车主更换优化后的制动踏板总成，并向车主发放补偿方案：赠送20000App积分作为代步补偿、制动系",
+   "keyword": "尊界",
+   "news_ids": [
+    "a5932540bc43c7a5"
+   ],
+   "refs": [
+    {
+     "id": "a5932540bc43c7a5",
+     "title": "尊界汽车发布召回补偿方案：赠送20000App积分、制动系统终身质保、2年整车零部件包修期延长",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591500.htm",
+     "published_at": 1797665613.0
+    }
+   ]
+  },
+  {
+   "text": "【anthropic】Article URL: https://www",
+   "keyword": "anthropic",
+   "news_ids": [
+    "20cd9247ac45b957"
+   ],
+   "refs": [
+    {
+     "id": "20cd9247ac45b957",
+     "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+     "source": "Hacker News",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+     "published_at": 1797687562.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】Windows 11 现在会先查看笔记本剩余电量，再决定是否让设备进入休眠",
+   "keyword": "发布",
+   "news_ids": [
+    "271c9ae74b7bb0dc"
+   ],
+   "refs": [
+    {
+     "id": "271c9ae74b7bb0dc",
+     "title": "微软调整休眠策略:Windows 11 笔记本电量充足时更常瞬间唤醒 电量低时更早休眠",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591586.htm",
+     "published_at": 1797689359.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://mike",
+   "keyword": "",
+   "news_ids": [
+    "b69969b6a18d1d50"
+   ],
+   "refs": [
+    {
+     "id": "b69969b6a18d1d50",
+     "title": "Semantic Versioning Is Dead",
+     "source": "Hacker News",
+     "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+     "published_at": 1797695614.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 19 日消息，据科乐美数码娱乐 12 月 17 日公告，旗下日本在线商城“科乐美 Style”于 12 月 16 日遭第三方",
+   "keyword": "",
+   "news_ids": [
+    "c8649886b72e67d1"
+   ],
+   "refs": [
+    {
+     "id": "c8649886b72e67d1",
+     "title": "科乐美 Style 商城遭未授权访问：最多约 224 万条注册信息或外泄，可追溯至 2003 年",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/631.htm",
+     "published_at": 1797694418.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 19 日消息，特斯拉 CEO 马斯克今日发文称，二手特斯拉的价格正在快速上涨",
+   "keyword": "",
+   "news_ids": [
+    "ff649dc5bc7494b4"
+   ],
+   "refs": [
+    {
+     "id": "ff649dc5bc7494b4",
+     "title": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/629.htm",
+     "published_at": 1797693579.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 19 日消息，华为鸿蒙 Meet WITH HarmonyOS 圈层开发者年度论坛于今日（12 月 19 日）在湖北武汉举行",
+   "keyword": "",
+   "news_ids": [
+    "0c38f28d2b5d96cb"
+   ],
+   "refs": [
+    {
+     "id": "0c38f28d2b5d96cb",
+     "title": "华为鸿蒙 HarmonyOS 再度颁奖，IT之家大魔导上台",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/613.htm",
+     "published_at": 1797690944.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 19 日消息，据电竞数据统计机构 Esports Charts 公布的数据，2026 年《反恐精英 2》以 3,380.94",
+   "keyword": "",
+   "news_ids": [
+    "770fac23914119a0"
+   ],
+   "refs": [
+    {
+     "id": "770fac23914119a0",
+     "title": "2026 年电竞赛事奖金榜公布：《CS2》第一、《王者荣耀》第二、《英雄联盟》PC 第三",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/612.htm",
+     "published_at": 1797690813.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 19 日消息，12 月 18 日，2027 年全国能源工作会议在北京召开",
+   "keyword": "",
+   "news_ids": [
+    "e07b1dd9b2b0a954"
+   ],
+   "refs": [
+    {
+     "id": "e07b1dd9b2b0a954",
+     "title": "国家能源局：全年用电量预计达 10.8 万亿千瓦时再创新高，煤电发电量占比历史性降至 50% 以下",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/611.htm",
+     "published_at": 1797690315.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-19 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 290 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、模型 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 19 日消息，联想百应 AI 主机 D50 已上架京东开启预约，另有 64 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "b09f2bec7de4a2d5"
+    ],
+    "refs": [
+     {
+      "id": "b09f2bec7de4a2d5",
+      "title": "联想百应 AI 主机 D50 发布：AMD R5 3500U、16+500GB 存储，2999 元",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/610.htm",
+      "published_at": 1797690118.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "技术",
+    "text": "与此同时「技术」。IT之家 12 月 19 日消息，当地时间 18 日，微软宣布，另有 42 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "4a5631d7532df205"
+    ],
+    "refs": [
+     {
+      "id": "4a5631d7532df205",
+      "title": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/372.htm",
+      "published_at": 1797639878.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "模型",
+    "text": "另一个值得注意的方向是「模型」。IT之家 12 月 19 日消息，Anthropic 于当地时间 12 月 17 日在 GitHub 上开源了一项名为 Rattle 的编程语言（仓库地址为 anthropics…，另有 26 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "000285620986cfbb"
+    ],
+    "refs": [
+     {
+      "id": "000285620986cfbb",
+      "title": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/616.htm",
+      "published_at": 1797691823.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "公司",
+    "text": "相比之下「公司」。12月19日，据《纽约时报》科技播客《Hard Fork》最新一期节目报道，该报科技记者科里·温伯格（Cory Weinberg）表示 ，2026年最令他意外的事情之一，另有 14 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "02d38a2a8a47b8f5"
+    ],
+    "refs": [
+     {
+      "id": "02d38a2a8a47b8f5",
+      "title": "纽约时报记者：中国开源模型“救活”了硅谷大批AI创业公司",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591548.htm",
+      "published_at": 1797668727.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "AR",
+      "desc": "增强现实，把虚拟图像叠加到真实世界画面上"
+     },
+     {
+      "term": "VR",
+      "desc": "虚拟现实，戴上头显进入一个全虚拟的画面"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "Robotaxi",
+      "desc": "无人驾驶出租车，车里没有司机，靠自动驾驶系统接单运营"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 696
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-19 00:00",
+  "end": "2026-12-20 00:00"
+ }
+}
