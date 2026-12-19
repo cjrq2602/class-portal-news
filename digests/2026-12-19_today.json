@@ -1,0 +1,370 @@
+{
+ "type": "today",
+ "date": "2026-12-19",
+ "window": {
+  "start_ts": 1797609600.0,
+  "end_ts": 1797642000.0
+ },
+ "generated_at": 1797659815.6046808,
+ "generator": "action",
+ "news_count": 79,
+ "keywords": [
+  "ai",
+  "anthropic",
+  "on",
+  "openai",
+  "s27",
+  "and",
+  "of",
+  "to",
+  "三星",
+  "发布"
+ ],
+ "points": [
+  {
+   "text": "【ai】Wall Street projects trillion-dollar revenues for Anthropic, even as the",
+   "keyword": "ai",
+   "news_ids": [
+    "3dfa055c770e91dd"
+   ],
+   "refs": [
+    {
+     "id": "3dfa055c770e91dd",
+     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "published_at": 1797626906.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】The digital rights group also introduced a free browser extension that r",
+   "keyword": "ai",
+   "news_ids": [
+    "3d7403f509e85190"
+   ],
+   "refs": [
+    {
+     "id": "3d7403f509e85190",
+     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+     "published_at": 1797632384.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 19 日消息，当地时间 18 日，微软宣布，加快为旗下关键产品和服务 部署安全性更高的后量子加密技术 ",
+   "keyword": "ai",
+   "news_ids": [
+    "4a5631d7532df205"
+   ],
+   "refs": [
+    {
+     "id": "4a5631d7532df205",
+     "title": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/372.htm",
+     "published_at": 1797639878.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】本周，Google在与美国联邦贸易委员会达成的10亿美元和解协议中表示，将允许学校在不影响使用Google搜索的前提下关闭AI功能",
+   "keyword": "ai",
+   "news_ids": [
+    "5145ef3272251c22"
+   ],
+   "refs": [
+    {
+     "id": "5145ef3272251c22",
+     "title": "EFF呼吁Google允许所有用户关闭搜索中的AI功能 并推出可移除AI模式的浏览器扩展",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591482.htm",
+     "published_at": 1797636192.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 19 日消息，AI 公司 Anthropic 股价本周五股价收盘上涨 12%，市值首次突破 2 万亿美元 （IT之家注：现汇",
+   "keyword": "ai",
+   "news_ids": [
+    "88e45690df453676"
+   ],
+   "refs": [
+    {
+     "id": "88e45690df453676",
+     "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/349.htm",
+     "published_at": 1797633822.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】If everyone is using AI, and it's assumed that pretty much every labs ar",
+   "keyword": "ai",
+   "news_ids": [
+    "143ce9bf332ae650"
+   ],
+   "refs": [
+    {
+     "id": "143ce9bf332ae650",
+     "title": "Ask HN: What is the point of LICENCE in the AI age?",
+     "source": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50954030",
+     "published_at": 1797613172.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 19 日消息，据外媒 BleepingComputer 报道，波兰两家大型能源企业 Orlen 和 Tauron 近日先后遭",
+   "keyword": "",
+   "news_ids": [
+    "eab7f381b3b86772"
+   ],
+   "refs": [
+    {
+     "id": "eab7f381b3b86772",
+     "title": "加油站刷卡瘫痪、客户数据面临泄露：波兰两大能源巨头先后遭遇网络攻击，政府启动危机应对机制",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/373.htm",
+     "published_at": 1797640136.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 19 日消息，Valve 本周为 Steam 客户端推送更新，主要重点改进了离线模式功能",
+   "keyword": "",
+   "news_ids": [
+    "f7e1575723cef8c2"
+   ],
+   "refs": [
+    {
+     "id": "f7e1575723cef8c2",
+     "title": "Valve 优化 Steam 客户端，无需连接互联网也可以切换至 Steam 离线模式",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/364.htm",
+     "published_at": 1797638376.0
+    }
+   ]
+  },
+  {
+   "text": "Luigi Mangione因枪杀联合健康保险首席执行官Brian Thompson被判处35年监禁",
+   "keyword": "",
+   "news_ids": [
+    "2af33b6f54860d8b"
+   ],
+   "refs": [
+    {
+     "id": "2af33b6f54860d8b",
+     "title": "历时两年法律博弈 Luigi Mangione枪杀联合健康保险CEO获刑35年",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591486.htm",
+     "published_at": 1797636444.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 19 日消息，据外媒 Tom’s Hardware 报道，Valve 开发者 Timur Kristóf 近日再次为已有 1",
+   "keyword": "",
+   "news_ids": [
+    "3a39f23b267f49bd"
+   ],
+   "refs": [
+    {
+     "id": "3a39f23b267f49bd",
+     "title": "Valve 开发者再为 AMD GCN 1.0 架构带来驱动更新，改善 HD 7000 / RX 200 系列显卡 Vulkan 支持能力",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/357.htm",
+     "published_at": 1797636094.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://immich",
+   "keyword": "",
+   "news_ids": [
+    "cc4ab49ce663a463"
+   ],
+   "refs": [
+    {
+     "id": "cc4ab49ce663a463",
+     "title": "Immich v4.0",
+     "source": "Hacker News",
+     "url": "https://immich.app/blog/v4.0.0-release",
+     "published_at": 1797630706.0
+    }
+   ]
+  },
+  {
+   "text": "https://huggingface",
+   "keyword": "",
+   "news_ids": [
+    "db4e7506b87e12b1"
+   ],
+   "refs": [
+    {
+     "id": "db4e7506b87e12b1",
+     "title": "Muse Glimmer 1.5",
+     "source": "Hacker News",
+     "url": "https://dev.meta.ai/models/muse-glimmer",
+     "published_at": 1797629094.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://knoxcall",
+   "keyword": "",
+   "news_ids": [
+    "8219e34365604fc9"
+   ],
+   "refs": [
+    {
+     "id": "8219e34365604fc9",
+     "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+     "source": "Hacker News",
+     "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+     "published_at": 1797627416.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://bongo",
+   "keyword": "",
+   "news_ids": [
+    "65795b6d60eb28e2"
+   ],
+   "refs": [
+    {
+     "id": "65795b6d60eb28e2",
+     "title": "Bongo Cat",
+     "source": "Hacker News",
+     "url": "https://bongo.cat/",
+     "published_at": 1797624409.0
+    }
+   ]
+  },
+  {
+   "text": "很多人很难想象，1996年市面上已经可以买到搭载Windows CE的手持设备，而且内存只有2MB",
+   "keyword": "",
+   "news_ids": [
+    "29bae67b75fd5519"
+   ],
+   "refs": [
+    {
+     "id": "29bae67b75fd5519",
+     "title": "三十年前Windows曾被装进口袋 2MB内存、两节AA电池可用数周",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591476.htm",
+     "published_at": 1797618988.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-19 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 79 条新闻，来自 4 家媒体。把标题放在一起看，讨论主要集中在 AI、手机、游戏 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "手机",
+    "text": "先看「手机」。IT之家 12 月 19 日消息，科技媒体 SammyGuru 昨日（12 月 18 日）发布博文，通过挖掘海关记录， 发现了三星 Galaxy S27 FE 手机的踪迹，另有 44 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "73559be9b3617feb"
+    ],
+    "refs": [
+     {
+      "id": "73559be9b3617feb",
+      "title": "三星加快步伐：旗舰 S27 系列手机尚未发布，“青春”版 S27 FE 已在路上",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/353.htm",
+      "published_at": 1797635347.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "与此同时「AI」。IT之家 12 月 19 日消息，当地时间 18 日，微软宣布，另有 6 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "4a5631d7532df205"
+    ],
+    "refs": [
+     {
+      "id": "4a5631d7532df205",
+      "title": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/372.htm",
+      "published_at": 1797639878.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "用户",
+    "text": "另一个值得注意的方向是「用户」。本周，Google在与美国联邦贸易委员会达成的10亿美元和解协议中表示，另有 3 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "5145ef3272251c22"
+    ],
+    "refs": [
+     {
+      "id": "5145ef3272251c22",
+      "title": "EFF呼吁Google允许所有用户关闭搜索中的AI功能 并推出可移除AI模式的浏览器扩展",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591482.htm",
+      "published_at": 1797636192.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "股价",
+    "text": "相比之下「股价」。IT之家 12 月 19 日消息，AI 公司 Anthropic 股价本周五股价收盘上涨 12%，市值首次突破 2 万亿美元 （IT之家注，另有 3 条消息指向同一话题。融资和估值只能说明市场情绪，能不能兑现，还要看下一两个季度的收入和留存。",
+    "news_ids": [
+     "88e45690df453676"
+    ],
+    "refs": [
+     {
+      "id": "88e45690df453676",
+      "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/349.htm",
+      "published_at": 1797633822.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "无人机",
+      "desc": "不需要机上飞行员、靠远程或自主控制的飞行器"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 手机 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 650
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-19 00:00",
+  "end": "2026-12-19 09:00"
+ }
+}
