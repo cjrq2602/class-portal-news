@@ -1,8 +1,35 @@
 {
  "date": "2026-12-20",
- "generated_at": 1797709075.7259715,
- "count": 20,
+ "generated_at": 1797712223.5896263,
+ "count": 24,
  "items": [
+  {
+   "id": "0895d214a0459d47",
+   "source": "TechCrunch",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "published_at": 1797710757.0,
+   "published_bj": "2026-12-20 04:05"
+  },
+  {
+   "id": "960576e0be172166",
+   "source": "Hacker News",
+   "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+   "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+   "summary": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 36 # Comments: 5",
+   "published_at": 1797708401.0,
+   "published_bj": "2026-12-20 03:26"
+  },
+  {
+   "id": "0ffc6b34fc918ec6",
+   "source": "Hacker News",
+   "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+   "url": "https://news.ycombinator.com/item?id=50968901",
+   "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a re",
+   "published_at": 1797707901.0,
+   "published_bj": "2026-12-20 03:18"
+  },
   {
    "id": "ee40c94882f803ca",
    "source": "Hacker News",
@@ -11,6 +38,15 @@
    "summary": "Article URL: https://www.youtube.com/watch?v=WBFmvjLVSio Comments URL: https://news.ycombinator.com/item?id=50968618 Points: 10 # Comments: 0",
    "published_at": 1797706356.0,
    "published_bj": "2026-12-20 02:52"
+  },
+  {
+   "id": "a438d9219ad0b9c0",
+   "source": "Hacker News",
+   "title": "It's Time to Declaude",
+   "url": "https://twitter.com/ylecun/status/2134295429923676256",
+   "summary": "Article URL: https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50968602 Points: 99 # Comments: 18",
+   "published_at": 1797706274.0,
+   "published_bj": "2026-12-20 02:51"
   },
   {
    "id": "36af40c531c56c82",
