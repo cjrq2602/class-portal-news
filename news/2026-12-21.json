@@ -1,8 +1,71 @@
 {
  "date": "2026-12-21",
- "generated_at": 1797796327.163314,
- "count": 21,
+ "generated_at": 1797806891.6437814,
+ "count": 29,
  "items": [
+  {
+   "id": "d6336a85f558a5b2",
+   "source": "TechCrunch",
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "summary": "\"If it replaces human creativity, then there's a problem.\"",
+   "published_at": 1797803322.0,
+   "published_bj": "2026-12-21 05:48"
+  },
+  {
+   "id": "8c6a39b4bc62b48b",
+   "source": "cnBeta",
+   "title": "Anthropic和OpenAI即将取代英伟达 成为AI投资风向标",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591712.htm",
+   "summary": "英伟达已不再像过去那样是人工智能（AI）市场人气的风向标。该公司股价需要上涨一倍才能重返历史高点，而新近上市的Anthropic以及即将加入的OpenAI和Nscale正准备主导AI交易。 阅读全文",
+   "published_at": 1797801290.0,
+   "published_bj": "2026-12-21 05:14"
+  },
+  {
+   "id": "a2226af99a671dc8",
+   "source": "cnBeta",
+   "title": "美国参议院一致通过新一轮芯片出口管制法案",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591710.htm",
+   "summary": "在英伟达首席执行官黄仁勋的丑闻使中国获取先进人工智能芯片的问题再度受到关注之际，美国参议院12月20日一致通过了新增的出口管制措施。 阅读全文",
+   "published_at": 1797801248.0,
+   "published_bj": "2026-12-21 05:14"
+  },
+  {
+   "id": "d29a576dcc27a10e",
+   "source": "TechCrunch",
+   "title": "US Senate passes new chip export controls",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "summary": "The House could take up the bill on Monday.",
+   "published_at": 1797800706.0,
+   "published_bj": "2026-12-21 05:05"
+  },
+  {
+   "id": "10f355e5dbdb10ff",
+   "source": "Hacker News",
+   "title": "An Unneccessary Number of Alphas",
+   "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+   "summary": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 11 # Comments: 0",
+   "published_at": 1797800656.0,
+   "published_bj": "2026-12-21 05:04"
+  },
+  {
+   "id": "5c5bc4014d46ee63",
+   "source": "Hacker News",
+   "title": "Iskierka – programming language for synthetic data generation",
+   "url": "https://github.com/wojfil/iskierka",
+   "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 25 # Comments: 0",
+   "published_at": 1797799991.0,
+   "published_bj": "2026-12-21 04:53"
+  },
+  {
+   "id": "5f59800dede5c2eb",
+   "source": "Hacker News",
+   "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 185 # Comments: 51",
+   "published_at": 1797796325.0,
+   "published_bj": "2026-12-21 03:52"
+  },
   {
    "id": "c833f77fc32e3c29",
    "source": "cnBeta",
@@ -38,6 +101,15 @@
    "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 30 # Comments: 1",
    "published_at": 1797790276.0,
    "published_bj": "2026-12-21 02:11"
+  },
+  {
+   "id": "aa08edd92584d25e",
+   "source": "Hacker News",
+   "title": "What models do when humanity disappears",
+   "url": "https://octopus-os.si/experiments/silent-earth/",
+   "summary": "Article URL: https://octopus-os.si/experiments/silent-earth/ Comments URL: https://news.ycombinator.com/item?id=50979732 Points: 41 # Comments: 15",
+   "published_at": 1797790171.0,
+   "published_bj": "2026-12-21 02:09"
   },
   {
    "id": "c4bf1a00f50130c9",
