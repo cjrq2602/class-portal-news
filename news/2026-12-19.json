@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "generated_at": 1797746192.3791566,
- "count": 295,
+ "generated_at": 1797756247.0140793,
+ "count": 297,
  "items": [
   {
    "id": "4af78c8677cda194",
@@ -2416,6 +2416,15 @@
    "published_bj": "2026-12-19 02:48"
   },
   {
+   "id": "a401ab8ecec3f70b",
+   "source": "Hacker News",
+   "title": "City Wikis could make the internet kinda fun again",
+   "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+   "summary": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again Comments URL: https://news.ycombinator.com/item?id=50955613 Points: 263 # Comments: 85",
+   "published_at": 1797619630.0,
+   "published_bj": "2026-12-19 02:47"
+  },
+  {
    "id": "65651db9a042f5bb",
    "source": "cnBeta",
    "title": "美国政府将Megaspeed印尼子公司列入贸易黑名单",
@@ -2432,6 +2441,15 @@
    "summary": "很多人很难想象，1996年市面上已经可以买到搭载Windows CE的手持设备，而且内存只有2MB。用户可以在这样的设备上使用Pocket Word等应用，回到办公室后再切换到需要8MB内存才能运行的Windows 95电脑上继续工作。换言之，当时一台桌面电脑的最低内存需求，是这台口袋设备的三倍多。 阅读全文",
    "published_at": 1797618988.0,
    "published_bj": "2026-12-19 02:36"
+  },
+  {
+   "id": "4212fbde1fb67b9c",
+   "source": "Hacker News",
+   "title": "Replicas halved p99 for my vector search; shards didn't",
+   "url": "https://philipychen.com/writing/replicate-vs-shard/",
+   "summary": "Article URL: https://philipychen.com/writing/replicate-vs-shard/ Comments URL: https://news.ycombinator.com/item?id=50955262 Points: 5 # Comments: 0",
+   "published_at": 1797618196.0,
+   "published_bj": "2026-12-19 02:23"
   },
   {
    "id": "c187355c77429c3d",
