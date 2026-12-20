@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "generated_at": 1797794659.379284,
- "count": 369,
+ "generated_at": 1797796327.17343,
+ "count": 370,
  "items": [
   {
    "id": "99bb7d5bbcef1f19",
@@ -92,6 +92,15 @@
    "summary": "IT之家 12 月 18 日消息，韩国单板计算机 (SBC) 厂商 Hardkernel 当地时间 17 日宣布推出新品 ODROID-R1。这一型号长宽 90×72 (mm)， 搭载了相对少见的瑞昱 RTD1501 应用处理器 。 IT之家了解到，RTD1501 集成 4 核 Arm Cortex-A78 CPU （默认 2GHz，超频 2.3GHz），Arm Mali-G310 V5 GPU，媒体引擎支持 AV1 / H.264 / H.265 / VP9 的 4K 解码、H.264 / H.265 的 4K 编码，支持 32bit LPDDR 内存。 该单板计算机提供 2 个 USB-A",
    "published_at": 1797605609.0,
    "published_bj": "2026-12-18 22:53"
+  },
+  {
+   "id": "db8c2fcd6deda7bf",
+   "source": "Hacker News",
+   "title": "Mistral 5 Architecture Notes",
+   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 139 # Comments: 6",
+   "published_at": 1797605484.0,
+   "published_bj": "2026-12-18 22:51"
   },
   {
    "id": "7c7222659819139e",

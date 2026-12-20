@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-20",
+ "window": {
+  "start_ts": 1797696000.0,
+  "end_ts": 1797782400.0
+ },
+ "generated_at": 1797796328.8971581,
+ "generator": "action",
+ "news_count": 253,
+ "keywords": [
+  "ai",
+  "推出",
+  "游戏",
+  "支持",
+  "智能",
+  "anthropic",
+  "claude",
+  "元",
+  "能体",
+  "发布"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 20 日消息，外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，发现三星正在测试一项",
+   "keyword": "ai",
+   "news_ids": [
+    "b5d17e27dd5c2adc"
+   ],
+   "refs": [
+    {
+     "id": "b5d17e27dd5c2adc",
+     "title": "代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/673.htm",
+     "published_at": 1797731357.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 20 日消息，当地时间周五，Anthropic 股价大涨 12.78%，收于 155.07 美元 （IT之家注：现汇率约合 ",
+   "keyword": "ai",
+   "news_ids": [
+    "02c5abaee63954ca"
+   ],
+   "refs": [
+    {
+     "id": "02c5abaee63954ca",
+     "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/706.htm",
+     "published_at": 1797743438.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 20 日消息，据外媒 The Information 报道，Anthropic 在当地时间周五进一步限制了旗下 AI 助手 ",
+   "keyword": "ai",
+   "news_ids": [
+    "506a6be650ece26d"
+   ],
+   "refs": [
+    {
+     "id": "506a6be650ece26d",
+     "title": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/645.htm",
+     "published_at": 1797722905.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 20 日消息，美国互联网券商 Robinhood 本周（12 月 17 日）宣布在 Muse、ChatGPT 和 Grok ",
+   "keyword": "ai",
+   "news_ids": [
+    "e673680f2f947236"
+   ],
+   "refs": [
+    {
+     "id": "e673680f2f947236",
+     "title": "美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/716.htm",
+     "published_at": 1797749392.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 12 月 20 日消息，由 Alliance Arts 与 WHO YOU 共同开发的独立游戏《酒鬼女神的酒诡》全球累计销量已突破 3",
+   "keyword": "游戏",
+   "news_ids": [
+    "fbc02e7cf4ee3db9"
+   ],
+   "refs": [
+    {
+     "id": "fbc02e7cf4ee3db9",
+     "title": "独立游戏《酒鬼女神的酒诡》销量突破 300 万，开发者称没有发布付费 DLC 的计划",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/840.htm",
+     "published_at": 1797780186.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 20 日消息，12 月 18 日，比亚迪仰望汽车官方微博宣布，仰望 U8L 鼎藏版、鼎世版 2026 款、鼎世版 2025 ",
+   "keyword": "ai",
+   "news_ids": [
+    "bdd93d22b7cb8bc1"
+   ],
+   "refs": [
+    {
+     "id": "bdd93d22b7cb8bc1",
+     "title": "比亚迪仰望 U8L 推送 OTA 升级：AI 智能体「迪迪虾」上线，新增哨兵风险分析等功能",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/780.htm",
+     "published_at": 1797758397.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】据美国科技媒体TechCrunch当地时间12月19日报道， Anthropic宣布限制旗下Claude模型参与大模型预训练研究的决定，在海外开",
+   "keyword": "ai",
+   "news_ids": [
+    "f903ceaac628b3e2"
+   ],
+   "refs": [
+    {
+     "id": "f903ceaac628b3e2",
+     "title": "Anthropic限制Claude研究遭开发者反对 中国开源模型成海外AI研发重要基座",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591636.htm",
+     "published_at": 1797754207.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Anthropic said, \"We expect this approach to be unpopular",
+   "keyword": "ai",
+   "news_ids": [
+    "0895d214a0459d47"
+   ],
+   "refs": [
+    {
+     "id": "0895d214a0459d47",
+     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "published_at": 1797710757.0
+    }
+   ]
+  },
+  {
+   "text": "【智能】IT之家 12 月 20 日消息，当地时间 12 月 18 日，据路透社报道，印度国家儿童权益保护委员会发布一份指导方针草案，提出针对儿童社交媒",
+   "keyword": "智能",
+   "news_ids": [
+    "0ad71aaa8a321706"
+   ],
+   "refs": [
+    {
+     "id": "0ad71aaa8a321706",
+     "title": "印度拟规范未成年人使用社交媒体，要求平台关闭推荐算法",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/825.htm",
+     "published_at": 1797772535.0
+    }
+   ]
+  },
+  {
+   "text": "Use lists instead of long paragraphs",
+   "keyword": "",
+   "news_ids": [
+    "3c782726c0e13b7d"
+   ],
+   "refs": [
+    {
+     "id": "3c782726c0e13b7d",
+     "title": "Ask HN: What are your predictions for 2027?",
+     "source": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50977627",
+     "published_at": 1797779161.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 20 日消息，工信部 12 月 16 日公布减免车辆购置税的新能源汽车车型目录（第三十八批），其中出现了新款小米 SU7 U",
+   "keyword": "",
+   "news_ids": [
+    "a352480f0283ccb6"
+   ],
+   "refs": [
+    {
+     "id": "a352480f0283ccb6",
+     "title": "新款小米 SU7 Ultra 动力信息曝光：最大续航 630km，综合功率 1138kW",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/838.htm",
+     "published_at": 1797778971.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://github",
+   "keyword": "",
+   "news_ids": [
+    "62bf526647f0e6f1"
+   ],
+   "refs": [
+    {
+     "id": "62bf526647f0e6f1",
+     "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+     "source": "Hacker News",
+     "url": "https://github.com/hitxueliang/cancel-without-pain",
+     "published_at": 1797777615.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 20 日消息，知名键盘厂商 Keychron 近日表示，在 2026 年 12 月 5 日至 12 月 9 日期间，其官网的",
+   "keyword": "",
+   "news_ids": [
+    "88905675504b0ace"
+   ],
+   "refs": [
+    {
+     "id": "88905675504b0ace",
+     "title": "知名键盘制造商 Keychron 官网下载链接遭篡改，官方紧急提醒卸载",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/834.htm",
+     "published_at": 1797776619.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 20 日消息，据路透社 12 月 20 日报道，印度航空公司向警方报案，指控部分现任及前任员工盗窃德里机场工程仓库的安全关键",
+   "keyword": "",
+   "news_ids": [
+    "da255456e4bf7c24"
+   ],
+   "refs": [
+    {
+     "id": "da255456e4bf7c24",
+     "title": "印度航空指控员工、经销商“组团”盗卖飞机零部件，损失约 2,500 万卢比",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/833.htm",
+     "published_at": 1797775689.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 20 日消息，据第一财经报道，在 2026 NIO DAY 后的媒体沟通会上，蔚来创始人、董事长、CEO 李斌表示， 芯片（",
+   "keyword": "",
+   "news_ids": [
+    "c6be4e260e820bd2"
+   ],
+   "refs": [
+    {
+     "id": "c6be4e260e820bd2",
+     "title": "蔚来李斌：芯片涨了好几倍，还得感谢人家愿意供货",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/829.htm",
+     "published_at": 1797773668.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-20 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 253 条新闻，来自 6 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、开发 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 20 日消息，外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，另有 78 条消息指向同一话题。消费电子的看点不在参数堆叠，而在这些参数能不能变成日常可感知的体验差异。",
+    "news_ids": [
+     "b5d17e27dd5c2adc"
+    ],
+    "refs": [
+     {
+      "id": "b5d17e27dd5c2adc",
+      "title": "代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/673.htm",
+      "published_at": 1797731357.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "研究",
+    "text": "与此同时「研究」。IT之家 12 月 20 日消息，当地时间周五，Anthropic 股价大涨 12.78%，收于 155.07 美元 （IT之家注：现汇率约合 1,041 元人民币），另有 40 条消息指向同一话题。这类交易背后通常是行业在提前整合，中小玩家的选择空间会被进一步压缩。",
+    "news_ids": [
+     "02c5abaee63954ca"
+    ],
+    "refs": [
+     {
+      "id": "02c5abaee63954ca",
+      "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/706.htm",
+      "published_at": 1797743438.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "大模型",
+    "text": "另一个值得注意的方向是「大模型」。IT之家 12 月 20 日消息，据外媒 The Information 报道，Anthropic 在当地时间周五进一步限制了旗下 AI 助手 Claude 帮助用户研究如何训练自…，另有 16 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "506a6be650ece26d"
+    ],
+    "refs": [
+     {
+      "id": "506a6be650ece26d",
+      "title": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/645.htm",
+      "published_at": 1797722905.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "推出",
+    "text": "相比之下「推出」。IT之家 12 月 20 日消息，美国互联网券商 Robinhood 本周（12 月 17 日）宣布在 Muse，另有 12 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "e673680f2f947236"
+    ],
+    "refs": [
+     {
+      "id": "e673680f2f947236",
+      "title": "美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/716.htm",
+      "published_at": 1797749392.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     },
+     {
+      "term": "新能源",
+      "desc": "相对煤炭石油而言的清洁能源，常见的是光伏、风电和储能"
+     },
+     {
+      "term": "大模型",
+      "desc": "参数量巨大的神经网络，靠海量文本训练出语言理解与生成能力"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 721
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-20 00:00",
+  "end": "2026-12-21 00:00"
+ }
+}
