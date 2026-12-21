@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-21",
+ "window": {
+  "start_ts": 1797782400.0,
+  "end_ts": 1797868800.0
+ },
+ "generated_at": 1797893602.6105623,
+ "generator": "action",
+ "news_count": 350,
+ "keywords": [
+  "ai",
+  "游戏",
+  "推出",
+  "开发",
+  "发布",
+  "模型",
+  "anthropic",
+  "openai",
+  "手机",
+  "支持"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 21 日消息，据 OpenAI 官网 12 月 21 日发布的公告，该公司推出名为 Voyager 的全新定向合作计划，面向",
+   "keyword": "ai",
+   "news_ids": [
+    "e74884a654dc655d"
+   ],
+   "refs": [
+    {
+     "id": "e74884a654dc655d",
+     "title": "OpenAI 推出 Voyager 项目：向少数企业开放前沿 AI 能力，首款模型 GPT-Ada 覆盖芯片设计、机器人等方向",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/045/391.htm",
+     "published_at": 1797861628.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Article URL: https://www",
+   "keyword": "ai",
+   "news_ids": [
+    "9a191f988c494b55"
+   ],
+   "refs": [
+    {
+     "id": "9a191f988c494b55",
+     "title": "Anthropic to block Claude from being used to pretrain new AI models",
+     "source": "Hacker News",
+     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+     "published_at": 1797816652.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】少数 AI 公司高管正日益决定谁能接触最高层级的前沿智能，以及要付出什么价格",
+   "keyword": "ai",
+   "news_ids": [
+    "e068facac2cca92f"
+   ],
+   "refs": [
+    {
+     "id": "e068facac2cca92f",
+     "title": "OpenAI与Anthropic向合作伙伴兜售尚未发布的前沿AI模型 部分交易达数亿美元",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591862.htm",
+     "published_at": 1797863311.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】12月21日，Counterpoint发布2026年第三季度全球大语言模型市场观察",
+   "keyword": "发布",
+   "news_ids": [
+    "1a0d814906343c9f"
+   ],
+   "refs": [
+    {
+     "id": "1a0d814906343c9f",
+     "title": "中国大模型Q3营收翻近4倍 全球份额升至4.6% DeepSeek暴增14.5倍",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591844.htm",
+     "published_at": 1797855381.0
+    }
+   ]
+  },
+  {
+   "text": "【开发】IT之家 12 月 21 日消息，据 Android Authority 当地时间 12 月 20 日报道，OpenAI 正在为三星 Galax",
+   "keyword": "开发",
+   "news_ids": [
+    "df5ede8ace3d6d69"
+   ],
+   "refs": [
+    {
+     "id": "df5ede8ace3d6d69",
+     "title": "曝 OpenAI 为三星 Galaxy 手机开发 Hey ChatGPT 语音唤醒功能，将与多款原生应用深度整合",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/045/036.htm",
+     "published_at": 1797835491.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 12 月 21 日消息，华硕 (ASUS) 玩家国度 (ROG) 今日发布新品前瞻，为即将在 CES 2027 上发布的新一代幻 (Z",
+   "keyword": "游戏",
+   "news_ids": [
+    "a9d25f0109fecbe9"
+   ],
+   "refs": [
+    {
+     "id": "a9d25f0109fecbe9",
+     "title": "华硕 ROG 预热新款幻 (Zephyrus) 游戏本，CES 2027 发布",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/045/395.htm",
+     "published_at": 1797862610.0
+    }
+   ]
+  },
+  {
+   "text": "【开发】让应用离数据更近：Snowflake App Runtime 开发指南 ｜ 技术趋势",
+   "keyword": "开发",
+   "news_ids": [
+    "0e49ef8a47596b4a"
+   ],
+   "refs": [
+    {
+     "id": "0e49ef8a47596b4a",
+     "title": "让应用离数据更近：Snowflake App Runtime 开发指南 ｜ 技术趋势",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/KeHcskhk0cjhYBCSwTyz?utm_source=rss&utm_medium=article",
+     "published_at": 1797854960.0
+    }
+   ]
+  },
+  {
+   "text": "【推出】IT之家 12 月 21 日消息，零锐创新 (XERON) 近日启动了其机箱新品 C Lab 的销售",
+   "keyword": "推出",
+   "news_ids": [
+    "5608d761d27d11ab"
+   ],
+   "refs": [
+    {
+     "id": "5608d761d27d11ab",
+     "title": "零锐创新 XERON 半铝机箱 C Lab 上市：半开放式悬浮包裹设计，1599 元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/045/364.htm",
+     "published_at": 1797855782.0
+    }
+   ]
+  },
+  {
+   "text": "【支持】IT之家 12 月 21 日消息，据科技媒体 Windows Central 今日爆料，微软 XBOX 精英手柄 3 的外观渲染图已经曝光",
+   "keyword": "支持",
+   "news_ids": [
+    "42f1319608e13244"
+   ],
+   "refs": [
+    {
+     "id": "42f1319608e13244",
+     "title": "微软 XBOX 精英手柄 3 曝光：支持自由更换前面板、换用霍尔摇杆",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/045/295.htm",
+     "published_at": 1797850399.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://research",
+   "keyword": "",
+   "news_ids": [
+    "bb50359d1b53ee74"
+   ],
+   "refs": [
+    {
+     "id": "bb50359d1b53ee74",
+     "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+     "source": "Hacker News",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "published_at": 1797868202.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 21 日消息，代码发掘者 pdfu 今日在 X 平台发文称，苹果正在测试 iOS 系统的新版“照片”应用程序，让用户更轻松地",
+   "keyword": "",
+   "news_ids": [
+    "eadd537841d29900"
+   ],
+   "refs": [
+    {
+     "id": "eadd537841d29900",
+     "title": "曝苹果重新设计 iOS“照片”应用：新照片移至屏幕顶部、筛选操作大幅简化",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/045/411.htm",
+     "published_at": 1797866638.0
+    }
+   ]
+  },
+  {
+   "text": "美国动物保护组织善待动物组织（PETA）要求北美防空司令部（NORAD）让圣诞老人追踪系统里拉雪橇的驯鹿退休，给圣诞老人换上电动雪橇",
+   "keyword": "",
+   "news_ids": [
+    "3470c364ef8f1dcd"
+   ],
+   "refs": [
+    {
+     "id": "3470c364ef8f1dcd",
+     "title": "美国动物保护组织PETA要求圣诞老人改用电动雪橇 不再让驯鹿拉车",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/funny/1591882.htm",
+     "published_at": 1797866015.0
+    }
+   ]
+  },
+  {
+   "text": "11 个 Teams 会话、1.1 万条消息！微软全球云故障暴露工程协作危机，紧急启动 Code Red",
+   "keyword": "",
+   "news_ids": [
+    "8bab8e0d4a77a061"
+   ],
+   "refs": [
+    {
+     "id": "8bab8e0d4a77a061",
+     "title": "11 个 Teams 会话、1.1 万条消息！微软全球云故障暴露工程协作危机，紧急启动 Code Red",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/pXFL55BWgN5GlGkTxCt1?utm_source=rss&utm_medium=article",
+     "published_at": 1797865200.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "ac0cf1ee70a0e2b1"
+   ],
+   "refs": [
+    {
+     "id": "ac0cf1ee70a0e2b1",
+     "title": "The Anti-Singularity",
+     "source": "Hacker News",
+     "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+     "published_at": 1797865005.0
+    }
+   ]
+  },
+  {
+   "text": "Some 43 U",
+   "keyword": "",
+   "news_ids": [
+    "71ad60e73921bd6f"
+   ],
+   "refs": [
+    {
+     "id": "71ad60e73921bd6f",
+     "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+     "published_at": 1797865000.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-21 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 350 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、开发 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 21 日消息，据 OpenAI 官网 12 月 21 日发布的公告，该公司推出名为 Voyager 的全新定向合作计划，另有 179 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "e74884a654dc655d"
+    ],
+    "refs": [
+     {
+      "id": "e74884a654dc655d",
+      "title": "OpenAI 推出 Voyager 项目：向少数企业开放前沿 AI 能力，首款模型 GPT-Ada 覆盖芯片设计、机器人等方向",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/045/391.htm",
+      "published_at": 1797861628.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "数据中心",
+    "text": "与此同时「数据中心」。IT之家 12 月 21 日消息，据美国《商业内幕》（Business Insider）12 月 21 日深度报道，在甲骨文从企业软件转向 AI 数据中心业务的过程中，另有 30 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "98080a5619ce293f"
+    ],
+    "refs": [
+     {
+      "id": "98080a5619ce293f",
+      "title": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/045/412.htm",
+      "published_at": 1797866879.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "发布",
+    "text": "另一个值得注意的方向是「发布」。少数 AI 公司高管正日益决定谁能接触最高层级的前沿智能，另有 3 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "e068facac2cca92f"
+    ],
+    "refs": [
+     {
+      "id": "e068facac2cca92f",
+      "title": "OpenAI与Anthropic向合作伙伴兜售尚未发布的前沿AI模型 部分交易达数亿美元",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591862.htm",
+      "published_at": 1797863311.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "大模型",
+    "text": "相比之下「大模型」。12月21日，Counterpoint发布2026年第三季度全球大语言模型市场观察…，另有 4 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "1a0d814906343c9f"
+    ],
+    "refs": [
+     {
+      "id": "1a0d814906343c9f",
+      "title": "中国大模型Q3营收翻近4倍 全球份额升至4.6% DeepSeek暴增14.5倍",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591844.htm",
+      "published_at": 1797855381.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "HBM",
+      "desc": "高带宽内存，把多层内存堆叠起来给 AI 芯片喂数据，缓解带宽瓶颈"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "XR",
+      "desc": "扩展现实，VR、AR、MR 的统称"
+     },
+     {
+      "term": "Transformer",
+      "desc": "2017 年提出的神经网络结构，是当今绝大多数大模型的基础"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 656
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-21 00:00",
+  "end": "2026-12-22 00:00"
+ }
+}

@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-21",
+ "window": {
+  "start_ts": 1797782400.0,
+  "end_ts": 1797868800.0
+ },
+ "generated_at": 1797893603.0501702,
+ "generator": "action",
+ "news_count": 169,
+ "keywords": [
+  "中国",
+  "ai",
+  "产业",
+  "全国",
+  "月",
+  "lpr",
+  "中方",
+  "安全",
+  "经济",
+  "发布"
+ ],
+ "points": [
+  {
+   "text": "【中国】中新社北京12月21日电 (记者 庞无忌)12月在迪拜举行的2026年海湾信息技术展(GITEX Global 2026)上，当一名当地参观者戴",
+   "keyword": "中国",
+   "news_ids": [
+    "831ca0c94017a9f1"
+   ],
+   "refs": [
+    {
+     "id": "831ca0c94017a9f1",
+     "title": "经济观察）一副49克AI眼镜背后：中国民营科技企业探索AI新入口",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752523.shtml",
+     "published_at": 1797857880.0
+    }
+   ]
+  },
+  {
+   "text": "【中国】中新社北京12月21日电 (记者 庞无忌)中国人民银行授权全国银行间同业拆借中心21日公布最新一期贷款市场报价利率(LPR)：1年期LPR为3%",
+   "keyword": "中国",
+   "news_ids": [
+    "1a1e868cd73f5b33"
+   ],
+   "refs": [
+    {
+     "id": "1a1e868cd73f5b33",
+     "title": "中国LPR年内未调整 专家称货币政策支持力度并未减弱",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752459.shtml",
+     "published_at": 1797851229.0
+    }
+   ]
+  },
+  {
+   "text": "【中国】据《日本时报》12月21日报道称，中国的绿色产业不仅对中国经济增长做出贡献，也帮助其他国家实现减碳",
+   "keyword": "中国",
+   "news_ids": [
+    "2db5b7b1034c5c89"
+   ],
+   "refs": [
+    {
+     "id": "2db5b7b1034c5c89",
+     "title": "全球媒体聚焦 | 外媒：绿色产业不仅拉动中国经济增长更帮助其他国家减碳",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752645.shtml",
+     "published_at": 1797864966.0
+    }
+   ]
+  },
+  {
+   "text": "【中国】中新网北京12月21日电 (记者 郭超凯)中国外交部发言人郭嘉昆21日主持例行记者会",
+   "keyword": "中国",
+   "news_ids": [
+    "83d80cdd98582dd0"
+   ],
+   "refs": [
+    {
+     "id": "83d80cdd98582dd0",
+     "title": "马来西亚国民阵线宣布不再支持现任团结政府 中方回应",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752382.shtml",
+     "published_at": 1797839735.0
+    }
+   ]
+  },
+  {
+   "text": "【市场】央视网消息：近期，我国北方多地的中小学生先后放了雪假",
+   "keyword": "市场",
+   "news_ids": [
+    "219f11798d57db47"
+   ],
+   "refs": [
+    {
+     "id": "219f11798d57db47",
+     "title": "错峰“雪假”催热多元周边消费 “冷冰雪”热力四射“滑”出红火大市场",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752650.shtml",
+     "published_at": 1797865889.0
+    }
+   ]
+  },
+  {
+   "text": "尺牍情深——习近平书信里的故事》第一集：《粮安天下》",
+   "keyword": "",
+   "news_ids": [
+    "4d2d8a7fa4d1eafa"
+   ],
+   "refs": [
+    {
+     "id": "4d2d8a7fa4d1eafa",
+     "title": "尺牍情深——习近平书信里的故事》第一集：《粮安天下》",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752589.shtml",
+     "published_at": 1797863130.0
+    }
+   ]
+  },
+  {
+   "text": "這張照片是為這個家庭拍攝的六張照片之一，顯示他們正準備慶祝即將到來的節日",
+   "keyword": "",
+   "news_ids": [
+    "2d6fee33931d891c"
+   ],
+   "refs": [
+    {
+     "id": "2d6fee33931d891c",
+     "title": "威廉王子一家發放拖曳聖誕樹應節照片",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/ck0jjp27wxlpo/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1797860140.0
+    }
+   ]
+  },
+  {
+   "text": "最近大家感觉冷吗？一场强寒潮+一场强冷空气+两场大范围雨雪冰冻，老天仿佛把几十集的冬日长剧浓缩进了过去这短短十来天里",
+   "keyword": "",
+   "news_ids": [
+    "d567d378014f7e1d"
+   ],
+   "refs": [
+    {
+     "id": "d567d378014f7e1d",
+     "title": "今冬第四场寒潮要来了，还会有大范围雨雪冰冻吗？",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752443.shtml",
+     "published_at": 1797851682.0
+    }
+   ]
+  },
+  {
+   "text": "聯合國世界衛生組織（WHO）確認中國報告三例發生在新疆烏魯木齊的中東呼吸綜合徵（MERS）確診病例，其中一人死亡",
+   "keyword": "",
+   "news_ids": [
+    "fee3b3c7a0caae36"
+   ],
+   "refs": [
+    {
+     "id": "fee3b3c7a0caae36",
+     "title": "新疆報告三例MERS 一人死亡 我們都知道甚麼",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1797849913.0
+    }
+   ]
+  },
+  {
+   "text": "包括東南大學、南京航空航天大學在內的大學在本月發佈通知，稱學校正式向全校師生開放「國際學術資源訪問通道」，允許學生合規訪問一系列白名單上的網站",
+   "keyword": "",
+   "news_ids": [
+    "ba1683953ef692be"
+   ],
+   "refs": [
+    {
+     "id": "ba1683953ef692be",
+     "title": "中國為大學建立「官方翻牆」通道 允許訪問谷歌等網站",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1797846796.0
+    }
+   ]
+  },
+  {
+   "text": "北方的冬天，羽绒服几乎是必备服装",
+   "keyword": "",
+   "news_ids": [
+    "c9e1884445905188"
+   ],
+   "refs": [
+    {
+     "id": "c9e1884445905188",
+     "title": "羽绒服有鸭绒服、鹅绒服，为什么没有“鸡绒服”？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752400.shtml",
+     "published_at": 1797841225.0
+    }
+   ]
+  },
+  {
+   "text": "致公党中央助力健康社区建设工作推进会在广州召开",
+   "keyword": "",
+   "news_ids": [
+    "00b62bcaba701806"
+   ],
+   "refs": [
+    {
+     "id": "00b62bcaba701806",
+     "title": "致公党中央助力健康社区建设工作推进会在广州召开",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752375.shtml",
+     "published_at": 1797840840.0
+    }
+   ]
+  },
+  {
+   "text": "央视网消息(新闻联播)：习近平总书记指出，要把海南自由贸易港打造成为引领我国新时代对外开放的重要门户",
+   "keyword": "",
+   "news_ids": [
+    "5482b8cfd10a1b08"
+   ],
+   "refs": [
+    {
+     "id": "5482b8cfd10a1b08",
+     "title": "新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752365.shtml",
+     "published_at": 1797839251.0
+    }
+   ]
+  },
+  {
+   "text": "專家告訴BBC，金正恩翻新住所的時間和方式「不尋常」",
+   "keyword": "",
+   "news_ids": [
+    "28e07aa2d4f83612"
+   ],
+   "refs": [
+    {
+     "id": "28e07aa2d4f83612",
+     "title": "朝鮮領導人金正恩翻新住所意味了什麼？",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1797837267.0
+    }
+   ]
+  },
+  {
+   "text": "图为贵州省从江县加榜乡达棒山风电场，风力发电机组矗立在山巅（无人机照片）",
+   "keyword": "",
+   "news_ids": [
+    "b5267555191566fd"
+   ],
+   "refs": [
+    {
+     "id": "b5267555191566fd",
+     "title": "贵州：雾凇裹群山 景美如画卷",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752313.shtml",
+     "published_at": 1797833024.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-21 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 169 条新闻，来自 3 家媒体。把标题放在一起看，讨论主要集中在 AI、安全 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。中新社北京12月21日电 (记者 庞无忌)12月在迪拜举行的2026年海湾信息技术展(GITEX Global 2026)上，另有 127 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "831ca0c94017a9f1"
+    ],
+    "refs": [
+     {
+      "id": "831ca0c94017a9f1",
+      "title": "经济观察）一副49克AI眼镜背后：中国民营科技企业探索AI新入口",
+      "source": "中新网要闻",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752523.shtml",
+      "published_at": 1797857880.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "政策",
+    "text": "与此同时「政策」。中新社北京12月21日电 (记者 庞无忌)中国人民银行授权全国银行间同业拆借中心21日公布最新一期贷款市场报价利率(LPR)：1年期LPR为3%，另有 6 条消息指向同一话题。监管的看点在于执行尺度：条款写得严不严是一回事，真正查不查是另一回事。",
+    "news_ids": [
+     "1a1e868cd73f5b33"
+    ],
+    "refs": [
+     {
+      "id": "1a1e868cd73f5b33",
+      "title": "中国LPR年内未调整 专家称货币政策支持力度并未减弱",
+      "source": "中新网要闻",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752459.shtml",
+      "published_at": 1797851229.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "产业",
+    "text": "另一个值得注意的方向是「产业」。据《日本时报》12月21日报道称，中国的绿色产业不仅对中国经济增长做出贡献，另有 4 条消息指向同一话题。融资和估值只能说明市场情绪，能不能兑现，还要看下一两个季度的收入和留存。",
+    "news_ids": [
+     "2db5b7b1034c5c89"
+    ],
+    "refs": [
+     {
+      "id": "2db5b7b1034c5c89",
+      "title": "全球媒体聚焦 | 外媒：绿色产业不仅拉动中国经济增长更帮助其他国家减碳",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752645.shtml",
+      "published_at": 1797864966.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "马来西亚国民阵线宣布不再支持现任",
+    "text": "相比之下「马来西亚国民阵线宣布不再支持现任」。中新网北京12月21日电 (记者 郭超凯)中国外交部发言人郭嘉昆21日主持例行记者会…，另有 3 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "83d80cdd98582dd0"
+    ],
+    "refs": [
+     {
+      "id": "83d80cdd98582dd0",
+      "title": "马来西亚国民阵线宣布不再支持现任团结政府 中方回应",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752382.shtml",
+      "published_at": 1797839735.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "中国式现代化",
+      "desc": "中国共产党领导的社会主义现代化，含五大特征"
+     },
+     {
+      "term": "新质生产力",
+      "desc": "以科技创新为主导、高科技高效能高质量的先进生产力"
+     },
+     {
+      "term": "高质量发展",
+      "desc": "从“有没有”转向“好不好”的发展要求，强调创新驱动与可持续性"
+     },
+     {
+      "term": "新能源",
+      "desc": "相对煤炭石油而言的清洁能源，常见的是光伏、风电和储能"
+     },
+     {
+      "term": "算力",
+      "desc": "计算能力，通常用 GPU 数量和浮点性能衡量，是训练大模型的门槛"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 安全 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 651
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-21 00:00",
+  "end": "2026-12-22 00:00"
+ }
+}

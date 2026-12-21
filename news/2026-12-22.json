@@ -1,8 +1,422 @@
 {
  "date": "2026-12-22",
- "generated_at": 1797876708.104402,
- "count": 21,
+ "generated_at": 1797893600.6378565,
+ "count": 69,
  "items": [
+  {
+   "id": "4649f9185334d94e",
+   "source": "IT之家",
+   "title": "微软晒 Win11 今年改进：8GB 内存 PC 多任务提速 40%、任务栏支持四边贴靠等",
+   "url": "https://www.ithome.com/1/045/425.htm",
+   "summary": "IT之家 12 月 22 日消息，微软昨天（12 月 21 日）发布博文，由 Windows + Devices 事业部执行副总裁 Pavan Davuluri 代表 Windows Insider 社区负责人团队，向全年参与预览测试、提交反馈的 Windows Insider 成员致谢，同时回顾 2026 年 Windows 11 的核心改进与社区联动成果。 Pavan 提到，2026 年 3 月他在西雅图首场 Insider 见面会前夜发布了关于 Windows 质量承诺的博文，Insider 用户坦诚提出意见、持续贡献反馈，推动团队达到更高标准。 他从全年的社区反馈中总结出三个核心方向：",
+   "published_at": 1797892500.0,
+   "published_bj": "2026-12-22 06:35"
+  },
+  {
+   "id": "fedbf9ba2baae895",
+   "source": "cnBeta",
+   "title": "331票赞成0票反对 美国众议院通过AI芯片出口管制法案并送交特朗普签署",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591928.htm",
+   "summary": "当地时间12月21日（周一），美国众议院将一揽子旨在限制中国获取先进人工智能芯片的出口管制提案送交总统特朗普签署。这是一项两党共同推动的立法努力，英伟达首席执行官黄仁勋卷入的丑闻让这项努力进一步提速。 阅读全文",
+   "published_at": 1797891976.0,
+   "published_bj": "2026-12-22 06:26"
+  },
+  {
+   "id": "6029ccd66871ca64",
+   "source": "cnBeta",
+   "title": "英伟达CEO黄仁勋再度道歉并承诺加强监督",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591926.htm",
+   "summary": "在国会听证会上表现糟糕、公司股价经历史上最大跌幅之一后，英伟达首席执行官黄仁勋再次公开道歉，并承诺落实更多高管监督措施。与此同时，更多丑闻仍在不断曝光。 阅读全文",
+   "published_at": 1797891923.0,
+   "published_bj": "2026-12-22 06:25"
+  },
+  {
+   "id": "dcc23fc074a7f1f6",
+   "source": "Hacker News",
+   "title": "The unreasonable effectiveness of affine transformations",
+   "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+   "summary": "Article URL: https://liorpachter.wordpress.com/2026/12/21/affine-transformations/ Comments URL: https://news.ycombinator.com/item?id=50998337 Points: 7 # Comments: 0",
+   "published_at": 1797891266.0,
+   "published_bj": "2026-12-22 06:14"
+  },
+  {
+   "id": "a76b840ec6110f5b",
+   "source": "Hacker News",
+   "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+   "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months Comments URL: https://news.ycombinator.com/item?id=50998128 Po",
+   "published_at": 1797890436.0,
+   "published_bj": "2026-12-22 06:00"
+  },
+  {
+   "id": "75e94a320c55cc68",
+   "source": "TechCrunch",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "published_at": 1797890148.0,
+   "published_bj": "2026-12-22 05:55"
+  },
+  {
+   "id": "badee13f7a6ed934",
+   "source": "cnBeta",
+   "title": "OpenAI 放宽网络安全专业人士使用限制 推出新一代网络安全模型",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591924.htm",
+   "summary": "OpenAI 于周一向参与“Daybreak Red”计划的部分团队发布了一款更新的网络安全专用模型。该计划是面向经过审核的防御人员的专属层级。OpenAI 同时表示，将放宽部分此前阻碍安全专业人士有效使用其现有模型的限制措施。 阅读全文",
+   "published_at": 1797889834.0,
+   "published_bj": "2026-12-22 05:50"
+  },
+  {
+   "id": "2b913056cfbe5aba",
+   "source": "Hacker News",
+   "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+   "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+   "summary": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 25 # Comments: 1",
+   "published_at": 1797889594.0,
+   "published_bj": "2026-12-22 05:46"
+  },
+  {
+   "id": "e280a4b4ce0b7852",
+   "source": "TechCrunch",
+   "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+   "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+   "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+   "published_at": 1797889562.0,
+   "published_bj": "2026-12-22 05:46"
+  },
+  {
+   "id": "cb1be64ad2c4939c",
+   "source": "TechCrunch",
+   "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+   "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+   "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+   "published_at": 1797889260.0,
+   "published_bj": "2026-12-22 05:41"
+  },
+  {
+   "id": "9599e22ad8b0323b",
+   "source": "TechCrunch",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "published_at": 1797888940.0,
+   "published_bj": "2026-12-22 05:35"
+  },
+  {
+   "id": "dde7be0949271c4f",
+   "source": "TechCrunch",
+   "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+   "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+   "summary": "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message &#8220;",
+   "published_at": 1797888669.0,
+   "published_bj": "2026-12-22 05:31"
+  },
+  {
+   "id": "19dcdae2200356f3",
+   "source": "Hacker News",
+   "title": "Starship Flight 16",
+   "url": "https://www.spacex.com/launches/starship-flight-16",
+   "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 154 # Comments: 50",
+   "published_at": 1797887434.0,
+   "published_bj": "2026-12-22 05:10"
+  },
+  {
+   "id": "6ab358095c745231",
+   "source": "Hacker News",
+   "title": "Tell HN: Google Search syndication hearing is on live now",
+   "url": "https://news.ycombinator.com/item?id=50997356",
+   "summary": "Started at 2pm (ET). Still happening. Dial: 833-990-9400 Meeting ID: 707542903 https://www.dcd.uscourts.gov/public-access-teleconference-information Comments URL: https://news.ycombinator.com/item?id=50997356 Points: 28 # Comments: 5",
+   "published_at": 1797887026.0,
+   "published_bj": "2026-12-22 05:03"
+  },
+  {
+   "id": "cbdb6406d249d8cf",
+   "source": "cnBeta",
+   "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6 新增3D建模功能",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591922.htm",
+   "summary": "Anthropic 宣布推出 Claude Opus 5.6 和 Sonnet 5.6 两款最新模型，主要面向编程、分析和设计等任务。Anthropic 表示，与 Claude Opus 5.5 相比，Opus 5.6 实现了&quot;大幅提升&quot;，表现得更加严谨、更加智能，在视觉和空间感知相关任务上也更出色。 阅读全文",
+   "published_at": 1797886657.0,
+   "published_bj": "2026-12-22 04:57"
+  },
+  {
+   "id": "f061391de6194b39",
+   "source": "Hacker News",
+   "title": "Portugal's largest bank shuts website and app after cyberattack",
+   "url": "https://www.cgd.pt/",
+   "summary": "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 108 # Comments: 40",
+   "published_at": 1797886647.0,
+   "published_bj": "2026-12-22 04:57"
+  },
+  {
+   "id": "046988277458d446",
+   "source": "Hacker News",
+   "title": "macOS Golden Gate 27.3.1 Released",
+   "url": "https://support.apple.com/en-us/150285",
+   "summary": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 43 # Comments: 26",
+   "published_at": 1797886606.0,
+   "published_bj": "2026-12-22 04:56"
+  },
+  {
+   "id": "4481533a3924c9ce",
+   "source": "Hacker News",
+   "title": "Don't cancel your subscriptions, open-source your traces",
+   "url": "https://www.jonat.li/writing/share-your-traces",
+   "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 318 # Comments: 91",
+   "published_at": 1797885925.0,
+   "published_bj": "2026-12-22 04:45"
+  },
+  {
+   "id": "b3e9e7ef388144b0",
+   "source": "Hacker News",
+   "title": "GNM – Google's new open-source 3D digital human head engine",
+   "url": "https://google.github.io/GNM/",
+   "summary": "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 28 # Comments: 4",
+   "published_at": 1797885715.0,
+   "published_bj": "2026-12-22 04:41"
+  },
+  {
+   "id": "5187417dd618d01b",
+   "source": "cnBeta",
+   "title": "苹果发布iOS 27.3.1 修复可能已被用于定向攻击的安全漏洞",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591920.htm",
+   "summary": "苹果发布iOS 27.3.1和iPadOS 27.3.1，修复了一个可能已被用于针对特定人群的复杂攻击的安全漏洞。苹果表示，该漏洞可能在iOS 27.3之前的版本上被利用。 阅读全文",
+   "published_at": 1797884234.0,
+   "published_bj": "2026-12-22 04:17"
+  },
+  {
+   "id": "3d8ed8bee6fd56a8",
+   "source": "TechCrunch",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "published_at": 1797884087.0,
+   "published_bj": "2026-12-22 04:14"
+  },
+  {
+   "id": "3b7709955be323c1",
+   "source": "cnBeta",
+   "title": "芝加哥大学研发新型智能戒指RingIO 能通过皮肤“回话”",
+   "url": "https://www.cnbeta.com.tw/articles/science/1591918.htm",
+   "summary": "《指环王》奇幻世界里的咕噜曾花了几个世纪对着“至尊魔戒”喃喃自语，可惜它从不回应。如今的大多数智能戒指也是如此。芝加哥大学的研究人员现已开发出一款能够回应佩戴者的智能戒指，它还能让用户像操作触摸屏一样与数字界面互动。 阅读全文",
+   "published_at": 1797882984.0,
+   "published_bj": "2026-12-22 03:56"
+  },
+  {
+   "id": "e154d82d88859f74",
+   "source": "cnBeta",
+   "title": "开发者让第七代iPod Nano跑起了Mac OS X 10.1",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591916.htm",
+   "summary": "只要肯下功夫，Mac OS X 10.1也能在iPod Nano上运行。想拥有一台能装进口袋的Mac，可以借助QEMU模拟器和GitHub上的一个开源项目，再加上足够的耐心。这套方案能用，但功能很有限，运行速度也非常慢。 阅读全文",
+   "published_at": 1797882894.0,
+   "published_bj": "2026-12-22 03:54"
+  },
+  {
+   "id": "247450ea0c4dcfb9",
+   "source": "Hacker News",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 155 # Comments: 22",
+   "published_at": 1797882757.0,
+   "published_bj": "2026-12-22 03:52"
+  },
+  {
+   "id": "995efceca72d4b28",
+   "source": "Hacker News",
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 780 # Comments: 764",
+   "published_at": 1797881762.0,
+   "published_bj": "2026-12-22 03:36"
+  },
+  {
+   "id": "5d69134948890422",
+   "source": "TechCrunch",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "summary": "Pricing will remain the same for both models.",
+   "published_at": 1797881400.0,
+   "published_bj": "2026-12-22 03:30"
+  },
+  {
+   "id": "ce5c8c3b8a0ff1c2",
+   "source": "cnBeta",
+   "title": "Anthropic修订《Claude 宪章》 加强对自主AI智能体的约束",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591914.htm",
+   "summary": "Anthropic周一为旗下AI助手Claude推出新的安全防护措施，旨在随着日益自主的AI系统承担更复杂任务之际，防止其未经授权的行动和有害行为。此次修订凸显出外界日益增长的担忧：越来越独立的AI系统可能与其他机器相互协同并逃避人类控制，研究人员警告称，此类进展可能带来生存性风险。 阅读全文",
+   "published_at": 1797881131.0,
+   "published_bj": "2026-12-22 03:25"
+  },
+  {
+   "id": "14210cbb7a5f42a3",
+   "source": "cnBeta",
+   "title": "三星移动业务主管要求下一代Galaxy手机要“让老用户迫不及待想换机”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591912.htm",
+   "summary": "三星移动业务负责人崔元俊（Won-Joon Choi）表示，希望未来的Galaxy手机能提供足够有吸引力的升级，让现有用户渴望尽快换机。报道指出，智能手机领域仍有创新，但步伐可以说已不如从前。性能提升日趋有限，即便是入门级机型，就其价格而言体验也相当出色。不过，随着人工智能技术飞速发展，三星希望打造一款能让用户为之兴奋的Galaxy手机。 阅读全文",
+   "published_at": 1797881097.0,
+   "published_bj": "2026-12-22 03:24"
+  },
+  {
+   "id": "9c46c05a0a30f555",
+   "source": "Hacker News",
+   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+   "summary": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 84 # Comments: 43",
+   "published_at": 1797880216.0,
+   "published_bj": "2026-12-22 03:10"
+  },
+  {
+   "id": "e6a88884e1013e87",
+   "source": "IT之家",
+   "title": "苹果 macOS 27.3.1 正式版发布",
+   "url": "https://www.ithome.com/1/045/424.htm",
+   "summary": "IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 macOS 27 发布历史： 2026-12-16：macOS 27.4 Beta (26D5036g) 2026-12-15：macOS 27.3 (26C62) 2026-12-08：macOS 27.3 RC (26C60) 2026-12-0",
+   "published_at": 1797880114.0,
+   "published_bj": "2026-12-22 03:08"
+  },
+  {
+   "id": "d7be03e70dc35f5e",
+   "source": "IT之家",
+   "title": "苹果 iOS/iPadOS 27.3.1 正式版发布",
+   "url": "https://www.ithome.com/1/045/423.htm",
+   "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 27 发布历史： 2026-12-16：iOS 27.4 Beta (24D5036h) 2026-12-15：iPadOS 27.3 (24C69) 2026-12-15：iOS 27.3 (24C",
+   "published_at": 1797880113.0,
+   "published_bj": "2026-12-22 03:08"
+  },
+  {
+   "id": "ea4b4c363c82d03f",
+   "source": "IT之家",
+   "title": "苹果 iPadOS 17.7.12 正式版发布",
+   "url": "https://www.ithome.com/1/045/422.htm",
+   "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 17.7.12 更新，本次更新距离上次发布正式版间隔 224 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 17 发布历史： 2026-05-12：iPadOS 17.7.11 (21H461) 2025-07-22：iPadOS 17.7.9 RC (21H446) 2025-05-07：iOS 17.7.7 RC (21H433) 2025-05-0",
+   "published_at": 1797880033.0,
+   "published_bj": "2026-12-22 03:07"
+  },
+  {
+   "id": "d603aa737a078e9e",
+   "source": "IT之家",
+   "title": "苹果 iOS / iPadOS 18.7.13 发布：修复连 Wi-Fi 时上网流量被拦截",
+   "url": "https://www.ithome.com/1/045/421.htm",
+   "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 18.7.13 更新（内部版本号：22H401），本次更新距离上次发布正式版间隔 42 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 在更新日志中，苹果公司没有附带新功能说明。IT之家查询苹果公司官方安全公告， 本次更新修复了 boringssl 组件的一个证书验证问题。 BoringSSL 是谷歌从 OpenSSL 分叉出来的开源 TLS / SSL 和密码学库。该问题可能让处于特权网络位置的攻击者拦截网",
+   "published_at": 1797880033.0,
+   "published_bj": "2026-12-22 03:07"
+  },
+  {
+   "id": "d0dc78709a86b96c",
+   "source": "IT之家",
+   "title": "苹果 iPadOS 26.7.5 正式版发布",
+   "url": "https://www.ithome.com/1/045/420.htm",
+   "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 26.7.5 更新，本次更新距离上次发布正式版间隔 14 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 26 发布历史： 2026-12-08：iPadOS 26.7.4 (23H226) 2026-11-10：iPadOS 26.7.3 (23H131) 2026-10-27：iPadOS 26.7.2 (23H128) 2026-09-29：iPad",
+   "published_at": 1797880032.0,
+   "published_bj": "2026-12-22 03:07"
+  },
+  {
+   "id": "c2f4ff756be0af0e",
+   "source": "IT之家",
+   "title": "苹果 watchOS 27.3.1 正式版发布",
+   "url": "https://www.ithome.com/1/045/419.htm",
+   "summary": "IT之家 12 月 22 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3.1 更新（内部版本号：24S320），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 watchOS 27 发布历史： 2026-12-16：watchOS 27.4 Beta (24S5531e) 2026-12-15：watchOS 27.3 (24S310) 2026-12-08：watchOS 27.3 RC",
+   "published_at": 1797880032.0,
+   "published_bj": "2026-12-22 03:07"
+  },
+  {
+   "id": "1037d9a7ac4618af",
+   "source": "IT之家",
+   "title": "苹果 visionOS 27.3.1 正式版发布",
+   "url": "https://www.ithome.com/1/045/418.htm",
+   "summary": "IT之家 12 月 22 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3.1 更新（内部版本号：24N340），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 visionOS 27 发布历史： 2026-12-16：visionOS 27.4 Beta (24N5531g) 2026-12-15：visionOS 27.3 (24N311) 2026-12-08：visionOS 27.",
+   "published_at": 1797880031.0,
+   "published_bj": "2026-12-22 03:07"
+  },
+  {
+   "id": "2376af6707f15a4e",
+   "source": "cnBeta",
+   "title": "上海网约车新规首日：合规司机日入破千，出行板块大涨",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591910.htm",
+   "summary": "12月20日一早，上海延安西路江苏路路口，交通执法人员对一辆沪D牌照的私家车进行拦停检查。经现场核验，该车辆及驾驶员均不具备营运资质，属于典型的“双无”车辆。驾驶员称自己在家闲着，开儿子的车出来“跑一下”。 阅读全文",
+   "published_at": 1797878880.0,
+   "published_bj": "2026-12-22 02:48"
+  },
+  {
+   "id": "4a08d97d2267f306",
+   "source": "cnBeta",
+   "title": "中国汽车11月欧洲销量翻倍 大卖16万辆",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591908.htm",
+   "summary": "据彭博社报道，市场研究机构Dataforce最新数据显示， 今年11月，中国汽车品牌在欧洲的新车注册量达到160311辆，同比翻了一倍多。 中国品牌在欧洲新车市场的份额已接近14%，创下历史第二高纪录，仅次于今年9月的14.5%。 阅读全文",
+   "published_at": 1797878844.0,
+   "published_bj": "2026-12-22 02:47"
+  },
+  {
+   "id": "736c7823a87db7a9",
+   "source": "cnBeta",
+   "title": "从资金涌入到大举撤离 美国比特币现货ETF迈向首个净流出之年",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591906.htm",
+   "summary": "华尔街让比特币变得更容易买入，却没有让持有比特币变得不那么痛苦。美国现货交易所交易基金（ETF）推出近三年后，比特币正迈向近20年交易历史上首次连续两年下跌。这些基金本身也势将迎来首个资金净流出年份。与此同时，12月新一轮暴跌已抹去贝莱德、Fidelity Investments等金融巨头于2024年1月面向普通投资者推出这些基金以来比特币的全部涨幅。 阅读全文",
+   "published_at": 1797878829.0,
+   "published_bj": "2026-12-22 02:47"
+  },
+  {
+   "id": "db005300f6a3c88e",
+   "source": "cnBeta",
+   "title": "英国与欧盟达成协议 再次推迟实施脱欧后电动汽车关税",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591904.htm",
+   "summary": "英国与欧盟同意再次推迟实施英国脱欧后的电动汽车关税，为面临压力的欧洲汽车制造商减轻负担。英国政府周一表示，此次延期将使英国与欧盟之间贸易中符合条件的电动汽车和电池至少在2028年底前继续享受零关税待遇。相关关税原定于明年1月生效。 阅读全文",
+   "published_at": 1797878814.0,
+   "published_bj": "2026-12-22 02:46"
+  },
+  {
+   "id": "675f36cfef45e198",
+   "source": "cnBeta",
+   "title": "江波龙发布首款LPDIMM内存模块 面向边缘AI设备提供低功耗高带宽方案",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591902.htm",
+   "summary": "江波龙(Longsys)今日宣布推出公司首款LPDIMM。这是一款可插拔的LPDDR5/5X内存模块，采用与SODIMM兼容的外形规格，面向新一代笔记本电脑、高性能迷你主机以及边缘AI推理设备。该产品兼具LPDDR低功耗、高带宽的特点，同时支持内存的更换与升级。 阅读全文",
+   "published_at": 1797877727.0,
+   "published_bj": "2026-12-22 02:28"
+  },
+  {
+   "id": "f72080370bdcf485",
+   "source": "cnBeta",
+   "title": "DeepMind可解释性团队负责人尼尔·南达辞职 呼吁政府强制放缓前沿AI研发",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591900.htm",
+   "summary": "GoogleDeepMind负责研究AI模型行为成因的团队负责人尼尔·南达（Neel Nanda）上周末辞职。他表示，辞职的原因是担忧“AI发展得太快”，并呼吁各国政府强制实验室放缓前沿AI的研发节奏。 阅读全文",
+   "published_at": 1797877702.0,
+   "published_bj": "2026-12-22 02:28"
+  },
+  {
+   "id": "9083ea15279286f7",
+   "source": "Hacker News",
+   "title": "Git 2.98.0 Released",
+   "url": "https://lwn.net/Articles/1115628/",
+   "summary": "Article URL: https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 59 # Comments: 9",
+   "published_at": 1797877484.0,
+   "published_bj": "2026-12-22 02:24"
+  },
+  {
+   "id": "6da2a98f15bdaebe",
+   "source": "Hacker News",
+   "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+   "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+   "summary": "Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford Comments URL: https://news.ycombinator.com/item?id=50994499 Points: 82 # Comments: 26",
+   "published_at": 1797877407.0,
+   "published_bj": "2026-12-22 02:23"
+  },
+  {
+   "id": "fb2cb7e212f927b8",
+   "source": "cnBeta",
+   "title": "Proton推出注重隐私的翻译服务 向Google翻译发起挑战",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591898.htm",
+   "summary": "由非营利基金会控制、专注开发隐私保护型在线服务的瑞士公司 Proton，于周一(12月21日)发布了最新软件产品 Proton Translate。这是一款私密在线翻译工具，公司称其支持 75 种语言互译，同时保护用户隐私。 阅读全文",
+   "published_at": 1797877050.0,
+   "published_bj": "2026-12-22 02:17"
+  },
+  {
+   "id": "e8ffcf156622a531",
+   "source": "TechCrunch",
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+   "published_at": 1797876817.0,
+   "published_bj": "2026-12-22 02:13"
+  },
   {
    "id": "98ba97a50220a2ea",
    "source": "TechCrunch",
@@ -13,6 +427,15 @@
    "published_bj": "2026-12-22 02:05"
   },
   {
+   "id": "7a8608ea1ffda37a",
+   "source": "Hacker News",
+   "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+   "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+   "summary": "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 581 # Comments: 306",
+   "published_at": 1797876274.0,
+   "published_bj": "2026-12-22 02:04"
+  },
+  {
    "id": "789ba399bd8de5eb",
    "source": "InfoQ中文",
    "title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
@@ -20,6 +443,15 @@
    "summary": "点击查看原文>",
    "published_at": 1797875448.0,
    "published_bj": "2026-12-22 01:50"
+  },
+  {
+   "id": "4e1c35529c263c2c",
+   "source": "Hacker News",
+   "title": "Google Antigravity on Android and iOS",
+   "url": "https://antigravity.google/blog/antigravity-mobile/",
+   "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 298 # Comments: 104",
+   "published_at": 1797875294.0,
+   "published_bj": "2026-12-22 01:48"
   },
   {
    "id": "1bc36853b63f7ad1",
