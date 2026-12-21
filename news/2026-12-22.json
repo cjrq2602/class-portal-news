@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-22",
+ "generated_at": 1797876708.104402,
+ "count": 21,
+ "items": [
+  {
+   "id": "98ba97a50220a2ea",
+   "source": "TechCrunch",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+   "published_at": 1797876335.0,
+   "published_bj": "2026-12-22 02:05"
+  },
+  {
+   "id": "789ba399bd8de5eb",
+   "source": "InfoQ中文",
+   "title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
+   "url": "https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797875448.0,
+   "published_bj": "2026-12-22 01:50"
+  },
+  {
+   "id": "1bc36853b63f7ad1",
+   "source": "TechCrunch",
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "published_at": 1797874949.0,
+   "published_bj": "2026-12-22 01:42"
+  },
+  {
+   "id": "8fb377ab7b372c1a",
+   "source": "InfoQ中文",
+   "title": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
+   "url": "https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797874921.0,
+   "published_bj": "2026-12-22 01:42"
+  },
+  {
+   "id": "05c1756b9c28c948",
+   "source": "cnBeta",
+   "title": "首个开源AV2视频编码器问世 官方测试称码率比AV1低约30%",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591896.htm",
+   "summary": "开放媒体联盟（AOMedia）正在开发一款开源编码器，用于制作基于AV2的视频内容。这款由英特尔支持的SVT-AV2编码器，现已在GitHub上以候选版本形式发布。开发者表示，项目会“持续”改进，最终为AV2这一新视频标准提供功能强大的工具。 阅读全文",
+   "published_at": 1797874497.0,
+   "published_bj": "2026-12-22 01:34"
+  },
+  {
+   "id": "2e27c44ef4167648",
+   "source": "InfoQ中文",
+   "title": "买断核心研发、千亿狂飙 AI：纳德拉刚立下“1 小时恢复”死命令，微软云转头又崩 11 小时",
+   "url": "https://www.infoq.cn/article/fKBKi0kqctzMxCOmtSzy?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797874266.0,
+   "published_bj": "2026-12-22 01:31"
+  },
+  {
+   "id": "05e14d1c6bdc7527",
+   "source": "InfoQ中文",
+   "title": "Codex开始拆掉“拐杖”：一句“干一周”，模型真能自己跑到底?",
+   "url": "https://www.infoq.cn/article/bPHltVoVezC99VZZu5gy?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797873913.0,
+   "published_bj": "2026-12-22 01:25"
+  },
+  {
+   "id": "9e0de4977086a35e",
+   "source": "InfoQ中文",
+   "title": "继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库",
+   "url": "https://www.infoq.cn/article/rgtQHz6pDNcaW2rNQPFh?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797873543.0,
+   "published_bj": "2026-12-22 01:19"
+  },
+  {
+   "id": "8da22ab1bd9c3111",
+   "source": "InfoQ中文",
+   "title": "当 Agent 成为研发主体，淘宝如何重构企业级生产体系？",
+   "url": "https://www.infoq.cn/article/Ayev066zCxWVVyIE3NI7?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797872813.0,
+   "published_bj": "2026-12-22 01:06"
+  },
+  {
+   "id": "c7cfdc3fec4bd1a2",
+   "source": "Hacker News",
+   "title": "Pi Roam",
+   "url": "https://pi.dev/roam",
+   "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 144 # Comments: 39",
+   "published_at": 1797872756.0,
+   "published_bj": "2026-12-22 01:05"
+  },
+  {
+   "id": "c2b85d6596531dbb",
+   "source": "TechCrunch",
+   "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+   "published_at": 1797872400.0,
+   "published_bj": "2026-12-22 01:00"
+  },
+  {
+   "id": "98d0b4553ef867a7",
+   "source": "Hacker News",
+   "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+   "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+   "summary": "Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159 Points: 36 # Comments: 17",
+   "published_at": 1797871761.0,
+   "published_bj": "2026-12-22 00:49"
+  },
+  {
+   "id": "ba2735c116f58f2c",
+   "source": "InfoQ中文",
+   "title": "零下20℃的机器人如何稳定运行？京东物流冷链仓的自动化实践",
+   "url": "https://www.infoq.cn/article/ZYjFopITPu60oBYIZXKI?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797871755.0,
+   "published_bj": "2026-12-22 00:49"
+  },
+  {
+   "id": "ff8969cbf7a80ae3",
+   "source": "InfoQ中文",
+   "title": "Agent 重塑操作系统调度范式，中兴新支点 AIOS 实践融入龙蜥生态",
+   "url": "https://www.infoq.cn/article/cXyFbd5xZdo8QQX9ex86?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797871628.0,
+   "published_bj": "2026-12-22 00:47"
+  },
+  {
+   "id": "9230825aa2fe9c67",
+   "source": "TechCrunch",
+   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+   "published_at": 1797871331.0,
+   "published_bj": "2026-12-22 00:42"
+  },
+  {
+   "id": "8677bd7622ef9edf",
+   "source": "cnBeta",
+   "title": "内置电池的电脑电源问世 取代传统UPS形态",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591894.htm",
+   "summary": "台湾电源厂商全汉（FSP）近日推出全新的EnerXCube系列一体式ATX电源。这款产品内置不间断电源（UPS）功能。长期以来，电脑电源领域创新寥寥。过去二十年里，除了模组化设计和编织线材，这一品类几乎没有大的变化。此次FSP的新品，为这个相对停滞的市场带来了一项真正实用的功能。 阅读全文",
+   "published_at": 1797871182.0,
+   "published_bj": "2026-12-22 00:39"
+  },
+  {
+   "id": "f3e72a35a0dcfd19",
+   "source": "Solidot",
+   "title": "darktable 5.8.0 释出",
+   "url": "https://www.solidot.org/story?sid=86226",
+   "summary": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新 saturation curve 模块调整饱和度和明亮度；新 Contrast and Texture 模块可用于控制局部对比度和整体对比度；新 Masks 面板统一了绘制、参数、栅格和组合蒙版；",
+   "published_at": 1797870477.0,
+   "published_bj": "2026-12-22 00:27"
+  },
+  {
+   "id": "a6c28f1201bf6376",
+   "source": "cnBeta",
+   "title": "三星瞄准2027年底HBM4E月产能逼近16万片晶圆",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591892.htm",
+   "summary": "全球存储芯片厂商对高端HBM内存的扩产步伐丝毫没有放缓。三星电子计划扩大最新一代HBM4E内存的产能，到2027年底，月产能将接近16万片晶圆。对于主要用于AI加速器的高度专业化内存来说，这一数字相当惊人，尤其是与广泛用于服务器、个人电脑、智能手机等设备的传统DRAM相比。 阅读全文",
+   "published_at": 1797869136.0,
+   "published_bj": "2026-12-22 00:05"
+  },
+  {
+   "id": "88b36b72330c97df",
+   "source": "IT之家",
+   "title": "Epic 喜加一：《我地麻》游戏免费领取",
+   "url": "https://www.ithome.com/1/045/416.htm",
+   "summary": "IT之家 12 月 22 日消息，Epic 今日送出的游戏是《Demonic Mahjong（我在地府打麻将、我地麻）》， 限免截至 12 月 23 日 0:00 。 领取链接： 《我在地府打麻将》 IT之家附《我在地府打麻将》游戏简介： 《我地麻》是一款以麻将为灵感并结合了麻将基础玩法的卡牌构筑肉鸽游戏，在这个大家都疯狂沉迷打麻将的地府，上至阎罗、下至女鬼，个个都是搓麻高手，当然，这里的麻将与阳间大有不同 —— 它更狂野、更丰富、充满了策略性和意外性。用你手中的麻将构筑出强大的番型组合、胡出难以想象的超高分数、针对 Boss 特点形成独特的制胜策略吧！ 像麻将，又不是麻将 得分遵循基本胡牌番",
+   "published_at": 1797869123.0,
+   "published_bj": "2026-12-22 00:05"
+  },
+  {
+   "id": "09bcd612798f4c97",
+   "source": "cnBeta",
+   "title": "Xbox Elite无线控制器“第三代”曝光首批官方渲染图 可更换面板成亮点",
+   "url": "https://www.cnbeta.com.tw/articles/game/1591890.htm",
+   "summary": "多名知情人士上周末向该媒体提供了三张即将推出的 Xbox Elite 无线控制器“Series 3”的渲染图，展示了其可能在首发时提供的个性化定制选项。这意味着微软对该手柄的正式发布和上市日期可能已经临近。这些消息人士未获授权披露微软的计划，但身份已经核实。 阅读全文",
+   "published_at": 1797869118.0,
+   "published_bj": "2026-12-22 00:05"
+  },
+  {
+   "id": "8f59374baf24d1eb",
+   "source": "IT之家",
+   "title": "今日冬至：岁首年近，寒冬交九之始",
+   "url": "https://www.ithome.com/1/045/415.htm",
+   "summary": "IT之家 12 月 22 日消息今日是是二十四节气当中的“冬至”，也是农历当中的重要节气，冬至这天，太阳运行至黄经 270°（冬至点），太阳直射地面的位置到达一年的最南端，太阳几乎直射南回归线（又称为冬至线），阳光对北半球最为倾斜，这也意味着今天是北半球白昼最短的一天。 对于南北半球来说 ： 对北回归线或以北而言，日影往北最长者为冬至，日影往北最短者为夏至； 对北回归线至赤道之间而言，日影往北最长者为冬至，日影往南最长者为夏至； 对南回归线至赤道之间而言，日影往南最长者为冬至，日影往北最长者为夏至； 对南回归线或以南而言，日影往南最长者为冬至，日影往南最短者为夏至。 冬至日是数九寒天的第一天，",
+   "published_at": 1797868872.0,
+   "published_bj": "2026-12-22 00:01"
+  }
+ ]
+}
