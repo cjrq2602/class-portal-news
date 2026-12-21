@@ -1,0 +1,382 @@
+{
+ "type": "today",
+ "date": "2026-12-21",
+ "window": {
+  "start_ts": 1797782400.0,
+  "end_ts": 1797814800.0
+ },
+ "generated_at": 1797836250.1044316,
+ "generator": "action",
+ "news_count": 81,
+ "keywords": [
+  "ai",
+  "游戏",
+  "anthropic",
+  "美元",
+  "windows",
+  "epic",
+  "in",
+  "of",
+  "to",
+  "安全"
+ ],
+ "points": [
+  {
+   "text": "【ai】Epic Games更新了使用条款，新规将于2027年1月21日生效，适用于《堡垒之夜》《火箭联盟》和《糖豆人》等游戏",
+   "keyword": "ai",
+   "news_ids": [
+    "8a2a8a8b2267c3dd"
+   ],
+   "refs": [
+    {
+     "id": "8a2a8a8b2267c3dd",
+     "title": "Epic更新条款 禁止用《堡垒之夜》等游戏内容训练生成式AI",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/game/1591738.htm",
+     "published_at": 1797809837.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 12 月 21 日消息，微星 (MSI) 近日推出了 Cyborg 15 C3M 游戏笔记本电脑",
+   "keyword": "游戏",
+   "news_ids": [
+    "78df001a228c7e4f"
+   ],
+   "refs": [
+    {
+     "id": "78df001a228c7e4f",
+     "title": "微星推出核显游戏本 Cyborg 15 C3M，配备 15.6\" FHD 144Hz 高色域屏",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/869.htm",
+     "published_at": 1797813563.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】If it replaces human creativity, then there's a problem",
+   "keyword": "ai",
+   "news_ids": [
+    "d6336a85f558a5b2"
+   ],
+   "refs": [
+    {
+     "id": "d6336a85f558a5b2",
+     "title": "Dune’ director says ‘there’s no AI in the film’",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+     "published_at": 1797803322.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】今年 6 月，SpaceX 宣布以 600 亿美元收购 Cursor",
+   "keyword": "ai",
+   "news_ids": [
+    "9ff6821e94d3eaa8"
+   ],
+   "refs": [
+    {
+     "id": "9ff6821e94d3eaa8",
+     "title": "SpaceX难以留住用户使用Grok",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591714.htm",
+     "published_at": 1797809556.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” w",
+   "keyword": "ai",
+   "news_ids": [
+    "ca9ec63b7b55d60b"
+   ],
+   "refs": [
+    {
+     "id": "ca9ec63b7b55d60b",
+     "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+     "published_at": 1797787594.0
+    }
+   ]
+  },
+  {
+   "text": "【of】For anyone suffering digital burnout, an internet radio offers a screenl",
+   "keyword": "of",
+   "news_ids": [
+    "c69212e8d09483b5"
+   ],
+   "refs": [
+    {
+     "id": "c69212e8d09483b5",
+     "title": "The underrated pleasures of an internet radio",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+     "published_at": 1797791640.0
+    }
+   ]
+  },
+  {
+   "text": "【曝光】IT之家 12 月 21 日消息，据央视新闻报道，部分部分厂家为压缩成本，使用劣质电线、电子元件等制造智能马桶，在长期使用后容易出现短路、漏电等",
+   "keyword": "曝光",
+   "news_ids": [
+    "d3146e95788a0f99"
+   ],
+   "refs": [
+    {
+     "id": "d3146e95788a0f99",
+     "title": "央视曝光劣质智能马桶安全隐患：长期待机后短路漏电，引发火灾事故",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/864.htm",
+     "published_at": 1797812016.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 21 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布",
+   "keyword": "",
+   "news_ids": [
+    "8982349ab8459b7a"
+   ],
+   "refs": [
+    {
+     "id": "8982349ab8459b7a",
+     "title": "网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/873.htm",
+     "published_at": 1797814476.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 21 日消息，Radxa（瑞莎）近日推出单板计算机 (SBC) 新品 X5",
+   "keyword": "",
+   "news_ids": [
+    "684cce7b950b3703"
+   ],
+   "refs": [
+    {
+     "id": "684cce7b950b3703",
+     "title": "Radxa 推出 X5 单板计算机：N150 + RP2350，标准信用卡级尺寸",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/872.htm",
+     "published_at": 1797814329.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 21 日消息，贾跃亭刚刚发文宣布，将携机器人世界 3.0 重返 CES",
+   "keyword": "",
+   "news_ids": [
+    "ed90cfcfe187a46a"
+   ],
+   "refs": [
+    {
+     "id": "ed90cfcfe187a46a",
+     "title": "贾跃亭透露汽车业务及资产出售进展良好，宣布 FFR 将参展 CES 发布教育大脑、ProToken 等",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/870.htm",
+     "published_at": 1797813671.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 21 日消息，据央视新闻报道，近日，国际学术期刊《自然》同期发表了我国吉林大学两个科研团队的研究成果",
+   "keyword": "",
+   "news_ids": [
+    "232dd2aa75c89532"
+   ],
+   "refs": [
+    {
+     "id": "232dd2aa75c89532",
+     "title": "逼近水的冰点：我国刷新超导温度纪录",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/867.htm",
+     "published_at": 1797812906.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://tokyobrief",
+   "keyword": "",
+   "news_ids": [
+    "d367b2d84e0b7dbc"
+   ],
+   "refs": [
+    {
+     "id": "d367b2d84e0b7dbc",
+     "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+     "source": "Hacker News",
+     "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+     "published_at": 1797812536.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 21 日消息，极米（XGIMI）宣布进军激光雕刻设备市场，现已官宣一款 MakeZen 双激光雕刻机，该产品将于 CES 2",
+   "keyword": "",
+   "news_ids": [
+    "d3fb65aaa2a6eb73"
+   ],
+   "refs": [
+    {
+     "id": "d3fb65aaa2a6eb73",
+     "title": "极米官宣 MakeZen 激光雕刻机 CES 2027 亮相：内置投影预览定位功能、支持全区域自动对焦",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/044/862.htm",
+     "published_at": 1797811456.0
+    }
+   ]
+  },
+  {
+   "text": "Gamefa文章写道，正值《Avengers: Doctor Doom》上映前三天，罗伯特·唐尼在好莱坞星光大道获得了一颗星",
+   "keyword": "",
+   "news_ids": [
+    "3d8b2ae84a2406b4"
+   ],
+   "refs": [
+    {
+     "id": "3d8b2ae84a2406b4",
+     "title": "小罗伯特·唐尼获授好莱坞星光大道第2866颗星 表彰其电影业贡献",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/movie/1591734.htm",
+     "published_at": 1797809809.0
+    }
+   ]
+  },
+  {
+   "text": "安娜档案馆从诞生之初就在准备死亡，只是没想到来得这么快",
+   "keyword": "",
+   "news_ids": [
+    "82995781bbf0ef08"
+   ],
+   "refs": [
+    {
+     "id": "82995781bbf0ef08",
+     "title": "安娜档案馆落幕了 它曾是所有大模型的书库",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591726.htm",
+     "published_at": 1797809726.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-21 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 81 条新闻，来自 5 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、安全 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。Epic Games更新了使用条款，新规将于2027年1月21日生效，另有 21 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "8a2a8a8b2267c3dd"
+    ],
+    "refs": [
+     {
+      "id": "8a2a8a8b2267c3dd",
+      "title": "Epic更新条款 禁止用《堡垒之夜》等游戏内容训练生成式AI",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/game/1591738.htm",
+      "published_at": 1797809837.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "与此同时「游戏」。IT之家 12 月 21 日消息，微星 (MSI) 近日推出了 Cyborg 15 C3M 游戏笔记本电脑…，另有 14 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "78df001a228c7e4f"
+    ],
+    "refs": [
+     {
+      "id": "78df001a228c7e4f",
+      "title": "微星推出核显游戏本 Cyborg 15 C3M，配备 15.6\" FHD 144Hz 高色域屏",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/869.htm",
+      "published_at": 1797813563.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "内存",
+    "text": "另一个值得注意的方向是「内存」。12月20日，微软官方Windows账号近日在X平台发文，称“更多标签页，更多应用，依旧8GB”，借此推广8GB内存的Windows 11笔记本，另有 9 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "91dbeb6c8351ce69"
+    ],
+    "refs": [
+     {
+      "id": "91dbeb6c8351ce69",
+      "title": "微软力推8GB内存Windows 11笔记本 称多任务最高快40% 网友不买账",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591700.htm",
+      "published_at": 1797786503.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "用户",
+    "text": "相比之下「用户」。今年 6 月，SpaceX 宣布以 600 亿美元收购 Cursor…，另有 2 条消息指向同一话题。资本动作往往领先产品一年，值得盯的不是金额，而是钱最后花向了算力、场景还是补贴。",
+    "news_ids": [
+     "9ff6821e94d3eaa8"
+    ],
+    "refs": [
+     {
+      "id": "9ff6821e94d3eaa8",
+      "title": "SpaceX难以留住用户使用Grok",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591714.htm",
+      "published_at": 1797809556.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Transformer",
+      "desc": "2017 年提出的神经网络结构，是当今绝大多数大模型的基础"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     },
+     {
+      "term": "大模型",
+      "desc": "参数量巨大的神经网络，靠海量文本训练出语言理解与生成能力"
+     },
+     {
+      "term": "开源",
+      "desc": "源代码公开，允许他人查看、修改并再分发"
+     },
+     {
+      "term": "算力",
+      "desc": "计算能力，通常用 GPU 数量和浮点性能衡量，是训练大模型的门槛"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 617
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-21 00:00",
+  "end": "2026-12-21 09:00"
+ }
+}
