@@ -1,0 +1,382 @@
+{
+ "type": "today",
+ "date": "2026-12-22",
+ "window": {
+  "start_ts": 1797868800.0,
+  "end_ts": 1797901200.0
+ },
+ "generated_at": 1797924090.0316038,
+ "generator": "action",
+ "news_count": 106,
+ "keywords": [
+  "ai",
+  "发布",
+  "and",
+  "苹果",
+  "openai",
+  "on",
+  "anthropic",
+  "claude",
+  "google",
+  "opus"
+ ],
+ "points": [
+  {
+   "text": "【ai】The company says the since-deleted Google Cloud post was framed too broa",
+   "keyword": "ai",
+   "news_ids": [
+    "3d8ed8bee6fd56a8"
+   ],
+   "refs": [
+    {
+     "id": "3d8ed8bee6fd56a8",
+     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+     "published_at": 1797884087.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次",
+   "keyword": "发布",
+   "news_ids": [
+    "e6a88884e1013e87"
+   ],
+   "refs": [
+    {
+     "id": "e6a88884e1013e87",
+     "title": "苹果 macOS 27.3.1 正式版发布",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/045/424.htm",
+     "published_at": 1797880114.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 22 日消息，据 TechCrunch 报道，OpenAI 在 2024 年推出 o1 模型时，其解决复杂数学和编程问题的能",
+   "keyword": "ai",
+   "news_ids": [
+    "0b308f9b27506a76"
+   ],
+   "refs": [
+    {
+     "id": "0b308f9b27506a76",
+     "title": "OpenAI 提议以“困惑度”为 AI 发展限速标尺，GPT-4o 和 o1 却拿到了相同的分数",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/045/437.htm",
+     "published_at": 1797896745.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://mesmer",
+   "keyword": "",
+   "news_ids": [
+    "a545b37a510461f3"
+   ],
+   "refs": [
+    {
+     "id": "a545b37a510461f3",
+     "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+     "source": "Hacker News",
+     "url": "https://mesmer.tools/free-tools/tts-generator",
+     "published_at": 1797900533.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 22 日消息，保时捷旗下首款纯电动敞篷跑车终于要来了",
+   "keyword": "",
+   "news_ids": [
+    "427e9249ad917f13"
+   ],
+   "refs": [
+    {
+     "id": "427e9249ad917f13",
+     "title": "纯电版终于尘埃落定，保时捷全新 718 Boxster 明年 2 月 23 日首秀",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/045/440.htm",
+     "published_at": 1797897817.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 22 日消息，据路透社报道，埃隆 · 马斯克（Elon Musk）及其旗下的 SpaceX 公司当地时间周一开始向 920 ",
+   "keyword": "",
+   "news_ids": [
+    "a8efeaf4b42d3279"
+   ],
+   "refs": [
+    {
+     "id": "a8efeaf4b42d3279",
+     "title": "马斯克和 SpaceX 开始向 920 万名美国儿童赠送股票，总价值约 28 亿美元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/045/438.htm",
+     "published_at": 1797897230.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://github",
+   "keyword": "",
+   "news_ids": [
+    "ac3f519dc50d80eb"
+   ],
+   "refs": [
+    {
+     "id": "ac3f519dc50d80eb",
+     "title": "Apple Container",
+     "source": "Hacker News",
+     "url": "https://github.com/apple/container",
+     "published_at": 1797896562.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 22 日消息，据彭博社今天（22 日）凌晨披露，因为过去数周公司深陷的种种风波，英伟达 CEO 黄仁勋向全体员工道歉，并试图",
+   "keyword": "",
+   "news_ids": [
+    "ef7e7ffec38b124a"
+   ],
+   "refs": [
+    {
+     "id": "ef7e7ffec38b124a",
+     "title": "曝英伟达 CEO 黄仁勋向全体员工致歉，重申自己将全力以赴",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/045/433.htm",
+     "published_at": 1797895930.0
+    }
+   ]
+  },
+  {
+   "text": "IT早报”时间，大家好，现在是 2026 年 12 月 22 日星期二，今天的重要科技资讯有： 1. 2026 年度字词在京揭晓：国内字为“智”",
+   "keyword": "",
+   "news_ids": [
+    "159585f5f94ce8f2"
+   ],
+   "refs": [
+    {
+     "id": "159585f5f94ce8f2",
+     "title": "IT早报 1222：2026 年度字词揭晓“智”“词元”；客服回应 TCL 电视终身会员 12 年后失效；曝 DeepSeek 将首次向普通用户收费...",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/045/432.htm",
+     "published_at": 1797895643.0
+    }
+   ]
+  },
+  {
+   "text": "知情人士透露，英伟达正考虑改变美国以外的云服务商使用其GPU的方式，已开始向这些服务商提出收入分成方案",
+   "keyword": "",
+   "news_ids": [
+    "fd6c698ea7ba158f"
+   ],
+   "refs": [
+    {
+     "id": "fd6c698ea7ba158f",
+     "title": "曝英伟达拟在美国以外保留服务器所有权 参与GPU租金分成",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591932.htm",
+     "published_at": 1797894545.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 22 日消息，据央视新闻报道，12 月 22 日 2 时 37 分，我国在酒泉卫星发射中心使用快舟一号甲运载火箭，成功将 微",
+   "keyword": "",
+   "news_ids": [
+    "89b2276e003aad68"
+   ],
+   "refs": [
+    {
+     "id": "89b2276e003aad68",
+     "title": "我国成功发射微厘空间低轨卫星系统 07 组 01 星、02 星",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/045/427.htm",
+     "published_at": 1797894342.0
+    }
+   ]
+  },
+  {
+   "text": "三星正在为旗下智能手表探索microLED显示技术，并已取得进一步进展",
+   "keyword": "",
+   "news_ids": [
+    "1ff04da656db9ac8"
+   ],
+   "refs": [
+    {
+     "id": "1ff04da656db9ac8",
+     "title": "三星下一代Galaxy Watch或放弃OLED 改用更亮的microLED屏幕",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591930.htm",
+     "published_at": 1797894318.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 22 日消息，时隔近两年，SpaceX 再次成功回收了星舰巨型火箭的一级助推器",
+   "keyword": "",
+   "news_ids": [
+    "b50dea6f146a56ec"
+   ],
+   "refs": [
+    {
+     "id": "b50dea6f146a56ec",
+     "title": "SpaceX 星舰第 16 次试飞成功入轨，时隔近两年发射塔接住“超级重型”助推器",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/045/426.htm",
+     "published_at": 1797893556.0
+    }
+   ]
+  },
+  {
+   "text": "在国会听证会上表现糟糕、公司股价经历史上最大跌幅之一后，英伟达首席执行官黄仁勋再次公开道歉，并承诺落实更多高管监督措施",
+   "keyword": "",
+   "news_ids": [
+    "6029ccd66871ca64"
+   ],
+   "refs": [
+    {
+     "id": "6029ccd66871ca64",
+     "title": "英伟达CEO黄仁勋再度道歉并承诺加强监督",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1591926.htm",
+     "published_at": 1797891923.0
+    }
+   ]
+  },
+  {
+   "text": "Syitren's N200 Bluetooth speaker will give your office setup a fun, earl",
+   "keyword": "",
+   "news_ids": [
+    "e280a4b4ce0b7852"
+   ],
+   "refs": [
+    {
+     "id": "e280a4b4ce0b7852",
+     "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+     "published_at": 1797889562.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-22 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 106 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、安全 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "模型",
+    "text": "先看「模型」。IT之家 12 月 22 日消息，Anthropic 当地时间周一正式发布了 Claude Sonnet 5.6 和 Opus 5.6 两款新模型，另有 53 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "26f5d48eb1b59368"
+    ],
+    "refs": [
+     {
+      "id": "26f5d48eb1b59368",
+      "title": "Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6：一段话就能生成可供 3D 打印的模型",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/045/428.htm",
+      "published_at": 1797894368.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "发布",
+    "text": "与此同时「发布」。IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），另有 11 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "e6a88884e1013e87"
+    ],
+    "refs": [
+     {
+      "id": "e6a88884e1013e87",
+      "title": "苹果 macOS 27.3.1 正式版发布",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/045/424.htm",
+      "published_at": 1797880114.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "另一个值得注意的方向是「AI」。IT之家 12 月 22 日消息，据 TechCrunch 报道，OpenAI 在 2024 年推出 o1 模型时，另有 1 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "0b308f9b27506a76"
+    ],
+    "refs": [
+     {
+      "id": "0b308f9b27506a76",
+      "title": "OpenAI 提议以“困惑度”为 AI 发展限速标尺，GPT-4o 和 o1 却拿到了相同的分数",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/045/437.htm",
+      "published_at": 1797896745.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "纯电版终于尘埃落定",
+    "text": "相比之下「纯电版终于尘埃落定」。IT之家 12 月 22 日消息，保时捷旗下首款纯电动敞篷跑车终于要来了…。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "427e9249ad917f13"
+    ],
+    "refs": [
+     {
+      "id": "427e9249ad917f13",
+      "title": "纯电版终于尘埃落定，保时捷全新 718 Boxster 明年 2 月 23 日首秀",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/045/440.htm",
+      "published_at": 1797897817.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "LLM",
+      "desc": "大语言模型，主打文字理解与生成，是「大模型」的同义词"
+     },
+     {
+      "term": "ETF",
+      "desc": "交易型开放式指数基金，像股票一样在交易所买卖的一篮子资产"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "HBM",
+      "desc": "高带宽内存，把多层内存堆叠起来给 AI 芯片喂数据，缓解带宽瓶颈"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 安全 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 654
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-22 00:00",
+  "end": "2026-12-22 09:00"
+ }
+}
