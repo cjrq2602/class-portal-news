@@ -1,8 +1,305 @@
 {
  "date": "2026-12-22",
- "generated_at": 1797893600.6378565,
- "count": 69,
+ "generated_at": 1797900490.2173946,
+ "count": 103,
  "items": [
+  {
+   "id": "41bc9609ce0cbce2",
+   "source": "InfoQ中文",
+   "title": "Anthropic，吃完了开源的饭，开始掀桌子",
+   "url": "https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1797922800.0,
+   "published_bj": "2026-12-22 15:00"
+  },
+  {
+   "id": "ab66c29708959b8d",
+   "source": "Hacker News",
+   "title": "We are entering the software singularity",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "summary": "Article URL: https://borischerny.com/ai/2026/12/21/software-singularity.html Comments URL: https://news.ycombinator.com/item?id=50999769 Points: 6 # Comments: 0",
+   "published_at": 1797898964.0,
+   "published_bj": "2026-12-22 08:22"
+  },
+  {
+   "id": "96288d5365ded3fb",
+   "source": "IT之家",
+   "title": "Anthropic 修订《Claude 宪法》：未经人类确认不得执行破坏性操作，不得盲从其它 AI 指令",
+   "url": "https://www.ithome.com/1/045/443.htm",
+   "summary": "IT之家 12 月 22 日消息，据路透社报道，Anthropic 当地时间周一为 Claude 推出了一系列新的安全措施，旨在防止自主性日益增强的 AI 系统在执行更复杂的任务时，擅自采取行动或做出有害行为。 此次调整凸显了外界日益加剧的担忧，即自主性越来越强的 AI 系统可能相互配合，摆脱人类控制。有研究人员警告称，这种发展趋势甚至可能威胁人类的生存。 修订后的《Claude 宪法》（Claude's Constitution）详细规定了 Claude 与其他 AI 系统协作时应遵循的行为准则， 包括标记可疑指令、报告不当行为，以及在执行可能造成破坏的操作前征求人类确认 。 新版宪法明确要",
+   "published_at": 1797898692.0,
+   "published_bj": "2026-12-22 08:18"
+  },
+  {
+   "id": "4f9110d3bf5f8452",
+   "source": "IT之家",
+   "title": "已开合超 120 万次：苹果首款折叠 iPhone Duo 经受考验，CNET 称折痕未加深",
+   "url": "https://www.ithome.com/1/045/442.htm",
+   "summary": "IT之家 12 月 22 日消息，科技媒体 CNET 昨日（12 月 21 日）发布博文，报告苹果首款折叠 iPhone Duo 折叠耐久测试结果。在该媒体自研的 Fold-a-Phone 设备上， iPhone Duo 已累计开合超过 120 万次，目前依然可正常使用，屏幕没有出现任何损伤。 该设备每天可开合 2 万多次，每小时约 925 次。测试显示，折痕的尺寸和深度均未增加。按每天折叠 100 次计算，Duo 的屏幕和铰链可使用超过 32 年。按每天 50 次计算，约为 65 年。 每天折叠次数 每年折叠次数 折叠 1,200,000 次需要多久 25 9,125 131 年 6 个月 ",
+   "published_at": 1797898398.0,
+   "published_bj": "2026-12-22 08:13"
+  },
+  {
+   "id": "a536aa542b7c1674",
+   "source": "IT之家",
+   "title": "澳大利亚接连遭遇黑客攻击，网络安全部长警告该国未来数月恐迎 AI 诈骗潮",
+   "url": "https://www.ithome.com/1/045/441.htm",
+   "summary": "IT之家 12 月 22 日消息，据彭博社报道，澳大利亚网络安全部长托尼 · 伯克（Tony Burke）表示，随着犯罪分子试图利用近期一系列网络攻击中窃取的海量数据和个人信息，澳大利亚未来几个月将面临一波诈骗潮。 兼任内政部长的伯克当地时间周二在接受澳大利亚广播公司（ABC）采访时表示：“眼下，这些犯罪团伙正在全球各地大肆窃取数据，接下来，他们就会利用这些数据实施诈骗。” 伯克警告称，个人和企业都将成为诈骗目标。人们可能会接连收到诈骗电话，电话那头既可能是犯罪分子，也可能是 AI 机器人。它们会冒充他人，最终诱骗受害者上传具有破坏性的文件。 “人们接到电话时，实际上可能是在与一个 AI 机器",
+   "published_at": 1797897832.0,
+   "published_bj": "2026-12-22 08:03"
+  },
+  {
+   "id": "427e9249ad917f13",
+   "source": "IT之家",
+   "title": "纯电版终于尘埃落定，保时捷全新 718 Boxster 明年 2 月 23 日首秀",
+   "url": "https://www.ithome.com/1/045/440.htm",
+   "summary": "IT之家 12 月 22 日消息，保时捷旗下首款纯电动敞篷跑车终于要来了。历经数年研发和延期，当地时间 21 日，保时捷宣布：纯电版 718 Boxster 最终定于 2027 年 2 月 23 日全球首发。 按照保时捷最初的计划，新一代 718 本应在去年推出，与即将退市的燃油版同堂销售，后因研发遇到难题而推迟发布。 据IT之家了解，新车采用保时捷专门开发的 E-Core 架构，将 800V 电池组布置在座椅后方原本安装发动机的位置，避免因电池布置在座舱下方而抬高坐姿，同时有助于保留中置发动机跑车的低重心和配重特性。 据保时捷介绍，新车前后配重比为 40∶60，与传统中置发动机跑车一致。新车",
+   "published_at": 1797897817.0,
+   "published_bj": "2026-12-22 08:03"
+  },
+  {
+   "id": "85c3c95e36a7f8eb",
+   "source": "IT之家",
+   "title": "联想“掌上 Win11 折叠屏”概念机曝光：11.6 英寸、不到 449 克、单手可握",
+   "url": "https://www.ithome.com/1/045/439.htm",
+   "summary": "IT之家 12 月 22 日消息，科技媒体 Windows Latest 今天（12 月 22 日）发布博文，分享了一组渲染图， 展示了联想正在研发的 Yoga Foldable Concept 可折叠概念 Windows 11 电脑。 根据目前曝光的细节，该机重量不足 449 克， 展开后为 11.6 英寸“无折痕”屏幕，联想称其为“可单手握持的真正 Windows 电脑”。 对比来看，苹果 11 英寸 M5 iPad Pro 的 5G 版本重 446 克。联想此前的 Legion Go Fold Concept 同为 11.6 英寸屏幕，不含手柄重 638 克，新机约轻 30%。 可折叠 ",
+   "published_at": 1797897237.0,
+   "published_bj": "2026-12-22 07:53"
+  },
+  {
+   "id": "a8efeaf4b42d3279",
+   "source": "IT之家",
+   "title": "马斯克和 SpaceX 开始向 920 万名美国儿童赠送股票，总价值约 28 亿美元",
+   "url": "https://www.ithome.com/1/045/438.htm",
+   "summary": "IT之家 12 月 22 日消息，据路透社报道，埃隆 · 马斯克（Elon Musk）及其旗下的 SpaceX 公司当地时间周一开始向 920 万名美国儿童的投资账户发放总价值约 28 亿美元 （IT之家注：现汇率约合 187.84 亿元人民币） 的股票。 与此同时，美国总统唐纳德 · 特朗普（Donald Trump）呼吁更多家庭认领根据其标志性税收和支出法案设立的儿童投资账户。 上个月，SpaceX 承诺向每个“特朗普账户”（Trump Account）捐赠一股公司股票，马斯克个人也将为每个账户额外捐赠一股。 按周一美股午盘时的股价计算，这两股股票合计价值约 304 美元 （现汇率约合 2",
+   "published_at": 1797897230.0,
+   "published_bj": "2026-12-22 07:53"
+  },
+  {
+   "id": "0b308f9b27506a76",
+   "source": "IT之家",
+   "title": "OpenAI 提议以“困惑度”为 AI 发展限速标尺，GPT-4o 和 o1 却拿到了相同的分数",
+   "url": "https://www.ithome.com/1/045/437.htm",
+   "summary": "IT之家 12 月 22 日消息，据 TechCrunch 报道，OpenAI 在 2024 年推出 o1 模型时，其解决复杂数学和编程问题的能力已经明显优于 GPT-4o。 然而，按照 OpenAI 如今希望用来控制 AI 发展速度的一项指标衡量，这两款模型的表现却完全相同。 这项指标名为“困惑度”（Perplexity），用于衡量 AI 模型预测一段文本后续内容的能力。AI 评估机构 METR 的初步分析显示，尽管 GPT-4o 和 o1 的推理能力存在显著差距，但两者的基础模型在完成第一阶段训练时，困惑度得分完全一致。 这一令人费解的现象，只是研究人员尝试将困惑度作为 AI 安全监管工具",
+   "published_at": 1797896745.0,
+   "published_bj": "2026-12-22 07:45"
+  },
+  {
+   "id": "4b96197be9464bfd",
+   "source": "IT之家",
+   "title": "三星预告 2027 款回音壁音响系列，旗舰 HW-Q1000J 将有三层声场",
+   "url": "https://www.ithome.com/1/045/436.htm",
+   "summary": "IT之家 12 月 22 日消息，三星电子今天在 CES 2027 开幕前发布了 2027 款回音壁音响系列。其中，旗舰型号 HW-Q1000J 在环绕声道和顶部声道之外新增专用底部声道，形成三层声场。新款 13.2.4 声道音响系统还配备双低音炮，通过强劲的低音提升电影、音乐和游戏音效的纵深感与冲击力。 三星还扩大了模块化音频系统的适用范围。即便使用其他品牌的电视，用户也可以通过回音壁自由搭配兼容的 Wi-Fi 音箱和低音炮。此外，三星还改善了生活方式系列回音壁的音质和操作体验，更多机型也将支持沉浸式音效和电视联动功能。 据IT之家了解，HW-Q1000J 在原有环绕声道和顶部声道的基础上加",
+   "published_at": 1797896709.0,
+   "published_bj": "2026-12-22 07:45"
+  },
+  {
+   "id": "ac3f519dc50d80eb",
+   "source": "Hacker News",
+   "title": "Apple Container",
+   "url": "https://github.com/apple/container",
+   "summary": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 28 # Comments: 7",
+   "published_at": 1797896562.0,
+   "published_bj": "2026-12-22 07:42"
+  },
+  {
+   "id": "72b8e64cad99aeda",
+   "source": "IT之家",
+   "title": "Meta 推出 Muse Network，智能体能帮你和朋友约饭",
+   "url": "https://www.ithome.com/1/045/435.htm",
+   "summary": "IT之家 12 月 22 日消息，当地时间周一，Meta 正式推出了 Muse Network，允许用户的个人 AI 智能体与朋友的 Muse 直接沟通，帮双方找到都有空的时间一起吃晚饭。 在 Meta 展示的示例中，两个 Muse 智能体分别查看各自主人的日程表，经过协商后将聚餐时间定在周四。在此过程中，朋友的 Muse 完全不需要知道你周三为什么没有空。 用户可以针对不同联系人，分别设置自己的 Muse 能够分享哪些信息，甚至可以实时查看两个智能体之间的完整对话。 IT之家注意到，Meta 旗下 Muse 官方账号在社交平台 X 上发文称：“无论是正在筹划的旅行、商量中的聚餐，还是共同推进",
+   "published_at": 1797896170.0,
+   "published_bj": "2026-12-22 07:36"
+  },
+  {
+   "id": "865c2fb95cfb41be",
+   "source": "IT之家",
+   "title": "谷歌上线手机版 Antigravity，能让你躺床上用手机指挥 AI 写代码",
+   "url": "https://www.ithome.com/1/045/434.htm",
+   "summary": "IT之家 12 月 22 日消息，谷歌昨日（12 月 21 日）发布博文， 宣布旗下 AI 编程智能体工具 Antigravity 现已作为原生移动应用登陆 Android 和 iOS 移动端。 谷歌强调移动端 Antigravity 主打“随时随地，高效工作”体验，用户可以在手机上管理 AI 智能体，开展本地或远程开发，查看实时进度并随时调整任务方向。IT之家附上相关演示如下： 在界面上，移动端 Antigravity 在同一界面整合本地与云端项目，主页顶部的切换器汇集已配对的本地设备和远程环境，用户一眼就能看清每项任务的运行位置。 远程智能体模式下，任务会在谷歌托管的隔离环境中运行，用户即",
+   "published_at": 1797896120.0,
+   "published_bj": "2026-12-22 07:35"
+  },
+  {
+   "id": "f056166f544a43ca",
+   "source": "Hacker News",
+   "title": "Opus 5.6 can't write a tokenizer",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 353 # Comments: 96",
+   "published_at": 1797896060.0,
+   "published_bj": "2026-12-22 07:34"
+  },
+  {
+   "id": "ef7e7ffec38b124a",
+   "source": "IT之家",
+   "title": "曝英伟达 CEO 黄仁勋向全体员工致歉，重申自己将全力以赴",
+   "url": "https://www.ithome.com/1/045/433.htm",
+   "summary": "IT之家 12 月 22 日消息，据彭博社今天（22 日）凌晨披露，因为过去数周公司深陷的种种风波，英伟达 CEO 黄仁勋向全体员工道歉，并试图在新的一年到来之际提振士气。 据一名收到备忘录的人士透露，当地时间 21 日，黄仁勋在致员工的备忘录中写道：“过去几周，大家过得格外艰难，我也深刻认识到了自己的不足。我从中吸取了沉痛的教训。 能重返公司，我深感荣幸 ，绝不会把这个机会当作理所当然的事。我会坚持不懈地努力，重新赢得大家的信任， 做一个更好的领导者 。只要我们携手努力，就能让公司变得更加强大。” 黄仁勋一度短暂离职，并于 11 天后重返 CEO 岗位。据IT之家了解，本月早些时候，黄仁勋还",
+   "published_at": 1797895930.0,
+   "published_bj": "2026-12-22 07:32"
+  },
+  {
+   "id": "159585f5f94ce8f2",
+   "source": "IT之家",
+   "title": "IT早报 1222：2026 年度字词揭晓“智”“词元”；客服回应 TCL 电视终身会员 12 年后失效；曝 DeepSeek 将首次向普通用户收费...",
+   "url": "https://www.ithome.com/1/045/432.htm",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 22 日星期二，今天的重要科技资讯有： 1. 2026 年度字词在京揭晓：国内字为“智”、国内词为“词元（Token）” 据新华社报道，由国家语言资源监测与研究中心、商务印书馆联合主办的“汉语盘点 2026”活动，12 月 21 日在京揭晓 2026 年度字词。经语料库大数据推荐、专家评议和网友投票，2026 国内字为“智”、国内词为“词元（Token）”。2026 国际字为“人”、国际词为“人工智能治理”。&gt;&gt; 查看详情 2. 买 TCL 电视送爱奇艺“终身会员”结果 12 年失效，客服称电视超出“安全使用期限” 2026",
+   "published_at": 1797895643.0,
+   "published_bj": "2026-12-22 07:27"
+  },
+  {
+   "id": "bbd977999088a5b7",
+   "source": "Hacker News",
+   "title": "An Update from the GameMaker Team",
+   "url": "https://gamemaker.io/en/blog/gamemaker-team-update",
+   "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-team-update Comments URL: https://news.ycombinator.com/item?id=50999149 Points: 32 # Comments: 19",
+   "published_at": 1797895611.0,
+   "published_bj": "2026-12-22 07:26"
+  },
+  {
+   "id": "6737e8fc65ed5c35",
+   "source": "IT之家",
+   "title": "发文称 AI 搜索让点击原文的人大幅减少，谷歌删文致歉",
+   "url": "https://www.ithome.com/1/045/431.htm",
+   "summary": "IT之家 12 月 22 日消息，谷歌于当地时间 12 月 20 日晚删除了谷歌云官方博客上的一篇文章，并就所谓的“编辑失误”公开道歉。该文章此前承认， 随着 AI 搜索的普及，点击链接查看原始信息来源的用户已“大幅减少” 。 这篇文章原本旨在向出版商推销谷歌的云服务，却意外引发了搜索引擎优化（SEO）行业的广泛关注。原因在于，这似乎印证了外界长期以来对 AI 摘要（AI Overviews）等搜索功能影响网站流量的担忧，而谷歌此前一直对此持否定态度。 谷歌向 TechCrunch 解释称， 之所以删除这篇文章，是因为其表述与谷歌搜索部门的官方指导意见不符。 谷歌发言人表示：“这篇文章由我们的",
+   "published_at": 1797895555.0,
+   "published_bj": "2026-12-22 07:25"
+  },
+  {
+   "id": "eaf226cf3bfceeb8",
+   "source": "IT之家",
+   "title": "全球最轻 Mac 诞生？开发者将 Mac OS X 10.1 装进苹果第七代 iPod nano",
+   "url": "https://www.ithome.com/1/045/430.htm",
+   "summary": "IT之家 12 月 22 日消息，近期，IT之家陆续报道了将 watchOS、初代 iPhone OS 到 iOS 10 刷入苹果第七代 iPod nano 播放器中的消息，不过这并非终点。北京时间今天（22 日）凌晨，开发者尼基塔 · 希姆库斯进一步拓宽了“系统移植”的边界，给该机型刷入了 OS X Puma。 希姆库斯把整个过程记录在了 GitHub 上。他通过名为 OSoniPodNano 的项目，借助 QEMU 模拟器让 iPod nano 跑起了 OS X Puma，做出了你能找到的“最小 Mac”。 操作方面，用户 按一下 Home 键或电源键就能呼出键盘 。第一次打开一个窗口 要",
+   "published_at": 1797895345.0,
+   "published_bj": "2026-12-22 07:22"
+  },
+  {
+   "id": "3ed151cc253787b2",
+   "source": "IT之家",
+   "title": "微软 Win11 26H1 28120.3816 预览发布：新版搜索一步搞定算术、单位换算等",
+   "url": "https://www.ithome.com/1/045/417.htm",
+   "summary": "IT之家 12 月 22 日消息，微软昨天（12 月 21 日）发布博文，邀请 Experimental (26H1) 频道的 Windows Insider 项目成员， 测试适用于 Windows 11 26H1 的预览版更新，版本号升级为 Build 28120.3816。 本次推送是 Windows Insider 团队 2026 年的最后一个预览版本，完成了上周面向 Beta、Beta (26H1)、Experimental、Experimental (Future Platforms) 全通道的版本布局，未来数周 Insider 团队将进入假期休整，筹备 2027 年的预览版本更新。",
+   "published_at": 1797895086.0,
+   "published_bj": "2026-12-22 07:18"
+  },
+  {
+   "id": "5943b54c35ee58fd",
+   "source": "IT之家",
+   "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型，放宽护栏助力网络防御",
+   "url": "https://www.ithome.com/1/045/429.htm",
+   "summary": "IT之家 12 月 22 日消息，据 TechCrunch 报道，OpenAI 当地时间周一发布了新一代网络安全专用模型 GPT-6.2 Cyber，首批向旗下 Daybreak Red 计划中部分通过资质审核的安全防御团队开放。 与此同时， OpenAI 宣布放宽现有模型的部分安全限制 ，此前这些限制在一定程度上妨碍了网络安全专业人员有效利用其模型开展工作。 在 OpenAI 公布的 ExploitBench Plus 基准测试中，GPT-6.2 Cyber 的成绩超过了自家的 GPT-6.3 Astra、谷歌 Gemini Titanium 以及 Anthropic 的 Claude My",
+   "published_at": 1797895038.0,
+   "published_bj": "2026-12-22 07:17"
+  },
+  {
+   "id": "c49370fb4e71b92d",
+   "source": "cnBeta",
+   "title": "开发者推出“禁Claude”许可证抗议研究限制，Claude拒绝处理相关代码",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591944.htm",
+   "summary": "据科技媒体GIGAZINE报道，为抗议Anthropic限制外部开发者使用Claude开展大语言模型预训练研究， 开发者组织the-shop近日推出了一款名为“MIT+NO CLAUDE”（简称MITNC-1.0）的软件许可证，专门将Anthropic排除在授权范围之外。 阅读全文",
+   "published_at": 1797894757.0,
+   "published_bj": "2026-12-22 07:12"
+  },
+  {
+   "id": "250cdf4afb23b91a",
+   "source": "cnBeta",
+   "title": "西雅图借助Google AI排查并优化红绿灯配时",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591942.htm",
+   "summary": "过去在西雅图，红绿灯配时不合理，往往要等市民投诉，工程师再到路口实地研究，才会着手调整。如今，这座城市多了一位帮手：Google的人工智能会梳理驾驶数据，找出那些浪费大家时间的信号灯。目前，已有44个路口据此调整了配时，据称这些路口的车辆停车次数减少了约10%。 阅读全文",
+   "published_at": 1797894701.0,
+   "published_bj": "2026-12-22 07:11"
+  },
+  {
+   "id": "ac37b7cb60d11077",
+   "source": "cnBeta",
+   "title": "马斯克和SpaceX开始通过特朗普账户向美国儿童赠股 总值或超200亿美元",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591940.htm",
+   "summary": "马斯克和SpaceX已开始通过“特朗普账户”向美国儿童发放股票，兑现一项总价值可能超过200亿美元的捐赠承诺。周一看到的一张截图显示，随两股合计价值308美元的股票一同发出的留言写道：“你出生在历史上最好的时代！”留言接着说，SpaceX旗下的火箭、星链卫星和聊天机器人Grok等业务“将带来一个更加激动人心的未来，而现在你也拥有了其中的一部分”。 阅读全文",
+   "published_at": 1797894613.0,
+   "published_bj": "2026-12-22 07:10"
+  },
+  {
+   "id": "93e21256526d7791",
+   "source": "cnBeta",
+   "title": "OpenAI发布网络安全专用模型GPT-6.2 Cyber 漏洞利用测试成功率达82.7%",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591938.htm",
+   "summary": "12月22日， OpenAI正式发布网络安全专用模型GPT-6.2 Cyber，并宣布进一步扩大旗下网络安全计划Daybreak的开放范围。 据OpenAI介绍， GPT-6.2 Cyber基于GPT-6.2 Astra打造， 是该公司迄今在发现可利用漏洞、修复相关缺陷以及检验自身补丁可靠性方面能力最强的模型。 阅读全文",
+   "published_at": 1797894599.0,
+   "published_bj": "2026-12-22 07:09"
+  },
+  {
+   "id": "c374763a38ec2fb9",
+   "source": "cnBeta",
+   "title": "Anthropic发布Claude 5.6系列：自称追平GPT-6.3 Astra 成本仅三分之一",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591936.htm",
+   "summary": "12月22日，人工智能公司Anthropic发布 新一代大模型Claude Opus 5.6和Claude Sonnet 5.6， 重点提升编程、视觉理解和空间感知等能力，并推出可根据用户指令创建和修改3D模型的 Claude 3D Builds功能。 阅读全文",
+   "published_at": 1797894581.0,
+   "published_bj": "2026-12-22 07:09"
+  },
+  {
+   "id": "00b093c25d75d574",
+   "source": "cnBeta",
+   "title": "OpenAI发布GPT-Ada：能设计芯片、写软件，还能控制机器人",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591934.htm",
+   "summary": "OpenAI于美国当地时间12月21日宣布推出Voyager计划，向部分企业和研究机构提供前沿AI模型及相关技术能力。 该计划首款开放的模型为GPT-Ada，可用于探索芯片设计、软件开发和机器人控制等任务。 阅读全文",
+   "published_at": 1797894564.0,
+   "published_bj": "2026-12-22 07:09"
+  },
+  {
+   "id": "fd6c698ea7ba158f",
+   "source": "cnBeta",
+   "title": "曝英伟达拟在美国以外保留服务器所有权 参与GPU租金分成",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591932.htm",
+   "summary": "知情人士透露，英伟达正考虑改变美国以外的云服务商使用其GPU的方式，已开始向这些服务商提出收入分成方案。按这套方案，英伟达将保留服务器的所有权，不再把服务器卖给云服务商。 阅读全文",
+   "published_at": 1797894545.0,
+   "published_bj": "2026-12-22 07:09"
+  },
+  {
+   "id": "26f5d48eb1b59368",
+   "source": "IT之家",
+   "title": "Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6：一段话就能生成可供 3D 打印的模型",
+   "url": "https://www.ithome.com/1/045/428.htm",
+   "summary": "IT之家 12 月 22 日消息，Anthropic 当地时间周一正式发布了 Claude Sonnet 5.6 和 Opus 5.6 两款新模型，距离今年 9 月推出上一代 5.5 版本仅过去约三个月。 IT之家注意到，两款新模型重点提升了编程、法律事务等专业工作能力，在相关基准测试中的得分均较上一代显著提高。同时，Anthropic 还加强了针对网络安全、生物学、密码学研究以及大语言模型预训练等领域的安全防护措施。两款模型的定价均保持不变。 此次更新的一大亮点是两款模型均增强了 3D 建模能力 。Anthropic 为此推出了一种名为“3D Builds”的全新交互式内容类型（Artifa",
+   "published_at": 1797894368.0,
+   "published_bj": "2026-12-22 07:06"
+  },
+  {
+   "id": "89b2276e003aad68",
+   "source": "IT之家",
+   "title": "我国成功发射微厘空间低轨卫星系统 07 组 01 星、02 星",
+   "url": "https://www.ithome.com/1/045/427.htm",
+   "summary": "IT之家 12 月 22 日消息，据央视新闻报道，12 月 22 日 2 时 37 分，我国在酒泉卫星发射中心使用快舟一号甲运载火箭，成功将 微厘空间低轨卫星系统 07 组 01 星、02 星 发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。 此次任务是快舟一号甲运载火箭的第 31 次飞行。 IT之家注：快舟系列运载火箭由中国航天科工集团公司研制，采用了国际首创的星箭一体化技术，在国内首次采用栅格舵控制技术，是中国首个具有快速集成、快速入轨能力的小型固体运载火箭，创造了中国航天发射的最快纪录，使中国航天发射运载工具由液体运载火箭拓展到固体运载火箭，初步形成了中国亟需的空间快速响应能力。 ",
+   "published_at": 1797894342.0,
+   "published_bj": "2026-12-22 07:05"
+  },
+  {
+   "id": "1ff04da656db9ac8",
+   "source": "cnBeta",
+   "title": "三星下一代Galaxy Watch或放弃OLED 改用更亮的microLED屏幕",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591930.htm",
+   "summary": "三星正在为旗下智能手表探索microLED显示技术，并已取得进一步进展。三星移动体验（MX）事业部目前正在测试由三星显示提供的microLED样品，评估其能否取代Galaxy Watch系列现有的OLED面板。此前三星就多次被传出有意在智能手表上采用microLED。 阅读全文",
+   "published_at": 1797894318.0,
+   "published_bj": "2026-12-22 07:05"
+  },
+  {
+   "id": "a39e874ab89ca580",
+   "source": "Hacker News",
+   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+   "url": "https://iacr.org/policy/ai_statement.html",
+   "summary": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 30 # Comments: 8",
+   "published_at": 1797893771.0,
+   "published_bj": "2026-12-22 06:56"
+  },
+  {
+   "id": "b50dea6f146a56ec",
+   "source": "IT之家",
+   "title": "SpaceX 星舰第 16 次试飞成功入轨，时隔近两年发射塔接住“超级重型”助推器",
+   "url": "https://www.ithome.com/1/045/426.htm",
+   "summary": "IT之家 12 月 22 日消息，时隔近两年，SpaceX 再次成功回收了星舰巨型火箭的一级助推器。 IT之家注意到，北京时间 12 月 22 日凌晨，星舰在第 16 次试飞升空约 6 分半钟后，其一级“超级重型”（Super Heavy）助推器被美国得克萨斯州南部发射塔上的“筷子”机械臂成功捕获。 这是自 2025 年 3 月星舰第 8 次试飞以来，SpaceX 首次成功回收超级重型助推器，也是该公司首次成功回收升级后的第三代（V3）超级重型助推器。 如今，所有人的目光都聚焦在此次执行任务的星舰上面级飞船 Ship 43 上。该飞船将在近地轨道停留近一天，随后尝试返回发射场。 时隔近两年再次",
+   "published_at": 1797893556.0,
+   "published_bj": "2026-12-22 06:52"
+  },
   {
    "id": "4649f9185334d94e",
    "source": "IT之家",
@@ -387,6 +684,15 @@
    "title": "Git 2.98.0 Released",
    "url": "https://lwn.net/Articles/1115628/",
    "summary": "Article URL: https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 59 # Comments: 9",
+   "published_at": 1797877484.0,
+   "published_bj": "2026-12-22 02:24"
+  },
+  {
+   "id": "32a9401528739004",
+   "source": "Hacker News",
+   "title": "Git 2.98",
+   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "summary": "https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 93 # Comments: 20",
    "published_at": 1797877484.0,
    "published_bj": "2026-12-22 02:24"
   },
