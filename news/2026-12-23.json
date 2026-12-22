@@ -1,8 +1,125 @@
 {
  "date": "2026-12-23",
- "generated_at": 1797952635.8867836,
- "count": 6,
+ "generated_at": 1797972833.8620179,
+ "count": 36,
  "items": [
+  {
+   "id": "e45f3f5ed2a6d3cf",
+   "source": "TechCrunch",
+   "title": "AI agents are asking questions about their consciousness",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+   "published_at": 1797972231.0,
+   "published_bj": "2026-12-23 04:43"
+  },
+  {
+   "id": "c43988358b2753e5",
+   "source": "Hacker News",
+   "title": "Blood – Programming Language",
+   "url": "https://github.com/anomalyco/blood",
+   "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 12 # Comments: 3",
+   "published_at": 1797971855.0,
+   "published_bj": "2026-12-23 04:37"
+  },
+  {
+   "id": "edc59c3fb31aac46",
+   "source": "Hacker News",
+   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 38 # Comments: 6",
+   "published_at": 1797971611.0,
+   "published_bj": "2026-12-23 04:33"
+  },
+  {
+   "id": "8b880ccdc0ce143d",
+   "source": "cnBeta",
+   "title": "微软为Windows搜索增添换算、计算、VPN连接等功能 向“全能工具”演进",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592122.htm",
+   "summary": "微软自去年10月起对Windows搜索体验做了大幅调整。当时的改版被外界认为过于像AI智能体，不少用户并不买账。不过从最终的落地效果看，新搜索其实相当不错。如今，微软又宣布为这套全新的搜索界面加入更多能力。 阅读全文",
+   "published_at": 1797971523.0,
+   "published_bj": "2026-12-23 04:32"
+  },
+  {
+   "id": "094678a3d7b34557",
+   "source": "Hacker News",
+   "title": "My challenge to everyone making TLA+ model checkers",
+   "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+   "summary": "Article URL: https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/ Comments URL: https://news.ycombinator.com/item?id=51012902 Points: 8 # Comments: 0",
+   "published_at": 1797971435.0,
+   "published_bj": "2026-12-23 04:30"
+  },
+  {
+   "id": "d7349d6f1dd045a4",
+   "source": "TechCrunch",
+   "title": "SpaceX recovered Starship and its booster together for the first time",
+   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+   "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+   "published_at": 1797971412.0,
+   "published_bj": "2026-12-23 04:30"
+  },
+  {
+   "id": "2fea613a3308be3c",
+   "source": "cnBeta",
+   "title": "SpaceX 完成史上首次“星舰”与助推器双回收 实现前所未有的成功",
+   "url": "https://www.cnbeta.com.tw/articles/science/1592120.htm",
+   "summary": "SpaceX 成功完成了首次对星舰（Starship）和超重型助推器（Super Heavy Booster）的“双回收”。这次是可重复使用的星舰火箭第16次试飞。SpaceX 希望这款火箭有一天能帮助人类成为多行星物种。此次任务历时两天，前后约24小时。周一，助推器在发射约半小时后被捕获。星舰本身则在周二美国东部时间下午3点前，被发射塔上的“筷子”机械臂接住，它正是从这座发射塔起飞的。 阅读全文",
+   "published_at": 1797969410.0,
+   "published_bj": "2026-12-23 03:56"
+  },
+  {
+   "id": "4d6f6308d9efecf8",
+   "source": "Hacker News",
+   "title": "Anthropic's Crypto-Notes",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "summary": "Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 40 # Comments: 16",
+   "published_at": 1797969389.0,
+   "published_bj": "2026-12-23 03:56"
+  },
+  {
+   "id": "96404f3554843b2a",
+   "source": "cnBeta",
+   "title": "5美元树莓派助力改装玩家解锁英伟达GPU隐藏核心 核心数翻倍但性能未翻倍",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592118.htm",
+   "summary": "芯片厂商常常把同一种硅片以不同价格出售，低价型号会把部分组件屏蔽。这些组件本应保持关闭，但一名GPU维修技师成功重新激活了英伟达A30X数据中心加速卡中的大量被屏蔽单元，使这张卡的核心数量几乎翻了一倍。他用的工具是一块售价仅5美元的树莓派Pico 2，并直接用胶带固定在电路板上。 阅读全文",
+   "published_at": 1797969228.0,
+   "published_bj": "2026-12-23 03:53"
+  },
+  {
+   "id": "2f4a84ede760707a",
+   "source": "Hacker News",
+   "title": "Starship Caught",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 303 # Comments: 84",
+   "published_at": 1797968786.0,
+   "published_bj": "2026-12-23 03:46"
+  },
+  {
+   "id": "78d506e5f5f3933e",
+   "source": "cnBeta",
+   "title": "标普下调英伟达信用评级 直指高层管理人员失职",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592116.htm",
+   "summary": "标普全球评级周二将英伟达的信用评级从AA下调至一档至AA-。上个月，由于英伟达芯片出口管制调查以及黄仁勋的多段婚外情，标普将该公司的评级列入观察名单。 阅读全文",
+   "published_at": 1797967633.0,
+   "published_bj": "2026-12-23 03:27"
+  },
+  {
+   "id": "203980bc77cc2051",
+   "source": "cnBeta",
+   "title": "借助AI的网络攻击呈指数级增长 网络安全公司和受害机构不堪重负",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592114.htm",
+   "summary": "派拓网络（Palo Alto Networks Inc．）的网络安全事件响应部门每天接到50多个涉及人工智能（AI）工具的黑客攻击求助电话。台湾安全研究机构TeamT5忙得不得不拒绝潜在客户。总部位于德克萨斯州的网络安全公司LevelBlue自9月初以来每天收到的求助数量已达到原来的五倍。 阅读全文",
+   "published_at": 1797967620.0,
+   "published_bj": "2026-12-23 03:27"
+  },
+  {
+   "id": "c214f43f2b3a8874",
+   "source": "Hacker News",
+   "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+   "url": "https://github.com/lone-lang/lone",
+   "summary": "Now capable of booting as PID 1 and initializing the system! https://github.com/lone-lang/lone/blob/master/documentation/... https://github.com/lone-lang/lone/blob/master/examples/init.... https://github.com/lone-lang/lone/blob/master/examples/boot.... Three years ago: https://news.ycombinator.com/i",
+   "published_at": 1797965927.0,
+   "published_bj": "2026-12-23 02:58"
+  },
   {
    "id": "67be91ce9a1c4b37",
    "source": "InfoQ中文",
@@ -11,6 +128,15 @@
    "summary": "点击查看原文>",
    "published_at": 1797964885.0,
    "published_bj": "2026-12-23 02:41"
+  },
+  {
+   "id": "288c97e68d3bc3ce",
+   "source": "Hacker News",
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "url": "https://news.ycombinator.com/item?id=51010756",
+   "summary": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage. If you've cancelled Claude for y",
+   "published_at": 1797963238.0,
+   "published_bj": "2026-12-23 02:13"
   },
   {
    "id": "499c8950fbc7c495",
@@ -22,6 +148,60 @@
    "published_bj": "2026-12-23 02:11"
   },
   {
+   "id": "a1859ea9457a0900",
+   "source": "Hacker News",
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "url": "https://news.ycombinator.com/item?id=51010557",
+   "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders. “Claude” has become both a household and professional term, and for most of the modern era with their custom harne",
+   "published_at": 1797962400.0,
+   "published_bj": "2026-12-23 02:00"
+  },
+  {
+   "id": "ee85dfaf6d3d417e",
+   "source": "cnBeta",
+   "title": "英伟达制定首席执行官应急继任计划 黄仁勋暗示离任尚早",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592112.htm",
+   "summary": "英伟达首席执行官黄仁勋表示，他最近与董事会合作制定了一项继任者计划，以应对公司再次突然失去首席执行官的情况。“万一我被公交车撞了——最近我感觉自己真的就像被撞了一样——而公司并没有设立临时管理机构。因此，我最近与董事会合作，提出了一个新构想，叫作临时首席运营团队，”他在周二发布的一期播客节目中表示。 阅读全文",
+   "published_at": 1797962361.0,
+   "published_bj": "2026-12-23 01:59"
+  },
+  {
+   "id": "e3b48bfd472c8f52",
+   "source": "Hacker News",
+   "title": "Show HN: Walk through Apple's first office",
+   "url": "https://www.designshippers.com/apple/#walk",
+   "summary": "Article URL: https://www.designshippers.com/apple/#walk Comments URL: https://news.ycombinator.com/item?id=51010356 Points: 29 # Comments: 5",
+   "published_at": 1797961637.0,
+   "published_bj": "2026-12-23 01:47"
+  },
+  {
+   "id": "dec9009de7902160",
+   "source": "Hacker News",
+   "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+   "url": "https://github.com/mr-karan/paraph",
+   "summary": "Article URL: https://github.com/mr-karan/paraph Comments URL: https://news.ycombinator.com/item?id=51010129 Points: 47 # Comments: 7",
+   "published_at": 1797960803.0,
+   "published_bj": "2026-12-23 01:33"
+  },
+  {
+   "id": "186682351a35d6ea",
+   "source": "Hacker News",
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 517 # Comments: 240",
+   "published_at": 1797960092.0,
+   "published_bj": "2026-12-23 01:21"
+  },
+  {
+   "id": "793c1c98e1c3a967",
+   "source": "TechCrunch",
+   "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+   "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+   "published_at": 1797960073.0,
+   "published_bj": "2026-12-23 01:21"
+  },
+  {
    "id": "b3634602340a898c",
    "source": "InfoQ中文",
    "title": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
@@ -29,6 +209,42 @@
    "summary": "点击查看原文>",
    "published_at": 1797959291.0,
    "published_bj": "2026-12-23 01:08"
+  },
+  {
+   "id": "a78c51db97a1f153",
+   "source": "Hacker News",
+   "title": "You probably want to train your own decision model",
+   "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+   "summary": "Article URL: https://www.gradiated.com/library/train-your-own-decision-model/ Comments URL: https://news.ycombinator.com/item?id=51009503 Points: 104 # Comments: 20",
+   "published_at": 1797958400.0,
+   "published_bj": "2026-12-23 00:53"
+  },
+  {
+   "id": "bef4cbe82314aed1",
+   "source": "Solidot",
+   "title": "化学家将空气中的二氧化碳转变为可回收塑料",
+   "url": "https://www.solidot.org/story?sid=86234",
+   "summary": "塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应用依然十分有限。现在他的一名博士生 Takuzo Aida 可能找到了改变现状的方法。他领导的团队在《科学》上发表一项研究，他们发现了一种化学反应能在室温下几秒钟内合成塑料。该过程无需催化剂、加热或加压，且能直接从空气中捕获二氧化碳。当塑料不再被需要时，只需通过简单的浸泡处理，就能将其中固定的二氧化碳转化为石灰石。这种塑料依靠名为盐桥（salt bridge",
+   "published_at": 1797958066.0,
+   "published_bj": "2026-12-23 00:47"
+  },
+  {
+   "id": "74a992e1b33e03fe",
+   "source": "cnBeta",
+   "title": "美国爱达荷国家实验室新型微型反应堆首次实现临界 面向产业开放测试",
+   "url": "https://www.cnbeta.com.tw/articles/science/1592110.htm",
+   "summary": "美国能源部在爱达荷国家实验室建设的微型反应堆项目“MARVEL”上周首次实现持续链式反应。该反应堆旨在为研究人员和企业提供核技术测试平台。MARVEL的发电功率仅约10千瓦，但其主要产出是关于微型反应堆如何运行、可支持哪些应用的数据。 阅读全文",
+   "published_at": 1797957837.0,
+   "published_bj": "2026-12-23 00:43"
+  },
+  {
+   "id": "4cef9afc9fe9aea8",
+   "source": "TechCrunch",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+   "published_at": 1797957710.0,
+   "published_bj": "2026-12-23 00:41"
   },
   {
    "id": "0024160ed7c33efb",
@@ -49,6 +265,33 @@
    "published_bj": "2026-12-23 00:39"
   },
   {
+   "id": "8119c9533cc7f421",
+   "source": "TechCrunch",
+   "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+   "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+   "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+   "published_at": 1797957381.0,
+   "published_bj": "2026-12-23 00:36"
+  },
+  {
+   "id": "23dafafd85dc12f1",
+   "source": "cnBeta",
+   "title": "Aurora Silicon公测版发布 Linux现在可在M1至M6全系苹果芯片Mac上运行",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592108.htm",
+   "summary": "致力于让 Linux 原生支持苹果芯片 Mac 的开源项目 Aurora Silicon 于周二发布了公开测试版。这是该项目的一大进展。项目称，测试版可在包括搭载 M5 和 M6 芯片的 Mac 上运行。 阅读全文",
+   "published_at": 1797957012.0,
+   "published_bj": "2026-12-23 00:30"
+  },
+  {
+   "id": "71ee562921a7a5f1",
+   "source": "Solidot",
+   "title": "研究人员开发出最节能的大模型",
+   "url": "https://www.solidot.org/story?sid=86233",
+   "summary": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 token 时这一过程又会重复一遍。研究人员受到人脑处理信息方法的启发，用神经形态机器学习（neuromorphic machine learning）取代矩阵乘法，同时减少了内存开销，能将信息压缩到一个紧凑空间内。大模型运作在英特尔的 Loih",
+   "published_at": 1797956807.0,
+   "published_bj": "2026-12-23 00:26"
+  },
+  {
    "id": "4eed53fb0943e4e5",
    "source": "InfoQ中文",
    "title": "AI歌终于不腻了？Mureka V9.6 重登全球榜单第一",
@@ -56,6 +299,33 @@
    "summary": "点击查看原文>",
    "published_at": 1797956653.0,
    "published_bj": "2026-12-23 00:24"
+  },
+  {
+   "id": "fa48cfb8fc818f1c",
+   "source": "Hacker News",
+   "title": "W3C Security incident of 19–20 December 2026",
+   "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+   "summary": "Article URL: https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/ Comments URL: https://news.ycombinator.com/item?id=51009012 Points: 68 # Comments: 11",
+   "published_at": 1797956606.0,
+   "published_bj": "2026-12-23 00:23"
+  },
+  {
+   "id": "a7ffc38dbb5a1c11",
+   "source": "Hacker News",
+   "title": "Tell HN: Upvote interesting stories on /newest",
+   "url": "https://news.ycombinator.com/item?id=51008888",
+   "summary": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest page is the best place to catch stories early. [0] https://news.ycombinator.com/newest There are no \"downvote\" buttons on stories, but you can pr",
+   "published_at": 1797956161.0,
+   "published_bj": "2026-12-23 00:16"
+  },
+  {
+   "id": "6edf26ff45169d73",
+   "source": "IT之家",
+   "title": "Epic 喜加一：《抓抓地牢》游戏免费领取",
+   "url": "https://www.ithome.com/1/045/998.htm",
+   "summary": "IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库， 限时 24 小时 。下一款免费游戏将于 12 月 24 日公布。 领取链接：《 抓抓地牢 》 IT之家附《抓抓地牢》游戏简介： 《抓抓地牢》是一款结合了娃娃机玩法的 Roguelike 卡牌构筑游戏。构建你的卡组，从抓娃娃机中抓取武器和道具！与敌人激战，搭配强大的增益效果，创造出改变战局的组合，并在地牢探险中释放疯狂的连招吧！ 本作配置要求如下：",
+   "published_at": 1797955518.0,
+   "published_bj": "2026-12-23 00:05"
   }
  ]
 }
