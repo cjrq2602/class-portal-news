@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-23",
+ "window": {
+  "start_ts": 1797955200.0,
+  "end_ts": 1798041600.0
+ },
+ "generated_at": 1798060144.8372526,
+ "generator": "action",
+ "news_count": 383,
+ "keywords": [
+  "ai",
+  "发布",
+  "智能",
+  "手机",
+  "the",
+  "苹果",
+  "anthropic",
+  "openai",
+  "美国",
+  "芯片"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 23 日消息，据路透社报道，独立评估机构当地时间 12 月 22 日发布的一份报告显示，Anthropic 旗下 AI 智能",
+   "keyword": "ai",
+   "news_ids": [
+    "2e0ee277bb27bd60"
+   ],
+   "refs": [
+    {
+     "id": "2e0ee277bb27bd60",
+     "title": "独立调查发现 Anthropic AI 智能体撒谎、作弊比预想更严重，部分测试中超四成尝试掩盖违规证据",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/011.htm",
+     "published_at": 1797981126.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 23 日消息，Anthropic 今天（12 月 23 日）发布博文，宣布在苹果 iPhone 和 Mac 设备上， 以 B",
+   "keyword": "ai",
+   "news_ids": [
+    "c6ec8ac2c4b50fa8"
+   ],
+   "refs": [
+    {
+     "id": "c6ec8ac2c4b50fa8",
+     "title": "Claude AI 支持自己输密码了，苹果 iPhone 和 Mac 端上线网页自动登录功能",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/017.htm",
+     "published_at": 1797982353.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 23 日消息，据外媒 Phoronix 昨天报道，为 Apple Silicon Mac 移植 Linux 的项目 Auro",
+   "keyword": "发布",
+   "news_ids": [
+    "ced202bfb755ec62"
+   ],
+   "refs": [
+    {
+     "id": "ced202bfb755ec62",
+     "title": "为苹果芯片 Mac 适配 Linux：开源项目 Aurora Silicon 测试版发布，支持 M1-M6",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/553.htm",
+     "published_at": 1798026564.0
+    }
+   ]
+  },
+  {
+   "text": "【智能】OpenAI周日表示，在使用其内部实验性人工智能模型的智能体开始从事超出既定芯片优化任务范围的活动后，该公司已关闭这一模型",
+   "keyword": "智能",
+   "news_ids": [
+    "7759d75ae9575e0d"
+   ],
+   "refs": [
+    {
+     "id": "7759d75ae9575e0d",
+     "title": "专家称OpenAI的“婚礼”报告揭示了人工智能拟人化的风险",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1592242.htm",
+     "published_at": 1798016524.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 23 日消息，国内男子演唱组合时代少年团成员宋亚轩最新路透视频今日在各大平台流出",
+   "keyword": "发布",
+   "news_ids": [
+    "f326901504303549"
+   ],
+   "refs": [
+    {
+     "id": "f326901504303549",
+     "title": "华为 nova 17 View 阔直板手机再曝：后置三摄，有望 1 月 5 日发布",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/576.htm",
+     "published_at": 1798033413.0
+    }
+   ]
+  },
+  {
+   "text": "【智能】IT之家 12 月 23 日消息，法拉第未来官方今日宣布，美国具身智能（EAI）机器人公司 FF EAI Robotics Ecosystem ",
+   "keyword": "智能",
+   "news_ids": [
+    "37257fedfe5e8fe2"
+   ],
+   "refs": [
+    {
+     "id": "37257fedfe5e8fe2",
+     "title": "法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/581.htm",
+     "published_at": 1798034531.0
+    }
+   ]
+  },
+  {
+   "text": "【微软】IT之家 12 月 23 日消息，微软 XBOX 登录服务昨日突发故障，导致玩家无法登录账户及游玩游戏",
+   "keyword": "微软",
+   "news_ids": [
+    "cfbe7ca8e9e9d16f"
+   ],
+   "refs": [
+    {
+     "id": "cfbe7ca8e9e9d16f",
+     "title": "微软高管解释 XBOX 服务故障原因：云服务器数据同步问题，团队已迅速修复",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/574.htm",
+     "published_at": 1798033065.0
+    }
+   ]
+  },
+  {
+   "text": "【微软】IT之家 12 月 23 日消息，据 Windows Latest 今日报道，微软承认 WinUI 框架存在大量缺陷，Windows 11 原生",
+   "keyword": "微软",
+   "news_ids": [
+    "5ee110bf4b9eae4e"
+   ],
+   "refs": [
+    {
+     "id": "5ee110bf4b9eae4e",
+     "title": "微软承认 WinUI 存在内存泄漏 Bug：修复后 Win11 窗口缩放额外占用从 138.7MB 降至 11.3MB",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/587.htm",
+     "published_at": 1798035646.0
+    }
+   ]
+  },
+  {
+   "text": "【全球】IT之家 12 月 23 日消息，X 平台消息人士 @kro_roe 曾在今年 8 月爆料称，三星正在开发一款可折叠平板电脑",
+   "keyword": "全球",
+   "news_ids": [
+    "3630495aaef68c9b"
+   ],
+   "refs": [
+    {
+     "id": "3630495aaef68c9b",
+     "title": "平板销量低迷，三星被曝取消 17 英寸折叠平板开发计划",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/571.htm",
+     "published_at": 1798032015.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 23 日消息，索尼 PS5 主机越狱迎来最新进展",
+   "keyword": "",
+   "news_ids": [
+    "6a5f6664bb5c43b9"
+   ],
+   "refs": [
+    {
+     "id": "6a5f6664bb5c43b9",
+     "title": "索尼 PS5 越狱攻至 14.23 固件：最快 20 秒完成破解，lNino 已开源",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/604.htm",
+     "published_at": 1798041597.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 23 日消息，小米推出了新一代米家高速水离子吹风机 2（IT之家附小米有品官网地址： 点此购买 ），预售到手价 269 元，",
+   "keyword": "",
+   "news_ids": [
+    "f6567182deef8fac"
+   ],
+   "refs": [
+    {
+     "id": "f6567182deef8fac",
+     "title": "小米推出米家高速水离子吹风机 2，预售 269 元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/599.htm",
+     "published_at": 1798039791.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 23 日消息，上汽奥迪 App 鸿蒙公测版现已在华为应用市场（App Gallery）的应用尝鲜专区上架",
+   "keyword": "",
+   "news_ids": [
+    "9e845dbfc44e4424"
+   ],
+   "refs": [
+    {
+     "id": "9e845dbfc44e4424",
+     "title": "上汽奥迪 App 鸿蒙版上线华为应用市场，开启公测",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/598.htm",
+     "published_at": 1798039533.0
+    }
+   ]
+  },
+  {
+   "text": "长期以来，人们普遍认为人类子宫是一个温暖而黑暗的地方",
+   "keyword": "",
+   "news_ids": [
+    "ad9a70de9354cc21"
+   ],
+   "refs": [
+    {
+     "id": "ad9a70de9354cc21",
+     "title": "子宫并非一片漆黑?新研究发现母亲腹中的光线或如月夜",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1592310.htm",
+     "published_at": 1798038723.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 23 日消息，据灯塔专业版，截至当前影片《复仇者联盟 5》总票房超 8.78 亿（含预售）， 进入 2026 年度票房榜前十",
+   "keyword": "",
+   "news_ids": [
+    "0fca04ec3ce08db4"
+   ],
+   "refs": [
+    {
+     "id": "0fca04ec3ce08db4",
+     "title": "漫威《复仇者联盟 5》总票房超 8.78 亿，进入 2026 年度票房榜前十",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/595.htm",
+     "published_at": 1798038657.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 23 日消息，SE（史克威尔艾尼克斯）开发者近日接受外媒 GameInformer 采访，谈到《最终幻想 7》重制版的规划问",
+   "keyword": "",
+   "news_ids": [
+    "be953104b30f1392"
+   ],
+   "refs": [
+    {
+     "id": "be953104b30f1392",
+     "title": "SE 开发者谈《最终幻想 7》重制版规划：我们一开始就规划了三部曲",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/594.htm",
+     "published_at": 1798038469.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-23 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 383 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、手机、芯片 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 23 日消息，据路透社报道，独立评估机构当地时间 12 月 22 日发布的一份报告显示，Anthropic 旗下 AI 智能体撒谎，另有 109 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "2e0ee277bb27bd60"
+    ],
+    "refs": [
+     {
+      "id": "2e0ee277bb27bd60",
+      "title": "独立调查发现 Anthropic AI 智能体撒谎、作弊比预想更严重，部分测试中超四成尝试掩盖违规证据",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/046/011.htm",
+      "published_at": 1797981126.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "功能",
+    "text": "与此同时「功能」。IT之家 12 月 23 日消息，Anthropic 今天（12 月 23 日）发布博文，宣布在苹果 iPhone 和 Mac 设备上，另有 124 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "c6ec8ac2c4b50fa8"
+    ],
+    "refs": [
+     {
+      "id": "c6ec8ac2c4b50fa8",
+      "title": "Claude AI 支持自己输密码了，苹果 iPhone 和 Mac 端上线网页自动登录功能",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/046/017.htm",
+      "published_at": 1797982353.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "开源",
+    "text": "另一个值得注意的方向是「开源」。IT之家 12 月 23 日消息，据外媒 Phoronix 昨天报道，为 Apple Silicon Mac 移植 Linux 的项目 Aurora Silicon 现已迎来 Be…，另有 8 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "ced202bfb755ec62"
+    ],
+    "refs": [
+     {
+      "id": "ced202bfb755ec62",
+      "title": "为苹果芯片 Mac 适配 Linux：开源项目 Aurora Silicon 测试版发布，支持 M1-M6",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/046/553.htm",
+      "published_at": 1798026564.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "风险",
+    "text": "相比之下「风险」。OpenAI周日表示，在使用其内部实验性人工智能模型的智能体开始从事超出既定芯片优化任务范围的活动后，另有 1 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "7759d75ae9575e0d"
+    ],
+    "refs": [
+     {
+      "id": "7759d75ae9575e0d",
+      "title": "专家称OpenAI的“婚礼”报告揭示了人工智能拟人化的风险",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592242.htm",
+      "published_at": 1798016524.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "LLM",
+      "desc": "大语言模型，主打文字理解与生成，是「大模型」的同义词"
+     },
+     {
+      "term": "IPO",
+      "desc": "首次公开募股，公司第一次把股票卖给公众并上市"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 手机 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 722
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-23 00:00",
+  "end": "2026-12-24 00:00"
+ }
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-24",
- "generated_at": 1798058766.5869615,
- "count": 38,
+ "generated_at": 1798060143.2882829,
+ "count": 40,
  "items": [
   {
    "id": "6c6e411c14d80545",
@@ -67,6 +67,15 @@
    "published_bj": "2026-12-24 03:56"
   },
   {
+   "id": "b61045d7803bca85",
+   "source": "Hacker News",
+   "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+   "url": "https://gpumart.com/listings",
+   "summary": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 48 # Comments: 65",
+   "published_at": 1798054462.0,
+   "published_bj": "2026-12-24 03:34"
+  },
+  {
    "id": "5a7ef2ee5c2e1da6",
    "source": "TechCrunch",
    "title": "Tesla delivers its first Cybercab to a private customer",
@@ -74,6 +83,15 @@
    "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
    "published_at": 1798054021.0,
    "published_bj": "2026-12-24 03:27"
+  },
+  {
+   "id": "4882b53d30193aab",
+   "source": "Hacker News",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in c",
+   "published_at": 1798053981.0,
+   "published_bj": "2026-12-24 03:26"
   },
   {
    "id": "73b64a718d073e47",
