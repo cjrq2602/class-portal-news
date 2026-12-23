@@ -1,0 +1,366 @@
+{
+ "type": "today",
+ "date": "2026-12-23",
+ "window": {
+  "start_ts": 1797955200.0,
+  "end_ts": 1797987600.0
+ },
+ "generated_at": 1798008927.6051037,
+ "generator": "action",
+ "news_count": 46,
+ "keywords": [
+  "中国",
+  "一次",
+  "医保",
+  "商业",
+  "价格",
+  "发生",
+  "寒潮",
+  "气温",
+  "直播",
+  "ai"
+ ],
+ "points": [
+  {
+   "text": "【中国】编者按：中国式现代化，民生为大",
+   "keyword": "中国",
+   "news_ids": [
+    "51c3f00378c565a6"
+   ],
+   "refs": [
+    {
+     "id": "51c3f00378c565a6",
+     "title": "理响中国·铿锵有理|蓝图里的新机遇】打开“民生账本”：一笔笔“直达个人”的温暖从哪来",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753249.shtml",
+     "published_at": 1797986645.0
+    }
+   ]
+  },
+  {
+   "text": "【一次】济南市医保局官方直播间工作人员辱骂咨询网友”一事，迎来最新进展",
+   "keyword": "一次",
+   "news_ids": [
+    "3a2fb66d4a315b51"
+   ],
+   "refs": [
+    {
+     "id": "3a2fb66d4a315b51",
+     "title": "医保局直播间骂人事件：一次失言，多重警示",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753263.shtml",
+     "published_at": 1797987392.0
+    }
+   ]
+  },
+  {
+   "text": "【商业】2026年11月，《法治日报》记者获悉，江西省赣州市南康区人民法院审结一起保险人代位求偿权纠纷案",
+   "keyword": "商业",
+   "news_ids": [
+    "1226865b3149e0d9"
+   ],
+   "refs": [
+    {
+     "id": "1226865b3149e0d9",
+     "title": "低价“机动车商业电子单”非保险 发生事故车主仍需自行担责",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753259.shtml",
+     "published_at": 1797986619.0
+    }
+   ]
+  },
+  {
+   "text": "【医保】曾经，129万元只够买一支“抗癌针”",
+   "keyword": "医保",
+   "news_ids": [
+    "6559f7e2cdd2727c"
+   ],
+   "refs": [
+    {
+     "id": "6559f7e2cdd2727c",
+     "title": "百万元“抗癌针”诊疗进医保 怎么做到的？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753246.shtml",
+     "published_at": 1797984675.0
+    }
+   ]
+  },
+  {
+   "text": "【中新】中新网北京12月23日电(李雅祺)网购海淘时，很多人会点开物流轨迹确认来路",
+   "keyword": "中新",
+   "news_ids": [
+    "66b3cd61c0cc75e1"
+   ],
+   "refs": [
+    {
+     "id": "66b3cd61c0cc75e1",
+     "title": "中新网评：5元就能买假“海外直邮”，谁在给假轨迹放行？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753248.shtml",
+     "published_at": 1797985340.0
+    }
+   ]
+  },
+  {
+   "text": "【两规】开机广告离场 电视节目优先入屏",
+   "keyword": "两规",
+   "news_ids": [
+    "4115aeaedeff5e84"
+   ],
+   "refs": [
+    {
+     "id": "4115aeaedeff5e84",
+     "title": "开机广告离场 两规章立硬规矩推动行业竞争转向服务",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753243.shtml",
+     "published_at": 1797984117.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】AI客服难转人工 消费者的诉求如何解决",
+   "keyword": "ai",
+   "news_ids": [
+    "a2526fd8a37cff95"
+   ],
+   "refs": [
+    {
+     "id": "a2526fd8a37cff95",
+     "title": "AI客服难转人工 消费者的诉求如何解决？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753228.shtml",
+     "published_at": 1797978685.0
+    }
+   ]
+  },
+  {
+   "text": "2026年12月，《法治日报》记者获悉一起由贵州省遵义市播州区人民检察院依法提起公诉的开设赌场案",
+   "keyword": "",
+   "news_ids": [
+    "89fcee29736e37be"
+   ],
+   "refs": [
+    {
+     "id": "89fcee29736e37be",
+     "title": "垂钓兑奖”背后暗藏赌局 9名被告人因犯开设赌场罪被判刑",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753253.shtml",
+     "published_at": 1797985900.0
+    }
+   ]
+  },
+  {
+   "text": "糖分與脂肪大舉入侵，膳食纖維卻缺席——營養師與私人教練解析，這幾週的放縱飲食會對我們的身體造成什麼影響",
+   "keyword": "",
+   "news_ids": [
+    "192b9e44d9087630"
+   ],
+   "refs": [
+    {
+     "id": "192b9e44d9087630",
+     "title": "聖誕節放假期間，飲食和健身習慣會受多大影響？",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1797985296.0
+    }
+   ]
+  },
+  {
+   "text": "一名男子因不滿前座乘客將椅背向後調低而揮拳打人，導致原定飛往印度的酷航客機折返新加坡",
+   "keyword": "",
+   "news_ids": [
+    "59a295d9f350f277"
+   ],
+   "refs": [
+    {
+     "id": "59a295d9f350f277",
+     "title": "不滿前座乘客調低椅背，男子機上打人致航班折返終被判監",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/cmd998jyeylno/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1797985294.0
+    }
+   ]
+  },
+  {
+   "text": "银行员工每天要打25通“有效电话”，每通必须聊满一分钟，打不完周末加班补，还要被罚款",
+   "keyword": "",
+   "news_ids": [
+    "1a584f561866545f"
+   ],
+   "refs": [
+    {
+     "id": "1a584f561866545f",
+     "title": "银行逼打25通营销电话，赤裸裸的形式主义",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753247.shtml",
+     "published_at": 1797985258.0
+    }
+   ]
+  },
+  {
+   "text": "CBA常规赛第17轮：北京首钢98比86胜江苏",
+   "keyword": "",
+   "news_ids": [
+    "69bd540c5aa5d35e"
+   ],
+   "refs": [
+    {
+     "id": "69bd540c5aa5d35e",
+     "title": "CBA常规赛第17轮：北京首钢98比86胜江苏",
+     "source": "中新网即时",
+     "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214655.shtml",
+     "published_at": 1797984542.0
+    }
+   ]
+  },
+  {
+   "text": "买菜怕缺斤短两，是很多老百姓逛集市时担心的问题",
+   "keyword": "",
+   "news_ids": [
+    "16b6c25caa011e50"
+   ],
+   "refs": [
+    {
+     "id": "16b6c25caa011e50",
+     "title": "买菜怕缺斤短两？诚信计量评价新规这样管好集市“秤杆子”",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753241.shtml",
+     "published_at": 1797983476.0
+    }
+   ]
+  },
+  {
+   "text": "国家发展改革委等部门近期公布首批136项标志性重大应用场景项目，冀北亿千瓦级新能源服务京津冀能源绿色转型和产业协同发展场景入选，布局22个重点项",
+   "keyword": "",
+   "news_ids": [
+    "2818edf63f124ad9"
+   ],
+   "refs": [
+    {
+     "id": "2818edf63f124ad9",
+     "title": "绿电怎么配绿算、新能源怎么稳电网？这个应用场景有新解",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753237.shtml",
+     "published_at": 1797982997.0
+    }
+   ]
+  },
+  {
+   "text": "世界气象组织22日表示，此次厄尔尼诺现象预计将于2027年1月达到峰值，随后逐渐减弱，但其影响将在此后很长一段时间内持续存在",
+   "keyword": "",
+   "news_ids": [
+    "2bcc693f5a99249a"
+   ],
+   "refs": [
+    {
+     "id": "2bcc693f5a99249a",
+     "title": "厄尔尼诺现象预计于明年1月达到峰值",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753232.shtml",
+     "published_at": 1797981848.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-23 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 46 条新闻，来自 3 家媒体。把标题放在一起看，讨论主要集中在 直播、AI 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "产业",
+    "text": "先看「产业」。蒸汽机轰鸣，让机器生产取代大量手工劳作；电力进入工厂，让生产线以更高速度、更大规模运转；信息技术兴起，把分散的研发，另有 14 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "baec8653376a048d"
+    ],
+    "refs": [
+     {
+      "id": "baec8653376a048d",
+      "title": "理响中国】现代化产业体系的基本特征是什么",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753251.shtml",
+      "published_at": 1797986547.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "直播",
+    "text": "与此同时「直播」。济南市医保局官方直播间工作人员辱骂咨询网友”一事，另有 7 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "3a2fb66d4a315b51"
+    ],
+    "refs": [
+     {
+      "id": "3a2fb66d4a315b51",
+      "title": "医保局直播间骂人事件：一次失言，多重警示",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753263.shtml",
+      "published_at": 1797987392.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "保险",
+    "text": "另一个值得注意的方向是「保险」。2026年11月，《法治日报》记者获悉，江西省赣州市南康区人民法院审结一起保险人代位求偿权纠纷案…，另有 3 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "1226865b3149e0d9"
+    ],
+    "refs": [
+     {
+      "id": "1226865b3149e0d9",
+      "title": "低价“机动车商业电子单”非保险 发生事故车主仍需自行担责",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753259.shtml",
+      "published_at": 1797986619.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "百万元“抗癌针”诊疗进医保 怎么",
+    "text": "相比之下「百万元“抗癌针”诊疗进医保 怎么」。曾经，129万元只够买一支“抗癌针”…，另有 1 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "6559f7e2cdd2727c"
+    ],
+    "refs": [
+     {
+      "id": "6559f7e2cdd2727c",
+      "title": "百万元“抗癌针”诊疗进医保 怎么做到的？",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753246.shtml",
+      "published_at": 1797984675.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "新能源",
+      "desc": "相对煤炭石油而言的清洁能源，常见的是光伏、风电和储能"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 直播 和 AI 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 567
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-23 00:00",
+  "end": "2026-12-23 09:00"
+ }
+}
