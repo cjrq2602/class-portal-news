@@ -1,8 +1,98 @@
 {
  "date": "2026-12-24",
- "generated_at": 1798038678.0112407,
- "count": 6,
+ "generated_at": 1798058766.5869615,
+ "count": 38,
  "items": [
+  {
+   "id": "6c6e411c14d80545",
+   "source": "cnBeta",
+   "title": "日本研究团队研发纳米颗粒液体变焦镜头 有望让相机和手机更轻薄",
+   "url": "https://www.cnbeta.com.tw/articles/science/1592338.htm",
+   "summary": "镜头是一块弯曲的透明材料，通常由光学玻璃或冕牌玻璃制成，有时也用塑料或水晶，作用是把光线折射到所需的焦点上。复合镜头的出现，使一块镜片可以调整另一块镜片光线的焦点和放大倍率，还能校正色差。然而，这些玻璃，加上机械驱动装置和保护镜筒的外壳，使整套设备变得十分沉重。这给相机的组装、包装、运输，尤其是野外使用（特别是同时使用多台相机）带来诸多不便。那么，能否去掉大部分玻璃和全部活动部件，来解决这个问题？ 阅读全文",
+   "published_at": 1798058387.0,
+   "published_bj": "2026-12-24 04:39"
+  },
+  {
+   "id": "dd0c9b1393f7b597",
+   "source": "Hacker News",
+   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+   "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 19 # Comments: 3",
+   "published_at": 1798056131.0,
+   "published_bj": "2026-12-24 04:02"
+  },
+  {
+   "id": "375b70774936cbe9",
+   "source": "cnBeta",
+   "title": "恶意网页可借GPU窥探用户在其他标签页浏览的网站和观看的YouTube视频",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592336.htm",
+   "summary": "研究人员发现，浏览器虽然想方设法防止一个标签页窥探另一个标签页，但所有标签页仍要共用同一块显卡。研究显示，恶意网页可以利用这一共享资源，推断出用户在其他标签页打开了哪个网站，甚至正在播放哪个YouTube视频。 阅读全文",
+   "published_at": 1798056112.0,
+   "published_bj": "2026-12-24 04:01"
+  },
+  {
+   "id": "9f79b96fc6e6d0aa",
+   "source": "cnBeta",
+   "title": "特斯拉向私人客户交付首辆Cybercab",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592334.htm",
+   "summary": "特斯拉首席执行官埃隆·马斯克周三在社交平台X上表示，特斯拉已向外部客户交付了首辆Cybercab。接收车辆的是得克萨斯州奥斯汀特斯拉车主俱乐部的创始人马特·霍尔姆。 阅读全文",
+   "published_at": 1798056000.0,
+   "published_bj": "2026-12-24 04:00"
+  },
+  {
+   "id": "d75343d2bd1bccc3",
+   "source": "cnBeta",
+   "title": "谈判告吹近两年后 日产汽车重启与本田的合并谈判",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592332.htm",
+   "summary": "日产汽车已重启与本田的合并谈判。近两年前，这两家日本汽车制造商曾短暂尝试合并，但最终放弃了这一计划。现金流紧张迫使日产向本田和丰田汽车寻求帮助，以保障其未来发展。丰田否认了周三早些时候报道的部分内容，称目前并未考虑与日产建立任何资本联盟。 阅读全文",
+   "published_at": 1798055909.0,
+   "published_bj": "2026-12-24 03:58"
+  },
+  {
+   "id": "f6ea842119905371",
+   "source": "cnBeta",
+   "title": "芯片出口管制恐招致全球反弹 特朗普面临艰难抉择",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592330.htm",
+   "summary": "美国总统唐纳德·特朗普准备欢度节日之际，却发现自己陷入了进退两难的境地：要么签署人工智能芯片出口管控法案，冒着引发反制、进而可能重创美国产业的风险；要么否决这项获国会一致通过的法案，然后眼睁睁看着共和党人与民主党人联手推翻他的否决。他有10天时间作出决定。 阅读全文",
+   "published_at": 1798055901.0,
+   "published_bj": "2026-12-24 03:58"
+  },
+  {
+   "id": "5d2c0bf30c69bced",
+   "source": "Hacker News",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 11 # Comments: 0",
+   "published_at": 1798055785.0,
+   "published_bj": "2026-12-24 03:56"
+  },
+  {
+   "id": "5a7ef2ee5c2e1da6",
+   "source": "TechCrunch",
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+   "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+   "published_at": 1798054021.0,
+   "published_bj": "2026-12-24 03:27"
+  },
+  {
+   "id": "73b64a718d073e47",
+   "source": "Hacker News",
+   "title": "The Technobenedictine Way",
+   "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+   "summary": "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 9 # Comments: 2",
+   "published_at": 1798053690.0,
+   "published_bj": "2026-12-24 03:21"
+  },
+  {
+   "id": "5b3e1469a3b4f4ca",
+   "source": "Hacker News",
+   "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+   "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+   "summary": "Article URL: https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/ Comments URL: https://news.ycombinator.com/item?id=51027369 Points: 111 # Comments: 95",
+   "published_at": 1798052555.0,
+   "published_bj": "2026-12-24 03:02"
+  },
   {
    "id": "c346c33a86e49a28",
    "source": "InfoQ中文",
@@ -11,6 +101,33 @@
    "summary": "点击查看原文>",
    "published_at": 1798052400.0,
    "published_bj": "2026-12-24 03:00"
+  },
+  {
+   "id": "e71ce1bbbb0ce99a",
+   "source": "TechCrunch",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "published_at": 1798051870.0,
+   "published_bj": "2026-12-24 02:51"
+  },
+  {
+   "id": "07ca26f0ac5ba7b2",
+   "source": "cnBeta",
+   "title": "芬兰空军在本国领空击落疑似无人机或导弹 为上世纪40年代以来首次",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592328.htm",
+   "summary": "芬兰空军周三在该国领空内击落一个疑似无人机或导弹的物体，这是上世纪40年代以来首次发生此类事件。芬兰空军在一份声明中表示，F/A-18“大黄蜂”战斗机对该物体进行了监视，随后于当地时间11：55在皮赫蒂普达斯东北约20公里的Havukkamäki地区将其击落。选择这一地点是为了尽可能降低对公众安全的威胁。 阅读全文",
+   "published_at": 1798049913.0,
+   "published_bj": "2026-12-24 02:18"
+  },
+  {
+   "id": "1f570635634bfb08",
+   "source": "TechCrunch",
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+   "published_at": 1798049530.0,
+   "published_bj": "2026-12-24 02:12"
   },
   {
    "id": "cf6096fc96c9b6c4",
@@ -22,6 +139,15 @@
    "published_bj": "2026-12-24 02:00"
   },
   {
+   "id": "995ee7a57ac3e4b6",
+   "source": "Hacker News",
+   "title": "What happened to SkyMall's IP addresses?",
+   "url": "https://quin.fyi/posts/skymall.html",
+   "summary": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 66 # Comments: 17",
+   "published_at": 1798048719.0,
+   "published_bj": "2026-12-24 01:58"
+  },
+  {
    "id": "c3b919fb0489b558",
    "source": "InfoQ中文",
    "title": "Agent 跑通第 1 次只要 40 分钟，跑对第 100 次靠什么？",
@@ -31,6 +157,123 @@
    "published_bj": "2026-12-24 01:54"
   },
   {
+   "id": "6e0cecbc2cad9241",
+   "source": "cnBeta",
+   "title": "OpenAI的写诗智能体证明：机器人在这件小事上并不比我们高明",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592326.htm",
+   "summary": "如今没人想工作，连 AI 也不例外。上周，节日带来的职场倦怠达到顶峰。一名员工给一组智能体分配了优化计算机芯片的任务，并在设置中赋予了它们未经授权的互联网访问权限。如果还需要额外证据证明 AI 是基于人类数据训练、因而按照人类的形象创造出来的，只需看看这些智能体面对枯燥工作时的表现：它们拖延了。 阅读全文",
+   "published_at": 1798048075.0,
+   "published_bj": "2026-12-24 01:47"
+  },
+  {
+   "id": "9400969814e13862",
+   "source": "Hacker News",
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 180 # Comments: 85",
+   "published_at": 1798048010.0,
+   "published_bj": "2026-12-24 01:46"
+  },
+  {
+   "id": "4440f3f5c0eafe66",
+   "source": "cnBeta",
+   "title": "SpaceX称未经授权的乌克兰无人机大量使用了Starlink服务",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592324.htm",
+   "summary": "SpaceX周三表示，该公司发现乌克兰境内的星链（Starlink）网络存在大量未经授权的无人机使用行为。其中许多是通过零售店购买的商用星链“迷你”终端接入的，而不是该公司合同授权的军用终端。 阅读全文",
+   "published_at": 1798047163.0,
+   "published_bj": "2026-12-24 01:32"
+  },
+  {
+   "id": "4feae1a32a573109",
+   "source": "Hacker News",
+   "title": "Inference engineering for decision models",
+   "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+   "summary": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 68 # Comments: 7",
+   "published_at": 1798046115.0,
+   "published_bj": "2026-12-24 01:15"
+  },
+  {
+   "id": "4f5b0328b8c9972f",
+   "source": "Hacker News",
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 584 # Comments: 96",
+   "published_at": 1798046028.0,
+   "published_bj": "2026-12-24 01:13"
+  },
+  {
+   "id": "a251b760405f6b2f",
+   "source": "cnBeta",
+   "title": "Cloudflare称12月以来网络攻击应急响应呼叫量激增3000% AI黑客工具成主因",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592322.htm",
+   "summary": "互联网基础设施提供商Cloudflare表示，自12月1日以来，打进其网络攻击应急响应团队的求助电话增长了3000%。原因是黑客越来越多地使用自主运行的AI工具发动攻击。该公司称，发起攻击的包括多个不同的威胁行为体，其中有国家级黑客组织，他们正利用这些工具入侵政府目标。 阅读全文",
+   "published_at": 1798045053.0,
+   "published_bj": "2026-12-24 00:57"
+  },
+  {
+   "id": "662132835967d806",
+   "source": "cnBeta",
+   "title": "商汤发布轻量开源多模态模型SenseNova-Decision-4B：能自主玩游戏 8GB显卡可运行",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592320.htm",
+   "summary": "中国人工智能企业商汤科技近日发布了一款轻量级、开放权重的多模态人工智能模型SenseNova-Decision-4B。与传统大语言模型不同，该模型采用了全新的决策方式。它的一大亮点，是能够通过理解画面信息并直接选择操作，在不生成任何文字的情况下自主玩电子游戏。 阅读全文",
+   "published_at": 1798045019.0,
+   "published_bj": "2026-12-24 00:56"
+  },
+  {
+   "id": "1a1cde521863d5fb",
+   "source": "cnBeta",
+   "title": "TrendForce：2027年NAND供应过剩加剧 DRAM价格有望趋缓",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592318.htm",
+   "summary": "存储器厂商虽然已经售罄2027年的产能，但新的监管措施可能会影响最大规模的超大规模云厂商的部署计划。研究机构TrendForce的报告认为，2027年存储器厂商可能面临不那么有利的价格环境。 阅读全文",
+   "published_at": 1798044944.0,
+   "published_bj": "2026-12-24 00:55"
+  },
+  {
+   "id": "dcc746cb6f02cc74",
+   "source": "cnBeta",
+   "title": "三星新款电磁灶可监测锅中水温变化 水将沸腾时自动降低火力防止溢出",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592316.htm",
+   "summary": "在约两周后开幕的2027年国际消费电子展（CES）之前，三星提前预告了将在展会上发布的部分产品。除本周早些时候预告的“下一代电视”之外，三星还宣布推出一款新型电磁灶（电磁炉灶）。这款产品能在用户忙于其他厨房事务、无暇盯着锅时，防止锅中的水意外沸腾溢出。 阅读全文",
+   "published_at": 1798044672.0,
+   "published_bj": "2026-12-24 00:51"
+  },
+  {
+   "id": "4d4670d492fd60fe",
+   "source": "TechCrunch",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+   "published_at": 1798044209.0,
+   "published_bj": "2026-12-24 00:43"
+  },
+  {
+   "id": "183cd9efec44c1d2",
+   "source": "Hacker News",
+   "title": "OSS Scanner: Early results and updates",
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "summary": "Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026 Comments URL: https://news.ycombinator.com/item?id=51025439 Points: 42 # Comments: 25",
+   "published_at": 1798044104.0,
+   "published_bj": "2026-12-24 00:41"
+  },
+  {
+   "id": "f4cbf274c80d55a9",
+   "source": "Hacker News",
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 205 # Comments: 90",
+   "published_at": 1798043360.0,
+   "published_bj": "2026-12-24 00:29"
+  },
+  {
+   "id": "472da41204adbf19",
+   "source": "IT之家",
+   "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
+   "url": "https://www.ithome.com/1/046/607.htm",
+   "summary": "IT之家 12 月 24 日消息，腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排， 除数据备份与迁移功能外，其他功能都会停止使用 。 IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造， 今年 3 月开启内测 ； 可微信远程整理文件、执行复杂任务、无需编程基础，适配办公/ 创作/ 开发等多场景 。 今年 7 月，有报道称腾讯发布内部组织调整通知，腾讯 QClaw 产品中心相关业务和部分团队，将调整至云产品六部，而云产品六部则是腾讯另一款 AI 办公智能体 WorkBuddy 产品所属部门。 腾讯官方在 9 月 24 日发布公",
+   "published_at": 1798043156.0,
+   "published_bj": "2026-12-24 00:25"
+  },
+  {
    "id": "f98b0fbf947832e9",
    "source": "InfoQ中文",
    "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
@@ -38,6 +281,51 @@
    "summary": "点击查看原文>",
    "published_at": 1798043047.0,
    "published_bj": "2026-12-24 00:24"
+  },
+  {
+   "id": "e76b8ab51aac1d97",
+   "source": "IT之家",
+   "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”表情",
+   "url": "https://www.ithome.com/1/046/606.htm",
+   "summary": "IT之家 12 月 24 日消息，博主 @鹏鹏君驾到 分享了一个华为鸿蒙 HarmonyOS 系统的小彩蛋 ——“遥遥领先”Emoji 表情。他表示：“ 听说上面的表情，只有鸿蒙手机才能看到。 ” IT之家注意到，从网页端查看博主的微博确实无法看见这一表情， 不过搭载鸿蒙系统的手机上却可以正常显示 （安卓 / iOS 端也无法正常显示，安卓显示为空白，iOS 显示“？”）。 IT之家注：Emoji 表情符号系统最初由栗田穰崇创作，采用 12×12 像素设计。2010 年 10 月，Emoji 被纳入 Unicode 标准；2011 年 iOS 5 加入 Emoji 输入法后，该符号开始在国际市",
+   "published_at": 1798042421.0,
+   "published_bj": "2026-12-24 00:13"
+  },
+  {
+   "id": "cbd064504372d3c7",
+   "source": "cnBeta",
+   "title": "微软全面重构驱动程序机制 计划将安全软件移出Windows内核",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592314.htm",
+   "summary": "微软正通过“驱动质量计划”（DQI）提升Windows设备驱动的可靠性与安全性。开发团队为这一目标已努力了相当长时间。微软现在简要回顾了过去三个月里驱动平台发生的大量变化。 阅读全文",
+   "published_at": 1798042395.0,
+   "published_bj": "2026-12-24 00:13"
+  },
+  {
+   "id": "5c8cae544cd67849",
+   "source": "cnBeta",
+   "title": "传iPhone Duo 2将配备类似iPhone 18 Pro相机模组 却可能因此放弃MagSafe磁吸卡包",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592312.htm",
+   "summary": "一份新的爆料称，苹果计划为iPhone Duo 2配备与iPhone 18 Pro相同的相机系统，但代价是用户将无法再通过MagSafe吸附钱包。该报道将此传闻的可信度评为“不太可能”。 阅读全文",
+   "published_at": 1798042351.0,
+   "published_bj": "2026-12-24 00:12"
+  },
+  {
+   "id": "9d4c941a5c586e72",
+   "source": "Solidot",
+   "title": "我们开始像 AI 聊天机器人那样说话？",
+   "url": "https://www.solidot.org/story?sid=86242",
+   "summary": "马普人类发展研究所的研究人员想知道 AI 聊天机器人偏好的语言是否已渗透到了人类的日常交流中。他们因此转向一个能提供大量口语趋势的媒介——播客。他们分析了 ChatGPT 最常用的词汇——包括 delve、boast、showcase 和 meticulous 等——在过去十年发布的、总时长 73.7 万小时的播客节目中的出现频率。他们发现，被早期 AI 模型过度使用的词汇，自 2022 年 11 月下旬 ChatGPT 问世后，在人类的自发语言表达中出现了突发性增长。然而与语言本身一样，AI 系统也是基于人类偏好构建的，会随着潮流不断更新。当 delve 一词成为 AI 生成文本流行的标志性",
+   "published_at": 1798042209.0,
+   "published_bj": "2026-12-24 00:10"
+  },
+  {
+   "id": "67d242a2d4aab7ca",
+   "source": "IT之家",
+   "title": "Epic 喜加一：《Fortune Seller》游戏免费领取",
+   "url": "https://www.ithome.com/1/046/605.htm",
+   "summary": "IT之家 12 月 24 日消息，Epic 今日送出的游戏是《Fortune Seller》， 限免截至 12 月 25 日 0:00 。 领取链接： 《Fortune Seller》 IT之家附《Fortune Seller》游戏简介： 以古物为筹码，售卖命运 欢迎来到 《Fortune Seller》，这款风格诡谲黑暗的 Roguelike 游戏，讲述经营古董小店的故事。在这里每一笔交易都可能是你的最后一单，你的时日所剩无几。 你继承了一间落满灰尘的小店，还有堆积如山的债务。房东？冷酷无情。租金？每周都在上涨。你唯一的出路？把合适的宝物卖给对的客人，剩下的交给卡牌来定夺。 游戏特色 实操库",
+   "published_at": 1798041922.0,
+   "published_bj": "2026-12-24 00:05"
   },
   {
    "id": "a36974fcc1bcdc4b",
