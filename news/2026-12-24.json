@@ -1,8 +1,170 @@
 {
  "date": "2026-12-24",
- "generated_at": 1798124768.1825776,
- "count": 340,
+ "generated_at": 1798144974.0495267,
+ "count": 369,
  "items": [
+  {
+   "id": "0dd83ea11ff46ec2",
+   "source": "cnBeta",
+   "title": "NASA拟用15辆月球车组成口径一公里的“月面望远镜”",
+   "url": "https://www.cnbeta.com.tw/articles/science/1592496.htm",
+   "summary": "夜空中的大多数恒星距离地球极为遥远，即便是目前最强大的望远镜，也只能把它们看成一个个光点。如今，NASA正在资助一项新研究，希望打造一台能够呈现恒星表面真实样貌的望远镜。这台望远镜不依赖单一的大型镜面，而是由15辆月球车分散在月面一公里范围内，每辆车各自搭载一面镜子。 阅读全文",
+   "published_at": 1798127962.0,
+   "published_bj": "2026-12-24 23:59"
+  },
+  {
+   "id": "bdbdad85c9b8a7ec",
+   "source": "Hacker News",
+   "title": "Tell HN: Merry Christmas",
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eigh",
+   "published_at": 1798127906.0,
+   "published_bj": "2026-12-24 23:58"
+  },
+  {
+   "id": "4096a9216b47f46d",
+   "source": "IT之家",
+   "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
+   "url": "https://www.ithome.com/1/047/237.htm",
+   "summary": "IT之家 12 月 24 日消息，据华为计算官方公众号消息，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练解决方案，实现了国内算力平台上从世界模型适配、分布式训练、算子优化、精度验证到闭环仿真评测的 全链路打通 。 据介绍， 该方案已支持 Cosmos3-Edge、CloudRobo-WM 1.2 等世界模型 ，在保障训练精度的同时，实现端到端训练算效达到海外主流算力平台官方框架的 1.48 倍， 单样本算力租赁成本降低约 65% ，可为具身智能及物理 AI 领域提供高效、稳定、低成本、可复用的国内算力训练方案。 另外，潞晨团队以 Cosmos3-Edge 为例，在昇",
+   "published_at": 1798127710.0,
+   "published_bj": "2026-12-24 23:55"
+  },
+  {
+   "id": "028187729e95d6a8",
+   "source": "Solidot",
+   "title": "荷兰禁售 Meta 智能眼镜",
+   "url": "https://www.solidot.org/story?sid=86250",
+   "summary": "荷兰阿姆斯特丹法院周四下令禁售 Meta 智能眼镜。法院认为内置摄像头的智能眼镜可能导致大规模、系统性隐私侵犯。除禁售外，法院还要求 Meta 停止为训练 AI 模型而处理或使用涉及荷兰居民的资料。如果 Meta 不遵守裁决，将从明年 1 月 18日 起面临每天 10 万欧元的罚款，最高 1000 万欧元。Meta 表示将提起上诉，不认同法庭裁决，称其智能眼镜的隐私保护措施符合欧盟 GDPR 等隐私保护法规。",
+   "published_at": 1798127395.0,
+   "published_bj": "2026-12-24 23:49"
+  },
+  {
+   "id": "2351c98708b290b6",
+   "source": "Hacker News",
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 315 # Comments: 142",
+   "published_at": 1798126971.0,
+   "published_bj": "2026-12-24 23:42"
+  },
+  {
+   "id": "dcb3661c14fe088c",
+   "source": "Solidot",
+   "title": "超强厄尔尼诺将于 2027 年 1 月前后达到峰值",
+   "url": "https://www.solidot.org/story?sid=86249",
+   "summary": "世界气象组织（WMO）最新季节预报显示，厄尔尼诺大概率将在 2027 年 1 月前后达到强度顶峰，随后逐步减弱。这场强度极高的气候事件正在改变全球多地的降雨格局、推高气温，并引发各类极端天气。厄尔尼诺对生命与生计、公共卫生、粮食与水安全、经济活动以及全球供应链造成的负面影响，很可能延续至 2027 年，陆地与海洋生态系统承受的压力也将持续。厄尔尼诺叠加气候长期变暖效应，造成 2026 年下半年全球气温异常偏高。刚刚过去的 11 月成为全球有记录以来最热的 11 月，陆地与海洋日均气温均处于极高水平。预报显示，2027年1—3月，全球几乎所有陆地地区都将出现气温偏高现象，在非洲、南欧、阿拉伯半岛",
+   "published_at": 1798126962.0,
+   "published_bj": "2026-12-24 23:42"
+  },
+  {
+   "id": "4065ab1a2a346ccf",
+   "source": "IT之家",
+   "title": "联想高管反驳 AI 时代“大睡理论”：终身学习可能是我们最后的一个技能",
+   "url": "https://www.ithome.com/1/047/236.htm",
+   "summary": "IT之家 12 月 24 日消息，“AI 负责卷，人负责睡。”最近，这套被称作“大睡理论”的说法走红网络。 关于“大模型几个月就换代，今天学会的操作下次更新可能作废，不如养好身体等更强的模型。个人如此，企业能否也躺平观望？”据第一财经报道，联想集团副总裁、联想中国首席战略官阿不力克木（阿木）今日给出了一个干脆的回答：“ 肯定睡不了大觉。 ” 阿木直言：“ 终身学习可能是我们最后的一个技能 。你睡过去，醒过来可能就没你什么事了。” “通过 AI 来降低费用，这不是本事，用 AI 能创造收入、创造利润才是本事。”阿木表示， 如果裁员成了最后手段，说明战略没有想清楚 。 在阿木看来，过去两年，不少企",
+   "published_at": 1798126941.0,
+   "published_bj": "2026-12-24 23:42"
+  },
+  {
+   "id": "4368fdfd855b20ba",
+   "source": "TechCrunch",
+   "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+   "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+   "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+   "published_at": 1798126817.0,
+   "published_bj": "2026-12-24 23:40"
+  },
+  {
+   "id": "a75b0679252a1f82",
+   "source": "IT之家",
+   "title": "苹果 OLED 版 iPad Air 被曝明年上半年推出，京东方据称拿下 11 英寸订单",
+   "url": "https://www.ithome.com/1/047/235.htm",
+   "summary": "IT之家 12 月 24 日消息，据韩媒 ZDNet Korea 昨天报道，京东方（BOE）近期已获得苹果批准， 开始为下一代 iPad Air（11 英寸）平板电脑量产 OLED 面板 。 IT之家从原报道获悉，苹果计划明年上半年推出 OLED 版 iPad Air，提供 11 英寸和 13 英寸机型。其中 13 英寸面板由三星显示供应，11 英寸此前只有三星显示一家供应商，如今京东方成为第二家。 多位业内人士透露，京东方已在第六代 B12 产线上启动 11 英寸 iPad Air OLED 面板的量产工作。为了赶上苹果明年上半年推出 OLED 版 iPad Air 的时间表，京东方最迟必须",
+   "published_at": 1798126540.0,
+   "published_bj": "2026-12-24 23:35"
+  },
+  {
+   "id": "140e256390e18d57",
+   "source": "Solidot",
+   "title": "时区如何影响漏洞响应速度",
+   "url": "https://www.solidot.org/story?sid=86248",
+   "summary": "在 AI 辅助漏洞发现的时代，安全漏洞从披露到被利用的时间间隔越来越短。以前开发漏洞利用需要耗费数天甚至更长时间，因此不同时区响应新披露安全漏洞的几小时差异并不重要。但在 AI 时代，当一个时区的工作时段披露了一个安全漏洞，另一个时区的开发者在睡醒之后可能会发现漏洞利用已经开始了。Python 软件基金会的安全开发者 Seth Larson 探讨了时区如何影响漏洞响应速度。他分析了 2026 年的 CVE 数据集，发现位于 UTC+4 到 UTC+8 时区的开发者面临明显的漏洞响应时间差异的影响。他还发现漏洞在星期几公布也很重要，一个地方是星期五，另一个地方可能已经开始过周末了。他建议尽量避免",
+   "published_at": 1798126253.0,
+   "published_bj": "2026-12-24 23:30"
+  },
+  {
+   "id": "c7da894c73b5ed95",
+   "source": "IT之家",
+   "title": "用废塑料制作蛋白棒？MIT 用细菌将塑料废弃物转化为维生素和牛肉蛋白",
+   "url": "https://www.ithome.com/1/047/234.htm",
+   "summary": "IT之家 12 月 24 日消息，麻省理工学院（MIT）科研人员开发出一种利用塑料废弃物生产营养物质的新方法。 他们通过基因工程改造土壤细菌，使其将塑料废物衍生化合物转化为核黄素、β-胡萝卜素和牛源蛋白，并以此制作出蛋白棒原型。 相关研究于当地时间 12 月 24 日发表于《Nature Chemical Engineering》。第一作者丹尼尔 · 尤（Daniel Yoo）为 MIT 前博士后、现德州理工大学化学工程助理教授。 据 MIT 官方介绍，美国每年产生超过 4000 万吨塑料废弃物。由于聚乙烯等塑料具有稳定的化学结构，微生物难以直接分解。研究团队因此采用化学与生物相结合的两阶段处",
+   "published_at": 1798126168.0,
+   "published_bj": "2026-12-24 23:29"
+  },
+  {
+   "id": "8d5db99fd4e30921",
+   "source": "IT之家",
+   "title": "摩托罗拉 Moto G88 手机曝光：骁龙 6 Gen 5 芯片、6.8 寸 144Hz 屏幕",
+   "url": "https://www.ithome.com/1/047/233.htm",
+   "summary": "IT之家 12 月 24 日消息，消息人士 Evan Blass 昨日在 X 平台发文，曝光摩托罗拉即将推出的 Moto G88 手机。 IT之家注意到，这款手机预计将提供深橄榄色、北极冰色两种配色，正面配备 6.8 英寸 AMOLED 屏幕，分辨率为 2800 × 1260，支持 144Hz 高刷。 该机将搭载高通骁龙 6 Gen 5 处理器 ，采用 4nm 制程工艺。 同时，该手机预计将配备 6GB 内存和 256GB 存储空间，具备 5000 万像素 OIS 主摄索尼 LYT-710、800 万像素超广角，以及 5000 万像素前置摄像头。 这款手机或搭载 6500mAh 电池，支持 4",
+   "published_at": 1798126057.0,
+   "published_bj": "2026-12-24 23:27"
+  },
+  {
+   "id": "d57c47f84f5a6900",
+   "source": "IT之家",
+   "title": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新",
+   "url": "https://www.ithome.com/1/047/232.htm",
+   "summary": "IT之家 12 月 24 日消息，三星 Galaxy S24 系列国行版 12 月 23 日迎来 One UI 9.0 大版本更新，覆盖中国内地地区在售机型，更新说明显示，本次升级涵盖盖乐世 AI、快捷面板、隐私安全、三星健康、Bixby、辅助功能等板块。 IT之家附更新详情如下： 盖乐世 AI 聚焦重要人物：专属直拍自动跟拍视频中所选人物，同时剪切掉其余内容； 同传对话：对话模式下可在交谈的同时滚动查看整段对话； 通话屏幕上可查看与当前通话相关的事件和其他信息。 效率与多任务 快捷面板：控件可更自由地重排和自定义，可更改亮度、音量滑块及媒体播放器大小，声音模式按钮可与音量滑块分开。 隐私、安",
+   "published_at": 1798125821.0,
+   "published_bj": "2026-12-24 23:23"
+  },
+  {
+   "id": "d0f97a68543fa1cf",
+   "source": "IT之家",
+   "title": "一箭三星：我国成功将遥感五十一号 01-03 星发射升空",
+   "url": "https://www.ithome.com/1/047/231.htm",
+   "summary": "IT之家 12 月 24 日消息，据央视新闻报道，12 月 24 日 22 时 27 分，我国在西昌卫星发射中心使用长征二号丙运载火箭， 成功将遥感五十一号 01-03 星发射升空 ，卫星顺利进入预定轨道，发射任务取得圆满成功。 据介绍，遥感五十一号 01-03 星主要用于 科学试验、电磁环境探测 等领域。 IT之家查询获悉， 这次任务是长征系列运载火箭的第 689 次飞行 。",
+   "published_at": 1798125534.0,
+   "published_bj": "2026-12-24 23:18"
+  },
+  {
+   "id": "196629fe7e8cdcbe",
+   "source": "IT之家",
+   "title": "中国空间站水资源闭合度达 96%，氧气已实现 100% 再生供应",
+   "url": "https://www.ithome.com/1/047/230.htm",
+   "summary": "IT之家 12 月 24 日消息，据央视报道，中国空间站水资源闭合度已达到 96%，氧气则已实现 100% 再生供应。 同时，我国每年生命保障物资补给量已由 6 至 8 吨，降至不到 400 公斤，未来中国空间站有望实现水资源完全自给自足。此外，目前“太空菜园”各类植物长势稳定，收获丰硕。 在今日举行的国新办中外记者见面会上，航天领域专家卞强介绍，中国空间站已建立较为完善的水和氧气再生循环系统，航天员日常使用的部分饮用水来自空间站内部的循环再生。 卞强介绍称，航天员在空间站需要用水时，只需按下按钮即可获得洁净饮用水。隐藏在空间站地板下方的再生系统，通过一系列物理和化学处理，将航天员代谢产生的汗",
+   "published_at": 1798125499.0,
+   "published_bj": "2026-12-24 23:18"
+  },
+  {
+   "id": "e7b911b7f934929f",
+   "source": "IT之家",
+   "title": "消息称小米 18 系列手机超大杯目前“没动作”，项目有可能从此开始停了",
+   "url": "https://www.ithome.com/1/047/229.htm",
+   "summary": "IT之家 12 月 24 日消息，博主 @数码闲聊站 今日在评论区回复了网友关于小米手机下一代超大杯（预计指小米 18 Ultra）的进展： 没动作，超大杯项目有可能从此开始停了。 据IT之家此前报道，该博主在今年 11 月曾爆料， vivo 或是安卓阵营的超大杯独苗 ，X500 Ultra 已定版，X600 Ultra 立项规划中。他还表示，内存价格彻底崩坏前各手机厂商“超大杯”部分影像配置已属绝版硬件。 作为参考， 小米现款超大杯 17 Ultra 于 2025 年 12 月 25 日正式发布 ，搭载徕卡 1 英寸光影大师主摄、徕卡 2 亿像素光学变焦； 徕卡版机身铭刻徕卡红标 ，搭载全新",
+   "published_at": 1798125297.0,
+   "published_bj": "2026-12-24 23:14"
+  },
+  {
+   "id": "4290ddd4fb0c1d61",
+   "source": "IT之家",
+   "title": "动视：《现代战争 4》为《使命召唤》系列游戏带来显著增长",
+   "url": "https://www.ithome.com/1/047/228.htm",
+   "summary": "IT之家 12 月 24 日消息，据科技媒体 TweakTown 今天报道，自微软 2023 年收购动视以来，围绕《使命召唤》系列的争议便层出不穷。外界人士认为，微软将该系列游戏加入 XGP 订阅库，削弱该 IP 原有的市场号召力。后来《使命召唤》系列取消了首发入库 XGP，玩家想玩就必须得花钱买。 IT之家从原报道了解到，动视最近表示， 《使命召唤：现代战争 4》推动《使命召唤》系列游戏实现显著的同比增长 ，同时也是他们十多年来最受好评的作品。 不过令人意外的是，动视并没有披露《使命召唤：现代战争 4》的销量数字。市场分析机构 Circana 称本作在美国表现良好，甚至能和《塞尔达传说：时之",
+   "published_at": 1798125285.0,
+   "published_bj": "2026-12-24 23:14"
+  },
+  {
+   "id": "b357f7ae48a2acc0",
+   "source": "IT之家",
+   "title": "Anthropic 股价持续反弹：盘中创历史新高，相比最低点价格翻倍",
+   "url": "https://www.ithome.com/1/047/227.htm",
+   "summary": "IT之家 12 月 24 日消息，Anthropic 股价周四延续反弹走势，盘中一度上涨 4.7%，不但收复本周早些时候的跌幅，甚至今日开盘后创下历史新高。 自 2026 年 11 月上市以来，Anthropic 股价累计上涨近 90%，盘中股价最高点（160.10 美元）相比最低点（73.85 美元）上涨 116.79%，目前市值超 2 万亿美元 （IT之家注：现汇率约合 13.42 万亿元人民币） 。 除 Anthropic 之外，纳斯达克中国金龙指数涨超 1%，亿航涨 9.13%，禾赛科技涨 7.44%，ANL 涨 6.16%，360 数科涨 4.45%，再鼎医药涨 3.96%。 相关阅",
+   "published_at": 1798124889.0,
+   "published_bj": "2026-12-24 23:08"
+  },
   {
    "id": "7c4cc377acd12b6c",
    "source": "cnBeta",
@@ -38,6 +200,33 @@
    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
    "published_at": 1798124400.0,
    "published_bj": "2026-12-24 23:00"
+  },
+  {
+   "id": "8fd24fe96543aeba",
+   "source": "IT之家",
+   "title": "OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快",
+   "url": "https://www.ithome.com/1/047/226.htm",
+   "summary": "IT之家 12 月 24 日消息，OpenAI 昨日在官网更新《研究加速：参差不齐的能力前沿》研究报告，将 7 款此前未公开的内部模型、最新的公开模型纳入自研综合能力指数 OpenAI ECI 的统计范围。 据最新 OpenAI ECI 指标，该公司模型最高得分于 2025 年上涨约 9 分，2026 年进一步上涨约 22 分，表明模型能力提升速度有所加快。 截至 11 月 22 日的四周内，活跃研究人员人均开展的实验数量达到 2025 年基准水平的 2.83 倍。对比 10 月 18 日和 11 月 24 日的两个 28 天统计周期，研究人员每日 Token 用量中位数增长 3%， 按 AP",
+   "published_at": 1798124334.0,
+   "published_bj": "2026-12-24 22:58"
+  },
+  {
+   "id": "533e98ac9097253d",
+   "source": "IT之家",
+   "title": "苏宁易购：股价首次低于 1 元，存在可能因股价低于面值被终止上市的风险",
+   "url": "https://www.ithome.com/1/047/225.htm",
+   "summary": "IT之家 12 月 24 日消息，苏宁易购集团股份有限公司今晚发布公告，公司股票 2026 年 12 月 24 日收盘价为 0.99 元 / 股， 首次低于 1 元，存在因股价低于面值被终止上市的风险 。 苏宁易购表示，已审议通过回购方案， 拟回购资金不低于 1.5 亿元且不超过 2.5 亿元 。公司经营正常，前三季度易采云收入同比增长 15.18%，出海业务销售规模同比增长 21.42%。 IT之家查询苏宁易购集团股份有限公司 2026 年第三季度报告获悉，2026 年前三季度该公司营业收入 268.9 亿元；新开加盟门店 1521 家，销售收入同比增长 1.93%；实现归属于上市公司股东的",
+   "published_at": 1798124229.0,
+   "published_bj": "2026-12-24 22:57"
+  },
+  {
+   "id": "a5f1d70bb04c06b3",
+   "source": "IT之家",
+   "title": "新一代理想 L6 流媒体后视镜上线，限时 2999 元无损安装",
+   "url": "https://www.ithome.com/1/047/224.htm",
+   "summary": "IT之家 12 月 24 日消息，据理想汽车产品经理 @若愚_Allen 今日透露，新一代理想 L6 的流媒体后视镜后装产品现已上线。该产品官方售价为 3499 元，限时上新价为 2999 元， 适用于未搭载流媒体后视镜的新一代理想 L6 车型 。 据介绍，该后装流媒体后视镜无法复用 2025 年之前的款式，原因是新一代理想 L6 采用了新一代电子电器架构平台，适配工作需从最底层重新做起，全部推倒重来。产品在功能上与前代及前装版本没有区别。 在硬件配置方面，该后视镜采用前装同款 8M 像素摄像头与内后视镜，搭配 120° 超宽视角，官方称可真实还原路况。画面具备清晰低延迟、色彩细腻真实的特点，",
+   "published_at": 1798124129.0,
+   "published_bj": "2026-12-24 22:55"
   },
   {
    "id": "c19b6cf254b58d1a",
@@ -922,6 +1111,15 @@
    "published_bj": "2026-12-24 18:35"
   },
   {
+   "id": "e0f5c9cdd903264b",
+   "source": "Hacker News",
+   "title": "I built a live commentator for my kids' table hockey game",
+   "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+   "summary": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 34 # Comments: 6",
+   "published_at": 1798108413.0,
+   "published_bj": "2026-12-24 18:33"
+  },
+  {
    "id": "6bd2d35ca4e4b63e",
    "source": "IT之家",
    "title": "消息称月之暗面 Kimi 组建团队探索具身智能，舞肌前算法研究员加盟",
@@ -1190,6 +1388,15 @@
    "summary": "点击查看原文>",
    "published_at": 1798099200.0,
    "published_bj": "2026-12-24 16:00"
+  },
+  {
+   "id": "f42ece1899efd9e4",
+   "source": "Hacker News",
+   "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+   "url": "https://wikimile.com/",
+   "summary": "Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing later that I'd passed places with g",
+   "published_at": 1798098677.0,
+   "published_bj": "2026-12-24 15:51"
   },
   {
    "id": "f723e694e34b13ef",
@@ -1849,6 +2056,15 @@
    "published_bj": "2026-12-24 11:58"
   },
   {
+   "id": "407b2dc0ff0d5142",
+   "source": "Hacker News",
+   "title": "The IBM mainframe: How it runs and why it survives (2023)",
+   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+   "summary": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 52 # Comments: 11",
+   "published_at": 1798084691.0,
+   "published_bj": "2026-12-24 11:58"
+  },
+  {
    "id": "863a7b9d7db7941d",
    "source": "IT之家",
    "title": "获德国全境 L4 级测试许可，小马智行与 Uber 等计划 2027 年在柏林推出 Robotaxi 服务",
@@ -2317,6 +2533,15 @@
    "published_bj": "2026-12-24 08:10"
   },
   {
+   "id": "e55b57ef5187da07",
+   "source": "Hacker News",
+   "title": "A surgery could help prosthetics feel like a natural extension of the body",
+   "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+   "summary": "https://archive.ph/O9Qpw https://web.archive.org/web/20261223205211/https://www.statn... Comments URL: https://news.ycombinator.com/item?id=51031019 Points: 28 # Comments: 0",
+   "published_at": 1798070993.0,
+   "published_bj": "2026-12-24 08:09"
+  },
+  {
    "id": "82c4d6e5cb2e68a3",
    "source": "IT之家",
    "title": "沃尔沃最新研究：车载大屏或令驾驶员分心，但分心时间并没比 25 年前长",
@@ -2369,6 +2594,15 @@
    "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 55 # Comments: 20",
    "published_at": 1798069867.0,
    "published_bj": "2026-12-24 07:51"
+  },
+  {
+   "id": "b4a969e0b9b55933",
+   "source": "Hacker News",
+   "title": "The hard problem of consciousness doesn't correlate with anything",
+   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+   "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 69 # Comments: 82",
+   "published_at": 1798069816.0,
+   "published_bj": "2026-12-24 07:50"
   },
   {
    "id": "090ea887855af6cd",
@@ -2677,6 +2911,15 @@
    "published_bj": "2026-12-24 04:57"
   },
   {
+   "id": "b1b6c47601c3e32d",
+   "source": "Hacker News",
+   "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+   "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+   "summary": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 59 # Comments: 33",
+   "published_at": 1798059059.0,
+   "published_bj": "2026-12-24 04:50"
+  },
+  {
    "id": "3301cd4f35ddedef",
    "source": "Hacker News",
    "title": "Ask HN: Books where one page holds what took you years to learn?",
@@ -2711,6 +2954,15 @@
    "summary": "镜头是一块弯曲的透明材料，通常由光学玻璃或冕牌玻璃制成，有时也用塑料或水晶，作用是把光线折射到所需的焦点上。复合镜头的出现，使一块镜片可以调整另一块镜片光线的焦点和放大倍率，还能校正色差。然而，这些玻璃，加上机械驱动装置和保护镜筒的外壳，使整套设备变得十分沉重。这给相机的组装、包装、运输，尤其是野外使用（特别是同时使用多台相机）带来诸多不便。那么，能否去掉大部分玻璃和全部活动部件，来解决这个问题？ 阅读全文",
    "published_at": 1798058387.0,
    "published_bj": "2026-12-24 04:39"
+  },
+  {
+   "id": "5b32323c6cbf4a80",
+   "source": "Hacker News",
+   "title": "Show HN: Say Sans – see how English sounds",
+   "url": "https://adam.am/saysans/",
+   "summary": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 79 # Comments: 46",
+   "published_at": 1798058069.0,
+   "published_bj": "2026-12-24 04:34"
   },
   {
    "id": "dd0c9b1393f7b597",
@@ -2801,6 +3053,15 @@
    "summary": "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 9 # Comments: 2",
    "published_at": 1798053690.0,
    "published_bj": "2026-12-24 03:21"
+  },
+  {
+   "id": "9116c1ca7387efe5",
+   "source": "Hacker News",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 445 # Comments: 190",
+   "published_at": 1798053465.0,
+   "published_bj": "2026-12-24 03:17"
   },
   {
    "id": "5b3e1469a3b4f4ca",

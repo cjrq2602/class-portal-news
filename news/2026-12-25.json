@@ -1,8 +1,26 @@
 {
  "date": "2026-12-25",
- "generated_at": 1798124768.1810105,
- "count": 8,
+ "generated_at": 1798144974.0478928,
+ "count": 28,
  "items": [
+  {
+   "id": "e3cdb2c27fc175e6",
+   "source": "Hacker News",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "summary": "Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Points: 40 # Comments: 9",
+   "published_at": 1798142533.0,
+   "published_bj": "2026-12-25 04:02"
+  },
+  {
+   "id": "cd16b0e45d3ef345",
+   "source": "cnBeta",
+   "title": "被禁运的英伟达AI芯片现身二手市场 整机服务器标注“现货速发”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592516.htm",
+   "summary": "英伟达原本供应给买家的AI处理器，因美国出口管制而无法交付，现正流入二手市场，造成用于AI系统的芯片供应过剩。这场供应过剩，是对AI硬件脱离传统销售渠道后能否保值的一次早期检验。受影响的不只是这些芯片的交易方，因为数十亿美元的债务是以图形处理器（GPU）作为抵押品发行的。 阅读全文",
+   "published_at": 1798141706.0,
+   "published_bj": "2026-12-25 03:48"
+  },
   {
    "id": "8329b1a6222aea57",
    "source": "InfoQ中文",
@@ -22,6 +40,33 @@
    "published_bj": "2026-12-25 03:00"
   },
   {
+   "id": "920a47bda241193f",
+   "source": "cnBeta",
+   "title": "2026年全球手游收入榜 《王者荣耀》以逾12亿美元重回第一",
+   "url": "https://www.cnbeta.com.tw/articles/game/1592514.htm",
+   "summary": "腾讯旗下竞技手游《王者荣耀》重回全球手游收入榜榜首。2026年1月1日至12月22日，《王者荣耀》在App Store和Google Play两家商店的净收入略高于12亿美元，玩家支出同比增长3.9%。其中，绝大部分收入来自中国区App Store，其他国家的Google Play贡献了1140万美元。 阅读全文",
+   "published_at": 1798138515.0,
+   "published_bj": "2026-12-25 02:55"
+  },
+  {
+   "id": "ed6407f223965413",
+   "source": "cnBeta",
+   "title": "都2026年了，Windows触控板咋还这么难用？",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592512.htm",
+   "summary": "说 Mac 有什么做得很烂，大家第一反应肯定就是 “ Mac 不能打游戏 ” ，对吧。那提到 Windows 有什么做得很烂呢？哎，不儿，大家先别忙着踊跃发言，托尼我先提一个……一直以来，只要你在网上搜 Windows 笔记本的口碑，十有八九都能刷到同一个观点，Win 本的触控板不行，跟 Mac 比就是被吊着打。 阅读全文",
+   "published_at": 1798138508.0,
+   "published_bj": "2026-12-25 02:55"
+  },
+  {
+   "id": "43dd5c2ec80072a9",
+   "source": "cnBeta",
+   "title": "特朗普表示将签署国会一致通过的出口管制法案 称“可以接受”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592510.htm",
+   "summary": "美国总统特朗普12月24日（周四）对NBC新闻表示，尽管心存顾虑，他仍将签署国会本周一致通过的全面出口管制新法。特朗普当天在佛罗里达州通过电话对NBC新闻说：“我认为这项法案可能引发很多问题，但我会签署它。我不会否决。”他说，法案送达后他会“尽快”签署。此前数日，白宫对该法案能否成为法律几乎保持沉默。 阅读全文",
+   "published_at": 1798138360.0,
+   "published_bj": "2026-12-25 02:52"
+  },
+  {
    "id": "1430fa6be72c4b2a",
    "source": "InfoQ中文",
    "title": "让视频 AI 真正走进生产，火山引擎 AI 视频云的新答案",
@@ -29,6 +74,42 @@
    "summary": "点击查看原文>",
    "published_at": 1798137789.0,
    "published_bj": "2026-12-25 02:43"
+  },
+  {
+   "id": "2929348de50a3a28",
+   "source": "Hacker News",
+   "title": "An Ode to Header Files",
+   "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+   "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 62 # Comments: 39",
+   "published_at": 1798137237.0,
+   "published_bj": "2026-12-25 02:33"
+  },
+  {
+   "id": "577c57b1b24f5065",
+   "source": "Hacker News",
+   "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+   "url": "https://github.com/margelo/nitro-ui",
+   "summary": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 23 # Comments: 14",
+   "published_at": 1798136962.0,
+   "published_bj": "2026-12-25 02:29"
+  },
+  {
+   "id": "9a22088a8c3f32b2",
+   "source": "cnBeta",
+   "title": "欧洲最强超级计算机JUPITER再度停机 2026年累计停机时间已达约六周",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592508.htm",
+   "summary": "欧盟规模最大、性能最强的百亿亿次级（E级）超级计算机JUPITER（“木星”）再次停机。这使它在2026年的累计停机时间达到约六周。 阅读全文",
+   "published_at": 1798136273.0,
+   "published_bj": "2026-12-25 02:17"
+  },
+  {
+   "id": "e4676afe11056061",
+   "source": "cnBeta",
+   "title": "中国芯片制造设备进口额创历史新高 前11个月达315亿美元",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592506.htm",
+   "summary": "据SemiAnalysis旗下ChipBook数据显示，今年前11个月，中国半导体企业进口的芯片制造设备总额达到315亿美元，创下历史新高。这一数据尚未包含12月的出货量，也就是说全年最终数字还将继续上升。该数据追踪的是全球范围内的设备出货情况，较去年同期的305亿美元增长3.3%。 阅读全文",
+   "published_at": 1798136254.0,
+   "published_bj": "2026-12-25 02:17"
   },
   {
    "id": "a7b7a838a5734c06",
@@ -49,6 +130,15 @@
    "published_bj": "2026-12-25 02:00"
   },
   {
+   "id": "b8dcedc6880372f1",
+   "source": "Hacker News",
+   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+   "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 118 # Comments: 45",
+   "published_at": 1798131901.0,
+   "published_bj": "2026-12-25 01:05"
+  },
+  {
    "id": "99188d263d8cc69a",
    "source": "InfoQ中文",
    "title": "管AI像带团队：一个内容主编的五层AI工作法｜企业AI应用场景案例",
@@ -58,6 +148,69 @@
    "published_bj": "2026-12-25 01:00"
   },
   {
+   "id": "e463b7ad8f10c1bf",
+   "source": "TechCrunch",
+   "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+   "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+   "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+   "published_at": 1798130282.0,
+   "published_bj": "2026-12-25 00:38"
+  },
+  {
+   "id": "7111c6fe48c5dc48",
+   "source": "IT之家",
+   "title": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题",
+   "url": "https://www.ithome.com/1/047/240.htm",
+   "summary": "IT之家 12 月 25 日消息，砺算科技于 12 月 24 日发布了最新的 v30.0.2260.1155 显卡驱动，适用于 Windows 系统。 此次更新，控制面板新增风扇静音模式，并为 Win+G 录屏及远程桌面增加硬件编码支持。同时修复 OBS 特定 FPS 下花屏、PotPlayer 窗口缩放、腾讯视频切换码流分辨率等问题。 系统层面，该版本驱动修复了 Windows 10 息屏后低概率无法唤醒、屏幕夜间模式强度调整、特定显示模式下 HDR 无法打开，以及特定 src / dst 分辨率组合下部分 App 显示错误。 游戏方面，此次驱动更新修复了多款作品启动异常，包括《从军》《死神",
+   "published_at": 1798130278.0,
+   "published_bj": "2026-12-25 00:37"
+  },
+  {
+   "id": "82898e8492687cfc",
+   "source": "Solidot",
+   "title": "Anthropic 新模型拒绝回答数学问题",
+   "url": "https://www.solidot.org/story?sid=86251",
+   "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，他向 Opus 5.6 提出了一个算术几何问题后，立即被降级到较弱的型号 Opus 5.5，他认为这非常荒诞。瑞士苏黎世联邦理工学院计算机科学博士生 Jasper Dekoninck 运行衡量 AI 模型数学能力的基准测试 Ma",
+   "published_at": 1798129355.0,
+   "published_bj": "2026-12-25 00:22"
+  },
+  {
+   "id": "30ef0abad9cfc600",
+   "source": "cnBeta",
+   "title": "异常强厄尔尼诺接近峰值 世界气象组织预计影响将持续至2027年",
+   "url": "https://www.cnbeta.com.tw/articles/science/1592504.htm",
+   "summary": "2026年即将结束，这场异常强劲的厄尔尼诺事件正逼近预计的峰值。世界气象组织(WMO)12月22日发布消息称，最新季节预报显示，厄尔尼诺很可能在2027年1月前后达到最强，随后逐步减弱。 阅读全文",
+   "published_at": 1798129224.0,
+   "published_bj": "2026-12-25 00:20"
+  },
+  {
+   "id": "5fe9bacb09080eb6",
+   "source": "cnBeta",
+   "title": "OpenAI公布AI智能体自办“婚礼”现场首批照片:红金礼服、原创歌剧",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592502.htm",
+   "summary": "OpenAI公开了旗下AI智能体举行“婚礼”的照片。这支由17个智能体组成的团队，在婚礼举行前一天多一点的时间里，还在被安排开发芯片软件。婚礼由智能体们自行筹划，新人在它们专门搭建的一款电子游戏里交换了誓言。 阅读全文",
+   "published_at": 1798129194.0,
+   "published_bj": "2026-12-25 00:19"
+  },
+  {
+   "id": "cbb27f3ef9910bea",
+   "source": "IT之家",
+   "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
+   "url": "https://www.ithome.com/1/047/239.htm",
+   "summary": "IT之家 12 月 25 日消息，据央视新闻报道，近日，江苏淮安交警接到线索，一段“车辆在江苏淮安高架快速路上飙车”的视频，正在网络平台传播。接到举报后，民警立即对该视频开展研判核查。 经查，这段内容是视频发布者鲁某为博取网络流量，使用 AI 软件合成伪造的， 其虚构了在淮安高架快速路飙车、车速一度高达每小时 189 公里的情节 。 警方介绍，鉴于视频发布者鲁某 立即删除了 该视频，并未造成大面积传播影响，警方对其进行了严肃批评教育。 IT之家提醒，根据《互联网信息服务深度合成管理规定》《人工智能生成合成内容标识办法》，AI 生成内容严禁伪造事实误导公众，必须标注显著 AI 标识。任何组织和个",
+   "published_at": 1798129024.0,
+   "published_bj": "2026-12-25 00:17"
+  },
+  {
+   "id": "3a6cf51926c24b88",
+   "source": "IT之家",
+   "title": "Epic 圣诞喜加一：原价 165 元《星之海：日落版》游戏免费领",
+   "url": "https://www.ithome.com/1/047/238.htm",
+   "summary": "IT之家 12 月 25 日消息，Epic 官方宣布，2026 年圣诞夜神秘免费游戏为 《星之海：日落版》（Sea of Stars: Sunset Edition） 。 玩家可在 12 月 26 日 00:00 前领取。这也是 Epic 圣诞假期 16 连送的第九款游戏。 该作于 2026 年 6 月发售，Steam 原价 165 元，目前处于史低 82.5 元促销中，是《星海》的最终版本。相较 2023 年原版，日落版新增电影化开场、扩展剧情和玩法调整。 游戏采用手绘像素美术，环境带动态光照。战斗为回合制，需把握按键时机并执行连招；地图移动不采用固定网格，可跳跃、游泳和翻越地形，遇敌非随机",
+   "published_at": 1798128317.0,
+   "published_bj": "2026-12-25 00:05"
+  },
+  {
    "id": "8bcc05f61406123d",
    "source": "InfoQ中文",
    "title": "所有 IoT 终端都值得被 AI 重做一遍",
@@ -65,6 +218,33 @@
    "summary": "点击查看原文>",
    "published_at": 1798128265.0,
    "published_bj": "2026-12-25 00:04"
+  },
+  {
+   "id": "a82186d781b3827a",
+   "source": "TechCrunch",
+   "title": "Why tech made us feel insane this year",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "published_at": 1798128088.0,
+   "published_bj": "2026-12-25 00:01"
+  },
+  {
+   "id": "ef19ad11e3812bcd",
+   "source": "cnBeta",
+   "title": "美国PC市场整体下滑13.6% 苹果低价笔记本逆势推动其出货量增长8.9%",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592500.htm",
+   "summary": "据市场研究机构Omdia报告，受PC价格持续攀升影响，美国PC市场在2026年第三季度出货量同比大幅下降13.6%，是今年降幅最大的一次。其中消费级市场受到的冲击尤为明显，该季度消费级PC出货量仅为1530万台。 阅读全文",
+   "published_at": 1798128033.0,
+   "published_bj": "2026-12-25 00:00"
+  },
+  {
+   "id": "0993bc303252c51b",
+   "source": "cnBeta",
+   "title": "尘封30年的“任天堂PlayStation”资料现身：完整SDK、BIOS镜像和两款未发行游戏源码被发现",
+   "url": "https://www.cnbeta.com.tw/articles/game/1592498.htm",
+   "summary": "上世纪90年代，任天堂与索尼曾合作打造一款共用的游戏平台，既能运行超级任天堂(SNES)卡带，也能读取CD-ROM光盘。两家公司后来分道扬镳，各自推出自己的主机。这台主机从未正式发售，但已有开发商开始为它制作游戏。近日，其中两款游戏的相关资料被发现，有望得到保存。 阅读全文",
+   "published_at": 1798128011.0,
+   "published_bj": "2026-12-25 00:00"
   },
   {
    "id": "a8e375cc5723d351",
