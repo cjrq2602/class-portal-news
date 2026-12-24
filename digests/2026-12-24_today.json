@@ -1,0 +1,382 @@
+{
+ "type": "today",
+ "date": "2026-12-24",
+ "window": {
+  "start_ts": 1798041600.0,
+  "end_ts": 1798074000.0
+ },
+ "generated_at": 1798096018.7724915,
+ "generator": "action",
+ "news_count": 96,
+ "keywords": [
+  "ai",
+  "to",
+  "cybercab",
+  "openai",
+  "the",
+  "斯拉",
+  "特斯",
+  "of",
+  "器人",
+  "手机"
+ ],
+ "points": [
+  {
+   "text": "【ai】AI人才培养实效，听企业说｜头部智能终端企业AI人才体系化升级实践",
+   "keyword": "ai",
+   "news_ids": [
+    "c346c33a86e49a28"
+   ],
+   "refs": [
+    {
+     "id": "c346c33a86e49a28",
+     "title": "AI人才培养实效，听企业说｜头部智能终端企业AI人才体系化升级实践",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/RFf8Qkhugpsuzxi8YgSM?utm_source=rss&utm_medium=article",
+     "published_at": 1798052400.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Anthropic, the first publicly-traded AI company is operated by tens of t",
+   "keyword": "ai",
+   "news_ids": [
+    "e71ce1bbbb0ce99a"
+   ],
+   "refs": [
+    {
+     "id": "e71ce1bbbb0ce99a",
+     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+     "published_at": 1798051870.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+   "keyword": "ai",
+   "news_ids": [
+    "f98b0fbf947832e9"
+   ],
+   "refs": [
+    {
+     "id": "f98b0fbf947832e9",
+     "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/ZMC9DQwdQB1DzvHre7oL?utm_source=rss&utm_medium=article",
+     "published_at": 1798043047.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Article URL: https://www",
+   "keyword": "ai",
+   "news_ids": [
+    "9400969814e13862"
+   ],
+   "refs": [
+    {
+     "id": "9400969814e13862",
+     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+     "source": "Hacker News",
+     "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+     "published_at": 1798048010.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】智能体时代企业如何培养“超级员工”？极客时间解码AI人才培养的底层逻辑",
+   "keyword": "ai",
+   "news_ids": [
+    "cf6096fc96c9b6c4"
+   ],
+   "refs": [
+    {
+     "id": "cf6096fc96c9b6c4",
+     "title": "智能体时代企业如何培养“超级员工”？极客时间解码AI人才培养的底层逻辑",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/VKOJjW5JKtmx4RptZkeV?utm_source=rss&utm_medium=article",
+     "published_at": 1798048800.0
+    }
+   ]
+  },
+  {
+   "text": "【特斯】IT之家 12 月 24 日消息，数码博主马奎斯 · 布朗利（Marques Brownlee，网名 MKBHD）今天（12 月 24 日）在 ",
+   "keyword": "特斯",
+   "news_ids": [
+    "8682c8d96817218c"
+   ],
+   "refs": [
+    {
+     "id": "8682c8d96817218c",
+     "title": "特斯拉交付首辆私人版 Cybercab：顶流博主 MKBHD 愿赌服输，准备直播剃光头",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/626.htm",
+     "published_at": 1798069979.0
+    }
+   ]
+  },
+  {
+   "text": "【特斯】IT之家 12 月 24 日消息，据 MLex 当地时间 12 月 23 日报道，德国联邦卡特尔局（Bundeskartellamt）当天宣布，",
+   "keyword": "特斯",
+   "news_ids": [
+    "fdc8b29cf28a314c"
+   ],
+   "refs": [
+    {
+     "id": "fdc8b29cf28a314c",
+     "title": "特斯拉收购德国机床制造商埃马克部分资产获批，涉及人形机器人生产设备",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/620.htm",
+     "published_at": 1798068646.0
+    }
+   ]
+  },
+  {
+   "text": "【openai】Today I have been doing a fun, Christmas-themed mini CTF: https://rootki",
+   "keyword": "openai",
+   "news_ids": [
+    "4882b53d30193aab"
+   ],
+   "refs": [
+    {
+     "id": "4882b53d30193aab",
+     "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+     "source": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51027707",
+     "published_at": 1798053981.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 24 日消息，科技媒体 Android Headline 昨日（12 月 23 日）发布博文，报道称 三星 Galaxy F",
+   "keyword": "",
+   "news_ids": [
+    "22d088ec5a09e8ed"
+   ],
+   "refs": [
+    {
+     "id": "22d088ec5a09e8ed",
+     "title": "三星 Galaxy Fit4 健身手环偷跑：1.7 英寸屏幕、237mAh 电池",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/639.htm",
+     "published_at": 1798073378.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 24 日消息，当地时间 12 月 23 日，埃隆 · 马斯克（Elon Musk）旗下脑机接口公司 Neuralink 宣布",
+   "keyword": "",
+   "news_ids": [
+    "f797cadfd1a15f35"
+   ],
+   "refs": [
+    {
+     "id": "f797cadfd1a15f35",
+     "title": "渐冻症患者福音：马斯克旗下 Neuralink 完成 LINK 关键性临床研究首例脑机接口植入手术",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/637.htm",
+     "published_at": 1798073164.0
+    }
+   ]
+  },
+  {
+   "text": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等",
+   "keyword": "",
+   "news_ids": [
+    "4150bdd9f3e8a819"
+   ],
+   "refs": [
+    {
+     "id": "4150bdd9f3e8a819",
+     "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+     "source": "少数派",
+     "url": "https://sspai.com/post/121384",
+     "published_at": 1798072392.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 24 日消息，现在想买辆不带中控大屏的新车，几乎不可能",
+   "keyword": "",
+   "news_ids": [
+    "82c4d6e5cb2e68a3"
+   ],
+   "refs": [
+    {
+     "id": "82c4d6e5cb2e68a3",
+     "title": "沃尔沃最新研究：车载大屏或令驾驶员分心，但分心时间并没比 25 年前长",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/629.htm",
+     "published_at": 1798070341.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://micjm",
+   "keyword": "",
+   "news_ids": [
+    "d707509b6a67cf8e"
+   ],
+   "refs": [
+    {
+     "id": "d707509b6a67cf8e",
+     "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+     "source": "Hacker News",
+     "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+     "published_at": 1798070012.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 24 日消息，美国宇航局（NASA）的“好奇号”（Curiosity）火星车刚刚刷新了一项太空探索纪录",
+   "keyword": "",
+   "news_ids": [
+    "090ea887855af6cd"
+   ],
+   "refs": [
+    {
+     "id": "090ea887855af6cd",
+     "title": "已在火星工作 5253 天，NASA“好奇号”超越“机遇号”成服役时间最长的火星车",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/625.htm",
+     "published_at": 1798069508.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 24 日消息，美国证券交易委员会（SEC）披露的最新文件显示，小鹏汽车副董事长兼联席总裁顾宏地（Brian Gu）于 12 ",
+   "keyword": "",
+   "news_ids": [
+    "a71468684982ed5f"
+   ],
+   "refs": [
+    {
+     "id": "a71468684982ed5f",
+     "title": "小鹏汽车股价大涨 13% 当天，副董事长顾宏地减持 200 万股套现约 7930 万港元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/046/623.htm",
+     "published_at": 1798069129.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-24 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 96 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、手机、交付 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。AI人才培养实效，听企业说｜头部智能终端企业AI人才体系化升级实践…，另有 24 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "c346c33a86e49a28"
+    ],
+    "refs": [
+     {
+      "id": "c346c33a86e49a28",
+      "title": "AI人才培养实效，听企业说｜头部智能终端企业AI人才体系化升级实践",
+      "source": "InfoQ中文",
+      "url": "https://www.infoq.cn/article/RFf8Qkhugpsuzxi8YgSM?utm_source=rss&utm_medium=article",
+      "published_at": 1798052400.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "升级",
+    "text": "与此同时「升级」。400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习…，另有 8 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "f98b0fbf947832e9"
+    ],
+    "refs": [
+     {
+      "id": "f98b0fbf947832e9",
+      "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+      "source": "InfoQ中文",
+      "url": "https://www.infoq.cn/article/ZMC9DQwdQB1DzvHre7oL?utm_source=rss&utm_medium=article",
+      "published_at": 1798043047.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "企业",
+    "text": "另一个值得注意的方向是「企业」。智能体时代企业如何培养“超级员工”？极客时间解码AI人才培养的底层逻辑…，另有 2 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "cf6096fc96c9b6c4"
+    ],
+    "refs": [
+     {
+      "id": "cf6096fc96c9b6c4",
+      "title": "智能体时代企业如何培养“超级员工”？极客时间解码AI人才培养的底层逻辑",
+      "source": "InfoQ中文",
+      "url": "https://www.infoq.cn/article/VKOJjW5JKtmx4RptZkeV?utm_source=rss&utm_medium=article",
+      "published_at": 1798048800.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "交付",
+    "text": "相比之下「交付」。IT之家 12 月 24 日消息，数码博主马奎斯 · 布朗利（Marques Brownlee，网名 MKBHD）今天（12 月 24 日）在 X 平台发布推文，另有 6 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "8682c8d96817218c"
+    ],
+    "refs": [
+     {
+      "id": "8682c8d96817218c",
+      "title": "特斯拉交付首辆私人版 Cybercab：顶流博主 MKBHD 愿赌服输，准备直播剃光头",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/046/626.htm",
+      "published_at": 1798069979.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "无人机",
+      "desc": "不需要机上飞行员、靠远程或自主控制的飞行器"
+     },
+     {
+      "term": "半导体",
+      "desc": "制造芯片的材料产业，处在整个电子工业的上游"
+     },
+     {
+      "term": "多模态",
+      "desc": "同一个模型同时处理文字、图片、音频、视频等多种信息"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 手机 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 621
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-24 00:00",
+  "end": "2026-12-24 09:00"
+ }
+}
