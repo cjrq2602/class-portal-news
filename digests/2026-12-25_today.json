@@ -1,0 +1,374 @@
+{
+ "type": "today",
+ "date": "2026-12-25",
+ "window": {
+  "start_ts": 1798128000.0,
+  "end_ts": 1798160400.0
+ },
+ "generated_at": 1798183676.3132393,
+ "generator": "action",
+ "news_count": 69,
+ "keywords": [
+  "ai",
+  "智能",
+  "应用",
+  "游戏",
+  "美元",
+  "年",
+  "and",
+  "in",
+  "斯克",
+  "美国"
+ ],
+ "points": [
+  {
+   "text": "【ai】刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+   "keyword": "ai",
+   "news_ids": [
+    "a7b7a838a5734c06"
+   ],
+   "refs": [
+    {
+     "id": "a7b7a838a5734c06",
+     "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
+     "published_at": 1798135991.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 25 日消息，科技媒体 Business Insider 昨日（12 月 24 日）发布博文，报道称 OpenAI 本周发布",
+   "keyword": "ai",
+   "news_ids": [
+    "08f49feb07f43ea8"
+   ],
+   "refs": [
+    {
+     "id": "08f49feb07f43ea8",
+     "title": "OpenAI 筹建 AI 转型学院：年薪超 40 万美元招校长，培养“AI 落地推动者”",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/260.htm",
+     "published_at": 1798157681.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 25 日消息，科技媒体 Business Insider 昨日（12 月 24 日）发布博文，报道称全球首富埃隆 · 马斯克",
+   "keyword": "ai",
+   "news_ids": [
+    "b073b40ff1325a87"
+   ],
+   "refs": [
+    {
+     "id": "b073b40ff1325a87",
+     "title": "马斯克砸 1640 亿美元建 4 大 AI 算力基地：SpaceX 疯狂扩张背后，全美多地居民说“不”",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/268.htm",
+     "published_at": 1798159599.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】These AI agents strayed so far off task that they ended up with a polyam",
+   "keyword": "ai",
+   "news_ids": [
+    "31e39671d7eb0ded"
+   ],
+   "refs": [
+    {
+     "id": "31e39671d7eb0ded",
+     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+     "published_at": 1798151562.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 25 日消息，微软在博客发文，称公司团队利用 AI 智能体重构了 Windows 11 内置照片应用（Microsoft P",
+   "keyword": "ai",
+   "news_ids": [
+    "116530fd1a79a18f"
+   ],
+   "refs": [
+    {
+     "id": "116530fd1a79a18f",
+     "title": "承诺“100% 原生化”转头却用 AI 搓出 WebView2 应用：微软重构 Win11 照片应用，大部分前端代码由人工智能编写",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/245.htm",
+     "published_at": 1798153598.0
+    }
+   ]
+  },
+  {
+   "text": "【智能】IT之家 12 月 25 日消息，据外媒 SAMMobile 报道，智能戒指厂商 Oura 于 2025 年 11 月针对三星 Galaxy R",
+   "keyword": "智能",
+   "news_ids": [
+    "220b147aec29dde8"
+   ],
+   "refs": [
+    {
+     "id": "220b147aec29dde8",
+     "title": "智能戒指制造商 Oura 诉三星 Galaxy Ring 专利侵权案初步裁决二度延期至 2027 年 1 月",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/258.htm",
+     "published_at": 1798157051.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 12 月 25 日消息，据外媒 Techspot 报道，一名 YouTube 博主 Morph 展示自己将 XBOX Series X",
+   "keyword": "游戏",
+   "news_ids": [
+    "5f0b725a417f010d"
+   ],
+   "refs": [
+    {
+     "id": "5f0b725a417f010d",
+     "title": "160×80 像素糊到分不清垃圾桶和行人：博主整活成功将《GTA 6》游戏画面串流至验孕棒屏幕",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/266.htm",
+     "published_at": 1798159149.0
+    }
+   ]
+  },
+  {
+   "text": "【iphone】IT之家 12 月 25 日消息，卡巴斯基安全团队（GReAT）披露，两款原本多用于针对高价值目标的 iPhone 漏洞利用工具包 Coruna",
+   "keyword": "iphone",
+   "news_ids": [
+    "c9b7c8a180ef3752"
+   ],
+   "refs": [
+    {
+     "id": "c9b7c8a180ef3752",
+     "title": "黑客盯上普通 iPhone 用户，无需点击也能盗走社交账号与数字资产",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/247.htm",
+     "published_at": 1798154062.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 25 日消息，概念车首秀近一年后，本田确认了 Civic Type R HRC 的量产计划，并将于下个月在东京正式展出",
+   "keyword": "",
+   "news_ids": [
+    "29411cb987fd61dd"
+   ],
+   "refs": [
+    {
+     "id": "29411cb987fd61dd",
+     "title": "赛车级思域”确认量产，本田 HRC Civic Type R 明年 1 月首秀",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/251.htm",
+     "published_at": 1798154959.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 25 日消息，彭博社今天（12 月 25 日）发布博文，报道称微软旗下 Teams 视频会议平台遭 Interum Grou",
+   "keyword": "",
+   "news_ids": [
+    "605d341aa4c006d6"
+   ],
+   "refs": [
+    {
+     "id": "605d341aa4c006d6",
+     "title": "微软 Teams 陷专利侵权风波：原告硬刚要求发布永久禁令",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/249.htm",
+     "published_at": 1798154725.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 25 日消息，据外媒 IGN 报道，Apple TV、Netflix、Hulu、Peacock 和 Prime Video ",
+   "keyword": "",
+   "news_ids": [
+    "ca4adc3097da3253"
+   ],
+   "refs": [
+    {
+     "id": "ca4adc3097da3253",
+     "title": "平安夜美剧“大清洗”：Apple TV / Netflix / Hulu 等流媒体平台同日集中取消多部剧集计划，苹果砍 4 部居首",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/248.htm",
+     "published_at": 1798154130.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 25 日消息，日本汽车杂志《Best Car》23 日披露，日产搁置了纯电 GT-R R36 的开发计划，转而考虑推出混动版",
+   "keyword": "",
+   "news_ids": [
+    "f9f739bf73b99d27"
+   ],
+   "refs": [
+    {
+     "id": "f9f739bf73b99d27",
+     "title": "曝日产下一代 GT-R 纯电版开发搁置，转向混动方案",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/246.htm",
+     "published_at": 1798153933.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://calif",
+   "keyword": "",
+   "news_ids": [
+    "ba175e0336783acb"
+   ],
+   "refs": [
+    {
+     "id": "ba175e0336783acb",
+     "title": "A full 0-click AirDrop chain from a TLS bug",
+     "source": "Hacker News",
+     "url": "https://calif.io/research/airdrop",
+     "published_at": 1798148551.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://arjunbajaj",
+   "keyword": "",
+   "news_ids": [
+    "4426c9ed6318278f"
+   ],
+   "refs": [
+    {
+     "id": "4426c9ed6318278f",
+     "title": "Roc is sans-io",
+     "source": "Hacker News",
+     "url": "https://arjunbajaj.com/roc-is-sans-io/",
+     "published_at": 1798144816.0
+    }
+   ]
+  },
+  {
+   "text": "MDC 前瞻：S5000 两万卡点亮之后，摩尔线程的下一步是冲刺十万卡",
+   "keyword": "",
+   "news_ids": [
+    "8329b1a6222aea57"
+   ],
+   "refs": [
+    {
+     "id": "8329b1a6222aea57",
+     "title": "MDC 前瞻：S5000 两万卡点亮之后，摩尔线程的下一步是冲刺十万卡",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/pivjDEOI7Md80TJMqav0?utm_source=rss&utm_medium=article",
+     "published_at": 1798139459.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-25 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 69 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、模型 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架，另有 22 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "a7b7a838a5734c06"
+    ],
+    "refs": [
+     {
+      "id": "a7b7a838a5734c06",
+      "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+      "source": "InfoQ中文",
+      "url": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
+      "published_at": 1798135991.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "企业",
+    "text": "与此同时「企业」。三线并进：2027年AI或将拓展企业任务边界，另有 7 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "9bfa90ca9720a1ba"
+    ],
+    "refs": [
+     {
+      "id": "9bfa90ca9720a1ba",
+      "title": "三线并进：2027年AI或将拓展企业任务边界，重塑组织形态",
+      "source": "InfoQ中文",
+      "url": "https://www.infoq.cn/article/m606MAcsbeTJXsoVJU9V?utm_source=rss&utm_medium=article",
+      "published_at": 1798138800.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "算力",
+    "text": "另一个值得注意的方向是「算力」。IT之家 12 月 25 日消息，科技媒体 Business Insider 昨日（12 月 24 日）发布博文，另有 4 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "b073b40ff1325a87"
+    ],
+    "refs": [
+     {
+      "id": "b073b40ff1325a87",
+      "title": "马斯克砸 1640 亿美元建 4 大 AI 算力基地：SpaceX 疯狂扩张背后，全美多地居民说“不”",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/268.htm",
+      "published_at": 1798159599.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "代码",
+    "text": "相比之下「代码」。IT之家 12 月 25 日消息，微软在博客发文，称公司团队利用 AI 智能体重构了 Windows 11 内置照片应用（Microsoft Photos）的部分功能，另有 4 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "116530fd1a79a18f"
+    ],
+    "refs": [
+     {
+      "id": "116530fd1a79a18f",
+      "title": "承诺“100% 原生化”转头却用 AI 搓出 WebView2 应用：微软重构 Win11 照片应用，大部分前端代码由人工智能编写",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/245.htm",
+      "published_at": 1798153598.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     },
+     {
+      "term": "算力",
+      "desc": "计算能力，通常用 GPU 数量和浮点性能衡量，是训练大模型的门槛"
+     },
+     {
+      "term": "隐私",
+      "desc": "个人信息的收集、使用与传播边界"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 603
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-25 00:00",
+  "end": "2026-12-25 09:00"
+ }
+}
