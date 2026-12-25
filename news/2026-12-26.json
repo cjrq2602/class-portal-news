@@ -1,8 +1,116 @@
 {
  "date": "2026-12-26",
- "generated_at": 1798212653.7772944,
- "count": 7,
+ "generated_at": 1798231857.0205615,
+ "count": 27,
  "items": [
+  {
+   "id": "c280a29642f08f53",
+   "source": "Hacker News",
+   "title": "I Built a Ruby Compiler",
+   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+   "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 19 # Comments: 10",
+   "published_at": 1798229139.0,
+   "published_bj": "2026-12-26 04:05"
+  },
+  {
+   "id": "926d413acb77e01e",
+   "source": "cnBeta",
+   "title": "三星980 PRO 1TB固态硬盘仅写入129TB健康度即降至0% 疑与旧版固件缺陷有关",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592658.htm",
+   "summary": "一名网友近日在社交平台Reddit上反映，他使用的一块1TB容量三星980 PRO固态硬盘，健康度突然降至0%，Windows随即弹出硬盘故障警告。三星这类知名品牌的NVMe固态硬盘通常被认为可靠耐用，价格也因此偏高，但这起个案让人对其稳定性产生疑问。 阅读全文",
+   "published_at": 1798228873.0,
+   "published_bj": "2026-12-26 04:01"
+  },
+  {
+   "id": "64e651bc0f2e35e7",
+   "source": "Hacker News",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 52 # Comments: 23",
+   "published_at": 1798228711.0,
+   "published_bj": "2026-12-26 03:58"
+  },
+  {
+   "id": "c39523c2d19171c1",
+   "source": "Hacker News",
+   "title": "Hy4.1 Flash",
+   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 24 # Comments: 2",
+   "published_at": 1798228233.0,
+   "published_bj": "2026-12-26 03:50"
+  },
+  {
+   "id": "b003acaf063a5662",
+   "source": "Hacker News",
+   "title": "Dune: The Worm Turns",
+   "url": "https://www.oreilly.com/tim/herbert/ch07.html",
+   "summary": "Article URL: https://www.oreilly.com/tim/herbert/ch07.html Comments URL: https://news.ycombinator.com/item?id=51053047 Points: 11 # Comments: 1",
+   "published_at": 1798227789.0,
+   "published_bj": "2026-12-26 03:43"
+  },
+  {
+   "id": "5befc7c55588e180",
+   "source": "cnBeta",
+   "title": "微软设计负责人解释为何替换Windows 95时代旧组件要花费数年",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592656.htm",
+   "summary": "Windows 11界面中仍保留着源自Windows 95时代的代码，这早已成为业界调侃的话题。微软负责Windows与设备设计和研究的公司副总裁马库斯·阿什（Marcus Ash）近日公开解释了替换这些旧组件为何需要数年时间。他表示， 这些都是数十亿人依赖的平台组件，重建过程不能破坏它们。 阅读全文",
+   "published_at": 1798227500.0,
+   "published_bj": "2026-12-26 03:38"
+  },
+  {
+   "id": "fbc286ade9437421",
+   "source": "Hacker News",
+   "title": "Jev 1.16",
+   "url": "https://typesafe.ai/blog/jev-1-16",
+   "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 70 # Comments: 38",
+   "published_at": 1798226102.0,
+   "published_bj": "2026-12-26 03:15"
+  },
+  {
+   "id": "ca3bd57abdef5ceb",
+   "source": "Hacker News",
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 25 # Comments: 0",
+   "published_at": 1798223539.0,
+   "published_bj": "2026-12-26 02:32"
+  },
+  {
+   "id": "2bde7326596e72a2",
+   "source": "cnBeta",
+   "title": "好奇号火星车成为人类在外星球表面运行时间最长的探测任务",
+   "url": "https://www.cnbeta.com.tw/articles/science/1592654.htm",
+   "summary": "美国东部时间12月23日（星期三），美国国家航空航天局（NASA）的“好奇号”火星车打破纪录，成为在火星表面持续运行时间最长的探测任务。为迎接这一里程碑，它还提前拍摄了一张自拍照。 阅读全文",
+   "published_at": 1798223322.0,
+   "published_bj": "2026-12-26 02:28"
+  },
+  {
+   "id": "125f1cd2de4687c5",
+   "source": "Hacker News",
+   "title": "Challenging projects every programmer should try (2019)",
+   "url": "https://austinhenley.com/blog/challengingprojects.html",
+   "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 52 # Comments: 22",
+   "published_at": 1798223187.0,
+   "published_bj": "2026-12-26 02:26"
+  },
+  {
+   "id": "f6f27cd27a1e7a29",
+   "source": "Hacker News",
+   "title": "LiveWhere: What is it like to live there?",
+   "url": "https://livewhere.ilias.in/",
+   "summary": "Article URL: https://livewhere.ilias.in/ Comments URL: https://news.ycombinator.com/item?id=51052117 Points: 14 # Comments: 7",
+   "published_at": 1798222018.0,
+   "published_bj": "2026-12-26 02:06"
+  },
+  {
+   "id": "6aea69325ff2b9e5",
+   "source": "Hacker News",
+   "title": "Freenet 1.0",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 275 # Comments: 85",
+   "published_at": 1798221716.0,
+   "published_bj": "2026-12-26 02:01"
+  },
   {
    "id": "086b86667a404698",
    "source": "InfoQ中文",
@@ -11,6 +119,15 @@
    "summary": "点击查看原文>",
    "published_at": 1798221600.0,
    "published_bj": "2026-12-26 02:00"
+  },
+  {
+   "id": "2ccbed3ec7266068",
+   "source": "Hacker News",
+   "title": "What makes a quantum programming language?",
+   "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+   "summary": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 21 # Comments: 3",
+   "published_at": 1798221556.0,
+   "published_bj": "2026-12-26 01:59"
   },
   {
    "id": "b50e5542129ff258",
@@ -22,6 +139,24 @@
    "published_bj": "2026-12-26 01:53"
   },
   {
+   "id": "2f52bb7859762c21",
+   "source": "Hacker News",
+   "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+   "url": "https://github.com/italianconcerto/roguelm",
+   "summary": "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 27 # Comments: 2",
+   "published_at": 1798220898.0,
+   "published_bj": "2026-12-26 01:48"
+  },
+  {
+   "id": "b5172c2ee476900b",
+   "source": "Hacker News",
+   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+   "summary": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 16 # Comments: 1",
+   "published_at": 1798220119.0,
+   "published_bj": "2026-12-26 01:35"
+  },
+  {
    "id": "e03d12db20f37f88",
    "source": "InfoQ中文",
    "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
@@ -29,6 +164,15 @@
    "summary": "点击查看原文>",
    "published_at": 1798219487.0,
    "published_bj": "2026-12-26 01:24"
+  },
+  {
+   "id": "dc13da5a897c0b18",
+   "source": "Hacker News",
+   "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+   "url": "https://microsprite.com/",
+   "summary": "Article URL: https://microsprite.com/ Comments URL: https://news.ycombinator.com/item?id=51051388 Points: 35 # Comments: 8",
+   "published_at": 1798218236.0,
+   "published_bj": "2026-12-26 01:03"
   },
   {
    "id": "a4dd2d1b7a57f976",
@@ -40,6 +184,15 @@
    "published_bj": "2026-12-26 01:00"
   },
   {
+   "id": "c9556fa90b37ea2c",
+   "source": "Hacker News",
+   "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+   "url": "https://rejigged.app/",
+   "summary": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. ",
+   "published_at": 1798217368.0,
+   "published_bj": "2026-12-26 00:49"
+  },
+  {
    "id": "34d78fb1805373e3",
    "source": "InfoQ中文",
    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
@@ -49,6 +202,15 @@
    "published_bj": "2026-12-26 00:46"
   },
   {
+   "id": "d3017ddf053237b8",
+   "source": "Hacker News",
+   "title": "Ask HN: Christmas HN Edition?",
+   "url": "https://news.ycombinator.com/item?id=51050983",
+   "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 107 # Comments: 48",
+   "published_at": 1798215703.0,
+   "published_bj": "2026-12-26 00:21"
+  },
+  {
    "id": "7fd16733f8a3da1c",
    "source": "InfoQ中文",
    "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
@@ -56,6 +218,24 @@
    "summary": "点击查看原文>",
    "published_at": 1798215226.0,
    "published_bj": "2026-12-26 00:13"
+  },
+  {
+   "id": "57718fe356abe2ef",
+   "source": "Solidot",
+   "title": "好奇号漫游车创造火星表面运行时长记录",
+   "url": "https://www.solidot.org/story?sid=86259",
+   "summary": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量休眠状态，由于未能恢复联系 NASA 于 2019 年 2 月 13 日宣布任务结束。",
+   "published_at": 1798214996.0,
+   "published_bj": "2026-12-26 00:09"
+  },
+  {
+   "id": "9dbd941ca1f4b8c4",
+   "source": "IT之家",
+   "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
+   "url": "https://www.ithome.com/1/047/763.htm",
+   "summary": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。 如果你一开始没能成功…… 那就，再死一次。 每一次新循环都是改写过去的良机。从每次过往经历中汲取知识并灵活改变你的玩法，决定究竟该悄无声息地安然通关，还是该肆无忌惮地持枪冲锋陷阵。在每次循环中，",
+   "published_at": 1798214715.0,
+   "published_bj": "2026-12-26 00:05"
   },
   {
    "id": "ea934bc39fd392b0",
