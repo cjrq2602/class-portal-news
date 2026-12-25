@@ -1,8 +1,359 @@
 {
  "date": "2026-12-25",
- "generated_at": 1798146608.0167491,
- "count": 29,
+ "generated_at": 1798160814.6348915,
+ "count": 70,
  "items": [
+  {
+   "id": "7835aa2aff2192f0",
+   "source": "InfoQ中文",
+   "title": "从试点到价值兑现：2026年企业AI落地的五大关键转向",
+   "url": "https://www.infoq.cn/article/KDjuqv4AzdbJIflaiMyX?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1798189200.0,
+   "published_bj": "2026-12-25 17:00"
+  },
+  {
+   "id": "0308a04ec3c5e38c",
+   "source": "InfoQ中文",
+   "title": "产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
+   "url": "https://www.infoq.cn/article/PmFtzLILdKooX0x5FYUf?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1798185600.0,
+   "published_bj": "2026-12-25 16:00"
+  },
+  {
+   "id": "eefd089ba5418009",
+   "source": "IT之家",
+   "title": "曝字节跳动 Seed 基础研究负责人吴永辉将离职回美国：入职不到两年，曾是谷歌“17 年老将”",
+   "url": "https://www.ithome.com/1/047/270.htm",
+   "summary": "IT之家 12 月 25 日消息，据《每日经济新闻》12 月 24 日报道，知情人士透露，字节跳动 Seed 基础研究负责人吴永辉因个人和家庭方面的考虑， 将回到美国硅谷工作生活 。目前，对于这一人事变动字节跳动方面暂未公开回应。 另据贝壳财经报道，知情人士处透露，两周前卸任字节跳动 AI 部门负责人的吴永辉，即将离职。 2025 年 2 月曾有消息称 ，在谷歌工作长达 17 年的“Google Fellow”吴永辉博士已离开谷歌，加入字节跳动。吴永辉在字节跳动将担任大模型团队 Seed 基础研究负责人，专注大模型基础研究探索、AI for science 等偏长期的研究探索工作，向字节跳动 ",
+   "published_at": 1798159891.0,
+   "published_bj": "2026-12-25 08:51"
+  },
+  {
+   "id": "cc8317ba3020e38f",
+   "source": "IT之家",
+   "title": "LG 预热旗下 2027 款智能电视全新 webOS 27 系统：聚合各大平台电视电影内容，预计 CES 2027 亮相",
+   "url": "https://www.ithome.com/1/047/269.htm",
+   "summary": "IT之家 12 月 25 日消息，LG 宣布，将为 2027 款智能电视重新设计 webOS 主屏幕（也就是 webOS 27 大版本），将重点转向“内容发现和个性化推荐”，相应产品预计将于 CES 2027 亮相。 具体来看，webOS 27 将内容划分为“For You”（为你推荐）、“Sports”（体育）、“Gaming”（游戏）和“Apps”（应用）四个板块，直接聚合了不同平台电影、电视内容，用户无需打开各个流媒体应用，就能直接浏览各种剧集。 其中，“For You”专门用于展示个性化内容推荐（需要登录 LG 账号）及用户最近使用的输入源，并提供了“Top Picks For You",
+   "published_at": 1798159853.0,
+   "published_bj": "2026-12-25 08:50"
+  },
+  {
+   "id": "b073b40ff1325a87",
+   "source": "IT之家",
+   "title": "马斯克砸 1640 亿美元建 4 大 AI 算力基地：SpaceX 疯狂扩张背后，全美多地居民说“不”",
+   "url": "https://www.ithome.com/1/047/268.htm",
+   "summary": "IT之家 12 月 25 日消息，科技媒体 Business Insider 昨日（12 月 24 日）发布博文，报道称全球首富埃隆 · 马斯克（Elon Musk）正在全美加速铺开 AI 算力版图， 但遭到当地居民的强烈反对，对数据中心的质疑声浪日益高涨。 根据马斯克的规划，其 SpaceX 公司计划投资 1,640 亿美元 （IT之家注：现汇率约合 1.1 万亿元人民币） 在美国建设 4 个超大规模数据中心，承诺会创造 10,500 个建筑和承包商岗位。SpaceX 还称，数据中心不会推高当地电费，并将保护野生动物、听取社区意见。 但钱砸得越多，质疑声也越响。在亚利桑那州科奇斯县，Spac",
+   "published_at": 1798159599.0,
+   "published_bj": "2026-12-25 08:46"
+  },
+  {
+   "id": "fda925f4927b7753",
+   "source": "IT之家",
+   "title": "孙正义最新预测：未来 14 年，“超级智能”产业规模将增长 50 倍",
+   "url": "https://www.ithome.com/1/047/267.htm",
+   "summary": "IT之家 12 月 25 日消息，当地时间 23 日，据 Stocktwits 报道，软银集团 CEO 孙正义看好超级智能产业的长期发展，预计到 2040 年，该产业规模将达到目前的约 50 倍。尽管近期科技股表现疲软，他仍认为当前的 AI 投资环境蕴含着“绝佳机遇”。 孙正义在与挪威央行投资管理公司 CEO 尼古拉 · 唐根共同参与的播客节目中预测，未来 14 年，超级智能（SI）产业规模将增长 50 倍。到 2040 年，超级智能与实体 AI、机器人技术相结合， 所能替代的经济活动规模将相当于全球 GDP 的约 20% 。 按照孙正义的估算，这一市场规模 每年约为 46 万亿美元 （IT之",
+   "published_at": 1798159354.0,
+   "published_bj": "2026-12-25 08:42"
+  },
+  {
+   "id": "5f0b725a417f010d",
+   "source": "IT之家",
+   "title": "160×80 像素糊到分不清垃圾桶和行人：博主整活成功将《GTA 6》游戏画面串流至验孕棒屏幕",
+   "url": "https://www.ithome.com/1/047/266.htm",
+   "summary": "IT之家 12 月 25 日消息，据外媒 Techspot 报道，一名 YouTube 博主 Morph 展示自己将 XBOX Series X 输出的《GTA 6》实时游戏画面串流至一款经过改装的 Clearblue 电子验孕棒屏幕上显示。 Morph 强调，《GTA 6》实际上并非运行在验孕棒本身，而是由 XBOX Series X 负责运行。他介绍称，自己通过采集卡将主机画面传输至笔记本电脑，再利用自行开发的 MicroStream 软件压缩高清画面，并通过 Wi-Fi 将视频串流至 Clearblue 显示屏。 在初期阶段，验孕棒帧率只有 0.5 FPS。Morph 表示，自己花了两天",
+   "published_at": 1798159149.0,
+   "published_bj": "2026-12-25 08:39"
+  },
+  {
+   "id": "3893a33be5348d8b",
+   "source": "IT之家",
+   "title": "无法在家充电：特斯拉 Cybercab 首位个人买家遭遇充电尴尬",
+   "url": "https://www.ithome.com/1/047/264.htm",
+   "summary": "IT之家 12 月 25 日消息，美国得州房地产经纪人马特 · 霍尔姆（Matt Holm）昨日（12 月 24 日）在其 X 平台发布系列推文，分享了使用全球首辆私人版 Cybercab 使用体验。 根据系列推文视频内容，霍尔姆遇到的第一个问题是充电，他家里虽有四个充电桩， 但都是普通家用桩，无法为 Cybercab 供电。 特斯拉的购车协议写明，Cybercab 只能使用特斯拉专用直流快充接口。特斯拉建议，需要充电时让车自动驾驶前往有工作人员的超级充电站，由工作人员代为充电后再送回家。 IT之家查询海外媒体报道，Cybercab 没有车载充电器（把交流电转换成电池可存储的直流电的部件），因",
+   "published_at": 1798158732.0,
+   "published_bj": "2026-12-25 08:32"
+  },
+  {
+   "id": "5105b18dc4c73222",
+   "source": "IT之家",
+   "title": "高盛首席美国经济学家警告：明年消费电子还得涨价",
+   "url": "https://www.ithome.com/1/047/263.htm",
+   "summary": "IT之家 12 月 25 日消息，想等硬件降价再升级游戏电脑的消费者，恐怕还要失望一段时间。当地时间 24 日，据《商业内幕》报道，高盛预计 AI 基础设施建设带来的成本压力将 继续传导至消费电子市场 ，2027 年电脑、智能手机等产品的价格仍将上涨。 高盛首席美国经济学家戴维 · 梅里克指出，今年大规模 AI 基础设施建设是推动通胀的重要因素之一，其影响还将 进一步波及消费级硬件 。“AI 数据中心对内存及其他关键零部件的需求激增，推高了消费品价格。我们估计，目前 AI 带来的价格压力为核心 PCE 通胀贡献了 0.5 个百分点，其中 0.3 个百分点属于实际价格上涨，另外 0.2 个百分点",
+   "published_at": 1798158732.0,
+   "published_bj": "2026-12-25 08:32"
+  },
+  {
+   "id": "aea4ccb9a40d30b0",
+   "source": "IT之家",
+   "title": "开发者将 PS3 独占游戏《杀戮地带 2》移植至 Windows / macOS / Linux 平台，Steam Deck 玩家可原生运行本作",
+   "url": "https://www.ithome.com/1/047/262.htm",
+   "summary": "IT之家 12 月 25 日消息，开发者 dodoflump 宣布推出《杀戮地带 2（Killzone 2）》非官方移植项目 K2XPC，旨在将 PS3 独占游戏《杀戮地带 2》搬上 Windows / macOS / Linux 平台，允许 Steam Deck 玩家直接在掌机上原生运行本作，IT之家附项目地址（ https://github.com/dodoflump/K2XPC ）。 dodoflump &nbsp;表示，K2XPC 对 Steam Deck 的 GPU 时钟频率进行了优化，任务期间 GPU 频率会维持在 1000 MHz，以提升帧率效果，在 LCD 屏幕版 Steam ",
+   "published_at": 1798158463.0,
+   "published_bj": "2026-12-25 08:27"
+  },
+  {
+   "id": "a57f72490585e74d",
+   "source": "IT之家",
+   "title": "Pebble 智能手表迎来重大更新：新增插件功能、定时深色模式、续航暴涨...",
+   "url": "https://www.ithome.com/1/047/261.htm",
+   "summary": "IT之家 12 月 25 日消息，Pebble 创始人 Eric Migicovsky 发文，宣布为旗下智能手表引入插件功能，同时还通过软件优化显著延长了手表的电池续航时间。 据 Eric Migicovsky 介绍，插件本质上是一种更便捷的信息展示方式，允许开发者将特定信息添加到智能手表表盘中。 目前，用户可以打开手机上的 Pebble 配套应用，进入“应用（Apps）”&gt;“插件（Plugins）”页面下载相关插件，也可以直接访问 Pebble 应用商店的插件专区。目前可供选择的插件包括 Google Home、音乐控制、通知、位置共享等，未来预计还会有更多插件加入。 在开发层面上，此",
+   "published_at": 1798157770.0,
+   "published_bj": "2026-12-25 08:16"
+  },
+  {
+   "id": "08f49feb07f43ea8",
+   "source": "IT之家",
+   "title": "OpenAI 筹建 AI 转型学院：年薪超 40 万美元招校长，培养“AI 落地推动者”",
+   "url": "https://www.ithome.com/1/047/260.htm",
+   "summary": "IT之家 12 月 25 日消息，科技媒体 Business Insider 昨日（12 月 24 日）发布博文，报道称 OpenAI 本周发布招聘启事，称正在筹建“AI 转型学院”（AI Transformation Academy），并公开招聘该学院的全球负责人。 招聘启事称，学院将成为关于组织如何随 AI 而变革的全球研究、教学和公共辩论中心。 薪酬方面，该职位年薪最高 40.5 万美元（IT之家注：现汇率约合 270.9 万元人民币），另有股权激励。 OpenAI 希望候选人拥有深厚的学术背景，并有为企业高管和资深领导者授课的经验。该职位位于旧金山，隶属技术成功团队，不承担销售指标。 ",
+   "published_at": 1798157681.0,
+   "published_bj": "2026-12-25 08:14"
+  },
+  {
+   "id": "99ca85e6f8a335fb",
+   "source": "IT之家",
+   "title": "美国“最严”数据中心监管条例出台，纽约州新项目审批暂停将延长至明年",
+   "url": "https://www.ithome.com/1/047/259.htm",
+   "summary": "IT之家 12 月 25 日消息，据 abc7NY、Gizmodo 等外媒报道，当地时间 23 日，纽约州州长凯西 · 霍楚尔签署《负责任数据中心开发法》，对大型数据中心建设实施 更严格的监管 。据悉，这也是美国最严格的数据中心监管条例之一。 根据新法，开发商不仅需要承担更多能源成本，还必须满足可再生能源使用要求，并向项目所在地社区提供经济补偿和发展支持。 新法同时取消部分税收优惠，并将纽约州 新建超大规模数据中心的暂停审批期限延长至 2027 年 。霍楚尔强调：“大型科技公司如果想在纽约州开展业务，就必须 自行承担电费、投资当地社区 ，并让纽约居民 有机会参与决定 自家周边建设什么设施。” ",
+   "published_at": 1798157562.0,
+   "published_bj": "2026-12-25 08:12"
+  },
+  {
+   "id": "220b147aec29dde8",
+   "source": "IT之家",
+   "title": "智能戒指制造商 Oura 诉三星 Galaxy Ring 专利侵权案初步裁决二度延期至 2027 年 1 月",
+   "url": "https://www.ithome.com/1/047/258.htm",
+   "summary": "IT之家 12 月 25 日消息，据外媒 SAMMobile 报道，智能戒指厂商 Oura 于 2025 年 11 月针对三星 Galaxy Ring 提起专利侵权诉讼，相关案件原定于 2026 年 12 月 22 日公布初步裁决，但最终未能如期发布。 美国国际贸易委员会（ITC）已将初步裁决时间推迟至 2027 年 1 月 11 日 。负责调查的行政法官表示，由于还需要处理其他案件，希望获得更多时间完成裁决文件。 这已经是该案初步裁决第二次延期，最终裁决时间也从原定的 2027 年 4 月 22 日推迟至 5 月 11 日。Oura 指控三星 Galaxy Ring 侵犯了其 4 项智能戒指",
+   "published_at": 1798157051.0,
+   "published_bj": "2026-12-25 08:04"
+  },
+  {
+   "id": "5a818950df6318e8",
+   "source": "IT之家",
+   "title": "新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露",
+   "url": "https://www.ithome.com/1/047/257.htm",
+   "summary": "IT之家 12 月 25 日消息，新加坡国家医疗集团 NHG Health 与新加坡公共医疗系统 IT 服务提供商 Synapxe 于昨日发布联合声明称，相关部门于 2026 年 12 月 22 日开展网络安全威胁排查时发现一起数据泄露事件，约 110 万人受到影响。 据 NHG Health 披露，攻击者通过一款用于管理患者及居民互动信息的反馈调查应用程序获取访问权限。在检测到异常访问活动后，IT 团队对历史系统日志进行了分析，发现攻击者曾于 2026 年 8 月和 9 月三次入侵 NHG Health 的客户关系管理（CRM）系统。目前 NHG Health 与 Synapxe 已禁用了受",
+   "published_at": 1798156785.0,
+   "published_bj": "2026-12-25 07:59"
+  },
+  {
+   "id": "b3164951044b8244",
+   "source": "IT之家",
+   "title": "微软公布 AI 智能体网络犯罪对话记录：看似高效低成本，实际执行却频出乌龙",
+   "url": "https://www.ithome.com/1/047/256.htm",
+   "summary": "IT之家 12 月 25 日消息，当地时间 23 日，微软公布了一批 AI 智能体与人类操作者之间的对话记录，揭示了 AI 参与网络犯罪时令人意外的一面：一方面，智能体能够以极低的成本迅速窃取企业数据和资金；另一方面，它们与幕后操作者之间也会出现 令人啼笑皆非的沟通问题 。 这些记录由微软安全团队在调查网络攻击时获取。攻击者 无意中将日志暴露在互联网上 ，最终被微软发现。 其中一份记录显示，一名攻击者要求 AI 智能体 从五家不同的线上商户窃取资金 。由于始终无法成功入侵网站后台，攻击者便让它先搭建一个虚构平台进行练习。 但事不遂人愿，智能体似乎 没能从模拟环境切换到真实目标 。遭到追问后，它",
+   "published_at": 1798156712.0,
+   "published_bj": "2026-12-25 07:58"
+  },
+  {
+   "id": "394d684eee752167",
+   "source": "IT之家",
+   "title": "三星 Galaxy S27 系列手机爆料：Plus 砍掉 UWB 芯片，Ultra 升级隐私屏幕",
+   "url": "https://www.ithome.com/1/047/255.htm",
+   "summary": "IT之家 12 月 25 日消息，消息源 @Gadgetsdata 今天（12 月 25 日）在 X 平台发布推文，分享了关于三星 Galaxy S27 系列四款机型的配置信息，该系列手机预计于明年 1 月底或 2 月初发布。 Galaxy S27 标准版方面，消息源称该机沿用 Galaxy S26 方案，主要变化是换用全新的 Exynos 2700 芯片。 Galaxy S27+ 方面，该手机同样搭载 Exynos 2700 芯片，但取消了前代配备的 UWB 芯片。UWB（Ultra-Wideband，超宽带）是一种短距离无线技术。 UWB 用极窄的脉冲占用很宽的频谱来传输信号，典型传输距离",
+   "published_at": 1798156623.0,
+   "published_bj": "2026-12-25 07:57"
+  },
+  {
+   "id": "1ce466d515d85f18",
+   "source": "IT之家",
+   "title": "卡普空谈成功秘诀：发售前反复测试游戏是关键",
+   "url": "https://www.ithome.com/1/047/254.htm",
+   "summary": "IT之家 12 月 25 日消息，在外媒 GamesRadar 于 24 日公开的采访中，参与《Pragmata》和《龙之信条 2：黑暗崛起》扩展内容开发的卡普空制作人小山直人，谈到了反复试玩测试对游戏开发的重要性。“在我看来，开发过程中促成我们成功的最大因素，就是 反复开展发售前试玩测试 。” 小山直人进一步透露：“即使在游戏加入最终版本中的黑客入侵与射击系统之前，我们就进行了不少测试。系统加入之后，测试仍然持续进行。我们不断邀请从未玩过它的人参与试玩，根据体验反复调整游戏平衡。我认为，这种反复测试的开发方式 是我们取得成功的重要因素 。” 作为《Pragmata》的制作人，小山直人此前还透",
+   "published_at": 1798155753.0,
+   "published_bj": "2026-12-25 07:42"
+  },
+  {
+   "id": "30c8fd3033175763",
+   "source": "IT之家",
+   "title": "IT早报 1225：普华永道 CEO 与黄仁勋同台豪饮引担忧；京东注资后追觅再获 6000 万美元贷款；奇瑞辟谣 iCAR 车身撕裂照...",
+   "url": "https://www.ithome.com/1/047/253.htm",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 25 日星期五，今天的重要科技资讯有： 1. 查账人变“酒肉朋友”？普华永道 CEO 与黄仁勋同台豪饮威士忌引内部担忧 金融时报 12 月 23 日发布博文，报道称在婚外情丑闻爆发前，黄仁勋曾于今年 10 月和普华永道美国区负责人保罗 · 格里格斯（Paul Griggs）觥筹交错，一起喝威士忌，引发内部担忧。&gt;&gt; 查看详情 2. 京东官宣注资之后，追觅再获 6000 万美元贷款 国际金融公司 IFC 于 12 月 18 日披露，董事会已批准向追觅科技提供 6,000 万美元（IT之家注：现汇率约合 4.03 亿元人民币）贷",
+   "published_at": 1798155701.0,
+   "published_bj": "2026-12-25 07:41"
+  },
+  {
+   "id": "13332101657fccc5",
+   "source": "IT之家",
+   "title": "美国最节能电动车：马斯克称特斯拉 Cybercab 可达 200 MPGe",
+   "url": "https://www.ithome.com/1/047/252.htm",
+   "summary": "IT之家 12 月 25 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天在 X 平台回复网友提问时， 表示 Cybercab 的美国环保署（EPA）综合能效评级可达到 200 MPGe，成为美国最节能的电动汽车。 IT之家注：MPGe 是美国环保署用来比较电动车和燃油车能效的换算指标，可视为电动车的“等效每加仑里程”，用 33.7 kWh（EPA 规定的 1 加仑汽油能量）能跑多远，数字越大越省电。200 MPGe 是指用 33.7 度电能跑约 200 英里，换算后每百公里耗电约 10.5 度。 网友 @XFreeze 昨日（12 月 24 日）在 X 平台发布推文，指出特斯拉 C",
+   "published_at": 1798155606.0,
+   "published_bj": "2026-12-25 07:40"
+  },
+  {
+   "id": "29411cb987fd61dd",
+   "source": "IT之家",
+   "title": "“赛车级思域”确认量产，本田 HRC Civic Type R 明年 1 月首秀",
+   "url": "https://www.ithome.com/1/047/251.htm",
+   "summary": "IT之家 12 月 25 日消息，概念车首秀近一年后，本田确认了 Civic Type R HRC 的量产计划，并将于下个月在东京正式展出。 量产车型定名为 HRC Civic Type R，由本田赛车部门 HRC 运用赛车技术参与开发。新车 外观预计将迎来一系列调整 ，拥有更加锐利的前保险杠、专属轮毂、新侧裙和造型更激进的后扰流板。 先前，概念车还展示了重新设计的后扩散器、Akrapovic 排气系统，以及印有 HRC 标识的中冷器。 除了 HRC 特别版，本田还准备在东京改装车展全球首发另一款 Civic Type R：搭载 HRC Performance Parts 专属性能配件的版本。",
+   "published_at": 1798154959.0,
+   "published_bj": "2026-12-25 07:29"
+  },
+  {
+   "id": "1c5881ee3acee07f",
+   "source": "IT之家",
+   "title": "Linux 美学演进：设计师为 KDE Plasma 打造 Tokamak 全新视觉设计方案，已出测试 ISO 供尝鲜",
+   "url": "https://www.ithome.com/1/047/250.htm",
+   "summary": "IT之家 12 月 25 日消息，KDE 开发者兼视觉设计师 Niccolò Vé 发文，透露正在为 KDE Plasma 桌面环境及 KDE 应用开发一套名为 Tokamak 的全新视觉设计方案。 当前，Niccolò Vé 已在其个人博客中公布了多张 Tokamak 当前开发状态的界面截图，他还同步制作了用于体验该方案的测试 ISO 镜像便于用户尝鲜，IT之家附项目地址（ https://nicco.love/tokamak/?ref=thelibre.news#desktop ）。 据 Niccolò Vé 介绍，他旨在为 KDE Plasma 桌面环境及其应用程序打造一套完整、统一的视",
+   "published_at": 1798154925.0,
+   "published_bj": "2026-12-25 07:28"
+  },
+  {
+   "id": "605d341aa4c006d6",
+   "source": "IT之家",
+   "title": "微软 Teams 陷专利侵权风波：原告硬刚要求发布永久禁令",
+   "url": "https://www.ithome.com/1/047/249.htm",
+   "summary": "IT之家 12 月 25 日消息，彭博社今天（12 月 25 日）发布博文，报道称微软旗下 Teams 视频会议平台遭 Interum Group Inc. 指控，被指侵犯虚拟课堂实时音视频流管理专利。 Interum 已于当地时间 12 月 23 日星期三向美国加州北区联邦地区法院提起诉讼，指控微软公司旗下 Teams 及 Teams 教育版侵犯其专利。 IT之家援引博文介绍，涉事专利名为“视频教室”（Video Class Room），发明人是 Interum 联合创始人 Vladimir Smelyansky，该公司另一位创始人是 Patricia Mathis。 在诉讼文件中，原告称 ",
+   "published_at": 1798154725.0,
+   "published_bj": "2026-12-25 07:25"
+  },
+  {
+   "id": "ca4adc3097da3253",
+   "source": "IT之家",
+   "title": "平安夜美剧“大清洗”：Apple TV / Netflix / Hulu 等流媒体平台同日集中取消多部剧集计划，苹果砍 4 部居首",
+   "url": "https://www.ithome.com/1/047/248.htm",
+   "summary": "IT之家 12 月 25 日消息，据外媒 IGN 报道，Apple TV、Netflix、Hulu、Peacock 和 Prime Video 等多家流媒体平台于 2026 年平安夜（12 月 24 日）集中取消了多部电视剧集，涉及《Sugar》《暗物质》《火线救援》《堡垒》等作品。 苹果 Apple TV 此次取消的剧集数量最多，共有 4 部，包括《Sugar》《暗物质（Dark Matter）》、《兄弟（Brothers）》和《星城（Star City）》。其中《Sugar》于 2024 年首播，由科林 · 法瑞尔、柯比 · 豪威尔-巴蒂斯特、托尼 · 达尔顿、萨莎 · 卡莱和希亚 · 温",
+   "published_at": 1798154130.0,
+   "published_bj": "2026-12-25 07:15"
+  },
+  {
+   "id": "c9b7c8a180ef3752",
+   "source": "IT之家",
+   "title": "黑客盯上普通 iPhone 用户，无需点击也能盗走社交账号与数字资产",
+   "url": "https://www.ithome.com/1/047/247.htm",
+   "summary": "IT之家 12 月 25 日消息，卡巴斯基安全团队（GReAT）披露，两款原本多用于针对高价值目标的 iPhone 漏洞利用工具包 Coruna 和 DarkSword， 已被以牟利为目的的攻击者用来攻击普通 iPhone 用户。 IT之家援引博文介绍，Coruna 和 DarkSword 两款工具原本是为情报机构打造的网络间谍工具，后来流入普通网络犯罪团伙手中，用于劫持用户的 Telegram 和 Instagram 账号。其中，Coruna 覆盖 iOS 13 至 17，DarkSword 覆盖 iOS 18。 攻击门槛上，用户无需安装软件、授予权限，甚至不用点击链接，只要加载含恶意代码的",
+   "published_at": 1798154062.0,
+   "published_bj": "2026-12-25 07:14"
+  },
+  {
+   "id": "f9f739bf73b99d27",
+   "source": "IT之家",
+   "title": "曝日产下一代 GT-R 纯电版开发搁置，转向混动方案",
+   "url": "https://www.ithome.com/1/047/246.htm",
+   "summary": "IT之家 12 月 25 日消息，日本汽车杂志《Best Car》23 日披露，日产搁置了纯电 GT-R R36 的开发计划，转而考虑推出混动版本。 据其介绍，新车将继续以 自 2007 年起服役的双涡轮增压 V6 发动机 为基础，搭配混动系统。不过，该方案尚未得到日产证实。目前官方只确认 GT-R 系列将会回归，动力配置及上市时间暂不明朗。 日产全球产品战略负责人理查德 · 钱德勒（Richard Candler）直言，现有电池技术还无法满足 GT-R 买家对性能的要求。 数年前，日产在日本发布了 Hyper Force 概念车（IT之家注：如上图所示）。其采用楔形车身设计、拥有丰富动态视觉",
+   "published_at": 1798153933.0,
+   "published_bj": "2026-12-25 07:12"
+  },
+  {
+   "id": "2bbaf32484f23c65",
+   "source": "cnBeta",
+   "title": "马斯克宣布Grok 4.8改用1.8万亿参数循环模型 3.6万亿参数模型已启动训练",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592524.htm",
+   "summary": "12月25日，马斯克在社交平台X上宣布，旗下人工智能公司xAI决定调整Grok 4.8的发布计划， 采用拥有1.8万亿参数的循环模型（Looped Model），取代原定的1.7万亿参数非循环模型。 阅读全文",
+   "published_at": 1798153790.0,
+   "published_bj": "2026-12-25 07:09"
+  },
+  {
+   "id": "ae576b9110f37036",
+   "source": "cnBeta",
+   "title": "美议员要求调查乌克兰星链限速事件 马斯克斥其“叛徒”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592522.htm",
+   "summary": "12月25日，据美国媒体Mediaite报道，在SpaceX承认曾限制乌克兰境内的“星链”（Starlink）服务后， 美国加州民主党众议员吉米·帕内塔（Jimmy Panetta）要求国会展开调查并追究责任。 马斯克随后在社交平台X上回应，称其为“美国的叛徒”。 阅读全文",
+   "published_at": 1798153770.0,
+   "published_bj": "2026-12-25 07:09"
+  },
+  {
+   "id": "1ea41b48315112ff",
+   "source": "cnBeta",
+   "title": "马斯克再赞中国太阳能：新增能源主要来自太阳能 煤电占比已降至50%以下",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592520.htm",
+   "summary": "12月25日，特斯拉首席执行官埃隆·马斯克在社交平台X发文称，中国新增能源主要来自太阳能，2026年煤电发电量占比降至50%以下。 他随后在评论区表示：“中国正在采取许多明智的举措。” 阅读全文",
+   "published_at": 1798153750.0,
+   "published_bj": "2026-12-25 07:09"
+  },
+  {
+   "id": "116530fd1a79a18f",
+   "source": "IT之家",
+   "title": "承诺“100% 原生化”转头却用 AI 搓出 WebView2 应用：微软重构 Win11 照片应用，大部分前端代码由人工智能编写",
+   "url": "https://www.ithome.com/1/047/245.htm",
+   "summary": "IT之家 12 月 25 日消息，微软在博客发文，称公司团队利用 AI 智能体重构了 Windows 11 内置照片应用（Microsoft Photos）的部分功能，相应应用大部分前端代码现已由 AI 智能体编写。 微软表示，该项目始于今年 3 月的一场黑客马拉松活动。当时，团队正准备推出一个基于 OneDrive 网页版图库构建的新版本，但部分工程师开始考虑“能否借助 AI 智能体从头开发一款专门面向桌面平台的照片应用”。团队最终仅用一周时间便完成了首个可运行的版本，遂决定放弃原先的开发计划，转而采用 AI 编程方案。 据微软披露，相应项目最初采用 Anthropic 旗下的 Claude",
+   "published_at": 1798153598.0,
+   "published_bj": "2026-12-25 07:06"
+  },
+  {
+   "id": "db29ee0c1146c324",
+   "source": "IT之家",
+   "title": "摩托罗拉 Moto G88 手机规格曝光：内存缩水至 4/6GB，骁龙 6 Gen 5 芯片",
+   "url": "https://www.ithome.com/1/047/244.htm",
+   "summary": "IT之家 12 月 25 日消息，消息源 @_evanblass_ 昨日（12 月 24 日）在 X 平台发布推文，分享了一张图片，展示了摩托罗拉 Moto G88 手机的规格信息。 芯片方面， 摩托罗拉 Moto G88 搭载骁龙 6 Gen 5 处理器 ，取代上一代的天玑 6400。电池容量从 5200mAh 提升至 6500mAh，支持 45W 有线快充。 屏幕方面，该机配备 6.83 英寸 Extreme AMOLED 屏幕，分辨率为 1260×2800，刷新率最高 144Hz，峰值亮度达 7000 尼特，上一代为 120Hz 和 5000 尼特。 防水方面，机身拥有 IP66、IP6",
+   "published_at": 1798153118.0,
+   "published_bj": "2026-12-25 06:58"
+  },
+  {
+   "id": "3ec3c3c210458030",
+   "source": "IT之家",
+   "title": "从开测到停服仅半年：开放世界犯罪题材手游《孤胆车神：幻影之城》2027 年 2 月 22 日关服",
+   "url": "https://www.ithome.com/1/047/243.htm",
+   "summary": "IT之家 12 月 25 日消息，开发商 Level Infinite 与 Gameloft 宣布旗下开放世界犯罪题材手游《孤胆车神：幻影之城（Gangstar Mirage City）》手游将于 2027 年 2 月 22 日正式停服，游戏将在此前开放测试的全部 5 个地区陆续关闭服务器。 目前，本作已在各大应用市场下架，官方同步停止游戏新用户注册及应用内购功能，现有玩家仍可继续体验，直至服务器正式关闭。 根据官方公布的安排，拉丁美洲服务器将于 2027 年 2 月 21 日 18:00（GMT-8）关服。中欧和东欧服务器将于 2 月 22 日 2:00（GMT）关闭；中东和北非服务器将于 ",
+   "published_at": 1798152848.0,
+   "published_bj": "2026-12-25 06:54"
+  },
+  {
+   "id": "de0053bdadb46de9",
+   "source": "IT之家",
+   "title": "苹果 iPhone 18/18e、iPhone Air 2 机模照片再曝，2027 年登场",
+   "url": "https://www.ithome.com/1/047/242.htm",
+   "summary": "IT之家 12 月 25 日消息，消息源 Sonny Dickson 于 12 月 24 日在 X 平台发布推文，分享了一张机模合影， 展示了并排放置的苹果 iPhone 18、iPhone 18e 以及 iPhone Air 2，上述 3 款机型有望 2027 年年初发布。 IT之家附上相关截图如下： 照片显示，iPhone Air 2 仍保留横贯机身的全宽相机平台，而 iPhone 18 与 iPhone 18e 则取消了相机凸台，镜头直接从后壳凸出，整体呈现更简约的风格。 9to5Mac 认为，这一设计可能出于降低成本的考虑，也可能是为了在外观上更明显地区分低价机型与高价机型。该媒体称自",
+   "published_at": 1798152374.0,
+   "published_bj": "2026-12-25 06:46"
+  },
+  {
+   "id": "0aeea3d36d0a400d",
+   "source": "IT之家",
+   "title": "消息称三星正为 One UI 9.5 应用商店测试 AI 生成式应用摘要功能，有望伴随 Galaxy S27 系列手机推出",
+   "url": "https://www.ithome.com/1/047/241.htm",
+   "summary": "IT之家 12 月 25 日消息，据外媒 SamMobile 报道，三星正在为 One UI 9.5 的 Galaxy Store 应用商店测试 AI 生成式应用摘要功能， 相应功能名为 App overview，主要利用 AI 将冗长的应用介绍压缩为简短易读的摘要，帮助用户快速了解应用的主要功能 。作为比较，谷歌早在 2024 年 3 月就已在 Google Play 商店推出了类似功能，名为 App highlights。 据介绍，这一 App overview 区域位于应用评分下方，采用蓝绿色渐变卡片设计，顶部明确标注有“AI-generated text”（AI 生成文本）字样。摘要内",
+   "published_at": 1798152066.0,
+   "published_bj": "2026-12-25 06:41"
+  },
+  {
+   "id": "9a8f8635f8b519c9",
+   "source": "Hacker News",
+   "title": "Ombrine – a web browser written from scratch in Go",
+   "url": "https://github.com/ombrine/ombrine",
+   "summary": "Article URL: https://github.com/ombrine/ombrine Comments URL: https://news.ycombinator.com/item?id=51043687 Points: 41 # Comments: 33",
+   "published_at": 1798151843.0,
+   "published_bj": "2026-12-25 06:37"
+  },
+  {
+   "id": "31e39671d7eb0ded",
+   "source": "TechCrunch",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "published_at": 1798151562.0,
+   "published_bj": "2026-12-25 06:32"
+  },
+  {
+   "id": "1afdb0f6cb4510bf",
+   "source": "Hacker News",
+   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+   "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+   "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 114 # Comments: 34",
+   "published_at": 1798149526.0,
+   "published_bj": "2026-12-25 05:58"
+  },
+  {
+   "id": "ba175e0336783acb",
+   "source": "Hacker News",
+   "title": "A full 0-click AirDrop chain from a TLS bug",
+   "url": "https://calif.io/research/airdrop",
+   "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 106 # Comments: 26",
+   "published_at": 1798148551.0,
+   "published_bj": "2026-12-25 05:42"
+  },
+  {
+   "id": "a27313ba768f5c0a",
+   "source": "cnBeta",
+   "title": "比特币逼近5万美元 市场对量子计算威胁的担忧缓解",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592518.htm",
+   "summary": "随着油价回落和科技股反弹提振风险偏好，比特币两周来首次逼近5万美元，延续了温和复苏的势头。“Anthropic本周早些时候发布的密码学研究笔记是一个重要的催化剂，”Syncracy Capital联合创始人Ryan Watkins表示。“从最乐观的角度解读，这暗示人工智能实验室可能不再是比特币的阻力，甚至可能成为助力。” 阅读全文",
+   "published_at": 1798148333.0,
+   "published_bj": "2026-12-25 05:38"
+  },
   {
    "id": "4426c9ed6318278f",
    "source": "Hacker News",
@@ -28,6 +379,15 @@
    "url": "https://www.cnbeta.com.tw/articles/tech/1592516.htm",
    "summary": "英伟达原本供应给买家的AI处理器，因美国出口管制而无法交付，现正流入二手市场，造成用于AI系统的芯片供应过剩。这场供应过剩，是对AI硬件脱离传统销售渠道后能否保值的一次早期检验。受影响的不只是这些芯片的交易方，因为数十亿美元的债务是以图形处理器（GPU）作为抵押品发行的。 阅读全文",
    "published_at": 1798141706.0,
+   "published_bj": "2026-12-25 03:48"
+  },
+  {
+   "id": "95b142dd51cbfbd1",
+   "source": "Hacker News",
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 279 # Comments: 60",
+   "published_at": 1798141685.0,
    "published_bj": "2026-12-25 03:48"
   },
   {
@@ -137,6 +497,15 @@
    "summary": "点击查看原文>",
    "published_at": 1798135200.0,
    "published_bj": "2026-12-25 02:00"
+  },
+  {
+   "id": "81da5c654b946620",
+   "source": "Hacker News",
+   "title": "The App Store and the end of software scarcity",
+   "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+   "summary": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 80 # Comments: 60",
+   "published_at": 1798135016.0,
+   "published_bj": "2026-12-25 01:56"
   },
   {
    "id": "b8dcedc6880372f1",
