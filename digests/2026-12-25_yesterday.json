@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-25",
+ "window": {
+  "start_ts": 1798128000.0,
+  "end_ts": 1798214400.0
+ },
+ "generated_at": 1798233085.961344,
+ "generator": "action",
+ "news_count": 322,
+ "keywords": [
+  "ai",
+  "智能",
+  "中国",
+  "发布",
+  "美元",
+  "游戏",
+  "设计",
+  "信息",
+  "应用",
+  "支持"
+ ],
+ "points": [
+  {
+   "text": "【ai】当地时间12月24日，Anthropic（NASDAQ： ANT）收涨2.71%至157.05美元，总市值升至约2.10万亿美元",
+   "keyword": "ai",
+   "news_ids": [
+    "deb4432ac7cf7cbf"
+   ],
+   "refs": [
+    {
+     "id": "deb4432ac7cf7cbf",
+     "title": "Anthropic市值破2.1万亿美元 AI智能体主导约半数内部研发",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1592554.htm",
+     "published_at": 1798181045.0
+    }
+   ]
+  },
+  {
+   "text": "【中国】IT之家 12 月 25 日消息，中国人民银行今日发布公告〔2026〕第 34 号，公布《储值账户运营 Ⅱ 类（预付卡发行与受理）业务管理办法》",
+   "keyword": "中国",
+   "news_ids": [
+    "d00076f1e162f73e"
+   ],
+   "refs": [
+    {
+     "id": "d00076f1e162f73e",
+     "title": "央行发布多用途预付卡新规：记名卡单张限额 5000 元，2027 年 6 月 1 日施行",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/644.htm",
+     "published_at": 1798192437.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 25 日消息，据《商业内幕》（Business Insider）今日报道，纽约一名 25 岁女子受到《GTA 6》游戏启发，",
+   "keyword": "ai",
+   "news_ids": [
+    "7a850cb546f54106"
+   ],
+   "refs": [
+    {
+     "id": "7a850cb546f54106",
+     "title": "女子用 AI 开发“任务”App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/681.htm",
+     "published_at": 1798197228.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】老牌打印机厂商施乐最近迎来了一轮意想不到的行情，短短5个交易日股价上涨超过110%，而让投资者重新看上这家百年企业的，竟然是AI网络攻击",
+   "keyword": "ai",
+   "news_ids": [
+    "631d4b76a47a2c4a"
+   ],
+   "refs": [
+    {
+     "id": "631d4b76a47a2c4a",
+     "title": "数字办公搞了几十年 AI黑客却让纸张重新吃香",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1592620.htm",
+     "published_at": 1798192488.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 25 日消息，Rust 基金会于当地时间 12 月 24 日发布了 Rust 1.101.0 稳定版，为这款编程语言带来函数",
+   "keyword": "发布",
+   "news_ids": [
+    "cafd971591e0d280"
+   ],
+   "refs": [
+    {
+     "id": "cafd971591e0d280",
+     "title": "Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/749.htm",
+     "published_at": 1798208375.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 25 日消息，阿维塔今日宣布，阿维塔 T09 技术发布会将于 12 月 29 日 18:45 举行，预计将披露更多细节",
+   "keyword": "发布",
+   "news_ids": [
+    "8d26d5ce57236903"
+   ],
+   "refs": [
+    {
+     "id": "8d26d5ce57236903",
+     "title": "阿维塔 T09 技术发布会定档 12 月 29 日，华为乾崑联合设计",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/743.htm",
+     "published_at": 1798206666.0
+    }
+   ]
+  },
+  {
+   "text": "【in】Small PoC of SwiftUI-like framework running on iOS and Android using Fab",
+   "keyword": "in",
+   "news_ids": [
+    "1793656a7deaad8f"
+   ],
+   "refs": [
+    {
+     "id": "1793656a7deaad8f",
+     "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+     "source": "Hacker News",
+     "url": "https://github.com/cl3m/swift-native",
+     "published_at": 1798207349.0
+    }
+   ]
+  },
+  {
+   "text": "【智能】IT之家 12 月 25 日消息，Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,0",
+   "keyword": "智能",
+   "news_ids": [
+    "04e52994d7f34bd5"
+   ],
+   "refs": [
+    {
+     "id": "04e52994d7f34bd5",
+     "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/753.htm",
+     "published_at": 1798209990.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://docs",
+   "keyword": "",
+   "news_ids": [
+    "98181449c6d3931b"
+   ],
+   "refs": [
+    {
+     "id": "98181449c6d3931b",
+     "title": "Inference Cooperative",
+     "source": "Hacker News",
+     "url": "https://docs.inference.coop/",
+     "published_at": 1798213794.0
+    }
+   ]
+  },
+  {
+   "text": "Just read through Anthropic’s privacy policy https://www",
+   "keyword": "",
+   "news_ids": [
+    "48ea4ba2f6478f5b"
+   ],
+   "refs": [
+    {
+     "id": "48ea4ba2f6478f5b",
+     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+     "source": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51050528",
+     "published_at": 1798212861.0
+    }
+   ]
+  },
+  {
+   "text": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
+   "keyword": "",
+   "news_ids": [
+    "2dd4329b53df062a"
+   ],
+   "refs": [
+    {
+     "id": "2dd4329b53df062a",
+     "title": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/B9FTVPXcJbuBuEb82d2Z?utm_source=rss&utm_medium=article",
+     "published_at": 1798212633.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 25 日消息，七彩虹 (Colorful) 早些时候上线官网的 iGame X870E VULCAN X OC V14 现已",
+   "keyword": "",
+   "news_ids": [
+    "46b2102686862b70"
+   ],
+   "refs": [
+    {
+     "id": "46b2102686862b70",
+     "title": "七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/761.htm",
+     "published_at": 1798211986.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料 iQOO16R 中屏性能旗舰 1 月节后登场，部分规格公布",
+   "keyword": "",
+   "news_ids": [
+    "ba8b9134e9dd3508"
+   ],
+   "refs": [
+    {
+     "id": "ba8b9134e9dd3508",
+     "title": "消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/757.htm",
+     "published_at": 1798211410.0
+    }
+   ]
+  },
+  {
+   "text": "一个销冠 Agent 项目，看清 FDE 怎么干活",
+   "keyword": "",
+   "news_ids": [
+    "b861d2c2c5bb7ecf"
+   ],
+   "refs": [
+    {
+     "id": "b861d2c2c5bb7ecf",
+     "title": "一个销冠 Agent 项目，看清 FDE 怎么干活",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/1tObez0eIqwVvO0rCCQq?utm_source=rss&utm_medium=article",
+     "published_at": 1798210800.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://discourse",
+   "keyword": "",
+   "news_ids": [
+    "9a74cee230899294"
+   ],
+   "refs": [
+    {
+     "id": "9a74cee230899294",
+     "title": "Found a backdoor on my NixOS laptop",
+     "source": "Hacker News",
+     "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+     "published_at": 1798210750.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-25 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 322 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、模型 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。当地时间12月24日，Anthropic（NASDAQ： ANT）收涨2.71%至157.05美元，另有 179 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "deb4432ac7cf7cbf"
+    ],
+    "refs": [
+     {
+      "id": "deb4432ac7cf7cbf",
+      "title": "Anthropic市值破2.1万亿美元 AI智能体主导约半数内部研发",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592554.htm",
+      "published_at": 1798181045.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "央行",
+    "text": "与此同时「央行」。IT之家 12 月 25 日消息，中国人民银行今日发布公告〔2026〕第 34 号，公布《储值账户运营 Ⅱ 类（预付卡发行与受理）业务管理办法》，另有 36 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "d00076f1e162f73e"
+    ],
+    "refs": [
+     {
+      "id": "d00076f1e162f73e",
+      "title": "央行发布多用途预付卡新规：记名卡单张限额 5000 元，2027 年 6 月 1 日施行",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/644.htm",
+      "published_at": 1798192437.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "开发",
+    "text": "另一个值得注意的方向是「开发」。IT之家 12 月 25 日消息，据《商业内幕》（Business Insider）今日报道，纽约一名 25 岁女子受到《GTA 6》游戏启发，另有 1 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "7a850cb546f54106"
+    ],
+    "refs": [
+     {
+      "id": "7a850cb546f54106",
+      "title": "女子用 AI 开发“任务”App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/681.htm",
+      "published_at": 1798197228.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "黑客",
+    "text": "相比之下「黑客」。老牌打印机厂商施乐最近迎来了一轮意想不到的行情，短短5个交易日股价上涨超过110%，而让投资者重新看上这家百年企业的，另有 1 条消息指向同一话题。这类交易背后通常是行业在提前整合，中小玩家的选择空间会被进一步压缩。",
+    "news_ids": [
+     "631d4b76a47a2c4a"
+    ],
+    "refs": [
+     {
+      "id": "631d4b76a47a2c4a",
+      "title": "数字办公搞了几十年 AI黑客却让纸张重新吃香",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592620.htm",
+      "published_at": 1798192488.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "HBM",
+      "desc": "高带宽内存，把多层内存堆叠起来给 AI 芯片喂数据，缓解带宽瓶颈"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "IPO",
+      "desc": "首次公开募股，公司第一次把股票卖给公众并上市"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 675
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-25 00:00",
+  "end": "2026-12-26 00:00"
+ }
+}
