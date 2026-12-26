@@ -1,0 +1,374 @@
+{
+ "type": "today",
+ "date": "2026-12-26",
+ "window": {
+  "start_ts": 1798214400.0,
+  "end_ts": 1798246800.0
+ },
+ "generated_at": 1798268457.1088362,
+ "generator": "action",
+ "news_count": 67,
+ "keywords": [
+  "ai",
+  "hn",
+  "the",
+  "游戏",
+  "what",
+  "and",
+  "pro",
+  "of",
+  "发者",
+  "开发"
+ ],
+ "points": [
+  {
+   "text": "【ai】Forget rage-quitting — AI researchers are pace-quitting over fears that ",
+   "keyword": "ai",
+   "news_ids": [
+    "58bbdd56a1be470e"
+   ],
+   "refs": [
+    {
+     "id": "58bbdd56a1be470e",
+     "title": "2026 was the year AI pace-quitting became a thing",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "published_at": 1798241129.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 12 月 26 日消息，独立开发者 Charmeager 于 12 月 23 日宣布其早年制作的农场生存游戏《Simple Farm》",
+   "keyword": "游戏",
+   "news_ids": [
+    "3f43dd54b032c284"
+   ],
+   "refs": [
+    {
+     "id": "3f43dd54b032c284",
+     "title": "Steam 喜加一：农场生存游戏《Simple Farm》下架前免费领",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/781.htm",
+     "published_at": 1798244223.0
+    }
+   ]
+  },
+  {
+   "text": "【hn】Other book threads lean heavily, almost exclusively, towards non-fiction",
+   "keyword": "hn",
+   "news_ids": [
+    "3be42554ad3a24fc"
+   ],
+   "refs": [
+    {
+     "id": "3be42554ad3a24fc",
+     "title": "Ask HN: What fiction books have you been reading in 2026?",
+     "source": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51053147",
+     "published_at": 1798228400.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT早报”时间，大家好，现在是 2026 年 12 月 26 日星期六，今天的重要科技资讯有： 1. 小米雷军：10 年之内不会造摩托车，目前也",
+   "keyword": "ai",
+   "news_ids": [
+    "5cdb7ffa0f89250b"
+   ],
+   "refs": [
+    {
+     "id": "5cdb7ffa0f89250b",
+     "title": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/773.htm",
+     "published_at": 1798241290.0
+    }
+   ]
+  },
+  {
+   "text": "【pro】IT之家 12 月 26 日消息，网友 u/Braynless 昨日（12 月 25 日）在 Reddit 社区发帖，反馈其 1TB 三星 98",
+   "keyword": "pro",
+   "news_ids": [
+    "b2c5d940938a7c1d"
+   ],
+   "refs": [
+    {
+     "id": "b2c5d940938a7c1d",
+     "title": "用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/785.htm",
+     "published_at": 1798245067.0
+    }
+   ]
+  },
+  {
+   "text": "【为何】IT之家 12 月 26 日消息，科技媒体 Windows Latest 今天（12 月 26 日）发布博文，报道称负责 Windows 与设备",
+   "keyword": "为何",
+   "news_ids": [
+    "1da7e4b1c56a8797"
+   ],
+   "refs": [
+    {
+     "id": "1da7e4b1c56a8797",
+     "title": "微软回应：Win11 换掉 Win95 时代老组件，为何不能一个周末搞定",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/782.htm",
+     "published_at": 1798244343.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 26 日消息，当地时间 23 日，惠普在英国宣布召回 HP Fortis G1m 和 HP Fortis Flip G1m ",
+   "keyword": "",
+   "news_ids": [
+    "6dc8425f8df85c44"
+   ],
+   "refs": [
+    {
+     "id": "6dc8425f8df85c44",
+     "title": "一枚多余的螺丝或导致电脑起火，惠普在英国召回两款 Chromebook 笔记本",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/788.htm",
+     "published_at": 1798246793.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 26 日消息，小米董事长兼 CEO 雷军昨日（12 月 25 日）发布长微博，回顾 2026 年小米汽车发展历程，并总结说：",
+   "keyword": "",
+   "news_ids": [
+    "f85659617cf5facb"
+   ],
+   "refs": [
+    {
+     "id": "f85659617cf5facb",
+     "title": "SU7/N90/N70 拿下“销量第一”！雷军回顾 2026 小米汽车发展：这一年很忙，充实且有意义",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/787.htm",
+     "published_at": 1798246294.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 26 日消息，自当地时间 12 月 24 日晚起，法国民众无法在线缴纳罚款",
+   "keyword": "",
+   "news_ids": [
+    "253e2320a27adede"
+   ],
+   "refs": [
+    {
+     "id": "253e2320a27adede",
+     "title": "支付环节疑遭网络攻击，法国政府紧急暂停罚款在线缴纳服务",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/786.htm",
+     "published_at": 1798245775.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://dolphin-emu",
+   "keyword": "",
+   "news_ids": [
+    "b8024496703831c0"
+   ],
+   "refs": [
+    {
+     "id": "b8024496703831c0",
+     "title": "Dolphin Progress Release 2612",
+     "source": "Hacker News",
+     "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+     "published_at": 1798245461.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 26 日消息，VGN 旗下周听 Turbo 头戴式耳机现已在京东发售，该机采用 53mm 动圈单元，配备 2000mAh 电",
+   "keyword": "",
+   "news_ids": [
+    "97ff0af172dd969a"
+   ],
+   "refs": [
+    {
+     "id": "97ff0af172dd969a",
+     "title": "VGN 周听 Turbo 头戴式耳机发售：53mm 动圈、2000mAh 电池，配三合一 RGB 底座，399 元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/784.htm",
+     "published_at": 1798244830.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国",
+   "keyword": "",
+   "news_ids": [
+    "18be6efc4667d5c2"
+   ],
+   "refs": [
+    {
+     "id": "18be6efc4667d5c2",
+     "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/770.htm",
+     "published_at": 1798240857.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 26 日消息，据消息源 Tex2 透露，Take-Two 现已在英美注册“SixM”商标，其中英国方面的商标申请于当地时间 ",
+   "keyword": "",
+   "news_ids": [
+    "b6943e2617989b10"
+   ],
+   "refs": [
+    {
+     "id": "b6943e2617989b10",
+     "title": "Take-Two 注册 SixM 商标，有望暗示《GTA 6 Online》功能朝向 RP 角色扮演化发展",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/766.htm",
+     "published_at": 1798239347.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 26 日消息，电动汽车充电网络运营商 Electrify America 宣布将于明年在纽约布鲁克林启用公司旗下首个位于美国",
+   "keyword": "",
+   "news_ids": [
+    "0c21e996d2b94785"
+   ],
+   "refs": [
+    {
+     "id": "0c21e996d2b94785",
+     "title": "Electrify America 明年将在美国纽约开设室内旗舰充电站，并推出 800kW 新一代充电桩",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/764.htm",
+     "published_at": 1798238583.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://mpov",
+   "keyword": "",
+   "news_ids": [
+    "c280a29642f08f53"
+   ],
+   "refs": [
+    {
+     "id": "c280a29642f08f53",
+     "title": "I Built a Ruby Compiler",
+     "source": "Hacker News",
+     "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+     "published_at": 1798229139.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-26 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 67 条新闻，来自 6 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、开发 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 26 日消息，OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 26 日）在 X 平台发布推文…，另有 15 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "1c8882f9d4da87eb"
+    ],
+    "refs": [
+     {
+      "id": "1c8882f9d4da87eb",
+      "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/771.htm",
+      "published_at": 1798241067.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "与此同时「游戏」。IT之家 12 月 26 日消息，独立开发者 Charmeager 于 12 月 23 日宣布其早年制作的农场生存游戏《Simple Farm》将于近期从 Steam 商店下架，另有 12 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "3f43dd54b032c284"
+    ],
+    "refs": [
+     {
+      "id": "3f43dd54b032c284",
+      "title": "Steam 喜加一：农场生存游戏《Simple Farm》下架前免费领",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/781.htm",
+      "published_at": 1798244223.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "技术",
+    "text": "另一个值得注意的方向是「技术」。IT之家 12 月 26 日消息，据《商业内幕》今天（26 日）凌晨报道，另有 4 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "e4e5ed3d7402687e"
+    ],
+    "refs": [
+     {
+      "id": "e4e5ed3d7402687e",
+      "title": "英国国王查尔斯圣诞致辞谈 AI：技术之火绝不能盖过人性之光",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/780.htm",
+      "published_at": 1798243920.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "健康",
+    "text": "相比之下「健康」。IT之家 12 月 26 日消息，网友 u/Braynless 昨日（12 月 25 日）在 Reddit 社区发帖，另有 3 条消息指向同一话题。价格和生态往往比硬件规格更能决定一款产品能不能留下来。",
+    "news_ids": [
+     "b2c5d940938a7c1d"
+    ],
+    "refs": [
+     {
+      "id": "b2c5d940938a7c1d",
+      "title": "用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/785.htm",
+      "published_at": 1798245067.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "SaaS",
+      "desc": "软件即服务，把软件放在云端按订阅方式使用"
+     },
+     {
+      "term": "大模型",
+      "desc": "参数量巨大的神经网络，靠海量文本训练出语言理解与生成能力"
+     },
+     {
+      "term": "开源",
+      "desc": "源代码公开，允许他人查看、修改并再分发"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 688
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-26 00:00",
+  "end": "2026-12-26 09:00"
+ }
+}
