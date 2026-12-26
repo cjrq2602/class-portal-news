@@ -1,8 +1,26 @@
 {
  "date": "2026-12-27",
- "generated_at": 1798311446.6273177,
- "count": 13,
+ "generated_at": 1798315135.6968305,
+ "count": 15,
  "items": [
+  {
+   "id": "fc759e256aca1e06",
+   "source": "cnBeta",
+   "title": "GTX1080 Ti老当益壮 借助AI运行《毁灭战士：黑暗时代》",
+   "url": "https://www.cnbeta.com.tw/articles/game/1592740.htm",
+   "summary": "距离发布已经接近十年，英伟达经典显卡GeForce GTX 1080 Ti至今仍在不断突破人们的预期。一位名为MrKrut0y的MOD制作者开发了一款实验性兼容工具，名为DoomPascal。据称，该工具能够让《毁灭战士：黑暗时代》在这款老旧的Pascal架构旗舰显卡上运行，即便GTX 1080 Ti并不具备专用光线追踪硬件。更有意思的是，整个项目的开发过程还得到了生成式AI的协助。 阅读全文",
+   "published_at": 1798312660.0,
+   "published_bj": "2026-12-27 03:17"
+  },
+  {
+   "id": "7f012ade32054887",
+   "source": "cnBeta",
+   "title": "PS5SX3 1.0发布：越狱PS5可直接读取PS3光盘并支持奖杯系统、在线游戏和4K渲染",
+   "url": "https://www.cnbeta.com.tw/articles/game/1592738.htm",
+   "summary": "自制软件开发者Sword发布了PS5SX3 1.0。这是RPCS3的非官方移植版，能直接在已越狱的PS5主机上运行PS3游戏。它支持光盘、4K渲染、在线联机和FSR 3帧生成，不过运行表现仍因游戏而异。 阅读全文",
+   "published_at": 1798312647.0,
+   "published_bj": "2026-12-27 03:17"
+  },
   {
    "id": "a1baf02e06b39444",
    "source": "TechCrunch",

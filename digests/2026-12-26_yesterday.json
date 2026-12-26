@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-26",
+ "window": {
+  "start_ts": 1798214400.0,
+  "end_ts": 1798300800.0
+ },
+ "generated_at": 1798315137.8965952,
+ "generator": "action",
+ "news_count": 251,
+ "keywords": [
+  "ai",
+  "游戏",
+  "元",
+  "the",
+  "and",
+  "开发",
+  "中国",
+  "发布",
+  "发者",
+  "斯克"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 26 日消息，Kick 平台主播 Félix“xQc”Lengyel 在 12 月 21 日的直播中，使用 Claude 模",
+   "keyword": "ai",
+   "news_ids": [
+    "fca7cc8ec71b12bd"
+   ],
+   "refs": [
+    {
+     "id": "fca7cc8ec71b12bd",
+     "title": "未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/811.htm",
+     "published_at": 1798252974.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 Space",
+   "keyword": "ai",
+   "news_ids": [
+    "915bc3e0fab116bc"
+   ],
+   "refs": [
+    {
+     "id": "915bc3e0fab116bc",
+     "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/767.htm",
+     "published_at": 1798239589.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 26 日消息，咨询公司贝恩 12 月 21 日发布报告《You Can Trust Us: Established Medi",
+   "keyword": "ai",
+   "news_ids": [
+    "eed21c94121e1eb6"
+   ],
+   "refs": [
+    {
+     "id": "eed21c94121e1eb6",
+     "title": "贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/978.htm",
+     "published_at": 1798290833.0
+    }
+   ]
+  },
+  {
+   "text": "【the】Every year, TechCrunch’s Startup Battlefield pitch contest draws thousan",
+   "keyword": "the",
+   "news_ids": [
+    "48c595715b84bb49"
+   ],
+   "refs": [
+    {
+     "id": "48c595715b84bb49",
+     "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+     "published_at": 1798297200.0
+    }
+   ]
+  },
+  {
+   "text": "【and】We have a serious supply and demand problem in software right now",
+   "keyword": "and",
+   "news_ids": [
+    "a6bf33f0c555b76b"
+   ],
+   "refs": [
+    {
+     "id": "a6bf33f0c555b76b",
+     "title": "Everyone is building something and no one is using anything",
+     "source": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51061881",
+     "published_at": 1798297846.0
+    }
+   ]
+  },
+  {
+   "text": "【元】IT之家 12 月 26 日消息，华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80",
+   "keyword": "元",
+   "news_ids": [
+    "7d32c88b3fc1f915"
+   ],
+   "refs": [
+    {
+     "id": "7d32c88b3fc1f915",
+     "title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/990.htm",
+     "published_at": 1798299257.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 12 月 26 日消息，去中心化网络项目 Freenet 于当地时间 12 月 25 日正式发布 1.0 版本",
+   "keyword": "游戏",
+   "news_ids": [
+    "453471224ad59111"
+   ],
+   "refs": [
+    {
+     "id": "453471224ad59111",
+     "title": "项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/986.htm",
+     "published_at": 1798295706.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://github",
+   "keyword": "",
+   "news_ids": [
+    "206a1bc16f8356c5"
+   ],
+   "refs": [
+    {
+     "id": "206a1bc16f8356c5",
+     "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+     "source": "Hacker News",
+     "url": "https://github.com/CyberTofue/Superintelligence-1",
+     "published_at": 1798298970.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 26 日消息，1900 年，敦煌藏经洞被意外发现，出土 7.3 万余件文物",
+   "keyword": "",
+   "news_ids": [
+    "a55d3c917717d0dd"
+   ],
+   "refs": [
+    {
+     "id": "a55d3c917717d0dd",
+     "title": "科学家通过碳十四测年破解敦煌藏经洞百年谜题，封闭年代锁定公元 1002 年至 1022 年",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/987.htm",
+     "published_at": 1798296949.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 26 日消息，奇瑞全新艾瑞泽 7 将于 12 月 28 日在山城重庆正式上市，官方现已公布这款新车的部分规格",
+   "keyword": "",
+   "news_ids": [
+    "fff2a204d03afd3e"
+   ],
+   "refs": [
+    {
+     "id": "fff2a204d03afd3e",
+     "title": "奇瑞全新艾瑞泽 7 部分规格公布，12 月 28 日全球上市",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/985.htm",
+     "published_at": 1798295496.0
+    }
+   ]
+  },
+  {
+   "text": "HBO剧集《哈利·波特与魔法石》在烂番茄的首批观众评分出炉",
+   "keyword": "",
+   "news_ids": [
+    "4ea136dd224551e9"
+   ],
+   "refs": [
+    {
+     "id": "4ea136dd224551e9",
+     "title": "HBO剧版《哈利·波特》烂番茄观众好评率达77% 豆瓣开分8.8分",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/movie/1592734.htm",
+     "published_at": 1798295277.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 26 日消息，蔚来 firefly 萤火虫今日宣布，今日在上海迎来 第 11 万台交付 ",
+   "keyword": "",
+   "news_ids": [
+    "5f8b617dce4de89b"
+   ],
+   "refs": [
+    {
+     "id": "5f8b617dce4de89b",
+     "title": "用时约 20 个月，蔚来 firefly 萤火虫第 11 万台交付",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/984.htm",
+     "published_at": 1798295026.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 26 日消息，据 Wccftech 今日报道，Valve 旗下掌机 Steam Deck 2026 年销量大幅下滑，全年预计",
+   "keyword": "",
+   "news_ids": [
+    "a4368500b3102c2d"
+   ],
+   "refs": [
+    {
+     "id": "a4368500b3102c2d",
+     "title": "涨价与供应短缺：Steam Deck 2026 年销量预计仅 27 万台，同比下降约 76%",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/981.htm",
+     "published_at": 1798293271.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://us",
+   "keyword": "",
+   "news_ids": [
+    "e8fc7ab79442105e"
+   ],
+   "refs": [
+    {
+     "id": "e8fc7ab79442105e",
+     "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+     "source": "Hacker News",
+     "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+     "published_at": 1798292619.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 26 日消息，据《商业内幕》今日报道，苹果 CEO 约翰・特努斯（John Ternus）在 OMR Podcast 播客节",
+   "keyword": "",
+   "news_ids": [
+    "963ddca2ed54cc47"
+   ],
+   "refs": [
+    {
+     "id": "963ddca2ed54cc47",
+     "title": "特努斯：一些好的创意都来自骑行时的思考，妻子一句“你热爱苹果”说服他接任 CEO",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/980.htm",
+     "published_at": 1798292595.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-26 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 251 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、开发 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 26 日消息，Kick 平台主播 Félix“xQc”Lengyel 在 12 月 21 日的直播中，使用 Claude 模型， 在大约 20 分钟时间里，另有 108 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "fca7cc8ec71b12bd"
+    ],
+    "refs": [
+     {
+      "id": "fca7cc8ec71b12bd",
+      "title": "未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/811.htm",
+      "published_at": 1798252974.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "模型",
+    "text": "与此同时「模型」。IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天，另有 12 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "915bc3e0fab116bc"
+    ],
+    "refs": [
+     {
+      "id": "915bc3e0fab116bc",
+      "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/767.htm",
+      "published_at": 1798239589.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "另一个值得注意的方向是「游戏」。IT之家 12 月 26 日消息，咨询公司贝恩 12 月 21 日发布报告《You Can Trust Us: Established Media's Edge in the AI…，另有 11 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "eed21c94121e1eb6"
+    ],
+    "refs": [
+     {
+      "id": "eed21c94121e1eb6",
+      "title": "贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/978.htm",
+      "published_at": 1798290833.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "上市",
+    "text": "相比之下「上市」。IT之家 12 月 26 日消息，华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro，另有 2 条消息指向同一话题。资本动作往往领先产品一年，值得盯的不是金额，而是钱最后花向了算力、场景还是补贴。",
+    "news_ids": [
+     "7d32c88b3fc1f915"
+    ],
+    "refs": [
+     {
+      "id": "7d32c88b3fc1f915",
+      "title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/990.htm",
+      "published_at": 1798299257.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "SaaS",
+      "desc": "软件即服务，把软件放在云端按订阅方式使用"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 782
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-26 00:00",
+  "end": "2026-12-27 00:00"
+ }
+}
