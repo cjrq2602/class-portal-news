@@ -1,8 +1,98 @@
 {
  "date": "2026-12-27",
- "generated_at": 1798315135.6968305,
- "count": 15,
+ "generated_at": 1798324801.427719,
+ "count": 25,
  "items": [
+  {
+   "id": "d3b3a56319fa6d1e",
+   "source": "cnBeta",
+   "title": "美军大批空中加油机调往佛罗里达",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592744.htm",
+   "summary": "自昨晚以来，已有超过二十多架飞机飞往佛罗里达州，其中许多可在航班追踪网站上看到，主要集中在四类调动中。 阅读全文",
+   "published_at": 1798323030.0,
+   "published_bj": "2026-12-27 06:10"
+  },
+  {
+   "id": "f7669904ce83537c",
+   "source": "Hacker News",
+   "title": "Reflections on Gandhi (1949)",
+   "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+   "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 8 # Comments: 0",
+   "published_at": 1798321101.0,
+   "published_bj": "2026-12-27 05:38"
+  },
+  {
+   "id": "ac665041d24cc0ea",
+   "source": "cnBeta",
+   "title": "朝鲜黑客加密盗窃被曝借力人工智能与社交工程",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592742.htm",
+   "summary": "据《华尔街日报》最新报道，早在今年秋季一起63亿美元的黑客攻击事件迫使币安暂停提款数日之前，朝鲜黑客就已入侵这家加密货币交易所至少五名员工的电脑。 阅读全文",
+   "published_at": 1798320999.0,
+   "published_bj": "2026-12-27 05:36"
+  },
+  {
+   "id": "45a18903ee7b44de",
+   "source": "TechCrunch",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "published_at": 1798320632.0,
+   "published_bj": "2026-12-27 05:30"
+  },
+  {
+   "id": "565e62a9a5416389",
+   "source": "Hacker News",
+   "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+   "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+   "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 44 # Comments: 13",
+   "published_at": 1798319908.0,
+   "published_bj": "2026-12-27 05:18"
+  },
+  {
+   "id": "b10476c13222a85e",
+   "source": "Hacker News",
+   "title": "Embrace the suck",
+   "url": "https://arslan.io/2026/12/25/embrace-the-suck/",
+   "summary": "Article URL: https://arslan.io/2026/12/25/embrace-the-suck/ Comments URL: https://news.ycombinator.com/item?id=51066780 Points: 22 # Comments: 15",
+   "published_at": 1798319813.0,
+   "published_bj": "2026-12-27 05:16"
+  },
+  {
+   "id": "d53230c086869559",
+   "source": "Hacker News",
+   "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+   "url": "https://github.com/RavenscarAI/WholeChip",
+   "summary": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 6 # Comments: 1",
+   "published_at": 1798318987.0,
+   "published_bj": "2026-12-27 05:03"
+  },
+  {
+   "id": "c06281f058b691fd",
+   "source": "TechCrunch",
+   "title": "It’s a tough time for influencers",
+   "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+   "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+   "published_at": 1798318598.0,
+   "published_bj": "2026-12-27 04:56"
+  },
+  {
+   "id": "d5dc65049bac23d1",
+   "source": "Hacker News",
+   "title": "UK Pirate Radio – Archive of British pirate radio stations",
+   "url": "https://ukpirateradio.co.uk/",
+   "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 70 # Comments: 13",
+   "published_at": 1798317860.0,
+   "published_bj": "2026-12-27 04:44"
+  },
+  {
+   "id": "2c540c29c1b2c4b8",
+   "source": "Hacker News",
+   "title": "C/C++: Faster Than Light Compiler",
+   "url": "https://rysana.com/ftlc",
+   "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 46 # Comments: 32",
+   "published_at": 1798316600.0,
+   "published_bj": "2026-12-27 04:23"
+  },
   {
    "id": "fc759e256aca1e06",
    "source": "cnBeta",
