@@ -1,8 +1,26 @@
 {
  "date": "2026-12-27",
- "generated_at": 1798294595.8254235,
- "count": 1,
+ "generated_at": 1798311446.6273177,
+ "count": 13,
  "items": [
+  {
+   "id": "a1baf02e06b39444",
+   "source": "TechCrunch",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "published_at": 1798309512.0,
+   "published_bj": "2026-12-27 02:25"
+  },
+  {
+   "id": "81095415be545d6b",
+   "source": "cnBeta",
+   "title": "仓颉输入法发明人朱邦复辞世 享年89岁",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592736.htm",
+   "summary": "仓颉输入法发明人朱邦复，被誉为“中文电脑之父”。他的官方工作室近日宣布，他已于12月25日凌晨3时55分安详辞世，享耆寿89岁。工作室在官网留言板以“告网友”为题发布消息，称“朱老师于12月25日凌晨3:55安详辞世”。公告未说明死因，也未公布后续丧礼等安排。消息在社群平台传开后，许多民众表达不舍。 阅读全文",
+   "published_at": 1798308336.0,
+   "published_bj": "2026-12-27 02:05"
+  },
   {
    "id": "b2ebbd25a8724f3c",
    "source": "InfoQ中文",
@@ -11,6 +29,96 @@
    "summary": "点击查看原文>",
    "published_at": 1798307683.0,
    "published_bj": "2026-12-27 01:54"
+  },
+  {
+   "id": "ba66124fe3b38c3e",
+   "source": "Hacker News",
+   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 41 # Comments: 2",
+   "published_at": 1798306531.0,
+   "published_bj": "2026-12-27 01:35"
+  },
+  {
+   "id": "5d80c264ef7f29ec",
+   "source": "Hacker News",
+   "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+   "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+   "summary": "Article URL: https://surgehq.ai/blog/amazon-ergo-coding-benchmarks Comments URL: https://news.ycombinator.com/item?id=51063915 Points: 25 # Comments: 1",
+   "published_at": 1798306370.0,
+   "published_bj": "2026-12-27 01:32"
+  },
+  {
+   "id": "79dd980667d551a4",
+   "source": "Hacker News",
+   "title": "Ask HN: How are you hoping build a business in the AI era?",
+   "url": "https://news.ycombinator.com/item?id=51063812",
+   "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 26 # Comments: 15",
+   "published_at": 1798305839.0,
+   "published_bj": "2026-12-27 01:23"
+  },
+  {
+   "id": "fb1096a8b4e8fe81",
+   "source": "Hacker News",
+   "title": "Why doesn't the compiler do that?",
+   "url": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/",
+   "summary": "Article URL: https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/ Comments URL: https://news.ycombinator.com/item?id=51063507 Points: 11 # Comments: 5",
+   "published_at": 1798304432.0,
+   "published_bj": "2026-12-27 01:00"
+  },
+  {
+   "id": "910825961c9192f1",
+   "source": "Hacker News",
+   "title": "My blog does not have DNSSEC any more",
+   "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+   "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 23 # Comments: 7",
+   "published_at": 1798303724.0,
+   "published_bj": "2026-12-27 00:48"
+  },
+  {
+   "id": "f279998633bfe938",
+   "source": "Hacker News",
+   "title": "Ask HN: What is with the whole stop reading code posts?",
+   "url": "https://news.ycombinator.com/item?id=51063238",
+   "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just p",
+   "published_at": 1798303337.0,
+   "published_bj": "2026-12-27 00:42"
+  },
+  {
+   "id": "746df4ca80d60254",
+   "source": "Hacker News",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 322 # Comments: 126",
+   "published_at": 1798301959.0,
+   "published_bj": "2026-12-27 00:19"
+  },
+  {
+   "id": "4057d3b75523a45c",
+   "source": "Hacker News",
+   "title": "Global Blackboard service outage due to security incident",
+   "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+   "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 72 # Comments: 20",
+   "published_at": 1798301356.0,
+   "published_bj": "2026-12-27 00:09"
+  },
+  {
+   "id": "69c45bbc359704bd",
+   "source": "IT之家",
+   "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
+   "url": "https://www.ithome.com/1/047/992.htm",
+   "summary": "IT之家 12 月 27 日消息，Epic 今日送出的游戏是《UNBEATABLE》，原价 98 元，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 28 日公布。 领取链接： 《UNBEATABLE》 IT之家附《UNBEATABLE》游戏简介： 《UNBEATABLE》是一款充满日式动画气息的节奏冒险游戏。在这里，你将在舞台上大杀四方，同时真的把舞台砸个稀烂。在节奏玩法中，你只需要两个按键，一个管上，一个管下 – 超级好懂！而复杂的地方就在于真正做到。不要翻车喔。 游戏的一半内容是四处游走，自顾自玩。另一半则需要追上他人。 有个粉红色头发的女孩，名叫节拍 – 也就是你。你",
+   "published_at": 1798301118.0,
+   "published_bj": "2026-12-27 00:05"
+  },
+  {
+   "id": "1b2e7c6777c86764",
+   "source": "TechCrunch",
+   "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "published_at": 1798300800.0,
+   "published_bj": "2026-12-27 00:00"
   }
  ]
 }
