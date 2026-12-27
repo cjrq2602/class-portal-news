@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
- "generated_at": 1798401711.7211227,
- "count": 237,
+ "generated_at": 1798403323.2143424,
+ "count": 240,
  "items": [
   {
    "id": "8ab07b52ce752b87",
@@ -29,6 +29,24 @@
    "summary": "IT之家 12 月 27 日消息，现代密码学是互联网安全的底层支撑，覆盖私人通信、金融系统、软件更新、云基础设施等核心场景。密码分析领域的最新研究进展显示，在 AI 或量子计算机辅助的攻击下，部分广泛部署的加密方案安全性已不如预期，其中 AI 加速密码分析带来的破解风险正快速上升。 近期相关技术进展推动美国国家安全局、网络安全和基础设施安全局、国家网络总监办公室于 12 月 2 日发布联合公告，呼吁加速向后量子加密迁移。谷歌联合另外 7 家 AI 实验室与互联网企业共同发布承诺，全力支持这一关键转型。 经过与安全防御方充分研讨、并与美国政府相关部门沟通后，谷歌对现有《生成式 AI 禁用政策》进",
    "published_at": 1798383929.0,
    "published_bj": "2026-12-27 23:05"
+  },
+  {
+   "id": "bb7861d2d407e206",
+   "source": "Hacker News",
+   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 139 # Comments: 71",
+   "published_at": 1798383927.0,
+   "published_bj": "2026-12-27 23:05"
+  },
+  {
+   "id": "406cf1db667dd078",
+   "source": "Hacker News",
+   "title": "Pulling Up the Ladder, Locking Down the Future",
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 378 # Comments: 164",
+   "published_at": 1798383758.0,
+   "published_bj": "2026-12-27 23:02"
   },
   {
    "id": "cc7cfafb8792a285",
@@ -414,6 +432,15 @@
    "title": "He was one of the World's most wanted men. So he bought a west African country",
    "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
    "summary": "Article URL: https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 94 # Comments: 33",
+   "published_at": 1798368526.0,
+   "published_bj": "2026-12-27 18:48"
+  },
+  {
+   "id": "ef495f6a6b24e6f8",
+   "source": "Hacker News",
+   "title": "He was one of the world’s most wanted men, so he bought a west African country",
+   "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+   "summary": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 225 # Comments: 103",
    "published_at": 1798368526.0,
    "published_bj": "2026-12-27 18:48"
   },

@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-27",
+ "window": {
+  "start_ts": 1798300800.0,
+  "end_ts": 1798387200.0
+ },
+ "generated_at": 1798403325.3027213,
+ "generator": "action",
+ "news_count": 240,
+ "keywords": [
+  "ai",
+  "元",
+  "the",
+  "发布",
+  "华为",
+  "显示",
+  "用户",
+  "windows",
+  "hz",
+  "三星"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 27 日消息，据 Windows Latest 于当地时间 12 月 27 日报道，微软 Windows 负责人帕万 · 达",
+   "keyword": "ai",
+   "news_ids": [
+    "9a1e710d18af0b76"
+   ],
+   "refs": [
+    {
+     "id": "9a1e710d18af0b76",
+     "title": "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/214.htm",
+     "published_at": 1798366900.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Article URL: https://www",
+   "keyword": "ai",
+   "news_ids": [
+    "c7b7b7738d244589"
+   ],
+   "refs": [
+    {
+     "id": "c7b7b7738d244589",
+     "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+     "source": "Hacker News",
+     "url": "https://www.nippon.com/en/articles/-/58275",
+     "published_at": 1798362999.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 27 日消息，据英国《星期日泰晤士报》报道，在新一代人工智能工具的助推下，黑客正趁圣诞假期对企业发起大规模网络攻击，英国约 ",
+   "keyword": "ai",
+   "news_ids": [
+    "1b5b14762f81ac74"
+   ],
+   "refs": [
+    {
+     "id": "1b5b14762f81ac74",
+     "title": "圣诞假期黑客借 AI 发起大规模网络攻击，英国网安团队不堪重负",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/215.htm",
+     "published_at": 1798367082.0
+    }
+   ]
+  },
+  {
+   "text": "【元】IT之家 12 月 27 日消息，飞利浦推出型号为 22E3N1100L 的 21.5 英寸显示器，现已开启预售， 预售价 449 元 ",
+   "keyword": "元",
+   "news_ids": [
+    "1815b1278cf50f7d"
+   ],
+   "refs": [
+    {
+     "id": "1815b1278cf50f7d",
+     "title": "飞利浦推出 21.5 英寸 1080P 120Hz 显示器 22E3N1100L，预售 449 元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/248.htm",
+     "published_at": 1798376956.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 27 日消息，九号 M5 100 Mk2 电摩今晚发布，围绕动力、底盘、智能及配置进行全面升级",
+   "keyword": "发布",
+   "news_ids": [
+    "08845f3fa325eb48"
+   ],
+   "refs": [
+    {
+     "id": "08845f3fa325eb48",
+     "title": "九号 M5 100 Mk2 电摩发布：极速 75km/h、7 英寸 TFT 彩屏",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/253.htm",
+     "published_at": 1798380028.0
+    }
+   ]
+  },
+  {
+   "text": "【华为】IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，谈及了自己心目中华为终端的下一个里程碑",
+   "keyword": "华为",
+   "news_ids": [
+    "cb7c2c704f7b4210"
+   ],
+   "refs": [
+    {
+     "id": "cb7c2c704f7b4210",
+     "title": "何刚称华为手机目标重返 2 亿台发货量，历史峰值 2019 年曾超 2.4 亿台",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/259.htm",
+     "published_at": 1798381856.0
+    }
+   ]
+  },
+  {
+   "text": "【元】IT之家 12 月 27 日消息，Epic 今日送出的游戏是《UNBEATABLE》，原价 98 元，一旦领取永久入库，限时 24 小时",
+   "keyword": "元",
+   "news_ids": [
+    "69c45bbc359704bd"
+   ],
+   "refs": [
+    {
+     "id": "69c45bbc359704bd",
+     "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/047/992.htm",
+     "published_at": 1798301118.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://events",
+   "keyword": "",
+   "news_ids": [
+    "bb7861d2d407e206"
+   ],
+   "refs": [
+    {
+     "id": "bb7861d2d407e206",
+     "title": "Model_Citizens: 40th Chaos Communication Congress",
+     "source": "Hacker News",
+     "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+     "published_at": 1798383927.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://deepmind",
+   "keyword": "",
+   "news_ids": [
+    "010f0f3d7802fd76"
+   ],
+   "refs": [
+    {
+     "id": "010f0f3d7802fd76",
+     "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+     "source": "Hacker News",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "published_at": 1798383667.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://txt",
+   "keyword": "",
+   "news_ids": [
+    "ce8444ef9148a9bd"
+   ],
+   "refs": [
+    {
+     "id": "ce8444ef9148a9bd",
+     "title": "Rust's LLM policy doesn't work",
+     "source": "Hacker News",
+     "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+     "published_at": 1798381792.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 27 日消息，据中国铁路官方，12 月 28 日零时起，全国铁路将实行 2027 年一季度列车运行图，同时实施第二批列车车次",
+   "keyword": "",
+   "news_ids": [
+    "974a021ebcf2abf0"
+   ],
+   "refs": [
+    {
+     "id": "974a021ebcf2abf0",
+     "title": "全国铁路将实行 2027 年一季度列车运行图，T（特）K（快）高铁明日开跑",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/241.htm",
+     "published_at": 1798376515.0
+    }
+   ]
+  },
+  {
+   "text": "Intro: Every once in a while, you encounter an explanation that fundamen",
+   "keyword": "",
+   "news_ids": [
+    "415bcd43692c13e5"
+   ],
+   "refs": [
+    {
+     "id": "415bcd43692c13e5",
+     "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+     "source": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51073273",
+     "published_at": 1798375719.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 27 日消息，据猫眼专业版数据，电影《复仇者联盟 5》上映 12 天，总票房破 10 亿",
+   "keyword": "",
+   "news_ids": [
+    "711a4727efccec81"
+   ],
+   "refs": [
+    {
+     "id": "711a4727efccec81",
+     "title": "漫威《复仇者联盟 5》上映 12 天票房破 10 亿，中国影史第 138 部",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/239.htm",
+     "published_at": 1798375326.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 27 日消息，GSMA IMEI 数据库 12 月 21 日登记两款荣耀新机，登记主体为 Honor Device Comp",
+   "keyword": "",
+   "news_ids": [
+    "e9d9b2bed75dce44"
+   ],
+   "refs": [
+    {
+     "id": "e9d9b2bed75dce44",
+     "title": "荣耀 800 与 800 Pro Max 现身数据库，数字系列首迎 Pro Max 标识",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/222.htm",
+     "published_at": 1798370970.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 27 日消息，地平线 Horizon Robotics 今日在港交所公告，于 2026 年 12 月 25 日，与比亚迪股份",
+   "keyword": "",
+   "news_ids": [
+    "cbbc0053d371b161"
+   ],
+   "refs": [
+    {
+     "id": "cbbc0053d371b161",
+     "title": "比亚迪追加投资地平线：潜在投资总金额约 1 亿美元，双方签署战略合作框架协议",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/217.htm",
+     "published_at": 1798367992.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-27 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 240 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、显示、攻击 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 27 日消息，据 Windows Latest 于当地时间 12 月 27 日报道，另有 108 条消息指向同一话题。安全事件频繁出现说明攻击面还在扩大，普通用户能做的仍然是把补丁和二次验证当成日常。",
+    "news_ids": [
+     "9a1e710d18af0b76"
+    ],
+    "refs": [
+     {
+      "id": "9a1e710d18af0b76",
+      "title": "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/214.htm",
+      "published_at": 1798366900.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "测试",
+    "text": "与此同时「测试」。PS5和PS5 Pro都在Windows 11下进行了测试…，另有 25 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "40e22b4ca519b376"
+    ],
+    "refs": [
+     {
+      "id": "40e22b4ca519b376",
+      "title": "越狱PS5运行Windows 11测试：性能媲美RTX 4060",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/game/1592806.htm",
+      "published_at": 1798377241.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "攻击",
+    "text": "另一个值得注意的方向是「攻击」。IT之家 12 月 27 日消息，据英国《星期日泰晤士报》报道，在新一代人工智能工具的助推下，黑客正趁圣诞假期对企业发起大规模网络攻击，另有 8 条消息指向同一话题。这类问题很少是单点失误，更常见的是权限设计和应急流程一起出了漏洞。",
+    "news_ids": [
+     "1b5b14762f81ac74"
+    ],
+    "refs": [
+     {
+      "id": "1b5b14762f81ac74",
+      "title": "圣诞假期黑客借 AI 发起大规模网络攻击，英国网安团队不堪重负",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/215.htm",
+      "published_at": 1798367082.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "显示",
+    "text": "相比之下「显示」。IT之家 12 月 27 日消息，飞利浦推出型号为 22E3N1100L 的 21.5 英寸显示器，现已开启预售，另有 15 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "1815b1278cf50f7d"
+    ],
+    "refs": [
+     {
+      "id": "1815b1278cf50f7d",
+      "title": "飞利浦推出 21.5 英寸 1080P 120Hz 显示器 22E3N1100L，预售 449 元",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/248.htm",
+      "published_at": 1798376956.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "LLM",
+      "desc": "大语言模型，主打文字理解与生成，是「大模型」的同义词"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "HBM",
+      "desc": "高带宽内存，把多层内存堆叠起来给 AI 芯片喂数据，缓解带宽瓶颈"
+     },
+     {
+      "term": "半导体",
+      "desc": "制造芯片的材料产业，处在整个电子工业的上游"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 显示 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 624
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-27 00:00",
+  "end": "2026-12-28 00:00"
+ }
+}

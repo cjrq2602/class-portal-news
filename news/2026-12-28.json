@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
- "generated_at": 1798401711.719486,
- "count": 13,
+ "generated_at": 1798403323.2122452,
+ "count": 20,
  "items": [
   {
    "id": "282163bcc0dbb526",
@@ -22,6 +22,15 @@
    "published_bj": "2026-12-28 04:21"
   },
   {
+   "id": "897a9d239251ef80",
+   "source": "Hacker News",
+   "title": "The anime girl blocking bots from websites",
+   "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+   "summary": "Article URL: https://www.keyspace.blog/p/the-anime-girl-protecting-websites Comments URL: https://news.ycombinator.com/item?id=51077295 Points: 24 # Comments: 14",
+   "published_at": 1798400040.0,
+   "published_bj": "2026-12-28 03:34"
+  },
+  {
    "id": "cacc07295d07e291",
    "source": "TechCrunch",
    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -29,6 +38,33 @@
    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
    "published_at": 1798399942.0,
    "published_bj": "2026-12-28 03:32"
+  },
+  {
+   "id": "42d1f3e60ed0db42",
+   "source": "Hacker News",
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 14 # Comments: 1",
+   "published_at": 1798399729.0,
+   "published_bj": "2026-12-28 03:28"
+  },
+  {
+   "id": "93f5c57305c7aedd",
+   "source": "Hacker News",
+   "title": "Things AI won't do in 2027",
+   "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "summary": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 48 # Comments: 29",
+   "published_at": 1798399139.0,
+   "published_bj": "2026-12-28 03:18"
+  },
+  {
+   "id": "099c1b31709f4ddc",
+   "source": "Hacker News",
+   "title": "New stool test detects 90% of colorectal cancer cases",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 69 # Comments: 16",
+   "published_at": 1798397194.0,
+   "published_bj": "2026-12-28 02:46"
   },
   {
    "id": "6849ec0c68563792",
@@ -101,6 +137,33 @@
    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
    "published_at": 1798390800.0,
    "published_bj": "2026-12-28 01:00"
+  },
+  {
+   "id": "6fc2b32aa6a8230c",
+   "source": "Hacker News",
+   "title": "Windows 3.1 source code leaked",
+   "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+   "summary": "Article URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/ Comments URL: https://news.ycombinator.com/item?id=51075782 Points: 58 # Comments: 7",
+   "published_at": 1798390710.0,
+   "published_bj": "2026-12-28 00:58"
+  },
+  {
+   "id": "5e15f8f6dc867b46",
+   "source": "Hacker News",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 259 # Comments: 54",
+   "published_at": 1798390260.0,
+   "published_bj": "2026-12-28 00:51"
+  },
+  {
+   "id": "affa7202f84c9907",
+   "source": "Hacker News",
+   "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+   "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+   "summary": "Article URL: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers Comments URL: https://news.ycombinator.com/item?id=51075346 Points: 31 # Comments: 3",
+   "published_at": 1798388186.0,
+   "published_bj": "2026-12-28 00:16"
   },
   {
    "id": "1ee32431244a4068",
