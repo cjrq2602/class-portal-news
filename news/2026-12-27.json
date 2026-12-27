@@ -1,8 +1,269 @@
 {
  "date": "2026-12-27",
- "generated_at": 1798324801.427719,
- "count": 25,
+ "generated_at": 1798336555.8213975,
+ "count": 55,
  "items": [
+  {
+   "id": "811df2cecab3c3f3",
+   "source": "IT之家",
+   "title": "任天堂 PlayStation 原型机失传文件被找到，含完整 SDK、BIOS 镜像等",
+   "url": "https://www.ithome.com/1/048/022.htm",
+   "summary": "IT之家 12 月 27 日消息，Limited Run Games 创始人乔什 · 费尔赫斯特（Josh Fairhurst）本周二在 X 平台透露，游戏工作室 Screaming Villains 创始人泰勒 · 霍格尔（Tyler Hogle）发现了一批与“任天堂 PlayStation”原型机有关的失传文件。 据介绍，霍格尔在一块存有开发商 Digital Pictures 备份数据的硬盘中， 发现了任天堂 PlayStation 原型机的完整软件开发工具包（SDK）、BIOS 镜像、一份 Demo 项目，以及两款未发行游戏的源代码 。 费尔赫斯特随后表示，这两款未发行游戏分别是《夜间",
+   "published_at": 1798334777.0,
+   "published_bj": "2026-12-27 09:26"
+  },
+  {
+   "id": "1ca8a09ffaa35de4",
+   "source": "IT之家",
+   "title": "全新 Linux 桌面环境 Sinty Desktop 开放测试：基于 Wayland 构建、提供 52 款自带应用",
+   "url": "https://www.ithome.com/1/048/021.htm",
+   "summary": "IT之家 12 月 27 日消息，据外媒 Linuxiac 报道，由 Vanilla OS 和 Bottles 项目创作者 Mirko Brombin 开发的新款 Linux 桌面环境 Sinty Desktop 现已开放测试，相应项目基于 Wayland 构建，使用 Foundation 编程语言编写，支持 Arch Linux、Fedora 等 9 个 Linux 发行版，IT之家附项目地址（ https://sinty.dev/get-started/ ）。 从界面设计来看，该桌面环境明显借鉴了 macOS 的设计风格，提供顶部面板、底部 Dock 栏以及类似 Spotlight 的搜索",
+   "published_at": 1798334744.0,
+   "published_bj": "2026-12-27 09:25"
+  },
+  {
+   "id": "02baaea7a206d078",
+   "source": "IT之家",
+   "title": "一箭 12 星：我国成功发射吉利星座 07 组卫星",
+   "url": "https://www.ithome.com/1/048/020.htm",
+   "summary": "IT之家 12 月 27 日消息，据央视新闻报道，北京时间 2026 年 12 月 27 日 8 时 51 分， 吉利星座 07 组卫星发射成功 。 IT之家查询获悉，今天上午，由烟台海阳东方航天港总装出厂的捷龙三号遥十四运载火箭，搭乘“东方航天港”号发射船，在山东海阳近海海域点火升空， 采用一箭十二星海上发射方式 ，将吉利星座 07 组 12 颗卫星送入预定轨道。 此次任务是捷龙三号运载火箭第 13 次发射。对海阳东方航天港而言，这也是 2026 年最后一次海上发射， 标志着全年高密度海上发射任务圆满收官 。",
+   "published_at": 1798334649.0,
+   "published_bj": "2026-12-27 09:24"
+  },
+  {
+   "id": "5c2ee8107993fbae",
+   "source": "IT之家",
+   "title": "代码显示苹果正为 iOS 27.4 的 App Store 引入实时活动功能，可在锁屏 / 灵动岛显示应用下载安装进度",
+   "url": "https://www.ithome.com/1/048/018.htm",
+   "summary": "IT之家 12 月 27 日消息，消息源 pdfu 在拆解苹果 iOS 27.4 时，发现苹果正在为 App Store 开发一项新的实时活动（Live Activities）功能，允许用户通过灵动岛和锁屏查看应用下载进度，并在下载完成后直接启动应用。 从目前发现的代码来看，这一功能目前仅以功能开关的形式出现在 iOS 27.4 Beta 中，尚不能确认苹果最终是否会在正式版系统中推出。 同时，该功能实际适用范围也存在局限。如今不少大型手游采用分阶段下载机制，用户从 App Store 安装的应用本体实际上只是启动器，进入游戏后还需要额外下载完整资源包。 考虑到大多数应用的安装过程通常很快，这",
+   "published_at": 1798334155.0,
+   "published_bj": "2026-12-27 09:15"
+  },
+  {
+   "id": "38da329d1ecc5cc1",
+   "source": "IT之家",
+   "title": "索尼 PlayStation 更新隐私政策：可使用玩家个人信息训练 AI，未提供退出选项",
+   "url": "https://www.ithome.com/1/048/017.htm",
+   "summary": "IT之家 12 月 27 日消息，索尼近日通过邮件通知用户更新 PlayStation 隐私政策，明确表示可能使用玩家个人信息训练 AI 和机器学习模型。 新规已经于今年 9 月生效 ， 但大部分玩家直到最近才收到通知 。 IT之家注意到，索尼 PlayStation 新隐私政策的版本号为 10（08.2026），已于 2026 年 9 月 29 日正式生效。 索尼在邮件中表示，他们可能会使用用户个人信息开发与优化界面、游戏性能或新技术， 包括开发与训练人工智能与机器学习模型 。 此次更新还将 PlayStation 此前针对不同地区制定的隐私政策整合为全球统一的文件，仅在当地法律有要求的情况",
+   "published_at": 1798333620.0,
+   "published_bj": "2026-12-27 09:07"
+  },
+  {
+   "id": "3a02d943b0ef9363",
+   "source": "IT之家",
+   "title": "曝苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起",
+   "url": "https://www.ithome.com/1/048/016.htm",
+   "summary": "IT之家 12 月 27 日消息，长期关注国内手机市场份额的数码博主 @RD观测 昨日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据， 截至 2026 年第 50 周（12 月 7 日-12 月 13 日）约 68.78 万台 。 IT之家注：iPhone Duo 采用可折叠设计，配备了苹果迄今面积最大的 iPhone 显示屏。展开状态下，它是迄今最薄的 iPhone，内置显示屏面积比 iPhone 18 Pro Max 还要大 50%；闭合状态下，5.4 英寸外屏以小巧紧凑的机身设计，提供了相当于 iPhone 18 Pro 90% 的屏幕显示面积。 苹果在 2026 年秋",
+   "published_at": 1798333399.0,
+   "published_bj": "2026-12-27 09:03"
+  },
+  {
+   "id": "ac3c6a31ff3bf5e4",
+   "source": "IT之家",
+   "title": "微软确认 WinXP 经典壁纸“Bliss”现代化致敬版本全程没用 AI，由团队成员利用业余时间手工打造",
+   "url": "https://www.ithome.com/1/048/015.htm",
+   "summary": "IT之家 12 月 27 日消息，微软设计副总裁 Diego Baca 发文，披露 微软 Windows XP 经典壁纸“Bliss”的现代化致敬版本 制作过程并没有使用 AI，完全是由团队成员利用业余时间手工制作。 团队希望在延续微软当前壁纸视觉风格的基础上，重新诠释这张 Windows XP 经典壁纸，作为年末送给预览体验成员的一份特别礼物。 据介绍，新版壁纸保留了原作标志性的蓝色与绿色配色，但整体视觉风格更偏向于 Frutiger Aero 美学， 不再呈现真实的草坡，而是以玻璃质感的波浪造型取而代之 ，与 Windows 11 其他壁纸中的波浪元素相呼应。 IT之家注：Frutiger",
+   "published_at": 1798333384.0,
+   "published_bj": "2026-12-27 09:03"
+  },
+  {
+   "id": "e9271b94d801a91c",
+   "source": "IT之家",
+   "title": "第三方团队将索尼 PS2 赛车游戏《Jak X: Combat Racing》手工反编译移植至 PC 平台，另有爱好者利用 AI 辅助为项目加入多人模式",
+   "url": "https://www.ithome.com/1/048/014.htm",
+   "summary": "IT之家 12 月 27 日消息，粉丝团队 OpenGOAL 宣布将索尼 PS2 时代经典赛车游戏《Jak X: Combat Racing（杰克 X：战斗赛车）》移植到了 PC 平台。团队表示，该版本的离线模式已经可以正常运行，本地分屏功能预计也能使用，但暂时不支持在线比赛。 与此同时，也有另一批团队 Project Reborn 借助 OpenGOAL 的成果，为移植版本加上了多人模式支持，允许 PC 玩家与使用 PlayStation 2 实机的玩家联机竞速。 不过 Project Reborn 团队坦言， 相应多人模式开发过程中使用了 AI 辅助编写代码 ，但每个版本都会由成员手动审查",
+   "published_at": 1798332791.0,
+   "published_bj": "2026-12-27 08:53"
+  },
+  {
+   "id": "61a44105cf1671d1",
+   "source": "IT之家",
+   "title": "Waymo 无人驾驶出租车再成窃贼“跑路专车”，美国旧金山今年已发生至少两起",
+   "url": "https://www.ithome.com/1/048/011.htm",
+   "summary": "IT之家 12 月 27 日消息，据《旧金山纪事报》前天报道，美国旧金山检方近日披露一起盗窃案。今年 6 月，两名女子乘坐 Waymo 无人驾驶出租车前往一栋公寓，她们下车后走向公寓，打开了供邮递员使用的钥匙盒。随后两人来到公寓内的邮件收发室，并用另一套邮政专用钥匙将门打开。 在这期间， Waymo 的无人驾驶车一直在外面等候 。仅仅几分钟后，两名女子便回到了 Waymo，随身的袋子看起来比来时更加鼓胀。 然而这两名窃贼的行动却出了一点差错。由于 Waymo 的车门没有关上，一名住户听到了车辆发出的提示音，并目睹了案发过程。当天早些时候过后，这名住户将此事告诉妻子，而她恰好就是这栋公寓的业主协",
+   "published_at": 1798332030.0,
+   "published_bj": "2026-12-27 08:40"
+  },
+  {
+   "id": "2d0cf7ab339310e6",
+   "source": "Hacker News",
+   "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+   "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+   "summary": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/ Comments URL: https://news.ycombinator.com/item?id=51068653 Points: 19 # Comments: 3",
+   "published_at": 1798331200.0,
+   "published_bj": "2026-12-27 08:26"
+  },
+  {
+   "id": "13d43e3ce2f74dfb",
+   "source": "IT之家",
+   "title": "飞利浦推出“27E3N2200ZS”27 英寸显示器：1080P 180Hz，649 元",
+   "url": "https://www.ithome.com/1/048/010.htm",
+   "summary": "IT之家 12 月 27 日消息，飞利浦现已在京东上架一款型号为“27E3N2200ZS”的 27 英寸显示器，该机主打 1080P 180Hz，定价为 649 元。 京东 飞利浦“27E3N2200ZS”显示器 649 元 直达链接 该机配备一块 1920x1080 分辨率 180Hz IPS 面板，显示器亮度 250 尼特，对比度 1500:1，GtG 响应速度 4ms，显示器支持 8-Bit 色彩，覆盖 97.6% sRGB、81.2% DCI-P3、83.7% AdobeRGB 色域。 该机采用固定支架，显示器本体支持 VESA 100x100mm 壁挂，提供 1 个 HDMI 2.1",
+   "published_at": 1798330674.0,
+   "published_bj": "2026-12-27 08:17"
+  },
+  {
+   "id": "7da14914532adca7",
+   "source": "IT之家",
+   "title": "SK 海力士宣布完成 HBM4E 研发，正式进入量产",
+   "url": "https://www.ithome.com/1/048/009.htm",
+   "summary": "IT之家 12 月 27 日消息，SK 海力士今日宣布，其新一代超高性能 DRAM 产品 HBM4E 的研发工作已完成， 正式进入量产阶段 。 IT之家了解到，SK 海力士此次率先量产的是 8 层堆叠 HBM4E。 该产品由 8 颗容量为 32Gb 的 DRAM 裸片垂直堆叠而成 。 SK 海力士表示，随着 AI 基础设施的不断演进，客户所需的 HBM 容量与堆叠层数，正重新聚焦于由 8 颗 32Gb DRAM 芯片堆叠而成的 8 层 32GB HBM4E 产品，此次量产正是公司提前应对这一趋势的结果。 SK 海力士已于今年 6 月向客户提供 12 层 48GB HBM4E 样品，在配合客户日",
+   "published_at": 1798330382.0,
+   "published_bj": "2026-12-27 08:13"
+  },
+  {
+   "id": "8d7e9dc6620d4086",
+   "source": "IT之家",
+   "title": "表面可能存在液态水：研究人员用 GPT-6.3 Astra 揪出一颗位于恒星宜居带的潜在系外行星",
+   "url": "https://www.ithome.com/1/048/008.htm",
+   "summary": "IT之家 12 月 27 日消息，据外媒 Skydex 报道，研究人员 Emmett Bicker 借助 GPT-6.3 Astra 分析了 NASA TESS（凌日系外行星巡天卫星）在 2018 年至 2025 年间收集的数据， 发现一颗位于恒星宜居带的潜在系外行星，其表面可能存在液态水 。 据介绍，Emmett Bicker 在分析数据时，发现编号为 TIC 38515255 的恒星亮度出现周期性下降现象，后续其借助 GPT-6.3 Astra 进行分析，推测这颗系外行星将围绕一颗距离地球约 196 光年的橙矮星运行，其半径预计为地球的 1.36 至 1.37 倍。 据估算，该星球绕恒星公",
+   "published_at": 1798330207.0,
+   "published_bj": "2026-12-27 08:10"
+  },
+  {
+   "id": "60bc44b9033a314a",
+   "source": "IT之家",
+   "title": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗",
+   "url": "https://www.ithome.com/1/048/007.htm",
+   "summary": "IT之家 12 月 27 日消息，12 月 26 日，上海海思举办了首届开发者大会。据海思技术有限公司公众号昨日分享，目前，开源鸿蒙已迈入规模化发展新阶段， 基于开源鸿蒙的智能硬件已超过 13.5 亿台 （工信部公开数据）， 星闪芯片累计出货超过 3.8 亿颗 ，落地产品超过 1100 款（星闪联盟官方数据）。 IT之家注：开放原子开源鸿蒙（OpenAtom OpenHarmony，简称“开源鸿蒙”或“OpenHarmony”）是由开放原子国际开源基金会（OPENATOM INTERNATIONAL FOUNDATION）孵化及运营的开源项目。 截至 2026 年 11 月 30 日， 开放原",
+   "published_at": 1798329951.0,
+   "published_bj": "2026-12-27 08:05"
+  },
+  {
+   "id": "cabd4f5dfb50122a",
+   "source": "IT之家",
+   "title": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 可能得 2029 年后",
+   "url": "https://www.ithome.com/1/048/006.htm",
+   "summary": "IT之家 12 月 27 日消息，外媒 9To5Mac 昨日发文，预测苹果 MacBook 全系机型何时更换触屏。作为参考，苹果今秋发布首款触屏 MacBook Pro，市场反应较为平淡。一方面是内存价格持续飙升导致新机售价高昂，另一方面则是苹果并没有充分体现电脑加上触控屏的价值。 无论你是否喜欢用手指点电脑屏幕，如今触控屏已经成为 MacBook 产品线的一部分。彭博社记者马克 · 古尔曼曾在今年 10 月表示，如果触屏 MacBook Pro 一切顺利，那么不久的将来，可以想象一下所有带屏幕的 Mac 都支持触控。 MacBook Pro 据悉， 苹果很有可能率先将触屏下放至入门级 14 ",
+   "published_at": 1798329859.0,
+   "published_bj": "2026-12-27 08:04"
+  },
+  {
+   "id": "45a0599c9cfad381",
+   "source": "IT之家",
+   "title": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选",
+   "url": "https://www.ithome.com/1/048/005.htm",
+   "summary": "IT之家 12 月 27 日消息，知名爆料人士 Evan Blass 现已在 X 平台曝光了三星 Galaxy S27 Ultra 手机配色信息，相应机型预计提供以下五种配色：水蓝色（Aqua Blue）、蓝黑色（Blue Black）、奶油色（Cream）、香草粉（Pink Vanilla）和覆盆子红（Raspberry）。 IT之家注意到，这些名称与此前曝光的 Galaxy S27 Pro 和 Galaxy S27 Ultra 官方壁纸存在一定关联，先前流出的壁纸提供了五种色调设计。作为参考，三星通常会针对不同机身配色推出对应的主题壁纸，因此可以尝试将此次曝光的名称与壁纸颜色进行匹配：水蓝",
+   "published_at": 1798329734.0,
+   "published_bj": "2026-12-27 08:02"
+  },
+  {
+   "id": "8220ad188649bc11",
+   "source": "IT之家",
+   "title": "微软工程师为 Linux 7.5 内核引入优化补丁：消除二次复杂度冗余遍历，令多核心服务器启动更快",
+   "url": "https://www.ithome.com/1/048/004.htm",
+   "summary": "IT之家 12 月 27 日消息，据 Phoronix 报道，微软工程师 Saurabh Sengar 现已为 Linux 内核启动流程带来一项优化，在多核服务器及虚拟机环境中减少 CPU 初始化耗时。相关补丁已合并至 Linux 7.5 内核的 Workqueue（工作队列）代码，能够避免系统启动时重复遍历所有 CPU 工作线程池。 在技术层面，此前 Linux 内核在执行 workqueue_online_cpu () 函数时，会遍历所有工作线程池，并对每个线程池获取 wq_pool_attach_mutex 互斥锁，即使部分线程池实际上绑定在其他 CPU 上，也需要执行相应检查。由于系统",
+   "published_at": 1798329115.0,
+   "published_bj": "2026-12-27 07:51"
+  },
+  {
+   "id": "bdf6f6cfbe633160",
+   "source": "IT之家",
+   "title": "维护成本高昂：美国传统铜缆固话业务加速退场，运营商 AT&T 已获准在 20 个州部分地区关停服务",
+   "url": "https://www.ithome.com/1/048/003.htm",
+   "summary": "IT之家 12 月 27 日消息，据外媒 Phonearena 报道，近期美国传统铜缆固定电话服务（POTS，Plain Old Telephone Service）正加速退出市场，随着美国联邦通信委员会（FCC）陆续批准申请，AT&amp;T、Verizon 两家运营商正大力推动用户转向光纤网络和蜂窝通信服务。 据介绍，AT&amp;T 和 Verizon 希望停止提供传统铜缆固定电话服务的原因， 主要在于这类基础设施维护成本较高，容易受到线路故障影响，采用的模拟通信技术也相对落后，同时铜缆还经常成为盗窃目标 。两家运营商计划将现有用户迁移至现代光纤和蜂窝网络，以降低维护成本并更新通信基础设",
+   "published_at": 1798328778.0,
+   "published_bj": "2026-12-27 07:46"
+  },
+  {
+   "id": "408b5c51a7e7af5f",
+   "source": "Hacker News",
+   "title": "US bill would require identity checks to download certain AI models",
+   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 74 # Comments: 25",
+   "published_at": 1798328315.0,
+   "published_bj": "2026-12-27 07:38"
+  },
+  {
+   "id": "853637f3b573a0e5",
+   "source": "IT之家",
+   "title": "索尼实体游戏营销翻车后，任天堂晒出相隔 28 年的两份《塞尔达传说》圣诞礼物",
+   "url": "https://www.ithome.com/1/048/002.htm",
+   "summary": "IT之家 12 月 27 日消息，任天堂欧洲社交媒体账号于圣诞节（12 月 25 日）发文，晒出相隔 28 年的两份圣诞礼物：《塞尔达传说：时之笛》（N64）和《塞尔达传说：时之笛重制版》（Switch 2）。 尽管任天堂并没有在正文中说什么，但评论区的玩家们很快拿索尼对比。作为参考，索尼今年 7 月宣布，自 2028 年 1 月起，PlayStation 平台的新游戏将仅以数字形式发售，不再推出实体光盘版本。 据IT之家此前报道 ，索尼 PlayStation 德国 X 账号近期发文，询问玩家在圣诞树下收到最难忘的 PlayStation 游戏是哪款。此文发出后大量网友开始批评索尼，后来账号",
+   "published_at": 1798328312.0,
+   "published_bj": "2026-12-27 07:38"
+  },
+  {
+   "id": "bffb7fa533bdf0eb",
+   "source": "IT之家",
+   "title": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+   "url": "https://www.ithome.com/1/048/001.htm",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 27 日星期日，今天的重要科技资讯有： 1. 多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源 因 Anthropic 限制 Claude 用于预训练研究，引发全球开源社区抵制，国内声湃、蚂蚁 inclusionAI、原点星辉先后从内容访问、开源授权等方面限制 Anthropic 相关资源获取。&gt;&gt; 查看详情 2. 华为何刚回顾余承东当年临时宣布只做鸿蒙，未提前与团队商量 华为终端 CEO 何刚在访谈中透露，余承东曾在发布会上临时宣布新机仅搭载",
+   "published_at": 1798327579.0,
+   "published_bj": "2026-12-27 07:26"
+  },
+  {
+   "id": "1268b12fa9ea9f8a",
+   "source": "Hacker News",
+   "title": "The Art of the Holzhausen",
+   "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+   "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 27 # Comments: 5",
+   "published_at": 1798327196.0,
+   "published_bj": "2026-12-27 07:19"
+  },
+  {
+   "id": "781e12333029a4e3",
+   "source": "IT之家",
+   "title": "“全太阳系首发 iOS 加屏下指纹”！小米 REDMI K90 刷入 iOS 26 最新解决 Touch ID 难题",
+   "url": "https://www.ithome.com/1/048/000.htm",
+   "summary": "IT之家 12 月 27 日消息，B站 UP 主“iiiiol”昨晚最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。 该 UP 主直接在标题宣布，这次实现了“ 全太阳系首发 iOS 加屏下指纹 ”。 据介绍，在 AI 的协助下，成功让小米 REDMI K90 手机在 iOS 26 系统下实现了屏下指纹功能，模拟机型为 iPhone 17。从画面可以看到， 这台 K90 手机在设置页面能够找到“触控 ID 与密码”设置项 ，进去后可以添加指纹， 并支持用于 iPhone 解锁、App Store 和自动填充密码 。 点击录入指纹后，演示画面会显示搭载 Touch ID 的非全",
+   "published_at": 1798327129.0,
+   "published_bj": "2026-12-27 07:18"
+  },
+  {
+   "id": "5d9e6f357cec1196",
+   "source": "IT之家",
+   "title": "小米米家冰箱巨能装 Pro 513L 法式发售：双系统设计、机身薄至 60cm，2999 元",
+   "url": "https://www.ithome.com/1/047/998.htm",
+   "summary": "IT之家 12 月 27 日消息，小米旗下米家冰箱巨能装 Pro 513L 法式现已在有品（ 点此访问 ）发售，定价为 2999 元。 据介绍，这款冰箱采用双系统设计，带有 2 个蒸发器、2 个风机，可减少食材串味现象，高效锁鲜。配备离子全域净化系统，除菌率可达 99.999%。 同时，该冰箱的冷冻层配备双层直开大抽屉，上层最宽可达 65cm 宽，可轻松存储战斧牛排、大羊腿等食材。机身薄至 60cm，容量可达 513L，方便用户安装。 IT之家注意到，该产品的保湿抽屉内置生态保湿膜，支持-1°C~5°C 可调变温，为不同食材提供专属温度锁鲜。支持小米澎湃智联、接入米家 App，支持 OTA 在",
+   "published_at": 1798326515.0,
+   "published_bj": "2026-12-27 07:08"
+  },
+  {
+   "id": "d75847b38b6dda28",
+   "source": "IT之家",
+   "title": "荣耀 HONOR Life FlyClip 3 开放式蓝牙耳机发售：43 小时续航、主打“空气感佩戴”，349 元",
+   "url": "https://www.ithome.com/1/047/997.htm",
+   "summary": "IT之家 12 月 27 日消息，HONOR Life FlyClip 3 开放式蓝牙耳机现已在京东发售，该耳机主打“空气感佩戴”，提供 43 小时续航，首发价 349 元。 京东 荣耀 Life FlyClip 3 耳机 349 元 直达链接 该耳机提供香槟金与曜石黑两种配色选择，单只耳机重量约为 5.3g，搭配高回弹连接桥以平衡夹持力度。充电盒重量为 35.3g，外壳涂覆准分子手感漆，具有防滑、耐刮且不易沾染指纹特性。 该耳机通过了 Hi-Res Wireless 认证，支持 LHDC 5.0、AAC 及 SBC 音频编码，内部搭载 10.8mm 双磁路动圈单元与镀钛振膜，结合软件动态低音",
+   "published_at": 1798326339.0,
+   "published_bj": "2026-12-27 07:05"
+  },
+  {
+   "id": "11ed4dacd6fdef6b",
+   "source": "IT之家",
+   "title": "A12Z iPad Pro 变身 Mac：开发者成功为其移植 macOS 27.3.1，支持 Apple Pencil、120Hz 刷新率等特性",
+   "url": "https://www.ithome.com/1/047/996.htm",
+   "summary": "IT之家 12 月 27 日消息，开发者 Paul Praschl 及 nfzerox 合作，成功让 2020 款苹果 iPad Pro 11 英寸（A12Z）原生运行 macOS Golden Gate 27.3.1 系统。 与通过兼容层形式在 iPadOS 上运行 macOS 应用不同，相应项目通过直接移植 macOS 内核，实现了裸机（Bare Metal）启动，令 macOS 在 iPad 上原生流畅运行，支持多种系统功能及第三方应用。 目前，该项目需要搭配 Waveshare RP2350-USB-A 开发板及一台 Apple Silicon Mac，利用 USB 连接实现引导启动。",
+   "published_at": 1798326181.0,
+   "published_bj": "2026-12-27 07:03"
+  },
+  {
+   "id": "6ece1868357c6217",
+   "source": "IT之家",
+   "title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+   "url": "https://www.ithome.com/1/047/995.htm",
+   "summary": "IT之家 12 月 27 日消息，深度求索现已在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，本次更新修复了大量问题，并带来一系列新功能。 IT之家附本次更新详情如下： 新增功能 新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。 工作区支持配置多个本地目录。 体验优化 改善长会话界面在加载、滚动、输入、输出、切换时的流畅度。 改善停止后的排队消息体验，可通过输入框主按钮恢复发送队列中的消息。 改善会话面板的后台任",
+   "published_at": 1798326028.0,
+   "published_bj": "2026-12-27 07:00"
+  },
+  {
+   "id": "f3b5d98df75ac644",
+   "source": "IT之家",
+   "title": "直面中国汽车产业竞争压力：梅赛德斯-奔驰 CEO 康林松坦言将强化区域化经营，同步加码美国市场投资",
+   "url": "https://www.ithome.com/1/047/994.htm",
+   "summary": "IT之家 12 月 27 日消息，梅赛德斯-奔驰 CEO 康林松（Ola Källenius）近日接受德国媒体《世界报》（Welt）采访时表示，面对中国汽车产业带来的竞争压力，以及美国贸易政策频繁变化带来的不确定性， 梅赛德斯-奔驰必须调整传统出口模式，进一步加强区域化经营，在中国市场采取更多行动，同时增加对美国市场的投资 。 康林松指出，汽车产业始终处于持续变革之中。从奔驰创始人卡尔・本茨和戈特利布・戴姆勒发明汽车，到如今电动化、人工智能和自动驾驶技术的发展，行业正在经历百余年来规模最大的转型。尤其是数字技术和人工智能领域，技术进步的速度令人惊叹。 谈及全球市场竞争，康林松表示，欧洲拥有创新",
+   "published_at": 1798325502.0,
+   "published_bj": "2026-12-27 06:51"
+  },
+  {
+   "id": "de5968a46a29b2d5",
+   "source": "IT之家",
+   "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
+   "url": "https://www.ithome.com/1/047/993.htm",
+   "summary": "IT之家 12 月 27 日消息，微软应用与智能体业务执行副总裁 Jeff Teper 于 12 月 24 日在 X 平台发文，确认 OneDrive 和 SharePoint 团队正在借助 AI 智能体进行软件开发，以提升服务的安全性、可靠性和运行速度，同时为桌面端、网页端和移动端带来更好的使用体验。 事实上，微软早已承认如今 Windows 系统开发工作已大量融入 AI，这与微软 CEO 萨提亚・纳德拉此前的表态相呼应。他在 2025 年 4 月参加 LlamaCon 活动时曾与 Meta CEO 马克・扎克伯格交流， 并透露微软部分项目代码仓库中，可能已有 20%～30% 的代码由软件自",
+   "published_at": 1798325079.0,
+   "published_bj": "2026-12-27 06:44"
+  },
   {
    "id": "d3b3a56319fa6d1e",
    "source": "cnBeta",
@@ -11,6 +272,15 @@
    "summary": "自昨晚以来，已有超过二十多架飞机飞往佛罗里达州，其中许多可在航班追踪网站上看到，主要集中在四类调动中。 阅读全文",
    "published_at": 1798323030.0,
    "published_bj": "2026-12-27 06:10"
+  },
+  {
+   "id": "c0d66dfbe5fddd69",
+   "source": "Hacker News",
+   "title": "State of Obsidian 2026",
+   "url": "https://obsidian.md/2026/",
+   "summary": "Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 78 # Comments: 54",
+   "published_at": 1798322094.0,
+   "published_bj": "2026-12-27 05:54"
   },
   {
    "id": "f7669904ce83537c",
