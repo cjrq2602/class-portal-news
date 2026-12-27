@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
- "generated_at": 1798385896.6415253,
- "count": 2,
+ "generated_at": 1798401711.719486,
+ "count": 13,
  "items": [
   {
    "id": "282163bcc0dbb526",
@@ -20,6 +20,105 @@
    "summary": "点击查看原文>",
    "published_at": 1798402903.0,
    "published_bj": "2026-12-28 04:21"
+  },
+  {
+   "id": "cacc07295d07e291",
+   "source": "TechCrunch",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "published_at": 1798399942.0,
+   "published_bj": "2026-12-28 03:32"
+  },
+  {
+   "id": "6849ec0c68563792",
+   "source": "cnBeta",
+   "title": "Google为Gemini新增密码分析防护措施 防止AI破解加密系统",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592822.htm",
+   "summary": "本月早些时候，美国国家安全局（NSA）发布紧急公告，要求各机构和组织加快向后量子密码学（PQC）过渡。这份公告发布的背景是，多家领先的人工智能公司私下披露了近期的一些发现，这些发现会影响目前正在使用的密码系统的安全性。 阅读全文",
+   "published_at": 1798396132.0,
+   "published_bj": "2026-12-28 02:28"
+  },
+  {
+   "id": "8ed35271a8484e7a",
+   "source": "cnBeta",
+   "title": "比亚迪加码投资地平线 拟投资总额约7.8亿港元",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592820.htm",
+   "summary": "12月27日，地平线发布公告。公告显示，2026年12月25日，地平线与比亚迪签署为期五年的全方位战略合作协议。同时，比亚迪将进一步增持地平线股份。根据战略合作框架协议，双方将在汽车智能化技术与产品领域既有深度合作的基础上，进一步升级为全方位的战略伙伴关系，围绕先进技术研发与新兴领域探索、供应链安全与合规、全球供应链协同及品牌影响力等领域展开合作，并通过股权合作进一步深化长期价值共创。 阅读全文",
+   "published_at": 1798392334.0,
+   "published_bj": "2026-12-28 01:25"
+  },
+  {
+   "id": "50f5d6e5e1010aac",
+   "source": "cnBeta",
+   "title": "分析师预计索尼将大幅补贴PS6首发售价 降低核心玩家换代门槛",
+   "url": "https://www.cnbeta.com.tw/articles/game/1592818.htm",
+   "summary": "市场研究机构Omdia分析师James McWhirter预计，索尼可能会在PS6上市初期拿出前所未有的力度补贴硬件成本，压低首发售价，让核心玩家更容易换代。 阅读全文",
+   "published_at": 1798392293.0,
+   "published_bj": "2026-12-28 01:24"
+  },
+  {
+   "id": "98280393d99fd555",
+   "source": "cnBeta",
+   "title": "英国沃达丰称网络攻击波及“部分客户的有限信息”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592816.htm",
+   "summary": "英国最大的移动通信运营商沃达丰（Vodafone）12月27日宣布，12月22日发生的一起网络攻击导致部分客户的“有限信息”受到影响。该消息最早由英国《卫报》报道。沃达丰表示，受影响的客户不足25000人。 阅读全文",
+   "published_at": 1798392226.0,
+   "published_bj": "2026-12-28 01:23"
+  },
+  {
+   "id": "c2a80e0b246e2dab",
+   "source": "cnBeta",
+   "title": "​黄仁勋：NVIDIA将成为“前沿AI模型公司”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592814.htm",
+   "summary": "为英伟达芯片所驱动的AI训练与运行提供算力的这家公司，如今打算在AI模型的最前沿同样一争高下。英伟达首席执行官黄仁勋表示，公司将打造性能接近最强通用模型的开放模型，再由合作伙伴针对专门领域继续训练。这一计划将使英伟达在运行于其硬件之上的软件领域扮演更大角色，与此同时，公司也在调整对芯片本身的管控方式。 阅读全文",
+   "published_at": 1798392107.0,
+   "published_bj": "2026-12-28 01:21"
+  },
+  {
+   "id": "7f284a96bad3f466",
+   "source": "TechCrunch",
+   "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+   "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+   "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+   "published_at": 1798391929.0,
+   "published_bj": "2026-12-28 01:18"
+  },
+  {
+   "id": "f89e5cb468613b66",
+   "source": "cnBeta",
+   "title": "矿物颗粒的细微特征藏着地球远古历史的秘密",
+   "url": "https://www.cnbeta.com.tw/articles/science/1592812.htm",
+   "summary": "阿德莱德大学研究团队开发出一种新方法，通过分析矿物颗粒的细微特征，还原已经消失的古代地貌和数亿年前的地质事件。研究人员指出，一捧沙子里就可能保存着地球历史的片段，包括已在数百万年前消失的山脉和河流的痕迹。 阅读全文",
+   "published_at": 1798391018.0,
+   "published_bj": "2026-12-28 01:03"
+  },
+  {
+   "id": "dfa134e3cec6bab5",
+   "source": "TechCrunch",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "published_at": 1798390800.0,
+   "published_bj": "2026-12-28 01:00"
+  },
+  {
+   "id": "1ee32431244a4068",
+   "source": "IT之家",
+   "title": "Epic 喜加一：《纪念碑谷 3》游戏免费领取",
+   "url": "https://www.ithome.com/1/048/266.htm",
+   "summary": "IT之家 12 月 28 日消息，Epic 今日送出的游戏是《 纪念碑谷 3 》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 29 日公布。 领取链接： 《纪念碑谷 3》 IT之家附《纪念碑谷 3》游戏简介： 在这款屡获殊荣的《纪念碑谷》系列游戏的最新作品中扬帆起航，开启冒险之旅。 踏上激动人心的新旅程，进入一个迷人的解谜世界。引导年轻的学徒诺尔，穿梭于不断变化的建筑和不断上涨的潮汐之间，努力恢复逐渐消逝的光明。 打破常规视角，解开谜题 扭转重力。转换视角。重塑古老建筑。每个谜题都是对逻辑、直觉和想象力的全新挑战。 探索改变世界 从宁静的寺庙到摇摇欲坠的废墟，探索充满色彩",
+   "published_at": 1798387526.0,
+   "published_bj": "2026-12-28 00:05"
+  },
+  {
+   "id": "dd0074a23d757aba",
+   "source": "TechCrunch",
+   "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "published_at": 1798387200.0,
+   "published_bj": "2026-12-28 00:00"
   }
  ]
 }
