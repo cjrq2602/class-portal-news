@@ -1,0 +1,298 @@
+{
+ "type": "today",
+ "date": "2026-12-28",
+ "window": {
+  "start_ts": 1798387200.0,
+  "end_ts": 1798419600.0
+ },
+ "generated_at": 1798444104.0028925,
+ "generator": "action",
+ "news_count": 49,
+ "keywords": [
+  "ai",
+  "on",
+  "the",
+  "in",
+  "to",
+  "息称",
+  "手机",
+  "部分",
+  "galaxy",
+  "gemini"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 28 日消息，据韩媒 Money Today 昨天报道，三星电子将于本月底废除内部软件能力认证考试，将员工能力的认定标准从编",
+   "keyword": "ai",
+   "news_ids": [
+    "9dac854cd8b4fadb"
+   ],
+   "refs": [
+    {
+     "id": "9dac854cd8b4fadb",
+     "title": "消息称三星电子将废除软件能力认证考试，员工评价转向 AI 应用能力",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/288.htm",
+     "published_at": 1798418261.0
+    }
+   ]
+  },
+  {
+   "text": "【on】Article URL: https://axxzywastaken",
+   "keyword": "on",
+   "news_ids": [
+    "51318140aab7c7f5"
+   ],
+   "refs": [
+    {
+     "id": "51318140aab7c7f5",
+     "title": "M4 Max on Linux: up to 2.8× the battery life",
+     "source": "Hacker News",
+     "url": "https://axxzywastaken.github.io/aurora-feed/",
+     "published_at": 1798419404.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 28 日消息，外媒 Cyberattaque 昨日报道称，法国人工智能领军企业 Mistral AI 已开始通知客户，其云设",
+   "keyword": "ai",
+   "news_ids": [
+    "381f2a127f1de017"
+   ],
+   "refs": [
+    {
+     "id": "381f2a127f1de017",
+     "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/271.htm",
+     "published_at": 1798412659.0
+    }
+   ]
+  },
+  {
+   "text": "【手机】IT之家 12 月 28 日消息，据外媒 Sammyguru 报道，三星将于近期推出 Galaxy XCover 8 和 Galaxy XCov",
+   "keyword": "手机",
+   "news_ids": [
+    "bebc354eea5dae60"
+   ],
+   "refs": [
+    {
+     "id": "bebc354eea5dae60",
+     "title": "消息称三星 Galaxy XCover 8 三防手机标准版将搭载高通尚未发布的骁龙 4 Gen 6 芯片",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/280.htm",
+     "published_at": 1798415642.0
+    }
+   ]
+  },
+  {
+   "text": "【the】IT之家 12 月 28 日消息，据外媒 Automaton 报道，尽管《GTA 6》游戏实体盒装版本不附带实体光盘，仅提供数字兑换码",
+   "keyword": "the",
+   "news_ids": [
+    "519105a91279bef6"
+   ],
+   "refs": [
+    {
+     "id": "519105a91279bef6",
+     "title": "消息称《GTA6》实体盒装版游戏在日本市场大幅溢价，部分经销商定价已达标准价 2 倍",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/272.htm",
+     "published_at": 1798412706.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Article URL: https://royalsociety",
+   "keyword": "ai",
+   "news_ids": [
+    "a9217f9150754a8c"
+   ],
+   "refs": [
+    {
+     "id": "a9217f9150754a8c",
+     "title": "AI in 2050: Three obsessions and a utopia",
+     "source": "Hacker News",
+     "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+     "published_at": 1798417176.0
+    }
+   ]
+  },
+  {
+   "text": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+   "keyword": "",
+   "news_ids": [
+    "282163bcc0dbb526"
+   ],
+   "refs": [
+    {
+     "id": "282163bcc0dbb526",
+     "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
+     "published_at": 1798403161.0
+    }
+   ]
+  },
+  {
+   "text": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+   "keyword": "",
+   "news_ids": [
+    "548ab763d3264d0e"
+   ],
+   "refs": [
+    {
+     "id": "548ab763d3264d0e",
+     "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
+     "published_at": 1798402903.0
+    }
+   ]
+  },
+  {
+   "text": "市场研究机构Omdia分析师James McWhirter预计，索尼可能会在PS6上市初期拿出前所未有的力度补贴硬件成本，压低首发售价，让核心玩",
+   "keyword": "",
+   "news_ids": [
+    "50f5d6e5e1010aac"
+   ],
+   "refs": [
+    {
+     "id": "50f5d6e5e1010aac",
+     "title": "分析师预计索尼将大幅补贴PS6首发售价 降低核心玩家换代门槛",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/game/1592818.htm",
+     "published_at": 1798392293.0
+    }
+   ]
+  },
+  {
+   "text": "阿德莱德大学研究团队开发出一种新方法，通过分析矿物颗粒的细微特征，还原已经消失的古代地貌和数亿年前的地质事件",
+   "keyword": "",
+   "news_ids": [
+    "f89e5cb468613b66"
+   ],
+   "refs": [
+    {
+     "id": "f89e5cb468613b66",
+     "title": "矿物颗粒的细微特征藏着地球远古历史的秘密",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1592812.htm",
+     "published_at": 1798391018.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "6fc2b32aa6a8230c"
+   ],
+   "refs": [
+    {
+     "id": "6fc2b32aa6a8230c",
+     "title": "Windows 3.1 source code leaked",
+     "source": "Hacker News",
+     "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+     "published_at": 1798390710.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-28 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 49 条新闻，来自 6 家媒体。把标题放在一起看，讨论主要集中在 AI、手机、攻击 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 28 日消息，据韩媒 Money Today 昨天报道，三星电子将于本月底废除内部软件能力认证考试，另有 20 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "9dac854cd8b4fadb"
+    ],
+    "refs": [
+     {
+      "id": "9dac854cd8b4fadb",
+      "title": "消息称三星电子将废除软件能力认证考试，员工评价转向 AI 应用能力",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/288.htm",
+      "published_at": 1798418261.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "网络",
+    "text": "与此同时「网络」。IT之家 12 月 28 日消息，外媒 Cyberattaque 昨日报道称，法国人工智能领军企业 Mistral AI 已开始通知客户，其云设施遭到网络攻击，另有 2 条消息指向同一话题。安全事件频繁出现说明攻击面还在扩大，普通用户能做的仍然是把补丁和二次验证当成日常。",
+    "news_ids": [
+     "381f2a127f1de017"
+    ],
+    "refs": [
+     {
+      "id": "381f2a127f1de017",
+      "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/271.htm",
+      "published_at": 1798412659.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "手机",
+    "text": "另一个值得注意的方向是「手机」。IT之家 12 月 28 日消息，据外媒 Sammyguru 报道，三星将于近期推出 Galaxy XCover 8 和 Galaxy XCover 8 Pro Scan 两款全新…，另有 2 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "bebc354eea5dae60"
+    ],
+    "refs": [
+     {
+      "id": "bebc354eea5dae60",
+      "title": "消息称三星 Galaxy XCover 8 三防手机标准版将搭载高通尚未发布的骁龙 4 Gen 6 芯片",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/280.htm",
+      "published_at": 1798415642.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "相比之下「游戏」。IT之家 12 月 28 日消息，据外媒 Automaton 报道，尽管《GTA 6》游戏实体盒装版本不附带实体光盘，另有 2 条消息指向同一话题。监管的看点在于执行尺度：条款写得严不严是一回事，真正查不查是另一回事。",
+    "news_ids": [
+     "519105a91279bef6"
+    ],
+    "refs": [
+     {
+      "id": "519105a91279bef6",
+      "title": "消息称《GTA6》实体盒装版游戏在日本市场大幅溢价，部分经销商定价已达标准价 2 倍",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/272.htm",
+      "published_at": 1798412706.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 手机 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 698
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-28 00:00",
+  "end": "2026-12-28 09:00"
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "type": "today",
+ "date": "2026-12-28",
+ "window": {
+  "start_ts": 1798387200.0,
+  "end_ts": 1798419600.0
+ },
+ "generated_at": 1798444104.0888398,
+ "generator": "action",
+ "news_count": 29,
+ "keywords": [
+  "古巴",
+  "ai",
+  "战争",
+  "朗普",
+  "特朗",
+  "不惧",
+  "北京",
+  "发生",
+  "大部",
+  "影响"
+ ],
+ "points": [
+  {
+   "text": "【古巴】中新网12月28日电 据美国福克斯新闻网当地时间27日报道，美国总统特朗普表示，古巴拥有并正在生产导弹和无人机",
+   "keyword": "古巴",
+   "news_ids": [
+    "10da5853e7cf8f81"
+   ],
+   "refs": [
+    {
+     "id": "10da5853e7cf8f81",
+     "title": "特朗普：古巴拥有并正在生产导弹和无人机",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml",
+     "published_at": 1798415152.0
+    }
+   ]
+  },
+  {
+   "text": "【古巴】中新网12月28日电 据土耳其阿纳多卢通讯社报道，当地时间12月27日，古巴国家主席迪亚斯-卡内尔表示，古巴不寻求战争，但也不惧怕战争，将捍卫国",
+   "keyword": "古巴",
+   "news_ids": [
+    "706770ce438e257a"
+   ],
+   "refs": [
+    {
+     "id": "706770ce438e257a",
+     "title": "古巴国家主席：古巴不寻求战争，也不惧怕战争",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755722.shtml",
+     "published_at": 1798413946.0
+    }
+   ]
+  },
+  {
+   "text": "【月】中新网12月28日电 据中央气象台网站消息，昨日，全国大部降水稀少，新疆、西藏、黑龙江、吉林等地降雪较强",
+   "keyword": "月",
+   "news_ids": [
+    "7177205805763017"
+   ],
+   "refs": [
+    {
+     "id": "7177205805763017",
+     "title": "未来三天全国大部天气晴好 31日起寒潮影响中东部大部",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755738.shtml",
+     "published_at": 1798417294.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢",
+   "keyword": "ai",
+   "news_ids": [
+    "58cc92b465860a1e"
+   ],
+   "refs": [
+    {
+     "id": "58cc92b465860a1e",
+     "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1798417483.0
+    }
+   ]
+  },
+  {
+   "text": "【发生】喀麦隆总理府当地时间27日发布通报说，26日晚，该国首都雅温得一座体育场在一场演唱会开始前发生踩踏事件，造成21人死亡、31人受伤",
+   "keyword": "发生",
+   "news_ids": [
+    "e6b723e50b106554"
+   ],
+   "refs": [
+    {
+     "id": "e6b723e50b106554",
+     "title": "喀麦隆首都发生踩踏事件致21死31伤",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml",
+     "published_at": 1798387977.0
+    }
+   ]
+  },
+  {
+   "text": "2026年，中國政壇掀起高層反腐風暴，中美關係在緩和與科技競爭之間拉鋸，經濟轉型面臨考驗",
+   "keyword": "",
+   "news_ids": [
+    "1122d29fee514ecb"
+   ],
+   "refs": [
+    {
+     "id": "1122d29fee514ecb",
+     "title": "2026中國年終回顧：高層反腐、習特會晤、經濟與就業",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1798417496.0
+    }
+   ]
+  },
+  {
+   "text": "广东深圳水贝市场是我国最大的黄金珠宝集散地",
+   "keyword": "",
+   "news_ids": [
+    "95ef8d91ea6ab821"
+   ],
+   "refs": [
+    {
+     "id": "95ef8d91ea6ab821",
+     "title": "金价大幅回落，水贝柜台前人挤人！商户：忙到没空吃饭",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755734.shtml",
+     "published_at": 1798415418.0
+    }
+   ]
+  },
+  {
+   "text": "法国巴黎巴诗威百货公司经营170年后关门歇业",
+   "keyword": "",
+   "news_ids": [
+    "db6233977bd68710"
+   ],
+   "refs": [
+    {
+     "id": "db6233977bd68710",
+     "title": "法国巴黎巴诗威百货公司经营170年后关门歇业",
+     "source": "中新网即时",
+     "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215018.shtml",
+     "published_at": 1798415384.0
+    }
+   ]
+  },
+  {
+   "text": "最近的新爱好：在人社局上技能培训班（免费）",
+   "keyword": "",
+   "news_ids": [
+    "7880b7b9515c161b"
+   ],
+   "refs": [
+    {
+     "id": "7880b7b9515c161b",
+     "title": "最近的新爱好：在人社局上技能培训班（免费）",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755732.shtml",
+     "published_at": 1798415334.0
+    }
+   ]
+  },
+  {
+   "text": "岁末年终，又到了总结的时刻",
+   "keyword": "",
+   "news_ids": [
+    "b83f3ce2e9800d80"
+   ],
+   "refs": [
+    {
+     "id": "b83f3ce2e9800d80",
+     "title": "年度词语、流行语陆续公布——触动你的2026记忆了吗？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/life/2026/12-28/10755725.shtml",
+     "published_at": 1798414347.0
+    }
+   ]
+  },
+  {
+   "text": "哪些职业资格证书可享个税专项附加扣除(政策问答·回应关切)",
+   "keyword": "",
+   "news_ids": [
+    "2040b61667b6e694"
+   ],
+   "refs": [
+    {
+     "id": "2040b61667b6e694",
+     "title": "哪些职业资格证书可享个税专项附加扣除",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755713.shtml",
+     "published_at": 1798411115.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-28 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 29 条新闻，来自 3 家媒体。把标题放在一起看，讨论主要集中在 AI 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "无人机",
+    "text": "先看「无人机」。中新网12月28日电 据美国福克斯新闻网当地时间27日报道，美国总统特朗普表示，另有 12 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "10da5853e7cf8f81"
+    ],
+    "refs": [
+     {
+      "id": "10da5853e7cf8f81",
+      "title": "特朗普：古巴拥有并正在生产导弹和无人机",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml",
+      "published_at": 1798415152.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "古巴国家主席",
+    "text": "与此同时「古巴国家主席」。中新网12月28日电 据土耳其阿纳多卢通讯社报道，当地时间12月27日，古巴国家主席迪亚斯-卡内尔表示，古巴不寻求战争，但也不惧怕战争，另有 1 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "706770ce438e257a"
+    ],
+    "refs": [
+     {
+      "id": "706770ce438e257a",
+      "title": "古巴国家主席：古巴不寻求战争，也不惧怕战争",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755722.shtml",
+      "published_at": 1798413946.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "未来三天全国大部天气晴好 31日",
+    "text": "另一个值得注意的方向是「未来三天全国大部天气晴好 31日」。中新网12月28日电 据中央气象台网站消息，昨日，全国大部降水稀少，新疆、西藏、黑龙江，另有 2 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "7177205805763017"
+    ],
+    "refs": [
+     {
+      "id": "7177205805763017",
+      "title": "未来三天全国大部天气晴好 31日起寒潮影响中东部大部",
+      "source": "中新网要闻",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755738.shtml",
+      "published_at": 1798417294.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "相比之下「AI」。有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，另有 2 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "58cc92b465860a1e"
+    ],
+    "refs": [
+     {
+      "id": "58cc92b465860a1e",
+      "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
+      "published_at": 1798417483.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "无人机",
+      "desc": "不需要机上飞行员、靠远程或自主控制的飞行器"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "整体看，这个时段的新闻还处在「消息多、结论少」的阶段，与其急着下判断，不如盯住接下来一两周有没有可验证的后续动作。"
+   }
+  ],
+  "word_count": 554
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-28 00:00",
+  "end": "2026-12-28 09:00"
+ }
+}
