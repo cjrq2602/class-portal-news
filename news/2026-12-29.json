@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "generated_at": 1798581877.5569646,
- "count": 280,
+ "generated_at": 1798582574.5522535,
+ "count": 282,
  "items": [
   {
    "id": "99093b4fca7e51c9",
@@ -733,6 +733,15 @@
    "published_bj": "2026-12-29 19:29"
   },
   {
+   "id": "a2f2bacba3078d28",
+   "source": "Hacker News",
+   "title": "The only way that math will survive is by becoming an experimental science",
+   "url": "https://sites.math.rutgers.edu/~zeilberg/Opinion199.html",
+   "summary": "Article URL: https://sites.math.rutgers.edu/~zeilberg/Opinion199.html Comments URL: https://news.ycombinator.com/item?id=51102087 Points: 21 # Comments: 22",
+   "published_at": 1798543541.0,
+   "published_bj": "2026-12-29 19:25"
+  },
+  {
    "id": "16bb7945153d0b89",
    "source": "IT之家",
    "title": "中途不补能：小鹏 GX 全球首次零补能千公里冰雪拉力挑战成功，最终续航达成 1010.7km",
@@ -1406,6 +1415,15 @@
    "summary": "Article URL: https://github.com/JacksonDam/32Silicon Comments URL: https://news.ycombinator.com/item?id=51099304 Points: 6 # Comments: 0",
    "published_at": 1798521690.0,
    "published_bj": "2026-12-29 13:21"
+  },
+  {
+   "id": "0e63ef88cf8bd9ca",
+   "source": "Hacker News",
+   "title": "EWM – Emacs Wayland Manager",
+   "url": "https://codeberg.org/ezemtsov/ewm",
+   "summary": "Article URL: https://codeberg.org/ezemtsov/ewm Comments URL: https://news.ycombinator.com/item?id=51099258 Points: 49 # Comments: 0",
+   "published_at": 1798521372.0,
+   "published_bj": "2026-12-29 13:16"
   },
   {
    "id": "da612acb9561d87e",
