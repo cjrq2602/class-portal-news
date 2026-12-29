@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-29",
+ "window": {
+  "start_ts": 1798473600.0,
+  "end_ts": 1798560000.0
+ },
+ "generated_at": 1798581879.5568554,
+ "generator": "action",
+ "news_count": 280,
+ "keywords": [
+  "ai",
+  "全球",
+  "尔线",
+  "手机",
+  "摩尔",
+  "线程",
+  "华为",
+  "发布",
+  "支持",
+  "模型"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 29 日消息，据《商业内幕》（Business Insider）美国东部时间 12 月 29 日报道，在美国政府今年夏天实施",
+   "keyword": "ai",
+   "news_ids": [
+    "997625ba971034b7"
+   ],
+   "refs": [
+    {
+     "id": "997625ba971034b7",
+     "title": "美国 AI 随时可能断供，多家欧洲企业转向 Mistral 及中国开源模型",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/049/389.htm",
+     "published_at": 1798546247.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】12月29日，摩尔线程发布公告称，公司拟在2026 MUSA开发者大会发布多款应用于AI大模型训练、推理等场景的新产品，包括MTT S6000、",
+   "keyword": "ai",
+   "news_ids": [
+    "e91251018c447736"
+   ],
+   "refs": [
+    {
+     "id": "e91251018c447736",
+     "title": "摩尔线程将发布MTT S6000等多款新品：面向AI大模型训练推理",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1593050.htm",
+     "published_at": 1798513072.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 29 日消息，摩尔线程创始人、董事长兼 CEO 张建中今日在 2026 MUSA 开发者大会上谈到了他对于 2027 年 A",
+   "keyword": "ai",
+   "news_ids": [
+    "dd4704f096dafd34"
+   ],
+   "refs": [
+    {
+     "id": "dd4704f096dafd34",
+     "title": "摩尔线程创始人张建中：必须有 10 万卡集群才能训练 10 万亿参数模型，2027 年 10 万亿参数大模型才可能跻身全球前三",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/049/386.htm",
+     "published_at": 1798545997.0
+    }
+   ]
+  },
+  {
+   "text": "【线程】IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程 MUSA 6 全栈软",
+   "keyword": "线程",
+   "news_ids": [
+    "809f32ba9ecd7049"
+   ],
+   "refs": [
+    {
+     "id": "809f32ba9ecd7049",
+     "title": "摩尔线程 MUSA 6 全栈软硬件一体化解决方案发布，国内首发支持 Windows 和 WSL",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/967.htm",
+     "published_at": 1798516274.0
+    }
+   ]
+  },
+  {
+   "text": "【全球】IT之家 12 月 29 日消息，今年 9 月，在三星显示 × iQOO 屏幕技术沟通会上，iQOO 官方宣布， iQOO 16 手机全球首发 ",
+   "keyword": "全球",
+   "news_ids": [
+    "1cd1478adfa706b2"
+   ],
+   "refs": [
+    {
+     "id": "1cd1478adfa706b2",
+     "title": "全球首发：iQOO 16 手机官宣升级「全局 2K + 全局 165Hz」显示",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/049/403.htm",
+     "published_at": 1798549547.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 29 日消息，在今天的阿维塔 T09 技术发布会上，华为智能汽车解决方案 BU CEO 靳玉志宣布， 华为乾崑智驾 ADS ",
+   "keyword": "发布",
+   "news_ids": [
+    "662bdbcc4aae6682"
+   ],
+   "refs": [
+    {
+     "id": "662bdbcc4aae6682",
+     "title": "中国第一！华为乾崑智驾 ADS 累计辅助驾驶里程官宣突破 195 亿公里",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/049/423.htm",
+     "published_at": 1798554255.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 12 月 29 日消息，由 Atomic Fabrik 开发并发行的休闲动作游戏《Two Skateboards Driving Si",
+   "keyword": "游戏",
+   "news_ids": [
+    "786bbc9cb7dc13bf"
+   ],
+   "refs": [
+    {
+     "id": "786bbc9cb7dc13bf",
+     "title": "Epic 喜加一：休闲动作游戏《Two Skateboards Driving Simulator》免费领",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/049/422.htm",
+     "published_at": 1798554255.0
+    }
+   ]
+  },
+  {
+   "text": "【to】Article URL: https://twitter",
+   "keyword": "to",
+   "news_ids": [
+    "8f9a4f961a572ae5"
+   ],
+   "refs": [
+    {
+     "id": "8f9a4f961a572ae5",
+     "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+     "source": "Hacker News",
+     "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+     "published_at": 1798554414.0
+    }
+   ]
+  },
+  {
+   "text": "【the】Article URL: https://boingboing",
+   "keyword": "the",
+   "news_ids": [
+    "38d13a5457a5aacc"
+   ],
+   "refs": [
+    {
+     "id": "38d13a5457a5aacc",
+     "title": "1700 rave tapes uploaded to the Internet Archive",
+     "source": "Hacker News",
+     "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+     "published_at": 1798554890.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 29 日消息，本月早些时候，比亚迪腾势汽车宣布，旗下腾势 Z 以 6 分 50 秒 964 的成绩，拿下量产电车纽北圈速第一",
+   "keyword": "",
+   "news_ids": [
+    "5b3637a12ed10071"
+   ],
+   "refs": [
+    {
+     "id": "5b3637a12ed10071",
+     "title": "比亚迪腾势 Z 官宣以量产规格登顶国内五大赛道，号称电动超跑时代“赛道新王”",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/049/434.htm",
+     "published_at": 1798558269.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://unixdigest",
+   "keyword": "",
+   "news_ids": [
+    "a3f2d07f33f650eb"
+   ],
+   "refs": [
+    {
+     "id": "a3f2d07f33f650eb",
+     "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+     "source": "Hacker News",
+     "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+     "published_at": 1798557613.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 29 日消息，漫威最新电影《复仇者联盟 5：毁灭之日》官宣密钥延期， 延长上映至 2027 年 2 月 15 日 ",
+   "keyword": "",
+   "news_ids": [
+    "9a90b2290c8b5b61"
+   ],
+   "refs": [
+    {
+     "id": "9a90b2290c8b5b61",
+     "title": "漫威《复仇者联盟 5：毁灭之日》密钥延期，延长上映至 2027 年 2 月 15 日",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/049/431.htm",
+     "published_at": 1798556606.0
+    }
+   ]
+  },
+  {
+   "text": "速度与失真：如何控制语义漂移 ｜ 技术实践",
+   "keyword": "",
+   "news_ids": [
+    "916db56a49dfb94c"
+   ],
+   "refs": [
+    {
+     "id": "916db56a49dfb94c",
+     "title": "速度与失真：如何控制语义漂移 ｜ 技术实践",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/yIiMslWt5Y9XUolt2NpW?utm_source=rss&utm_medium=article",
+     "published_at": 1798555737.0
+    }
+   ]
+  },
+  {
+   "text": "Kanti TTS is an open-source series of extremely small neural text-to-spe",
+   "keyword": "",
+   "news_ids": [
+    "4cd02e80edebd6ae"
+   ],
+   "refs": [
+    {
+     "id": "4cd02e80edebd6ae",
+     "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+     "source": "Hacker News",
+     "url": "https://kantiai.com/",
+     "published_at": 1798554896.0
+    }
+   ]
+  },
+  {
+   "text": "with jailbroken OWM becoming easily available (e",
+   "keyword": "",
+   "news_ids": [
+    "f3e1733f3c8d3fef"
+   ],
+   "refs": [
+    {
+     "id": "f3e1733f3c8d3fef",
+     "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+     "source": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51104172",
+     "published_at": 1798554489.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-29 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 280 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、手机、模型 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 29 日消息，据《商业内幕》（Business Insider）美国东部时间 12 月 29 日报道，在美国政府今年夏天实施 AI 模型访问限制后，另有 156 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "997625ba971034b7"
+    ],
+    "refs": [
+     {
+      "id": "997625ba971034b7",
+      "title": "美国 AI 随时可能断供，多家欧洲企业转向 Mistral 及中国开源模型",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/049/389.htm",
+      "published_at": 1798546247.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "大模型",
+    "text": "与此同时「大模型」。12月29日，摩尔线程发布公告称，公司拟在2026 MUSA开发者大会发布多款应用于AI大模型训练、推理等场景的新产品，包括MTT S6000，另有 10 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "e91251018c447736"
+    ],
+    "refs": [
+     {
+      "id": "e91251018c447736",
+      "title": "摩尔线程将发布MTT S6000等多款新品：面向AI大模型训练推理",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593050.htm",
+      "published_at": 1798513072.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "全球",
+    "text": "另一个值得注意的方向是「全球」。IT之家 12 月 29 日消息，摩尔线程创始人、董事长兼 CEO 张建中今日在 2026 MUSA 开发者大会上谈到了他对于 2027 年 AI 领域的看法和预测…，另有 9 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "dd4704f096dafd34"
+    ],
+    "refs": [
+     {
+      "id": "dd4704f096dafd34",
+      "title": "摩尔线程创始人张建中：必须有 10 万卡集群才能训练 10 万亿参数模型，2027 年 10 万亿参数大模型才可能跻身全球前三",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/049/386.htm",
+      "published_at": 1798545997.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "首发",
+    "text": "相比之下「首发」。IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，另有 4 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "809f32ba9ecd7049"
+    ],
+    "refs": [
+     {
+      "id": "809f32ba9ecd7049",
+      "title": "摩尔线程 MUSA 6 全栈软硬件一体化解决方案发布，国内首发支持 Windows 和 WSL",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/967.htm",
+      "published_at": 1798516274.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "AR",
+      "desc": "增强现实，把虚拟图像叠加到真实世界画面上"
+     },
+     {
+      "term": "HBM",
+      "desc": "高带宽内存，把多层内存堆叠起来给 AI 芯片喂数据，缓解带宽瓶颈"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 手机 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 739
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-29 00:00",
+  "end": "2026-12-30 00:00"
+ }
+}

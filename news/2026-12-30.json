@@ -1,8 +1,377 @@
 {
  "date": "2026-12-30",
- "generated_at": 1798560979.6344059,
- "count": 4,
+ "generated_at": 1798581877.5545914,
+ "count": 58,
  "items": [
+  {
+   "id": "25944869d044c674",
+   "source": "cnBeta",
+   "title": "内存短缺引发职场“内鬼”盗窃潮 内存、固态硬盘与显卡接连失窃",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593184.htm",
+   "summary": "人工智能热潮引发的内存短缺，推高了个人电脑硬件的价格，也让二手配件市场重新活跃起来。不过，一些参与者难以抵御利益的诱惑，为追求最大利润而铤而走险，甚至不惜以身试法。 阅读全文",
+   "published_at": 1798578992.0,
+   "published_bj": "2026-12-30 05:16"
+  },
+  {
+   "id": "c4dbeb3ba8f9b871",
+   "source": "cnBeta",
+   "title": "海水变暖缩短迁徙路线 南佛罗里达冬季黑鳍鲨数量十年锐减九成",
+   "url": "https://www.cnbeta.com.tw/articles/science/1593182.htm",
+   "summary": "据佛罗里达大西洋大学发布的一项研究，长期以来，东南佛罗里达近海一直是数以千计黑鳍鲨的越冬栖息地。每年冬天，这些鲨鱼向南洄游，并在离岸很近的海域大规模聚集。 如今，随着海洋持续变暖，许多鲨鱼似乎缩短了南下的行程。研究人员指出，哪怕海水温度只有微小变化，也可能改变海洋掠食者的栖息位置，以及人类与它们相遇的频率。 阅读全文",
+   "published_at": 1798578968.0,
+   "published_bj": "2026-12-30 05:16"
+  },
+  {
+   "id": "8dc2eddd9d363616",
+   "source": "Hacker News",
+   "title": "Ask HN: Best short but information dense books?",
+   "url": "https://news.ycombinator.com/item?id=51109767",
+   "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short an",
+   "published_at": 1798577458.0,
+   "published_bj": "2026-12-30 04:50"
+  },
+  {
+   "id": "f2d7c94df18dd3ba",
+   "source": "Hacker News",
+   "title": "BamboUI: C++20 UI Framework",
+   "url": "https://bamboui.art/",
+   "summary": "Article URL: https://bamboui.art/ Comments URL: https://news.ycombinator.com/item?id=51109699 Points: 7 # Comments: 2",
+   "published_at": 1798577135.0,
+   "published_bj": "2026-12-30 04:45"
+  },
+  {
+   "id": "2253a2c0de8bf2fb",
+   "source": "Hacker News",
+   "title": "3D globe showing where 12,000 movies were filmed",
+   "url": "https://tenthrow.com/places/",
+   "summary": "Article URL: https://tenthrow.com/places/ Comments URL: https://news.ycombinator.com/item?id=51109651 Points: 17 # Comments: 8",
+   "published_at": 1798576886.0,
+   "published_bj": "2026-12-30 04:41"
+  },
+  {
+   "id": "e4e6ced59b61c394",
+   "source": "Hacker News",
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 61 # Comments: 9",
+   "published_at": 1798575467.0,
+   "published_bj": "2026-12-30 04:17"
+  },
+  {
+   "id": "f8574bf394f679cc",
+   "source": "TechCrunch",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "published_at": 1798575300.0,
+   "published_bj": "2026-12-30 04:15"
+  },
+  {
+   "id": "c602e986e7b64257",
+   "source": "Hacker News",
+   "title": "5.4M Solar Panels",
+   "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+   "summary": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 35 # Comments: 4",
+   "published_at": 1798575232.0,
+   "published_bj": "2026-12-30 04:13"
+  },
+  {
+   "id": "6a32fb6177e0a187",
+   "source": "Hacker News",
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 289 # Comments: 81",
+   "published_at": 1798574490.0,
+   "published_bj": "2026-12-30 04:01"
+  },
+  {
+   "id": "a94496ef6329f366",
+   "source": "TechCrunch",
+   "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+   "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+   "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+   "published_at": 1798573470.0,
+   "published_bj": "2026-12-30 03:44"
+  },
+  {
+   "id": "375bab77227671fd",
+   "source": "cnBeta",
+   "title": "美国AI服务政策风险下 欧洲企业转向Mistral和中国GLM-5.3",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593180.htm",
+   "summary": "据美国媒体Business Insider报道，随着美国AI服务面临政策限制， 部分欧洲企业正重新审视对OpenAI、Anthropic等美国AI公司的依赖，将业务转向法国Mistral及中国开放权重模型。 该媒体采访了6家欧洲企业，其中两家已经采用中国智谱的GLM-5.3模型。 阅读全文",
+   "published_at": 1798572831.0,
+   "published_bj": "2026-12-30 03:33"
+  },
+  {
+   "id": "c3a600e7caca2382",
+   "source": "cnBeta",
+   "title": "消费者用AI智能体代办退款退订，真人客服遇上新难题",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593178.htm",
+   "summary": "据彭博社报道，随着个人AI智能体逐渐普及，越来越多消费者开始让AI代替自己联系客服，处理退款、取消订阅、修改预订和讨价还价等事务。 对真人客服而言，这些不会失去耐心的AI客户带来了新的工作难题。 阅读全文",
+   "published_at": 1798572813.0,
+   "published_bj": "2026-12-30 03:33"
+  },
+  {
+   "id": "4a3b66a5bde0fb05",
+   "source": "cnBeta",
+   "title": "Claude桌面端被曝暗藏Umber Finch加密模块 执行153次系统查询",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593176.htm",
+   "summary": "在华盛顿天天讲AI安全、讲伦理底线、甚至给大模型研究“权利”和“良知”的Anthropic，在2026年最后一周被自己的用户按上了“间谍软件”的帽子。圣诞节前后，开源项目LiteLoaderCC拆解Claude桌面端安装包时，揪出一个叫Umber Finch的加密模块。 阅读全文",
+   "published_at": 1798572792.0,
+   "published_bj": "2026-12-30 03:33"
+  },
+  {
+   "id": "71c47d996e6c596a",
+   "source": "cnBeta",
+   "title": "曝SpaceX拟部署605颗卫星建“月链” 将星链互联网延伸至月球",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593174.htm",
+   "summary": "12月29日，社交平台X上流传的一份疑似SpaceX申请文件显示，马斯克旗下太空探索技术公司SpaceX拟推出名为“Lunarlink”（月链）的卫星通信系统，计划部署605颗卫星，为月球表面及往返地球和月球的航天器提供通信服务。 阅读全文",
+   "published_at": 1798572756.0,
+   "published_bj": "2026-12-30 03:32"
+  },
+  {
+   "id": "8a7247356857be33",
+   "source": "cnBeta",
+   "title": "2026年手机市场实录：千元机近乎消失 出货量跌至15年最低",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593172.htm",
+   "summary": "涨价，毫无疑问是2026年国内手机市场的关键词。手机厂商面临的压力比以往更加复杂。AI产业爆发带动全球存储芯片需求增长，DRAM、NAND等核心零部件价格持续攀升，手机成本随之上涨。同时，苹果、高通、联发科新一代旗舰芯片均迈入2nm制程，AI功能从简单的影像优化、语音助手向智能体演进，厂商试图通过技术升级为产品争取更高溢价。 阅读全文",
+   "published_at": 1798572733.0,
+   "published_bj": "2026-12-30 03:32"
+  },
+  {
+   "id": "400d4d3890ec3866",
+   "source": "cnBeta",
+   "title": "日本一家百货店为打击倒卖 仅向未满18岁顾客出售宝可梦卡牌",
+   "url": "https://www.cnbeta.com.tw/articles/game/1593170.htm",
+   "summary": "日本一家百货商店为打击黄牛倒卖宝可梦卡牌，已贴出告示，明确只向未满18岁的顾客出售卡牌。如果店员怀疑前来买卡的孩子其实已经成年，还会要求对方出示身份证件。 阅读全文",
+   "published_at": 1798572548.0,
+   "published_bj": "2026-12-30 03:29"
+  },
+  {
+   "id": "4c2b9b7b11db213e",
+   "source": "cnBeta",
+   "title": "韩国百人研究发现玩游戏与看短视频时前额叶血氧指标变化相反",
+   "url": "https://www.cnbeta.com.tw/articles/game/1593168.htm",
+   "summary": "韩国一项研究发现，玩家玩游戏时，背侧前额叶皮质的氧合血红蛋白水平会上升，看短视频时却会下降。这项生理指标可以用来评估大脑前额叶的神经活动。参加研究的共有100人，分别来自过度沉迷游戏和过度使用短视频两类人群。 阅读全文",
+   "published_at": 1798572507.0,
+   "published_bj": "2026-12-30 03:28"
+  },
+  {
+   "id": "627778688eaf5732",
+   "source": "cnBeta",
+   "title": "RTX60最快2月上市 6090/6080打头阵 次旗舰大升级",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593166.htm",
+   "summary": "据GameGPU报道， NVIDIA可能在2027年1月的CES展会上公布RTX 60系列，RTX 6090和RTX 6080最快于2月开卖，RTX 6070则在春季跟进。 阅读全文",
+   "published_at": 1798572493.0,
+   "published_bj": "2026-12-30 03:28"
+  },
+  {
+   "id": "8d0915fa3138708b",
+   "source": "cnBeta",
+   "title": "Anthropic收紧版权限制 要求Claude拒绝复刻游戏及协助非官方PC移植",
+   "url": "https://www.cnbeta.com.tw/articles/game/1593164.htm",
+   "summary": "Anthropic收紧了对Claude处理受版权保护内容的限制。现在，遇到要求复刻现有电子游戏的请求，Claude必须拒绝，其中也包括帮忙把主机游戏非官方移植到PC上。新规还涉及其他复制他人内容的行为。 阅读全文",
+   "published_at": 1798572449.0,
+   "published_bj": "2026-12-30 03:27"
+  },
+  {
+   "id": "6442094b59a0b7c1",
+   "source": "cnBeta",
+   "title": "FBI正在调查Google遭受的网络攻击",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593162.htm",
+   "summary": "一名黑客窃取了 Gemini 4 Carbon 模型的代码，该模型在网络安全、代码编写、科学推理领域能力突出。Google称 Carbon 是自家最强模型，具备网络安全、复杂编程、科学推理领域的顶尖能力。 阅读全文",
+   "published_at": 1798572317.0,
+   "published_bj": "2026-12-30 03:25"
+  },
+  {
+   "id": "88a28d0a69e22e6a",
+   "source": "cnBeta",
+   "title": "ReBIOS开源项目为Windows 11弃用传统BIOS之后的老旧硬件留出一条路",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593160.htm",
+   "summary": "微软计划明年随 Windows 11 27H2 版本对系统作出重大调整。此前已有报道称，微软将把 UEFI 列为强制性要求，这意味着传统 BIOS 系统将不再获得支持。除此之外，微软还打算要求使用更新后的安全启动（Secure Boot）证书，以推进其更广泛的安全改进举措。 阅读全文",
+   "published_at": 1798572135.0,
+   "published_bj": "2026-12-30 03:22"
+  },
+  {
+   "id": "0c01be9f2eb5bdf8",
+   "source": "Hacker News",
+   "title": "We have forgotten that privacy is a means, not a goal [video]",
+   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+   "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 80 # Comments: 25",
+   "published_at": 1798571649.0,
+   "published_bj": "2026-12-30 03:14"
+  },
+  {
+   "id": "7c7a7df0d524accc",
+   "source": "Hacker News",
+   "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+   "url": "https://pentester.ca/blog/troomi",
+   "summary": "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 18 # Comments: 4",
+   "published_at": 1798571512.0,
+   "published_bj": "2026-12-30 03:11"
+  },
+  {
+   "id": "b5f6e03a79ed8fc6",
+   "source": "Hacker News",
+   "title": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
+   "url": "https://arxiv.org/abs/2609.16720",
+   "summary": "Article URL: https://arxiv.org/abs/2609.16720 Comments URL: https://news.ycombinator.com/item?id=51108037 Points: 52 # Comments: 18",
+   "published_at": 1798570133.0,
+   "published_bj": "2026-12-30 02:48"
+  },
+  {
+   "id": "e60e50f2f667580c",
+   "source": "cnBeta",
+   "title": "美国监管部门升级特斯拉电子门把手调查 涉约370万辆车",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593158.htm",
+   "summary": "美国国家公路交通安全管理局（NHTSA）推进对特斯拉电子门把手的调查。在收到更多相关投诉——门把手失效、可能困住车内人员后，调查范围扩大至更多车型。 阅读全文",
+   "published_at": 1798569428.0,
+   "published_bj": "2026-12-30 02:37"
+  },
+  {
+   "id": "134267ab9ce93f76",
+   "source": "cnBeta",
+   "title": "USDT市场份额连续高位运行创纪录 释放比特币看跌信号",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593156.htm",
+   "summary": "全球最大的美元挂钩稳定币USDT正在出现前所未有的变化，这对整个加密货币市场而言是一个看跌信号。数据显示，截至12月29日，由Tether发行的USDT占加密货币总市值的比例已连续27天维持在9%以上，创下历史纪录。 阅读全文",
+   "published_at": 1798569344.0,
+   "published_bj": "2026-12-30 02:35"
+  },
+  {
+   "id": "f599c0467e1781c9",
+   "source": "Hacker News",
+   "title": "Why Anthropic is a bad company",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "summary": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 519 # Comments: 209",
+   "published_at": 1798569308.0,
+   "published_bj": "2026-12-30 02:35"
+  },
+  {
+   "id": "23de141200b8967e",
+   "source": "cnBeta",
+   "title": "新型窃密木马AmcaStealer可绕过Chrome加密保护 窃取用户密码与Cookie",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593154.htm",
+   "summary": "信息窃取类恶意软件正日益流行，网络犯罪分子利用它从用户设备中窃取敏感数据。即便软件已针对恶意手段加固，这类威胁仍可能想方设法达到目的。 阅读全文",
+   "published_at": 1798567278.0,
+   "published_bj": "2026-12-30 02:01"
+  },
+  {
+   "id": "5e2c73b018c6bb40",
+   "source": "cnBeta",
+   "title": "川崎重工CEO：人形机器人不属于生产线 专用机器才是重工业的答案",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593152.htm",
+   "summary": "川崎重工业已研制出一款四足机器人，能够借助磁力吸附并攀爬船体垂直外壁，在上面完成焊接和喷漆作业。这款机器人体现了这家日本制造商的判断：对重工业而言，专为特定任务设计的机器人，比美国和中国正在研发的通用型人形机器人更有价值。川崎重工首席执行官桥本康彦甚至直言，业界竞相将人形机器人投入大规模生产的做法“几乎毫无意义”。 阅读全文",
+   "published_at": 1798567023.0,
+   "published_bj": "2026-12-30 01:57"
+  },
+  {
+   "id": "5040c6a9e4d25d84",
+   "source": "cnBeta",
+   "title": "微软拟在英国南安普敦建36.5米光纤拉制塔 打造空芯光纤研发中心",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593150.htm",
+   "summary": "微软正计划把英国南安普敦一处空置的工业建筑改造成全球研究中心。该建筑俯瞰M271高速公路。根据方案，位于Test Lane的Quest 271园区内的两栋建筑将被改建，用于研发先进的光纤技术。 阅读全文",
+   "published_at": 1798566619.0,
+   "published_bj": "2026-12-30 01:50"
+  },
+  {
+   "id": "dbddb8e2aa03f980",
+   "source": "cnBeta",
+   "title": "华硕、宏碁、微星库存逼近200亿美元：PC价格太高卖不动 厂商宁囤货不降价",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593148.htm",
+   "summary": "库存上升通常意味着市场走弱、价格将要下调。但AI热潮扭曲了PC市场，连这条常识也被颠覆。过去一年，台湾的PC厂商库存大幅膨胀，利润却持续增长。 阅读全文",
+   "published_at": 1798566560.0,
+   "published_bj": "2026-12-30 01:49"
+  },
+  {
+   "id": "70c7ff91860d28c3",
+   "source": "cnBeta",
+   "title": "英特尔可选遥测软件被曝每日向SSD写入约11.5GB数据",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593146.htm",
+   "summary": "继AMD Radeon驱动、英伟达GeForce驱动，以及英伟达App游戏内覆盖层相继被曝出过度写入SSD之后，英特尔如今也面临类似的关注。有报告称，英特尔的可选软件“英特尔计算改进计划”（Computing Improvement Program，简称CIP）在后台产生了数GB本可避免的文件写入。 阅读全文",
+   "published_at": 1798566397.0,
+   "published_bj": "2026-12-30 01:46"
+  },
+  {
+   "id": "0cdd2b3bd476371f",
+   "source": "Hacker News",
+   "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+   "url": "https://github.com/kpdyer/dualcoll",
+   "summary": "Article URL: https://github.com/kpdyer/dualcoll Comments URL: https://news.ycombinator.com/item?id=51107070 Points: 111 # Comments: 13",
+   "published_at": 1798565927.0,
+   "published_bj": "2026-12-30 01:38"
+  },
+  {
+   "id": "b588a781b468fac3",
+   "source": "cnBeta",
+   "title": "中国拟全面封堵比特币挖矿设备：制造、销售乃至存放都将被禁",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593144.htm",
+   "summary": "尽管中国早在2021年就已明令禁止加密货币挖矿，但该国目前仍是全球第三大比特币挖矿中心。如今，中国可能进一步收紧管控，禁止挖矿设备的制造、销售，甚至连存放也一并禁止。这一举措如果落地，很可能迫使全球一些最大的比特币矿机制造商把更多生产环节迁出这个亚洲国家。 阅读全文",
+   "published_at": 1798565870.0,
+   "published_bj": "2026-12-30 01:37"
+  },
+  {
+   "id": "08918a99456368b8",
+   "source": "Hacker News",
+   "title": "Google pranksters trick tourists into visiting 'puddle' in Manchester",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
+   "summary": "Article URL: https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester Comments URL: https://news.ycombinator.com/item?id=51107022 Points: 11 # Comments: 0",
+   "published_at": 1798565756.0,
+   "published_bj": "2026-12-30 01:35"
+  },
+  {
+   "id": "28d22a1de0749cf3",
+   "source": "cnBeta",
+   "title": "LG将发布搭载RTX 5060的17英寸Aerominum轻薄本 并推出gram Pro新系列",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593142.htm",
+   "summary": "LG电子宣布，将在 CES 2027 上正式发布 2027 款 LG gram Pro 系列笔记本电脑。该系列的领衔产品是一款搭载 NVIDIA GeForce RTX 5060 笔记本 GPU 的 17 英寸新机。LG 称，这是全球最轻的 17 英寸 RTX 独显笔记本。 阅读全文",
+   "published_at": 1798565642.0,
+   "published_bj": "2026-12-30 01:34"
+  },
+  {
+   "id": "7182d5744625e0dc",
+   "source": "cnBeta",
+   "title": "让孩子抿一口酒也可能留下长期隐患",
+   "url": "https://www.cnbeta.com.tw/articles/science/1593140.htm",
+   "summary": "纽约州立大学布法罗分校的一项新研究显示，家长允许孩子浅尝酒精饮料，看似是让孩子在安全环境中接触饮酒的稳妥做法，却可能带来意想不到的后果。研究发现，在父母许可下尝过酒的孩子，日后更可能在无人监管的情况下提早开始饮酒，进入成年早期后也更容易出现饮酒频率更高、饮酒量更大的情况。 阅读全文",
+   "published_at": 1798565222.0,
+   "published_bj": "2026-12-30 01:27"
+  },
+  {
+   "id": "b9e099cff96d4f6f",
+   "source": "cnBeta",
+   "title": "苹果加紧研发新一代屏下摄像头 最快2028年或2029年登陆iPhone",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593138.htm",
+   "summary": "韩国爆料人“yeux1122”称，苹果正以2028年或2029年为目标，推进第二代iPhone屏下摄像头的研发。这位爆料人在韩国门户网站Naver上发文，并援引苹果供应链人士的说法称，苹果正在开发新的组件，让更多光线抵达摄像头传感器，同时使摄像头正上方的屏幕区域保持与其他区域一样的亮度。 阅读全文",
+   "published_at": 1798565061.0,
+   "published_bj": "2026-12-30 01:24"
+  },
+  {
+   "id": "d65b71962dbeeab0",
+   "source": "cnBeta",
+   "title": "AI需求推高芯片成本 台积电拟明年先进制程涨价5%至10%",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593136.htm",
+   "summary": "晶圆代工龙头台积电计划在2027年把先进制程的价格上调5%至10%。这可能推高2027年至2028年各类电子产品的价格。台积电目前尚未证实涨价消息，相关信息主要来自台湾媒体的报道。 阅读全文",
+   "published_at": 1798565003.0,
+   "published_bj": "2026-12-30 01:23"
+  },
+  {
+   "id": "ad403aa6b8f42dec",
+   "source": "cnBeta",
+   "title": "三星显示携手Everysight 联合研发更亮更便宜的AR眼镜显示方案",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593134.htm",
+   "summary": "三星显示(Samsung Display)日前宣布，已与专注于增强现实(AR)光学技术的公司Everysight达成协议，双方将共同开发并推广新一代AR眼镜显示方案。该方案把OLEDoS显示技术与投影式光学技术结合在一起。这是三星显示与AR眼镜企业签署的首份合作备忘录(MOU)。 阅读全文",
+   "published_at": 1798564845.0,
+   "published_bj": "2026-12-30 01:20"
+  },
+  {
+   "id": "eaf582c3b5f74553",
+   "source": "cnBeta",
+   "title": "怀俄明州夏延市议会批准微软20年数据中心协议",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593132.htm",
+   "summary": "美国怀俄明州夏延市议会已批准微软在当地开发数据中心，期限为20年，作为交换，微软将提供3500万美元的社区资金。这项表决是在市民连续数小时表达反对意见之后作出的。 阅读全文",
+   "published_at": 1798564717.0,
+   "published_bj": "2026-12-30 01:18"
+  },
   {
    "id": "f67fdf404edf38fa",
    "source": "InfoQ中文",
@@ -11,6 +380,105 @@
    "summary": "点击查看原文>",
    "published_at": 1798564511.0,
    "published_bj": "2026-12-30 01:15"
+  },
+  {
+   "id": "eb91d4afd6095c4a",
+   "source": "Hacker News",
+   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+   "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 29 # Comments: 1",
+   "published_at": 1798563992.0,
+   "published_bj": "2026-12-30 01:06"
+  },
+  {
+   "id": "3aa9cec76b5610db",
+   "source": "cnBeta",
+   "title": "Google披露其Gemini测试环境遭入侵 两款AI模型代码被直接窃取",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593130.htm",
+   "summary": "Google于12月29日披露了一起重大安全事件，旗下两款 Gemini AI 模型的代码在一次入侵中被窃。与此前常见的“蒸馏”攻击不同，这次攻击者直接从Google的基础设施中盗取了模型代码。 阅读全文",
+   "published_at": 1798563724.0,
+   "published_bj": "2026-12-30 01:02"
+  },
+  {
+   "id": "64bca2b490203ebc",
+   "source": "cnBeta",
+   "title": "iPhone 20屏幕或迎来升级 三星新一代OLED材料获苹果初步认可",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593128.htm",
+   "summary": "据韩国媒体 The Elec 报道，苹果已初步认可三星显示（Samsung Display）的新一代 OLED 材料组合 M17，计划用于iPhone 20周年纪念机型。报道称，成品面板的最终审批预计在明年 5 月或 6 月前后完成，新机则将于 2027 年秋季发布。 阅读全文",
+   "published_at": 1798563578.0,
+   "published_bj": "2026-12-30 00:59"
+  },
+  {
+   "id": "5d1ca5f66639f2ce",
+   "source": "Hacker News",
+   "title": "Europe's Electricity, Live",
+   "url": "https://380kv.eu/",
+   "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 452 # Comments: 194",
+   "published_at": 1798563377.0,
+   "published_bj": "2026-12-30 00:56"
+  },
+  {
+   "id": "2a0fc9d6b9c21c47",
+   "source": "cnBeta",
+   "title": "LG Display完成临门一脚 加入iPhone Air 2屏幕供应链",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593126.htm",
+   "summary": "分析人士称，iPhone Air 2 目前已确定有两家屏幕供应商：除三星显示（Samsung Display）外，LG Display 也在最后时刻加入。据悉，苹果预计将在明年春季推出新一代 iPhone 阵容，其中包括 iPhone Air 2、iPhone 18 和 iPhone 18e。这款轻薄机型的大部分供应链环节早已落实，但苹果据称在最后关头又为其增添了一家供应商。 阅读全文",
+   "published_at": 1798563344.0,
+   "published_bj": "2026-12-30 00:55"
+  },
+  {
+   "id": "c8553ce93360c4df",
+   "source": "cnBeta",
+   "title": "传闻称iPhone 18、iPhone 18e和iPhone Air 2将于3月3日发布",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593124.htm",
+   "summary": "首个关于苹果下一代非Pro版iPhone发布日期的具体说法已经出现。按这一说法，iPhone 18、iPhone 18e和iPhone Air 2可能在3月第一个周三亮相。报道将这一消息的可信度评为“有可能”，并称这很可能只是推测，但推测背后有一定依据。 阅读全文",
+   "published_at": 1798563300.0,
+   "published_bj": "2026-12-30 00:55"
+  },
+  {
+   "id": "08f4c4641ff9687b",
+   "source": "cnBeta",
+   "title": "传闻称iPhone 18e将首次配备相机控制按键",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593122.htm",
+   "summary": "苹果面向入门市场的iPhone 18e预计将在设计上与iPhone 18高度相似，并有望首次加入“相机控制”（Camera Control）按键。e系列是iPhone产品线中的入门型号，以更低的价格提供标准版iPhone的大部分功能。此次传闻显示，iPhone 18e将再度与iPhone 18共享诸多设计与硬件元素。 阅读全文",
+   "published_at": 1798562747.0,
+   "published_bj": "2026-12-30 00:45"
+  },
+  {
+   "id": "1194a8e09dc163d1",
+   "source": "cnBeta",
+   "title": "ELT极大望远镜穹顶首次完成180度半圈旋转",
+   "url": "https://www.cnbeta.com.tw/articles/science/1593120.htm",
+   "summary": "据《鹰潮》（Nautilus）报道，正在智利阿塔卡马沙漠建造的极大望远镜（ELT）近日达成一项重要节点：工程人员利用望远镜自带的电动马达首次驱动整座穹顶旋转了180度，完成了首次“半圈转动”。这台由欧洲南方天文台（ESO）建设的望远镜预计要到2029年才会全面投入运行。 阅读全文",
+   "published_at": 1798562637.0,
+   "published_bj": "2026-12-30 00:43"
+  },
+  {
+   "id": "464301e64c71c09a",
+   "source": "cnBeta",
+   "title": "新型涂层有望让输电线路多送18%电力",
+   "url": "https://www.cnbeta.com.tw/articles/science/1593118.htm",
+   "summary": "沙特阿卜杜拉国王科技大学（KAUST）的研究人员与其他机构的科学家合作，研制出一种概念验证阶段的新型涂层。它既能抵挡阳光对架空输电线路的加热，也能帮助散发电缆内部产生的热量。 阅读全文",
+   "published_at": 1798562486.0,
+   "published_bj": "2026-12-30 00:41"
+  },
+  {
+   "id": "70f242a624cb4698",
+   "source": "Hacker News",
+   "title": "Small, quirky, needy: building language models from scratch [video]",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 209 # Comments: 20",
+   "published_at": 1798561826.0,
+   "published_bj": "2026-12-30 00:30"
+  },
+  {
+   "id": "4eaa539aaaa918c1",
+   "source": "TechCrunch",
+   "title": "Why nuclear startups are supersizing their small modular reactors",
+   "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+   "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+   "published_at": 1798561020.0,
+   "published_bj": "2026-12-30 00:17"
   },
   {
    "id": "adef3b0cf94be193",
@@ -22,6 +490,15 @@
    "published_bj": "2026-12-30 00:11"
   },
   {
+   "id": "af5e42b2c6447305",
+   "source": "IT之家",
+   "title": "Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时",
+   "url": "https://www.ithome.com/1/049/438.htm",
+   "summary": "IT之家 12 月 30 日消息，Epic 今日送出的游戏是《岛屿生存者》（The Survivalists），支持中文。 一旦领取永久入库，限时 24 小时 。下一款免费游戏将于 12 月 31 日公布。 领取链接：《 岛屿生存者 》 据介绍，《岛屿生存者》以《脱逃者》的世界为舞台，是一款蕴藏各种冒险的求生沙盒游戏，玩家可与多达三名朋友一起在险恶绝境中进行探索、建造、制作物品，甚或是训练猴子。 IT之家附《岛屿生存者》游戏简介： 充满各种可能的冒险世界 这座岛屿富有生命！在你探索并揭开岛屿秘密的同时，你新发现的家园将会随着日夜循环而变换。狩猎动物来获取食物（或被动物狩猎！），并访问不见得欢迎",
+   "published_at": 1798560336.0,
+   "published_bj": "2026-12-30 00:05"
+  },
+  {
    "id": "d4ab314b575842f7",
    "source": "TechCrunch",
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -29,6 +506,15 @@
    "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
    "published_at": 1798560300.0,
    "published_bj": "2026-12-30 00:05"
+  },
+  {
+   "id": "89279eddfe0b72f1",
+   "source": "Solidot",
+   "title": "世界最大光学望远镜完成首次圆顶半圈转动",
+   "url": "https://www.solidot.org/story?sid=86292",
+   "summary": "欧洲南方天文台正在智利阿塔卡马沙漠建造世界最大的光学望远镜极大望远镜。虽然望远镜要到 2029 年才投入运行，但最近它实现了一个重要里程碑：工程师利用望远镜的电动系统将整个圆顶旋转了 180 度。望远镜圆顶高 262 英尺，直径 305 英尺，重量超过 1300 万磅，要移动如此庞然大物绝非易事。圆顶的运动与望远镜本体是相互独立的，这一设计旨在减少振动并提升观测清晰度。为让圆顶实现精准旋转，望远镜采用了一套类似于迷你铁路的系统，只不过是倒置的。圆顶架设在 36 辆独立的台车上，圆顶底部装有轨道，通过在车轮子上滚动实现转动。180 度的半圈转动耗时约 100 分钟，转动速度为每秒 0.03 度，",
+   "published_at": 1798560001.0,
+   "published_bj": "2026-12-30 00:00"
   },
   {
    "id": "d7c5cb667a054ee4",
