@@ -1,8 +1,251 @@
 {
  "date": "2026-12-29",
- "generated_at": 1798474658.0178778,
- "count": 3,
+ "generated_at": 1798504402.2769854,
+ "count": 39,
  "items": [
+  {
+   "id": "c6689e99a17b52ca",
+   "source": "IT之家",
+   "title": "戴耳机也能把 iPhone 存储空间塞满？苹果 AirPods Pro 3 被曝固件更新 Bug",
+   "url": "https://www.ithome.com/1/048/830.htm",
+   "summary": "IT之家 12 月 29 日消息，据科技媒体 Macrumors 昨天报道，苹果 AirPods Pro 3 耳机的固件存在一个 Bug，可能导致 iPhone 大量存储空间被占用。 据报道，当 AirPods Pro 3 连接到 iPhone 时，手机会检查耳机是否有可用固件更新。这时苹果的固件检查机制会告知手机有新固件可用，于是 iPhone 开始下载。但解压后系统才发现其中的固件（IT之家注：9B47）已在耳机中安装，因此 AirPods 会拒绝安装。 等到 iPhone 下次检查更新时 ， 整个过程又会重演 。 新的固件副本就这样一遍遍被解压、拒绝安装，每份副本的大小为 18MB。这些",
+   "published_at": 1798502961.0,
+   "published_bj": "2026-12-29 08:09"
+  },
+  {
+   "id": "79beac7be5756bd0",
+   "source": "IT之家",
+   "title": "马斯克放话：3~4 年后，星舰一天的运力将超过其他火箭全年总量",
+   "url": "https://www.ithome.com/1/048/829.htm",
+   "summary": "IT之家 12 月 29 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 29 日）在 X 平台发布推文，称在未来 3~4 年将会出现新节点， 星舰（StarShip）一天送入轨道的有效载荷，将超过全球其他火箭一年的总和。 IT之家附上相关截图如下： 网友 @Jeb2Jeb22 于昨日（12 月 28 日）在 X 平台发布推文，分享了一段视频，回顾了过去 70 年的太空竞赛，指出在 2026 年，SpaceX 发射的载荷占全球入轨载荷质量的 85.2%。 马斯克随后转发该推文，并表示 3~4 年后，星舰一天内送入轨道的有效载荷，将超过地球其他所有发射一年送入轨道的有效载荷",
+   "published_at": 1798502804.0,
+   "published_bj": "2026-12-29 08:06"
+  },
+  {
+   "id": "561d05319c592518",
+   "source": "IT之家",
+   "title": "华硕预告新一代灵耀双屏笔记本：“新一代 DUO”即将到来",
+   "url": "https://www.ithome.com/1/048/828.htm",
+   "summary": "IT之家 12 月 29 日消息，今天（29 日）凌晨，华硕发布了新一代灵耀双屏（Zenbook DUO）笔记本电脑的预告片。不过，这段视频只让新机短暂露了个面，具体配置、售价和发售日期均未公布。 镜头跟随设计师走进工作室，记录其绘制草图、检查零部件、摆弄原型机的过程，片尾打出一行字：“新一代 DUO 即将到来（A New DUO is coming）。” 据悉，拉斯维加斯当地时间 1 月 5 日下午 3 时，华硕将揭晓新一代灵耀双屏的全部细节。 作为参考，2026 款灵耀双屏配备 两块 14 英寸 3K OLED 屏幕 ，最高支持 144Hz 刷新率，搭载 99Wh 电池和可拆卸键盘，最高可",
+   "published_at": 1798502341.0,
+   "published_bj": "2026-12-29 07:59"
+  },
+  {
+   "id": "68264a92c86a1a93",
+   "source": "IT之家",
+   "title": "《幻兽帕鲁》开发商 Pocketpair 高管认为 Steam 不应封禁 AI 游戏，交给评价机制自然淘汰即可",
+   "url": "https://www.ithome.com/1/048/827.htm",
+   "summary": "IT之家 12 月 29 日消息，《幻兽帕鲁》开发商 Pocketpair 传播与发行负责人约翰・巴克利近日接受 GamesRadar 采访，他认为V社不应该禁止 AI 游戏上架 Steam，只需要让平台的评价机制自然淘汰那些垃圾作品就好。 Pocketpair 曾在此前承诺，不会在公司游戏项目中使用生成式 AI。约翰・巴克利则认为，Steam 平台不应该封禁使用 AI 的游戏，他还预测V社很快就会给 Steam 加上新标签，让玩家能从搜索结果中筛掉 AI 垃圾内容。 IT之家了解到，近期大量粗制滥造的游戏涌入 Steam 商店，引发玩家不满。这些游戏中有的使用 AI 山寨已有作品，有的使用 ",
+   "published_at": 1798502011.0,
+   "published_bj": "2026-12-29 07:53"
+  },
+  {
+   "id": "0ae58db8f5cad712",
+   "source": "IT之家",
+   "title": "独显市场难做，英特尔 Xe4 Druid 恐缺席消费级游戏显卡",
+   "url": "https://www.ithome.com/1/048/826.htm",
+   "summary": "IT之家 12 月 29 日消息，消息源 @jaykihn0 昨日（12 月 28 日）在 X 平台发布推文， 爆料称英特尔基于 Xe4 架构的 Druid 系列可能不会推出面向消费市场的游戏显卡。 在社交平台上被问及 Druid 消费级 GPU 时，该爆料者回应称，据他所知，不会有 Druid 消费级或游戏显卡。IT之家附上相关截图如下： 被问及原因时，他表示当前游戏独立显卡市场表现不佳。他认为，英特尔有可能把 Druid 优先用于其他应用，而不是推出独立的 Arc 显卡。 按英特尔今年早些时候公布的年度 GPU 开发节奏，2026 年对应 Xe3P，2027 年对应 Xe“Next”，也就",
+   "published_at": 1798501451.0,
+   "published_bj": "2026-12-29 07:44"
+  },
+  {
+   "id": "7148a5c8d14bab15",
+   "source": "IT之家",
+   "title": "投资者认为，OpenAI 必须大幅提高营收才能支撑超万亿美元潜在估值",
+   "url": "https://www.ithome.com/1/048/825.htm",
+   "summary": "IT之家 12 月 29 日消息，当地时间 28 日，据英国《金融时报》报道，在 OpenAI 投资者看来，公司若想明年以 超过 1 万亿美元 （IT之家注：现汇率约合 6.69 万亿元人民币） 的估值 成功上市，就必须削减成本，同时证明自己有能力靠庞大的用户群赚钱。 今年，OpenAI 不仅在业务表现上落后于劲敌 Anthropic，上市也让对手抢了先。增长乏力本就令投资者忧心，Anthropic 率先上市又让人对 OpenAI 能否顺利完成 IPO 多了一层顾虑。 2027 年初将是 OpenAI 的关键时期，公司必须证明自己能够 超越对手、大幅压缩开支并提高回报 。 据知情人士透露，今年",
+   "published_at": 1798501196.0,
+   "published_bj": "2026-12-29 07:39"
+  },
+  {
+   "id": "7ba6a02749868d5e",
+   "source": "IT之家",
+   "title": "民间移植 PC 版《羊蹄山之魂》游戏登场，支持 DLSS、光追与帧生成",
+   "url": "https://www.ithome.com/1/048/824.htm",
+   "summary": "IT之家 12 月 29 日消息，科技媒体 Wccftech 昨日（12 月 28 日）报道， Sucker Punch 开发的开放世界动作冒险游戏《羊蹄山之魂》（Ghost of Yōtei）游戏迎来了非官方 PC 移植版。 Mod 作者 alielmorsy 基于 PS5 模拟器 KytyPS5 开发了这一版本，并已通过 GitHub 开放下载。IT之家附上相关演示视频如下： 据彭博社记者 Jason Schreier 在 2026 年 3 月的报道，《羊蹄山之魂》的 PC 移植原本已在内部筹备，后因索尼调整多平台策略而被取消。 对于本次开发的非官方 PC 移植版，开发者 alielmor",
+   "published_at": 1798500919.0,
+   "published_bj": "2026-12-29 07:35"
+  },
+  {
+   "id": "58e4bfd3ccb0aa75",
+   "source": "IT之家",
+   "title": "摩托罗拉预热 Razr Flex 27 折叠屏手机：用巨型苹果调侃 iPhone Duo",
+   "url": "https://www.ithome.com/1/048/823.htm",
+   "summary": "IT之家 12 月 29 日消息，摩托罗拉日本 X 账号昨日发布了一组预热海报，为即将推出的 Razr Flex 27 折叠屏手机造势。 摩托罗拉在第一张海报中展示了一颗巨型红苹果，并配文“是不是太大了？”，然后又以相同的构图亮出 Razr Flex 27 新机，突出其小巧的机身设计。 虽然摩托罗拉并没有在海报中说什么，但外媒 Android Authority 认为，此处的“苹果”显然是在调侃苹果的折叠屏手机 iPhone Duo。 但摩托罗拉特意在海报下方的小字注明，图一使用的苹果品种为“世界一”（IT之家注：以个头硕大著称），三围尺寸为 120×126×125.0 mm。且 Razr F",
+   "published_at": 1798500640.0,
+   "published_bj": "2026-12-29 07:30"
+  },
+  {
+   "id": "5951f4c9ec376028",
+   "source": "IT之家",
+   "title": "IT早报 1229：特朗普称拒签署芯片管制法案；王传福要求比亚迪高管只能夸同行；DeepSeek 刘胜与称 AI 明年底强到难以想象；零跑成首个年销百万辆新势力...",
+   "url": "https://www.ithome.com/1/048/822.htm",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 29 日星期二，今天的重要科技资讯有： 1. 特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系 特朗普在 X 平台发文明确表示不会签署该法案，理由是法案“没有必要”且会严重损害中美关系。他还强调几乎所有的芯片都是在中国台湾制造的。&gt;&gt; 查看详情 2. 王传福要求比亚迪所有高管“只能夸同行”：过头的话不能说，尽可能不要评价同行或者竞品 比亚迪集团-品牌及公关处总经理李云飞在接受采访时透露，集团董事长兼总裁王传福要求所有高管，无论是发布会还是采访，对外讲话一定要客观、要准确，过头的话不能说，尽可能不要评价同行或者",
+   "published_at": 1798500415.0,
+   "published_bj": "2026-12-29 07:26"
+  },
+  {
+   "id": "c2da26641bc18a6c",
+   "source": "IT之家",
+   "title": "法国经济和财政部遭黑客攻击，地籍数据被盗",
+   "url": "https://www.ithome.com/1/048/821.htm",
+   "summary": "IT之家 12 月 29 日消息，据法新社及《世界报》报道，当地时间 12 月 28 日，法国经济和财政部披露，税务部门的地籍查询系统于 12 月 23 日晚至 24 日凌晨遭入侵，数据被盗，不过未透露有多少纳税人受到影响。 该部门在声明中说：“公共财政总局的 IT 部门发现地籍图查询系统遭到入侵…… 确认入侵后，公共财政总局立即采取限制措施，阻止数据继续外泄，并于 12 月 24 日下午早些时候暂停地籍门户网站的对外访问。” 该部门就此次数据泄露事件发布的常见问题解答显示，初步调查发现，被盗数据涉及 地籍网站 cadastre.gouv.fr 的用户账户，以及地籍档案中的地块、房屋和业主信息",
+   "published_at": 1798500413.0,
+   "published_bj": "2026-12-29 07:26"
+  },
+  {
+   "id": "0de9cb54f8d683a8",
+   "source": "IT之家",
+   "title": "三星 One UI 9.5 酝酿新功能：给每张照片“上户口”，拍摄到编辑全程可查",
+   "url": "https://www.ithome.com/1/048/820.htm",
+   "summary": "IT之家 12 月 29 日消息，科技媒体 SamMobile 昨日（12 月 28 日）发布博文，报道称在 One UI 9.5 系统中， 三星计划针对手机相机拍摄的照片，添加内容凭证（Content Credentials）。 该内容凭证同样覆盖用户从未编辑过照片，该媒体已在 Galaxy S26 Ultra（运行 One UI 9.5 测试版）上成功启用该功能。 在 Galaxy 系列手机上，三星为了方便用户查看照片是否用过 AI，会为经 Galaxy AI 编辑的图像添加内容凭证。 One UI 9.5 的测试版则把覆盖范围扩大到所有相机照片。用户按下快门的那一刻，系统就会自动记录拍摄",
+   "published_at": 1798499745.0,
+   "published_bj": "2026-12-29 07:15"
+  },
+  {
+   "id": "2487afec03cefd3d",
+   "source": "IT之家",
+   "title": "OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览：无需电脑，手机上边聊边做 App 并试玩",
+   "url": "https://www.ithome.com/1/048/818.htm",
+   "summary": "IT之家 12 月 29 日消息，OpenAI 开发者团队今日在 X 平台宣布，旗下 AI 编程工具 Codex Cloud 新增 iPhone 和 iPad 应用程序实时预览功能， 用户可直接在 iPhone 上通过自然语言开发自己的 iOS 应用 ， 无需配置 Xcode ，现已向 ChatGPT Plus、Pro 和 Business 订阅用户开放。 据IT之家了解，OpenAI 于今年 5 月将 Codex 引入 iPhone 版 ChatGPT，当时用户可以用手机操控 Mac 上的 Codex 任务。而在 Codex Cloud 中，运行任务所需的环境由 OpenAI 提供。iOS ",
+   "published_at": 1798499268.0,
+   "published_bj": "2026-12-29 07:07"
+  },
+  {
+   "id": "e9bd0ca807ebae3e",
+   "source": "IT之家",
+   "title": "民间移植 PC 版《密特罗德究极 4 穿越未知》游戏登场：支持 AMD FSR4 超分",
+   "url": "https://www.ithome.com/1/048/817.htm",
+   "summary": "IT之家 12 月 29 日消息，科技媒体 Wccftech 昨日（12 月 28 日）发布博文，报道称 开发者 NoWarning1337 推出非官方移植 PC 版《密特罗德究极 4 穿越未知》项目 Prime4PC。 IT之家注：《Metroid Prime 4: Beyond》游戏于 2025 年 12 月 4 日发行，仅登陆 Nintendo Switch 和 Switch 2 平台。该游戏中文译名为《密特罗德究极 4 穿越未知》，也称《银河战士究极 4 穿越未知》/《密特罗德 Prime 4：超越》等。 Prime4PC 项目借助开发者 drakolordx7 的 nxrecomp ",
+   "published_at": 1798498964.0,
+   "published_bj": "2026-12-29 07:02"
+  },
+  {
+   "id": "0844f0e91ec77852",
+   "source": "IT之家",
+   "title": "vivo Pad FE 平板曝光：紫光展锐 T7300 芯片、4GB 内存、15W 有线充电",
+   "url": "https://www.ithome.com/1/048/816.htm",
+   "summary": "IT之家 12 月 29 日消息，科技媒体 xpertpick 昨日（12 月 28 日）发布博文，爆料称 vivo Pad FE 平板现身谷歌 Google Play Console 控制台，外观、芯片等信息随之流出。 列表显示该平板型号为 VP2601，搭载紫光展锐 UMS9360 芯片。该芯片采用八核设计，包含 2 颗主频 2.2GHz 的 Cortex-A78 大核和 6 颗主频 2.0GHz 的 Cortex-A55 小核，GPU 为频率 950MHz 的 Mali-G57。结合这些参数，该芯片被指向采用 6nm 工艺的紫光展锐 T7300 处理器。 列表还显示，这款平板配备 4GB",
+   "published_at": 1798498177.0,
+   "published_bj": "2026-12-29 06:49"
+  },
+  {
+   "id": "5ba886f3e74f463d",
+   "source": "IT之家",
+   "title": "ChatGPT 或将进一步整合 Spotify，有望在对话中支持完整歌曲播放",
+   "url": "https://www.ithome.com/1/048/815.htm",
+   "summary": "IT之家 12 月 29 日消息，ChatGPT 的 Spotify 插件已允许用户直接浏览音乐合集、创建播放列表、控制音乐播放，如今两家公司似乎准备将插件升级， 让用户能直接在 AI 助手聊天框内收听完整歌曲 。 独立应用研究员 @nima_owji 近日发布的一张截图显示，ChatGPT 正在开发内置 Spotify 音乐播放器，可直接在聊天对话框内使用。该播放器配备播放控制按钮、进度条、收藏图标等。 IT之家注意到，用户还可将自己的 Spotify 账号与 ChatGPT 关联，有望简化用户通过 ChatGPT 发现新音乐的流程，让用户不用在两个 App 之间切换。作为对比，目前如果希望",
+   "published_at": 1798498118.0,
+   "published_bj": "2026-12-29 06:48"
+  },
+  {
+   "id": "735fede61953c564",
+   "source": "IT之家",
+   "title": "三星三防手机 Galaxy XCover 8 渲染图曝光：改用高通芯片、8 年安卓更新",
+   "url": "https://www.ithome.com/1/048/814.htm",
+   "summary": "IT之家 12 月 29 日消息，科技媒体 SammyGuru 昨日（12 月 28 日）发布博文，分享了一组渲染图，并曝光了三星三防手机 Galaxy XCover 8 更多规格信息。 这款机型定位低于本月早些时候曝光的 Galaxy XCover 8 Pro Scan，面向想要坚固手机、又不愿为专用扫描器额外付费的企业团队。 外观方面，Galaxy XCover 8 沿用 Galaxy XCover7 设计方案，新机的黑色斜纹背壳已被取消，换成灰色面板，上面有五条竖向长纹，纹路不再铺满整个背板。 机身顶部采用类似 S2 Ultra 的摄像头模组，品牌标志也由底部移到了顶部。后置单摄周围和侧",
+   "published_at": 1798497676.0,
+   "published_bj": "2026-12-29 06:41"
+  },
+  {
+   "id": "5ac7a7052ce46f59",
+   "source": "TechCrunch",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "published_at": 1798497028.0,
+   "published_bj": "2026-12-29 06:30"
+  },
+  {
+   "id": "d664eee8d04eb725",
+   "source": "TechCrunch",
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "published_at": 1798493220.0,
+   "published_bj": "2026-12-29 05:27"
+  },
+  {
+   "id": "5363b812f989546a",
+   "source": "TechCrunch",
+   "title": "Megaspeed now faces criminal charges in Singapore",
+   "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+   "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+   "published_at": 1798493077.0,
+   "published_bj": "2026-12-29 05:24"
+  },
+  {
+   "id": "04688de6357fa469",
+   "source": "TechCrunch",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "published_at": 1798489981.0,
+   "published_bj": "2026-12-29 04:33"
+  },
+  {
+   "id": "f00fb0af2e12ce85",
+   "source": "cnBeta",
+   "title": "OpenAI为Codex Cloud上线iPhone应用实时预览 手机上实现原型开发",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593002.htm",
+   "summary": "OpenAI 近日为 Codex Cloud 新增 iPhone 和 iPad 应用的实时预览功能。用户现在可以直接在 iPhone 上的 ChatGPT 中描述想要的应用，实时试用，并要求修改，全程不需要接触 Mac。 阅读全文",
+   "published_at": 1798488130.0,
+   "published_bj": "2026-12-29 04:02"
+  },
+  {
+   "id": "defffb73eb996c9e",
+   "source": "cnBeta",
+   "title": "英特尔将在2029年前继续稳居ASML High-NA EUV光刻机最大买家",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593000.htm",
+   "summary": "据半导体研究机构ProcessWindow基于营收确认时间做出的预测，到2029年为止，英特尔仍将是ASML High-NA EUV光刻系统的最大客户。按照这份排期，英特尔共将获得八台High-NA EUV设备。其中，两台EXE:5000已于2024年第四季度交付，一台EXE:5200B已于2025年第四季度交付，这三台设备均部署于英特尔位于俄勒冈州的D1X Mod 3工厂。 阅读全文",
+   "published_at": 1798488068.0,
+   "published_bj": "2026-12-29 04:01"
+  },
+  {
+   "id": "4c6f4beef5e4cddc",
+   "source": "cnBeta",
+   "title": "Windows 3.1源代码意外现身IBM OS/2光盘 已被上传至互联网档案馆",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592998.htm",
+   "summary": "复古计算爱好者在今年圣诞节收到了一份意外的“礼物”。一张据信包含 Windows 3.1 源代码的光盘镜像已被上传至互联网档案馆（Internet Archive）。有关人士已经开始探索，能否借助这些代码提升这套操作系统在现代硬件上的兼容性。 阅读全文",
+   "published_at": 1798488040.0,
+   "published_bj": "2026-12-29 04:00"
+  },
+  {
+   "id": "a2fc265ce2978883",
+   "source": "cnBeta",
+   "title": "华硕新一代 Zenbook DUO 双屏笔记本预告短片放出",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592996.htm",
+   "summary": "华硕近日发布了新一代 Zenbook DUO 双屏笔记本的预告短片。短片只让观众瞥见这台笔记本的一角，没有给出规格、价格和上市时间。预告片讲述设计师们在工作室里绘制草图、检视零部件、摆弄原型机的场景，结尾打出一句话：“新的 DUO 即将到来。” 阅读全文",
+   "published_at": 1798488004.0,
+   "published_bj": "2026-12-29 04:00"
+  },
+  {
+   "id": "6702044ad05376e3",
+   "source": "cnBeta",
+   "title": "比尔·盖茨向新非营利机构“盖茨全球慈善公司”捐赠100亿美元",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592994.htm",
+   "summary": "微软联合创始人比尔・盖茨已悄悄向一家全球倡导机构捐赠约100亿美元，这让他介入国际事务的能力达到前所未有的水平。文件显示，盖茨去年向这家名为盖茨全球慈善公司（Gates Global Philanthropy Inc．）的非营利机构完成捐赠。 阅读全文",
+   "published_at": 1798487784.0,
+   "published_bj": "2026-12-29 03:56"
+  },
+  {
+   "id": "a4dd9157e2ffce48",
+   "source": "TechCrunch",
+   "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+   "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+   "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+   "published_at": 1798486870.0,
+   "published_bj": "2026-12-29 03:41"
+  },
+  {
+   "id": "da02d9836ba96665",
+   "source": "TechCrunch",
+   "title": "How Hinge is courting an AI-wary Gen Z",
+   "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+   "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+   "published_at": 1798484894.0,
+   "published_bj": "2026-12-29 03:08"
+  },
   {
    "id": "4c5aeeda27cc1aa4",
    "source": "InfoQ中文",
@@ -20,6 +263,87 @@
    "summary": "点击查看原文>",
    "published_at": 1798478764.0,
    "published_bj": "2026-12-29 01:26"
+  },
+  {
+   "id": "5613231483cca422",
+   "source": "cnBeta",
+   "title": "开源项目gpucc让RTX 3090仅用567毫秒编译146万行Linux内核代码",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592992.htm",
+   "summary": "如今显卡越来越多地被用于游戏和人工智能之外的工作负载，但软件编译基本上仍由 CPU 完成。一个名为 gpucc 的开源项目试图改变这一局面。该项目在发布于2020年、已上市六年的英伟达 GeForce RTX 3090 上，展示了很高的 C 语言编译速度，开发者报告的测试结果显示，其编译速度最高可达传统 CPU 编译器的 61 倍。 阅读全文",
+   "published_at": 1798477647.0,
+   "published_bj": "2026-12-29 01:07"
+  },
+  {
+   "id": "157f98970b6e0bb9",
+   "source": "cnBeta",
+   "title": "岳父因老笔记本卡顿求助女婿 任务管理器显示其已连续运行六年零四个月",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592990.htm",
+   "summary": "一名网友在假期探亲时，被岳父请去检查一台变慢的惠普旧笔记本电脑。打开Windows任务管理器后，他发现了一个意想不到的数字:系统运行时间为2312天7小时24分21秒，也就是自上次完整重启以来已超过六年四个月。 阅读全文",
+   "published_at": 1798477564.0,
+   "published_bj": "2026-12-29 01:06"
+  },
+  {
+   "id": "a6c2052800191b91",
+   "source": "cnBeta",
+   "title": "Netflix悄然修正芬奇新片中明显的AI穿帮镜头",
+   "url": "https://www.cnbeta.com.tw/articles/movie/1592988.htm",
+   "summary": "奈飞（Netflix）近日悄悄剪辑了大卫·芬奇执导的新片《克利夫·布斯的更多奇遇》中一处疑似由AI生成、画面明显出错的场景。对于不愿在观影时看到粗糙AI“垃圾内容”的观众来说，这算是一个好消息。 阅读全文",
+   "published_at": 1798477205.0,
+   "published_bj": "2026-12-29 01:00"
+  },
+  {
+   "id": "18f7440d6d6d109b",
+   "source": "cnBeta",
+   "title": "免费工具WinPOPBit让Windows 11在23年前的老处理器上运行",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592986.htm",
+   "summary": "微软官方要求Windows 11至少搭载2018年前后或更新的处理器。不过，一小群改装爱好者近日找到办法，让最新版Windows 11在Windows XP时代的老芯片上运行。支持的处理器包括酷睿2双核（Core 2 Duo）、64位版奔腾4（Pentium 4），甚至还有2003年发布的初代Athlon 64。 阅读全文",
+   "published_at": 1798477166.0,
+   "published_bj": "2026-12-29 00:59"
+  },
+  {
+   "id": "435e3e1f6df6910e",
+   "source": "cnBeta",
+   "title": "黑客盯上豪华游艇：窥探富豪隐私、实施敲诈甚至干扰海上航行",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592984.htm",
+   "summary": "游艇上的摄像头、灯光控制和通信系统，正在成为黑客窥探船主、敲诈勒索乃至干扰海上船只的入口。为游艇船主服务的律师和保险业人士表示，此类攻击正在增多。 近期案例显示，入侵可能始于借用的密码或一个不安全的视频网站。由于宾客和船员不断更替，游艇的安全防护十分困难，许多船主也没有购买保险来应对系统被攻破后的损失。 阅读全文",
+   "published_at": 1798477072.0,
+   "published_bj": "2026-12-29 00:57"
+  },
+  {
+   "id": "52763db018a98a83",
+   "source": "cnBeta",
+   "title": "Modder解锁英伟达RTX 40系显卡被屏蔽的CUDA核心 RTX 4090可多出512个",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592982.htm",
+   "summary": "一个最初致力于解除英伟达消费级“Ada Lovelace”架构GeForce RTX 40系列显卡AI算力限制的社区项目，如今已发展成能够解锁被禁用CUDA核心的工具。近期有报道称，由于nv-uefi-unlocker现在可以启用RTX 40系列GPU上原本被关闭的流式多处理器（SM），消费者等于获得了一次“免费”的CUDA核心升级。 阅读全文",
+   "published_at": 1798476958.0,
+   "published_bj": "2026-12-29 00:55"
+  },
+  {
+   "id": "858c3fe86bc8df49",
+   "source": "cnBeta",
+   "title": "SK Hynix探索将3D DRAM直接堆叠于计算芯片之上 HBM后继技术浮出水面",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592980.htm",
+   "summary": "SK hynix 已开发出高带宽内存（HBM）技术的后继方案。这项被称为 sHBM 的新技术是把垂直堆叠的3D DRAM直接放置在GPU等传统计算芯片之上，并通过数以千计的引脚互连，以尽可能提升带宽。 阅读全文",
+   "published_at": 1798476887.0,
+   "published_bj": "2026-12-29 00:54"
+  },
+  {
+   "id": "0cae05133343f095",
+   "source": "cnBeta",
+   "title": "微软CEO纳德拉对AI投资热潮发出警告",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592978.htm",
+   "summary": "微软（MSFT）CEO 萨提亚・纳德拉表示，AI 行业拥有万亿美元级的雄心，但接下来才是真正的难题。在一篇文章中，纳德拉回顾了文艺复兴时期：米开朗基罗创作《大卫》，列奥纳多・达・芬奇绘制《蒙娜丽莎》。如今，我们将那个时代视为创造的黄金时代，但身处其中的人却有着不同的感受。 阅读全文",
+   "published_at": 1798476690.0,
+   "published_bj": "2026-12-29 00:51"
+  },
+  {
+   "id": "a5663458f1bf156d",
+   "source": "IT之家",
+   "title": "Epic 喜加一：原价 198 元《异形：隔离》游戏免费领取",
+   "url": "https://www.ithome.com/1/048/811.htm",
+   "summary": "IT之家 12 月 29 日消息，Epic 今日送出的游戏是《异形：隔离（Alien: Isolation）》，原价 198 元，游戏不支持中文，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 30 日公布。 领取链接： 《Alien: Isolation》 IT之家附《Alien: Isolation》游戏简介： 在《Alien: Isolation》这款以持续恐惧和致命危险气氛为背景的生存恐怖游戏中，发掘恐惧的真正意义。 你将如何生存下来？ Ellen Ripley 离开地球的时候向她的女儿承诺，她将在女儿 11 岁生日时归来一同庆祝。但她一直没有回来。 十五年后，Ama",
+   "published_at": 1798473910.0,
+   "published_bj": "2026-12-29 00:05"
   },
   {
    "id": "8a44d87a53e60104",

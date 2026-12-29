@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-28",
+ "window": {
+  "start_ts": 1798387200.0,
+  "end_ts": 1798473600.0
+ },
+ "generated_at": 1798504404.1696565,
+ "generator": "action",
+ "news_count": 328,
+ "keywords": [
+  "ai",
+  "发布",
+  "手机",
+  "元",
+  "推出",
+  "月",
+  "智能",
+  "息称",
+  "pro",
+  "芯片"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 12 月 28 日消息，科大讯飞现已在京东上架“科大讯飞 AI 陪伴台灯 LL‑20Pro”，该产品主打“AI 智能坐姿引导”及“AI",
+   "keyword": "ai",
+   "news_ids": [
+    "a6c4edf18799a6d0"
+   ],
+   "refs": [
+    {
+     "id": "a6c4edf18799a6d0",
+     "title": "科大讯飞 AI 陪伴台灯 LL‑20Pro 上架：支持智能坐姿引导、AI 学伴智能问答，1499 元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/344.htm",
+     "published_at": 1798427364.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 28 日消息，工信部官网今日发布消息称，近日，我部组织全国汽车标准化技术委员会编制印发《汽车行业“十五五”技术标准体系建设方",
+   "keyword": "发布",
+   "news_ids": [
+    "d056f9ca49436802"
+   ],
+   "refs": [
+    {
+     "id": "d056f9ca49436802",
+     "title": "我国《汽车行业“十五五”技术标准体系建设方案》发布，计划制修订标准项目超 1000 项",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/769.htm",
+     "published_at": 1798463098.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "603b459149383e18"
+   ],
+   "refs": [
+    {
+     "id": "603b459149383e18",
+     "title": "Magic the Gathering and D&D staff have unionized",
+     "source": "Hacker News",
+     "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+     "published_at": 1798472605.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "b25c8a84cdf72e40"
+   ],
+   "refs": [
+    {
+     "id": "b25c8a84cdf72e40",
+     "title": "QBasically",
+     "source": "Hacker News",
+     "url": "https://www.qbasically.com/",
+     "published_at": 1798472459.0
+    }
+   ]
+  },
+  {
+   "text": "气候变化、栖息地丧失以及农业日益集约化，蜜蜂越来越难以找到其生存繁衍所需的多样化开花植物",
+   "keyword": "",
+   "news_ids": [
+    "36359ba655da898c"
+   ],
+   "refs": [
+    {
+     "id": "36359ba655da898c",
+     "title": "科学家识别蜜蜂食物中缺少的营养",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86279",
+     "published_at": 1798471579.0
+    }
+   ]
+  },
+  {
+   "text": "科学家近日揭示了大蒜的抗衰老潜力",
+   "keyword": "",
+   "news_ids": [
+    "4fe636d4f1928f0d"
+   ],
+   "refs": [
+    {
+     "id": "4fe636d4f1928f0d",
+     "title": "大蒜中的活性成分有望增强老年肌肉力量 且不会增加肌肉量",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1592976.htm",
+     "published_at": 1798470991.0
+    }
+   ]
+  },
+  {
+   "text": "网名为fxceless的开发者为《GTA6》非官方PC版开发了VISF和BBC Mods，这两个项目的代码仓库都已从GitHub上消失",
+   "keyword": "",
+   "news_ids": [
+    "1e0d23bff7243014"
+   ],
+   "refs": [
+    {
+     "id": "1e0d23bff7243014",
+     "title": "GTA6》MOD作者收到Take-Two法律函后停止相关开发",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/game/1592974.htm",
+     "published_at": 1798470611.0
+    }
+   ]
+  },
+  {
+   "text": "LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性",
+   "keyword": "",
+   "news_ids": [
+    "bf588ddce37d4916"
+   ],
+   "refs": [
+    {
+     "id": "bf588ddce37d4916",
+     "title": "LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/hDiyoRtfFASif3GtKfZT?utm_source=rss&utm_medium=article",
+     "published_at": 1798470000.0
+    }
+   ]
+  },
+  {
+   "text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousan",
+   "keyword": "",
+   "news_ids": [
+    "04521a093c99351a"
+   ],
+   "refs": [
+    {
+     "id": "04521a093c99351a",
+     "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefiel",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+     "published_at": 1798470000.0
+    }
+   ]
+  },
+  {
+   "text": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh ",
+   "keyword": "",
+   "news_ids": [
+    "77b4dd7d9eed3dea"
+   ],
+   "refs": [
+    {
+     "id": "77b4dd7d9eed3dea",
+     "title": "Energy storage had a big 2026. Its future looks even brighter.",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+     "published_at": 1798466640.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "10bb5d14b0d813b7"
+   ],
+   "refs": [
+    {
+     "id": "10bb5d14b0d813b7",
+     "title": "OpenSSH 10.7 Released",
+     "source": "Hacker News",
+     "url": "https://www.openssh.org/releasenotes.html",
+     "published_at": 1798465303.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://github",
+   "keyword": "",
+   "news_ids": [
+    "8af7112d2b9f85fd"
+   ],
+   "refs": [
+    {
+     "id": "8af7112d2b9f85fd",
+     "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+     "source": "Hacker News",
+     "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+     "published_at": 1798465138.0
+    }
+   ]
+  },
+  {
+   "text": "索尼为了在PlayStation玩家中提升人气最近又出了一招，告诉刚收到PS5当圣诞礼物的玩家，包装盒可以扔了",
+   "keyword": "",
+   "news_ids": [
+    "81acd70114900b77"
+   ],
+   "refs": [
+    {
+     "id": "81acd70114900b77",
+     "title": "PlayStation英国称PS5包装箱可以扔 玩家指出30天退货需留原包装",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/game/1592956.htm",
+     "published_at": 1798464697.0
+    }
+   ]
+  },
+  {
+   "text": "渣打银行持续受到数字银行服务中断问题的困扰，该行在新加坡、中国香港和马来西亚的网上银行服务周一出现中断",
+   "keyword": "",
+   "news_ids": [
+    "88820f2deca2316f"
+   ],
+   "refs": [
+    {
+     "id": "88820f2deca2316f",
+     "title": "渣打银行在亚洲多地的网上银行服务出现中断",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1592948.htm",
+     "published_at": 1798464159.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://events",
+   "keyword": "",
+   "news_ids": [
+    "a1c0139286fb3fec"
+   ],
+   "refs": [
+    {
+     "id": "a1c0139286fb3fec",
+     "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+     "source": "Hacker News",
+     "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+     "published_at": 1798463220.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-28 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 328 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、手机、芯片 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 28 日消息，科大讯飞现已在京东上架“科大讯飞 AI 陪伴台灯 LL‑20Pro”，该产品主打“AI 智能坐姿引导”及“AI 学伴智能问答”功能，另有 244 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "a6c4edf18799a6d0"
+    ],
+    "refs": [
+     {
+      "id": "a6c4edf18799a6d0",
+      "title": "科大讯飞 AI 陪伴台灯 LL‑20Pro 上架：支持智能坐姿引导、AI 学伴智能问答，1499 元",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/344.htm",
+      "published_at": 1798427364.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "标准",
+    "text": "与此同时「标准」。IT之家 12 月 28 日消息，工信部官网今日发布消息称，近日，我部组织全国汽车标准化技术委员会编制印发《汽车行业“十五五”技术标准体系建设方案》（以下简称《建设方案》），另有 12 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "d056f9ca49436802"
+    ],
+    "refs": [
+     {
+      "id": "d056f9ca49436802",
+      "title": "我国《汽车行业“十五五”技术标准体系建设方案》发布，计划制修订标准项目超 1000 项",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/769.htm",
+      "published_at": 1798463098.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "科学家识别蜜蜂食物中缺少的营养",
+    "text": "另一个值得注意的方向是「科学家识别蜜蜂食物中缺少的营养」。气候变化、栖息地丧失以及农业日益集约化，蜜蜂越来越难以找到其生存繁衍所需的多样化开花植物…。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "36359ba655da898c"
+    ],
+    "refs": [
+     {
+      "id": "36359ba655da898c",
+      "title": "科学家识别蜜蜂食物中缺少的营养",
+      "source": "Solidot",
+      "url": "https://www.solidot.org/story?sid=86279",
+      "published_at": 1798471579.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "大蒜中的活性成分有望增强老年肌肉",
+    "text": "相比之下「大蒜中的活性成分有望增强老年肌肉」。科学家近日揭示了大蒜的抗衰老潜力…。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "4fe636d4f1928f0d"
+    ],
+    "refs": [
+     {
+      "id": "4fe636d4f1928f0d",
+      "title": "大蒜中的活性成分有望增强老年肌肉力量 且不会增加肌肉量",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/science/1592976.htm",
+      "published_at": 1798470991.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "IPO",
+      "desc": "首次公开募股，公司第一次把股票卖给公众并上市"
+     },
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     },
+     {
+      "term": "激光雷达",
+      "desc": "用激光测量距离的传感器，是自动驾驶感知周围环境的重要部件"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 手机 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 649
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-28 00:00",
+  "end": "2026-12-29 00:00"
+ }
+}
