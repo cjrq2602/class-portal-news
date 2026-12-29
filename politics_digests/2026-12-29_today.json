@@ -1,0 +1,330 @@
+{
+ "type": "today",
+ "date": "2026-12-29",
+ "window": {
+  "start_ts": 1798473600.0,
+  "end_ts": 1798506000.0
+ },
+ "generated_at": 1798530926.317326,
+ "generator": "action",
+ "news_count": 43,
+ "keywords": [
+  "古巴",
+  "军事",
+  "大部",
+  "日起",
+  "美国",
+  "全国",
+  "安全",
+  "明年",
+  "暗藏",
+  "朗普"
+ ],
+ "points": [
+  {
+   "text": "【军事】中新网12月29日电 据中央气象台网站消息，昨日，全国大部降水稀少，新疆、西藏、黑龙江、吉林、内蒙古等地出现小到中雪，西藏西部局地大雪",
+   "keyword": "军事",
+   "news_ids": [
+    "c60eae9b27c828da"
+   ],
+   "refs": [
+    {
+     "id": "c60eae9b27c828da",
+     "title": "未来两天全国大部天气晴好 31日起寒潮影响中东部大部地区",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756357.shtml",
+     "published_at": 1798504188.0
+    }
+   ]
+  },
+  {
+   "text": "【古巴】中新社华盛顿12月28日电 (记者 沙晗汀)美国总统特朗普当地时间28日表示，美国军方当天已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目，行",
+   "keyword": "古巴",
+   "news_ids": [
+    "f171088fc183ea8e"
+   ],
+   "refs": [
+    {
+     "id": "f171088fc183ea8e",
+     "title": "美国对古巴发动军事行动 特朗普称“完全成功”",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756339.shtml",
+     "published_at": 1798497126.0
+    }
+   ]
+  },
+  {
+   "text": "【安全】冬季气温走低，各类保暖装备迎来销售旺季",
+   "keyword": "安全",
+   "news_ids": [
+    "dcbf59f57092aecf"
+   ],
+   "refs": [
+    {
+     "id": "dcbf59f57092aecf",
+     "title": "宣传能保暖、安全、可机洗 网红加热马甲暗藏哪些隐患？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756347.shtml",
+     "published_at": 1798500400.0
+    }
+   ]
+  },
+  {
+   "text": "【一颗】一颗“小豆子”，凭啥硬控年轻人",
+   "keyword": "一颗",
+   "news_ids": [
+    "aef405f6bc1b5f8d"
+   ],
+   "refs": [
+    {
+     "id": "aef405f6bc1b5f8d",
+     "title": "一颗“小豆子”，凭啥硬控年轻人",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756352.shtml",
+     "published_at": 1798501517.0
+    }
+   ]
+  },
+  {
+   "text": "【业链】◆超40亿元巨额罚单撕开“幽灵外卖”的隐秘角落",
+   "keyword": "业链",
+   "news_ids": [
+    "b71b2b1580249bb6"
+   ],
+   "refs": [
+    {
+     "id": "b71b2b1580249bb6",
+     "title": "谁在为“幽灵外卖”开门？——超40亿元罚单背后的产业链调查",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756351.shtml",
+     "published_at": 1798501216.0
+    }
+   ]
+  },
+  {
+   "text": "【个温】进入冬季，多种取暖设备纷纷登场",
+   "keyword": "个温",
+   "news_ids": [
+    "9c2779070d4a306a"
+   ],
+   "refs": [
+    {
+     "id": "9c2779070d4a306a",
+     "title": "头晕、乏力、嗓子干？自查你家取暖有没有超过这个温度",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/jk/2026/12-29/10756346.shtml",
+     "published_at": 1798500031.0
+    }
+   ]
+  },
+  {
+   "text": "过山车”行情放缓 机构看多2027年金价走势",
+   "keyword": "",
+   "news_ids": [
+    "8ffd4e7cb4f72db5"
+   ],
+   "refs": [
+    {
+     "id": "8ffd4e7cb4f72db5",
+     "title": "过山车”行情放缓 机构看多2027年金价走势",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756358.shtml",
+     "published_at": 1798503189.0
+    }
+   ]
+  },
+  {
+   "text": "不用专程赶往客运站，打开手机小程序下单，在地铁口、商圈或小区门口就能坐上跨城大巴；平峰票价多在20元上下，遇上平台优惠，十几元也能买一张票",
+   "keyword": "",
+   "news_ids": [
+    "039c4244729ddaf8"
+   ],
+   "refs": [
+    {
+     "id": "039c4244729ddaf8",
+     "title": "从“人找车”到“车找人”：城际客运靠什么重聚客流",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756356.shtml",
+     "published_at": 1798502524.0
+    }
+   ]
+  },
+  {
+   "text": "别点！这种类型的“年度报告”，可能有风险",
+   "keyword": "",
+   "news_ids": [
+    "6b928c35d6aa39cb"
+   ],
+   "refs": [
+    {
+     "id": "6b928c35d6aa39cb",
+     "title": "别点！这种类型的“年度报告”，可能有风险",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/life/2026/12-29/10756354.shtml",
+     "published_at": 1798501921.0
+    }
+   ]
+  },
+  {
+   "text": "寒冬时节，如何让百姓餐桌依然新鲜丰富？从蔬菜跨越南北、长途运输，到鲍鱼跟着水温南北接力养殖，再到新技术让鲜肉突破保鲜期限，农业技术持续创新，让越",
+   "keyword": "",
+   "news_ids": [
+    "bd26980a1f3e6f32"
+   ],
+   "refs": [
+    {
+     "id": "bd26980a1f3e6f32",
+     "title": "零下20℃也能吃上鲜 解锁冬日餐桌“新鲜密码”",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756348.shtml",
+     "published_at": 1798500526.0
+    }
+   ]
+  },
+  {
+   "text": "一针一线，安放情绪",
+   "keyword": "",
+   "news_ids": [
+    "eb3849534fa5dddd"
+   ],
+   "refs": [
+    {
+     "id": "eb3849534fa5dddd",
+     "title": "成交额暴增超2500%！这门老手艺，火爆出圈",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756345.shtml",
+     "published_at": 1798499895.0
+    }
+   ]
+  },
+  {
+   "text": "真相来了丨网售矫姿带真能矫正脊柱侧弯吗",
+   "keyword": "",
+   "news_ids": [
+    "1244c5781f9dac08"
+   ],
+   "refs": [
+    {
+     "id": "1244c5781f9dac08",
+     "title": "网售矫姿带，真能矫正脊柱侧弯吗？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/jk/2026/12-29/10756344.shtml",
+     "published_at": 1798499673.0
+    }
+   ]
+  },
+  {
+   "text": "关中的县城园区里，配套生产线正在调试；在秦巴山区，村集体资产在交易平台上挂牌成交；黄土高原的乡镇卫生院里，老人不出镇就能看上县级医院专家门诊……",
+   "keyword": "",
+   "news_ids": [
+    "424952050ce4f55d"
+   ],
+   "refs": [
+    {
+     "id": "424952050ce4f55d",
+     "title": "陕西：城乡融合重塑区域发展格局",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756332.shtml",
+     "published_at": 1798473982.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-29 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 43 条新闻，来自 3 家媒体。把标题放在一起看，讨论主要集中在 安全 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "关税",
+    "text": "先看「关税」。每逢年末，我国会依据经济社会发展的新形势、新变化，另有 15 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "f1f641d6be336206"
+    ],
+    "refs": [
+     {
+      "id": "f1f641d6be336206",
+      "title": "明年1月1日起部分商品关税将调整 会给我们带来哪些实惠和便利？",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml",
+      "published_at": 1798500836.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "升级",
+    "text": "与此同时「升级」。中新社布鲁塞尔12月28日电 (记者 德永健)在美国对古巴发动军事打击后，欧盟28日呼吁迅速缓和局势，另有 7 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "3b64b477ba085e48"
+    ],
+    "refs": [
+     {
+      "id": "3b64b477ba085e48",
+      "title": "欧盟呼吁迅速缓和古巴局势避免军事行动进一步升级",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756340.shtml",
+      "published_at": 1798497156.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "安全",
+    "text": "另一个值得注意的方向是「安全」。冬季气温走低，各类保暖装备迎来销售旺季…，另有 2 条消息指向同一话题。这类问题很少是单点失误，更常见的是权限设计和应急流程一起出了漏洞。",
+    "news_ids": [
+     "dcbf59f57092aecf"
+    ],
+    "refs": [
+     {
+      "id": "dcbf59f57092aecf",
+      "title": "宣传能保暖、安全、可机洗 网红加热马甲暗藏哪些隐患？",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756347.shtml",
+      "published_at": 1798500400.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "一颗“小豆子”",
+    "text": "相比之下「一颗“小豆子”」。一颗“小豆子”，另有 1 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "aef405f6bc1b5f8d"
+    ],
+    "refs": [
+     {
+      "id": "aef405f6bc1b5f8d",
+      "title": "一颗“小豆子”，凭啥硬控年轻人",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756352.shtml",
+      "published_at": 1798501517.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "整体看，这个时段的新闻还处在「消息多、结论少」的阶段，与其急着下判断，不如盯住接下来一两周有没有可验证的后续动作。"
+   }
+  ],
+  "word_count": 482
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-29 00:00",
+  "end": "2026-12-29 09:00"
+ }
+}

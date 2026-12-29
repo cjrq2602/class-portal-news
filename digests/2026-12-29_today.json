@@ -1,0 +1,382 @@
+{
+ "type": "today",
+ "date": "2026-12-29",
+ "window": {
+  "start_ts": 1798473600.0,
+  "end_ts": 1798506000.0
+ },
+ "generated_at": 1798530926.1676102,
+ "generator": "action",
+ "news_count": 52,
+ "keywords": [
+  "ai",
+  "the",
+  "in",
+  "游戏",
+  "iphone",
+  "openai",
+  "of",
+  "to",
+  "手机",
+  "芯片"
+ ],
+ "points": [
+  {
+   "text": "【ai】Article URL: https://lwn",
+   "keyword": "ai",
+   "news_ids": [
+    "bd31871772770028"
+   ],
+   "refs": [
+    {
+     "id": "bd31871772770028",
+     "title": "Progress in the slow removal of high memory",
+     "source": "Hacker News",
+     "url": "https://lwn.net/Articles/1111617/",
+     "published_at": 1798499372.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 12 月 29 日消息，《幻兽帕鲁》开发商 Pocketpair 传播与发行负责人约翰・巴克利近日接受 GamesRadar 采访，他",
+   "keyword": "ai",
+   "news_ids": [
+    "68264a92c86a1a93"
+   ],
+   "refs": [
+    {
+     "id": "68264a92c86a1a93",
+     "title": "幻兽帕鲁》开发商 Pocketpair 高管认为 Steam 不应封禁 AI 游戏，交给评价机制自然淘汰即可",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/827.htm",
+     "published_at": 1798502011.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】As OpenAI and Anthropic expand into new markets, a venture capitalist an",
+   "keyword": "ai",
+   "news_ids": [
+    "04688de6357fa469"
+   ],
+   "refs": [
+    {
+     "id": "04688de6357fa469",
+     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "published_at": 1798489981.0
+    }
+   ]
+  },
+  {
+   "text": "【iphone】IT之家 12 月 29 日消息，摩托罗拉日本 X 账号昨日发布了一组预热海报，为即将推出的 Razr Flex 27 折叠屏手机造势",
+   "keyword": "iphone",
+   "news_ids": [
+    "58e4bfd3ccb0aa75"
+   ],
+   "refs": [
+    {
+     "id": "58e4bfd3ccb0aa75",
+     "title": "摩托罗拉预热 Razr Flex 27 折叠屏手机：用巨型苹果调侃 iPhone Duo",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/823.htm",
+     "published_at": 1798500640.0
+    }
+   ]
+  },
+  {
+   "text": "【记本】IT之家 12 月 29 日消息，今天（29 日）凌晨，华硕发布了新一代灵耀双屏（Zenbook DUO）笔记本电脑的预告片",
+   "keyword": "记本",
+   "news_ids": [
+    "561d05319c592518"
+   ],
+   "refs": [
+    {
+     "id": "561d05319c592518",
+     "title": "华硕预告新一代灵耀双屏笔记本：“新一代 DUO”即将到来",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/828.htm",
+     "published_at": 1798502341.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT早报”时间，大家好，现在是 2026 年 12 月 29 日星期二，今天的重要科技资讯有： 1. 特朗普：我不会签署《出口管制现代化法案》，",
+   "keyword": "ai",
+   "news_ids": [
+    "5951f4c9ec376028"
+   ],
+   "refs": [
+    {
+     "id": "5951f4c9ec376028",
+     "title": "IT早报 1229：特朗普称拒签署芯片管制法案；王传福要求比亚迪高管只能夸同行；DeepSeek 刘胜与称 AI 明年底强到难以想象；零跑成首个年销百万辆新势力...",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/822.htm",
+     "published_at": 1798500415.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】AI hasn't brought a job apocalypse yet, but it's squeezing junior progra",
+   "keyword": "ai",
+   "news_ids": [
+    "5ac7a7052ce46f59"
+   ],
+   "refs": [
+    {
+     "id": "5ac7a7052ce46f59",
+     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+     "published_at": 1798497028.0
+    }
+   ]
+  },
+  {
+   "text": "【笔记】一名网友在假期探亲时，被岳父请去检查一台变慢的惠普旧笔记本电脑",
+   "keyword": "笔记",
+   "news_ids": [
+    "157f98970b6e0bb9"
+   ],
+   "refs": [
+    {
+     "id": "157f98970b6e0bb9",
+     "title": "岳父因老笔记本卡顿求助女婿 任务管理器显示其已连续运行六年零四个月",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1592990.htm",
+     "published_at": 1798477564.0
+    }
+   ]
+  },
+  {
+   "text": "【claude】少数派的近期动态给Apple的2026打分，请你一起参与",
+   "keyword": "claude",
+   "news_ids": [
+    "ec48ab13b4ab3764"
+   ],
+   "refs": [
+    {
+     "id": "ec48ab13b4ab3764",
+     "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+     "source": "少数派",
+     "url": "https://sspai.com/post/121835",
+     "published_at": 1798503972.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://inference",
+   "keyword": "",
+   "news_ids": [
+    "468e8eb8f14c0cda"
+   ],
+   "refs": [
+    {
+     "id": "468e8eb8f14c0cda",
+     "title": "Inference Cooperative",
+     "source": "Hacker News",
+     "url": "https://inference.coop/",
+     "published_at": 1798503526.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 29 日消息，今天（29 日）上午，华为董事、终端 BG CEO@华为何刚 在微博发文，预热华为 FreeClip 2 耳夹",
+   "keyword": "",
+   "news_ids": [
+    "133c0bc60b1d5559"
+   ],
+   "refs": [
+    {
+     "id": "133c0bc60b1d5559",
+     "title": "华为何刚预热 FreeClip 2 耳夹耳机匠心系列：充电盒变身“玲珑宝匣”，用上细木镶嵌手艺",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/831.htm",
+     "published_at": 1798503422.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 29 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 29 日）在 X 平台发布推文，称在未来 3~4",
+   "keyword": "",
+   "news_ids": [
+    "79beac7be5756bd0"
+   ],
+   "refs": [
+    {
+     "id": "79beac7be5756bd0",
+     "title": "马斯克放话：3~4 年后，星舰一天的运力将超过其他火箭全年总量",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/829.htm",
+     "published_at": 1798502804.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 12 月 29 日消息，据法新社及《世界报》报道，当地时间 12 月 28 日，法国经济和财政部披露，税务部门的地籍查询系统于 12 ",
+   "keyword": "",
+   "news_ids": [
+    "c2da26641bc18a6c"
+   ],
+   "refs": [
+    {
+     "id": "c2da26641bc18a6c",
+     "title": "法国经济和财政部遭黑客攻击，地籍数据被盗",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/048/821.htm",
+     "published_at": 1798500413.0
+    }
+   ]
+  },
+  {
+   "text": "据半导体研究机构ProcessWindow基于营收确认时间做出的预测，到2029年为止，英特尔仍将是ASML High-NA EUV光刻系统的最",
+   "keyword": "",
+   "news_ids": [
+    "defffb73eb996c9e"
+   ],
+   "refs": [
+    {
+     "id": "defffb73eb996c9e",
+     "title": "英特尔将在2029年前继续稳居ASML High-NA EUV光刻机最大买家",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1593000.htm",
+     "published_at": 1798488068.0
+    }
+   ]
+  },
+  {
+   "text": "微软联合创始人比尔・盖茨已悄悄向一家全球倡导机构捐赠约100亿美元，这让他介入国际事务的能力达到前所未有的水平",
+   "keyword": "",
+   "news_ids": [
+    "6702044ad05376e3"
+   ],
+   "refs": [
+    {
+     "id": "6702044ad05376e3",
+     "title": "比尔·盖茨向新非营利机构“盖茨全球慈善公司”捐赠100亿美元",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1592994.htm",
+     "published_at": 1798487784.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-29 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 52 条新闻，来自 6 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、手机 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 12 月 29 日消息，《幻兽帕鲁》开发商 Pocketpair 传播与发行负责人约翰・巴克利近日接受 GamesRadar 采访，另有 10 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "68264a92c86a1a93"
+    ],
+    "refs": [
+     {
+      "id": "68264a92c86a1a93",
+      "title": "幻兽帕鲁》开发商 Pocketpair 高管认为 Steam 不应封禁 AI 游戏，交给评价机制自然淘汰即可",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/827.htm",
+      "published_at": 1798502011.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "手机",
+    "text": "与此同时「手机」。IT之家 12 月 29 日消息，OpenAI 开发者团队今日在 X 平台宣布，旗下 AI 编程工具 Codex Cloud 新增 iPhone 和 iPad 应用程序实时预览功能…，另有 3 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "2487afec03cefd3d"
+    ],
+    "refs": [
+     {
+      "id": "2487afec03cefd3d",
+      "title": "OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览：无需电脑，手机上边聊边做 App 并试玩",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/818.htm",
+      "published_at": 1798499268.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "芯片",
+    "text": "另一个值得注意的方向是「芯片」。IT之家 12 月 29 日消息，科技媒体 SammyGuru 昨日（12 月 28 日）发布博文，分享了一组渲染图，另有 4 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "735fede61953c564"
+    ],
+    "refs": [
+     {
+      "id": "735fede61953c564",
+      "title": "三星三防手机 Galaxy XCover 8 渲染图曝光：改用高通芯片、8 年安卓更新",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/814.htm",
+      "published_at": 1798497676.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "华硕预告新一代灵耀双屏笔记本",
+    "text": "相比之下「华硕预告新一代灵耀双屏笔记本」。IT之家 12 月 29 日消息，今天（29 日）凌晨，华硕发布了新一代灵耀双屏（Zenbook DUO）笔记本电脑的预告片…，另有 1 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "561d05319c592518"
+    ],
+    "refs": [
+     {
+      "id": "561d05319c592518",
+      "title": "华硕预告新一代灵耀双屏笔记本：“新一代 DUO”即将到来",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/828.htm",
+      "published_at": 1798502341.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "HBM",
+      "desc": "高带宽内存，把多层内存堆叠起来给 AI 芯片喂数据，缓解带宽瓶颈"
+     },
+     {
+      "term": "光刻机",
+      "desc": "把电路图案刻到硅片上的核心设备，制程越先进要求越高"
+     },
+     {
+      "term": "开源",
+      "desc": "源代码公开，允许他人查看、修改并再分发"
+     },
+     {
+      "term": "隐私",
+      "desc": "个人信息的收集、使用与传播边界"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 715
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-29 00:00",
+  "end": "2026-12-29 09:00"
+ }
+}
