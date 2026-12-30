@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "generated_at": 1798582574.5522535,
- "count": 282,
+ "generated_at": 1798598865.973757,
+ "count": 284,
  "items": [
   {
    "id": "99093b4fca7e51c9",
@@ -38,6 +38,15 @@
    "summary": "IT之家 12 月 29 日消息，今年 9 月，在小米秋季旗舰新品发布会上，小米中折叠手机 —— Xiaomi 18 Fold 正式发布，首发自研旗舰芯玄戒 O3，定价 10999 元起（ 本月初，该机全版本涨价 1000 元，起售价升至 11999 元 ）。 ▲ IT之家实拍：小米 18 Fold 暖金白折叠屏手机图赏 小米创办人、董事长兼 CEO 雷军在发布会现场表示，Xiaomi 18 Fold 中折叠手机在两年前立项，研发了 20 个月， 是小米迄今为止最高端手机 。 IT之家注意到，今日有网友向博主 @数码闲聊站 询问，小米的下一代中折叠手机有没有可能采用骁龙处理器。博主回复称：“ ",
    "published_at": 1798559035.0,
    "published_bj": "2026-12-29 23:43"
+  },
+  {
+   "id": "74aaaff7db48a2d4",
+   "source": "Hacker News",
+   "title": "The next wave of software innovation will come from removing layers",
+   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+   "summary": "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 125 # Comments: 53",
+   "published_at": 1798558436.0,
+   "published_bj": "2026-12-29 23:33"
   },
   {
    "id": "5b3637a12ed10071",
@@ -83,6 +92,15 @@
    "summary": "Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/ Comments URL: https://news.ycombinator.com/item?id=51104907 Points: 34 # Comments: 4",
    "published_at": 1798557527.0,
    "published_bj": "2026-12-29 23:18"
+  },
+  {
+   "id": "824fb967d6c48a7f",
+   "source": "Hacker News",
+   "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+   "url": "https://john-leitch.github.io/win31.html",
+   "summary": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough around the edges, so don't use it in prod",
+   "published_at": 1798557386.0,
+   "published_bj": "2026-12-29 23:16"
   },
   {
    "id": "90b960201a8cae62",
