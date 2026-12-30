@@ -1,8 +1,179 @@
 {
  "date": "2026-12-31",
- "generated_at": 1798667675.1892784,
- "count": 47,
+ "generated_at": 1798673397.2746193,
+ "count": 67,
  "items": [
+  {
+   "id": "dacc9833655977e0",
+   "source": "IT之家",
+   "title": "理想汽车旗下马赫心科技获 2 亿元追加投资，将不再为全资附属公司",
+   "url": "https://www.ithome.com/1/050/072.htm",
+   "summary": "IT之家 12 月 31 日消息，理想汽车 12 月 31 日在港交所发布公告，杭州经韬已于 12 月 30 日通过其关联基金送达行使通知，以 2 亿元认购旗下马赫心科技的额外新增注册资本。此次额外认购的资本将占马赫心科技经扩大注册资本的 约 1.19% 。 该项权利来自 2026 年 10 月 16 日订立的马赫心科技资本认购协议。按协议，马赫心科技及马赫智芯智能科技向杭州经韬及其关联基金授出杭州经韬认购权，可于 2026 年 12 月 31 日或之前一次性认购额外新增注册资本，总认购代价不超过 5 亿元。本次为部分行使， 未行使的 3 亿元部分已告失效 。 据IT之家 10 月 16 日报",
+   "published_at": 1798673093.0,
+   "published_bj": "2026-12-31 07:24"
+  },
+  {
+   "id": "c9f32f4141b6799c",
+   "source": "IT之家",
+   "title": "IT早报 1231：2027 首批国补资金下达；曝微信 iOS 灰测云备份聊天记录功能；谷歌承认两款最强 Gemini 4 模型被盗；格力推出家用冰箱十年免费包修服务...",
+   "url": "https://www.ithome.com/1/050/071.htm",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 31 日星期四，今天的重要科技资讯有： 1. 400 亿元！2027 年第一批“国补”资金正式下达 近日，国家发展改革委会同有关部门，下达 2027 年第一批超长期特别国债支持设备更新项目清单，共安排约 490 亿元资金支持住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等方面约 2500 个项目；下达 2027 年第一批 400 亿元超长期特别国债支持消费品以旧换新资金，支持地方抓紧启动实施 2027 年以旧换新政策，更好满足元旦、春节假期群众消费需求。&gt;&gt; 查看详情 2. 曝微信 iOS 版灰度测试云端备份聊天记录功能",
+   "published_at": 1798673088.0,
+   "published_bj": "2026-12-31 07:24"
+  },
+  {
+   "id": "25de26ce8116bb65",
+   "source": "IT之家",
+   "title": "前微软高管：C# 扼杀 Win11 客户端开发，AI 时代应回归 Win32",
+   "url": "https://www.ithome.com/1/050/070.htm",
+   "summary": "IT之家 12 月 31 日消息，戴维 · 索贝斯基（David Sobeski）于 12 月 29 日在 X 平台发布推文， 认为 C#“扼杀”了 Windows 客户端开发，AI 时代应回归 Win32。 IT之家查询公开资料，索贝斯基是一位美国资深科技与产品高管，职业生涯超过三十年。他曾在微软（1994~2006）、雅虎、迪士尼、Salesforce、阿迪达斯和惠普担任要职，目前常驻西雅图，担任技术顾问。 在微软任职期间，索贝斯基曾担任微软总经理，参与开发 Windows、Internet Explorer、Visual Basic、Exchange、Mobile、MSN 和 Java ",
+   "published_at": 1798672934.0,
+   "published_bj": "2026-12-31 07:22"
+  },
+  {
+   "id": "befe3162babff1ed",
+   "source": "IT之家",
+   "title": "黑客盯上的不只谷歌最强 AI 模型？曝 Anthropic 也发现并挫败类似入侵企图",
+   "url": "https://www.ithome.com/1/050/069.htm",
+   "summary": "IT之家 12 月 31 日消息，当地时间 30 日，据路透社援引知情人士消息称，继谷歌 29 日披露 AI 模型代码失窃事件后，Anthropic 也 发现并挫败了多起类似的入侵企图 ，暂未发现有任何东西被盗。 经 Anthropic 排查，源代码、客户和员工数据、模型及模型权重均未发现受到影响。 当地时间 29 日，谷歌发文披露，12 月 24 日和 25 日，攻击者窃取了旗下两款新近发布的 AI 模型 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的软件代码。据专家介绍，这是硅谷大型企业首次公开披露 AI 技术被盗事件。 至于入侵谷歌和试图入侵 Anthropi",
+   "published_at": 1798671916.0,
+   "published_bj": "2026-12-31 07:05"
+  },
+  {
+   "id": "8b1dfe7c08705e75",
+   "source": "IT之家",
+   "title": "正版 Win11 激活失败，微软客服竟用破解脚本救场",
+   "url": "https://www.ithome.com/1/050/068.htm",
+   "summary": "IT之家 12 月 31 日消息，科技媒体 Windows Latest 今天（12 月 31 日）发布博文，报道称一名 Windows 11 专业版用户称， 微软客服人员在远程协助中，使用了来自 GitHub 的 Windows 激活脚本，用于激活其正版系统。 根据该用户反馈，他在更新 BIOS 后，无法重新激活正版 Windows 11 系统，于是联系微软寻求支持。技术人员通过聊天未能解决问题，用户随后按常规流程授予远程访问权限。技术人员打开 PowerShell，运行了一条包含网址的命令，系统随即激活。IT之家附上相关截图如下： 用户事后查看该网址，发现其指向 Massgrave 组织发",
+   "published_at": 1798671909.0,
+   "published_bj": "2026-12-31 07:05"
+  },
+  {
+   "id": "59e8655bba5a3616",
+   "source": "Hacker News",
+   "title": "How to Install Anubis on SteamOS",
+   "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+   "summary": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 16 # Comments: 5",
+   "published_at": 1798671652.0,
+   "published_bj": "2026-12-31 07:00"
+  },
+  {
+   "id": "78d254fd300b7a95",
+   "source": "IT之家",
+   "title": "上市 7 年，腾讯国行任天堂 Switch 今日起停止维修服务",
+   "url": "https://www.ithome.com/1/050/067.htm",
+   "summary": "IT之家 12 月 31 日消息，根据腾讯 NintendoSwitch 公众号此前公布信息，今日起，国行 Nintendo Switch 及相关配件将不再提供官方维修服务。 国行 Nintendo Switch 将于 2026 年 12 月 31 日 停止 Nintendo Switch 主机、Nintendo Switch 主机（OLED 版）及相关配件的维修服务。若您有维修需求，请务必于此日期前与客服中心联络，申请相关处理。 注 1：“相关配件”包含 Joy-Con、Nintendo Switch 基座、Nintendo Switch 电源适配器、Nintendo Switch 专业手柄",
+   "published_at": 1798671652.0,
+   "published_bj": "2026-12-31 07:00"
+  },
+  {
+   "id": "c2225b719a696021",
+   "source": "IT之家",
+   "title": "想用磁吸得靠手机壳：摩托罗拉首款宽折叠手机 Razr Flex 27 再曝",
+   "url": "https://www.ithome.com/1/050/066.htm",
+   "summary": "IT之家 12 月 31 日消息，消息源 &nbsp;Evan Blass 昨日（12 月 30 日）在 X 平台发布推文，分享了一组疑似官方的宣传图， 再次展示了摩托罗拉首款宽折叠手机 Razr Flex 27。 外观方面，根据曝光的宣传图，这款手机背面是布面质感，摄像头模组呈药丸形。最大的亮点是主屏支持手写笔，用户可以记笔记、画画。其中一张图展示了手机半折叠立在桌面的样子，可用于拍照、录像和自拍。 在尺寸方面，Razr Flex 27 配备 4.97 英寸外屏和 6.92 英寸可折叠内屏。作为对比，三星 Galaxy Z Fold8 的外屏为 5.5 英寸，内屏为 7.6 英寸。 配置方面",
+   "published_at": 1798671357.0,
+   "published_bj": "2026-12-31 06:55"
+  },
+  {
+   "id": "5f47153af353e1ed",
+   "source": "Hacker News",
+   "title": "A Forge for Fossil Repositories",
+   "url": "https://zeitforge.app/r/dmestas/quarry",
+   "summary": "Article URL: https://zeitforge.app/r/dmestas/quarry Comments URL: https://news.ycombinator.com/item?id=51125759 Points: 4 # Comments: 0",
+   "published_at": 1798671020.0,
+   "published_bj": "2026-12-31 06:50"
+  },
+  {
+   "id": "e0e1825c23b3d12d",
+   "source": "IT之家",
+   "title": "微软发布“重大变更”预警，Mac 版 Office 不升级 MAU 明年 2 月将无法更新",
+   "url": "https://www.ithome.com/1/050/065.htm",
+   "summary": "IT之家 12 月 31 日消息，Microsoft 365 管理中心发布编号为 MC1610553 的安全公告，微软宣布已面向 Current Channel 通道的 Mac 版 Office 用户， 推送 Microsoft AutoUpdate (MAU) version 4.87 更新，并将其标记为“重大变更”。 IT之家注：MAU 是负责更新 Office 应用的组件，用户直接从微软官方渠道下载 Office 时，它会自动安装在 macOS 设备上。 本次 MAU 升级主要是更换证书。微软表示，苹果将于 2027 年 2 月 1 日停用签发 MAU 安装程序证书的机构，届时旧版 MA",
+   "published_at": 1798670905.0,
+   "published_bj": "2026-12-31 06:48"
+  },
+  {
+   "id": "4a5087d2ea1808e7",
+   "source": "Hacker News",
+   "title": "NIST – Cryptographic Algorithm Transitions",
+   "url": "https://csrc.nist.gov/projects/crypto-transitions",
+   "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 89 # Comments: 14",
+   "published_at": 1798670852.0,
+   "published_bj": "2026-12-31 06:47"
+  },
+  {
+   "id": "1e3d32eac3b8d316",
+   "source": "Hacker News",
+   "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+   "url": "https://arxiv.org/abs/2612.40127",
+   "summary": "Article URL: https://arxiv.org/abs/2612.40127 Comments URL: https://news.ycombinator.com/item?id=51125566 Points: 26 # Comments: 3",
+   "published_at": 1798670087.0,
+   "published_bj": "2026-12-31 06:34"
+  },
+  {
+   "id": "c68553b0def6ac77",
+   "source": "cnBeta",
+   "title": "GPT-6.3 Astra被指输出变差：用户晒同提示词对比 OpenAI称能力未变",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593424.htm",
+   "summary": "12月31日，X用户Marcel发布了一段对比视频，展示GPT-6.3 Astra在12月18日和12月30日完成同一任务时的两组输出。他称， 两次使用了完全相同的提示词，均开启高推理档位，但他认为后一次的效果明显变差， 因而开始怀疑模型能力是否被调低。 阅读全文",
+   "published_at": 1798669742.0,
+   "published_bj": "2026-12-31 06:29"
+  },
+  {
+   "id": "2dd1fdc3f7b1a04d",
+   "source": "cnBeta",
+   "title": "声波驱动的智能眼镜有望助力面瘫治疗",
+   "url": "https://www.cnbeta.com.tw/articles/science/1593422.htm",
+   "summary": "微笑、眨眼、对着婴儿做个鬼脸，甚至皱一下眉头，这些多数人习以为常的动作，对面瘫患者来说可能十分困难，甚至无法完成。美国康奈尔大学的研究人员联合宾夕法尼亚大学和哈佛医学院的医生，研制出一款智能眼镜，希望有朝一日帮助患者恢复这些能力。 阅读全文",
+   "published_at": 1798669420.0,
+   "published_bj": "2026-12-31 06:23"
+  },
+  {
+   "id": "f9d7174e0fefe9e2",
+   "source": "cnBeta",
+   "title": "Grok“蒸馏”Claude引争议，马斯克炮轰《纽约时报》",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593420.htm",
+   "summary": "12月31日，《纽约时报》报道称，SpaceX工程师曾使用Anthropic的模型训练Grok。马斯克随后在X上抨击该报，称近期是他下令暂停SpaceX和特斯拉使用Anthropic的服务，起因是双方对经过AI工具处理的数据如何使用存在分歧。 阅读全文",
+   "published_at": 1798669285.0,
+   "published_bj": "2026-12-31 06:21"
+  },
+  {
+   "id": "a5da2ca5e8381232",
+   "source": "Hacker News",
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+   "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 93 # Comments: 23",
+   "published_at": 1798668602.0,
+   "published_bj": "2026-12-31 06:10"
+  },
+  {
+   "id": "e10e569ff7bcf8d8",
+   "source": "Hacker News",
+   "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+   "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+   "summary": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 48 # Comments: 8",
+   "published_at": 1798668589.0,
+   "published_bj": "2026-12-31 06:09"
+  },
+  {
+   "id": "7bcc9d9aa98f8e52",
+   "source": "Hacker News",
+   "title": "Cryptography's Main-Character-Syndrome Problem",
+   "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+   "summary": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 81 # Comments: 14",
+   "published_at": 1798667729.0,
+   "published_bj": "2026-12-31 05:55"
+  },
+  {
+   "id": "22df8f3e208f720a",
+   "source": "Hacker News",
+   "title": "AI is taking away my vacation",
+   "url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
+   "summary": "Article URL: https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation Comments URL: https://news.ycombinator.com/item?id=51125001 Points: 7 # Comments: 0",
+   "published_at": 1798667723.0,
+   "published_bj": "2026-12-31 05:55"
+  },
   {
    "id": "315fe6273462e180",
    "source": "cnBeta",
@@ -155,6 +326,15 @@
    "summary": "Article URL: https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/ Comments URL: https://news.ycombinator.com/item?id=51122861 Points: 31 # Comments: 7",
    "published_at": 1798658183.0,
    "published_bj": "2026-12-31 03:16"
+  },
+  {
+   "id": "5428946c7c5e546a",
+   "source": "Hacker News",
+   "title": "Ask HN: Which Linux distros are your favs?",
+   "url": "https://news.ycombinator.com/item?id=51122670",
+   "summary": "Personally, I've only used cachyos and linux mint, but both of them have been very useful to me. I'm planning to try Arch too, what ones would you guys recommend? Comments URL: https://news.ycombinator.com/item?id=51122670 Points: 58 # Comments: 111",
+   "published_at": 1798657394.0,
+   "published_bj": "2026-12-31 03:03"
   },
   {
    "id": "6a17caf1887acc9a",
