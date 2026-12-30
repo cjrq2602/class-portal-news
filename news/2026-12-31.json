@@ -1,8 +1,26 @@
 {
  "date": "2026-12-31",
- "generated_at": 1798653604.6234128,
- "count": 23,
+ "generated_at": 1798667675.1892784,
+ "count": 47,
  "items": [
+  {
+   "id": "315fe6273462e180",
+   "source": "cnBeta",
+   "title": "HBO《哈利波特》剧组揭秘斯内普造型：脏辫发梢蘸黑蜡",
+   "url": "https://www.cnbeta.com.tw/articles/movie/1593418.htm",
+   "summary": "HBO剧版《哈利·波特》里，帕帕·厄希度饰演的斯内普教授换了造型。原著里油腻的齐肩长发变成了发梢尖细、编入银色丝线的脏辫，皮肤上还多了原著里从未出现过的疤痕。发型和化妆师艾米莉·扬-米尔斯解释了团队是怎么设计出这套造型的。 阅读全文",
+   "published_at": 1798665997.0,
+   "published_bj": "2026-12-31 05:26"
+  },
+  {
+   "id": "4d9b9b80c18cba3b",
+   "source": "cnBeta",
+   "title": "漫威影业总裁费奇称AI进入电影制作不可避免 漫威尚未使用",
+   "url": "https://www.cnbeta.com.tw/articles/movie/1593416.htm",
+   "summary": "漫威影业总裁凯文·费奇认为，AI迟早会成为电影制作流程的一部分。不过他强调，漫威至今还没有在制作电影和其他作品时使用AI。 阅读全文",
+   "published_at": 1798665982.0,
+   "published_bj": "2026-12-31 05:26"
+  },
   {
    "id": "cde16ff8f5e8a1af",
    "source": "InfoQ中文",
@@ -11,6 +29,141 @@
    "summary": "点击查看原文>",
    "published_at": 1798662614.0,
    "published_bj": "2026-12-31 04:30"
+  },
+  {
+   "id": "42270f1f291db190",
+   "source": "Hacker News",
+   "title": "Nobody asked for this AI future",
+   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 90 # Comments: 54",
+   "published_at": 1798661645.0,
+   "published_bj": "2026-12-31 04:14"
+  },
+  {
+   "id": "29e67dfd2d73c765",
+   "source": "Hacker News",
+   "title": "RSS is the best social media network/platform/protocol, here's why",
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 164 # Comments: 54",
+   "published_at": 1798661543.0,
+   "published_bj": "2026-12-31 04:12"
+  },
+  {
+   "id": "b03480861798435f",
+   "source": "cnBeta",
+   "title": "一种线虫在胚胎期删除六成以上自身DNA 原因至今成谜",
+   "url": "https://www.cnbeta.com.tw/articles/science/1593414.htm",
+   "summary": "一种微小的线虫正在挑战遗传学的一项基本原则：它在生命最初阶段就会清除自身60%以上的DNA。科学家目前仍在探寻其背后的原因，但弄清这一过程的生物学机制，有望催生可大规模操控基因组的新工具。 阅读全文",
+   "published_at": 1798660475.0,
+   "published_bj": "2026-12-31 03:54"
+  },
+  {
+   "id": "649f5a59610d0fc1",
+   "source": "Hacker News",
+   "title": "Terminal Graphics Kit",
+   "url": "https://www.tgk.dev/",
+   "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 25 # Comments: 16",
+   "published_at": 1798660265.0,
+   "published_bj": "2026-12-31 03:51"
+  },
+  {
+   "id": "f0e2caba156222d8",
+   "source": "Hacker News",
+   "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+   "url": "https://massr.net/maths/two-synthetic-rh/",
+   "summary": "Article URL: https://massr.net/maths/two-synthetic-rh/ Comments URL: https://news.ycombinator.com/item?id=51123175 Points: 42 # Comments: 22",
+   "published_at": 1798659531.0,
+   "published_bj": "2026-12-31 03:38"
+  },
+  {
+   "id": "6ee19171287ce9f5",
+   "source": "cnBeta",
+   "title": "微软客服被指用盗版激活脚本激活Windows 11许可证",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593412.htm",
+   "summary": "一名 Windows 11 专业版用户在 BIOS 更新后，无法重新激活自己的正版系统，便联系了微软客服。据该用户称， 客服技术人员最终在远程会话中运行了来自 GitHub 的 Windows 激活脚本。 阅读全文",
+   "published_at": 1798659257.0,
+   "published_bj": "2026-12-31 03:34"
+  },
+  {
+   "id": "7e2030a270d5e20f",
+   "source": "cnBeta",
+   "title": "英特尔首款Nova Lake-H笔记本处理器现身Geekbench",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593410.htm",
+   "summary": "英特尔下一代酷睿Ultra 4000系列（代号Nova Lake）近期几乎每天都有跑分信息流出，但此前出现的大多属于面向LGA 1954平台的桌面版Nova Lake-S，例如酷睿Ultra 7 4850K，以及旗舰型号酷睿Ultra 9 4990X BFC。此次现身Geekbench的酷睿Ultra 9 4950H，被认为是高端Nova Lake移动处理器的首次跑分曝光，也是Nova Lake-H系列首次出现在该平台上。 阅读全文",
+   "published_at": 1798659203.0,
+   "published_bj": "2026-12-31 03:33"
+  },
+  {
+   "id": "419a0720ec94dadf",
+   "source": "cnBeta",
+   "title": "索尼PS6 APU现身AMD新版RDNA 5驱动 硬件测试或已进入实质阶段",
+   "url": "https://www.cnbeta.com.tw/articles/game/1593408.htm",
+   "summary": "尽管索尼近期释放出不急于推出PS6的信号，但下一代主机的硬件测试似乎仍在按预期节奏推进。据AnandTech论坛用户发现，AMD最新的驱动版本中出现了多款新APU的相关条目，其中部分被认为与PlayStation 6有关。 阅读全文",
+   "published_at": 1798659181.0,
+   "published_bj": "2026-12-31 03:33"
+  },
+  {
+   "id": "df567af35b3b0fc5",
+   "source": "cnBeta",
+   "title": "Anthropic称曾挫败与Google AI遭窃类似的入侵企图 未发现数据被盗",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593406.htm",
+   "summary": "一位知情人士周三透露，Anthropic 检测到并挫败了针对其系统的入侵企图，这些企图与Google周二披露的事件相似。该人士称，Anthropic 目前没有迹象显示有任何内容被窃取。 阅读全文",
+   "published_at": 1798659141.0,
+   "published_bj": "2026-12-31 03:32"
+  },
+  {
+   "id": "2ab63fbed1191088",
+   "source": "cnBeta",
+   "title": "Google正式报告：Gemini遭黑客入侵事件具有严重性",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593404.htm",
+   "summary": "Alphabet周二采取了更为正式的方式报告一起发生在圣诞假期期间的黑客入侵事件，通过向美国证券交易委员会（SEC）提交文件告知投资者。具体而言，这家Google母公司依据8-K表格第1.05项披露了此次入侵，该条款适用于公司认定对投资者具有重大性的网络安全事件。 阅读全文",
+   "published_at": 1798658954.0,
+   "published_bj": "2026-12-31 03:29"
+  },
+  {
+   "id": "5e559dff0d539e98",
+   "source": "cnBeta",
+   "title": "马斯克：主动停用Anthropic模型 目前双方争端已解决",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593402.htm",
+   "summary": "针对《纽约时报》的报道，马斯克在X平台做出回应，称由于“受污染数据”存在争议，他近期曾短暂叫停SpaceX和特斯拉对Anthropic模型的使用。 阅读全文",
+   "published_at": 1798658928.0,
+   "published_bj": "2026-12-31 03:28"
+  },
+  {
+   "id": "7db14fdc4f0cbb48",
+   "source": "Hacker News",
+   "title": "Past Imperfect: The art of telling the full story",
+   "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+   "summary": "Article URL: https://yalereview.org/article/yiyun-li-past-imperfect Comments URL: https://news.ycombinator.com/item?id=51122943 Points: 20 # Comments: 4",
+   "published_at": 1798658562.0,
+   "published_bj": "2026-12-31 03:22"
+  },
+  {
+   "id": "8580a8e6fbbd1c25",
+   "source": "Hacker News",
+   "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+   "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+   "summary": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing Comments URL: https://news.ycombinator.com/item?id=51122864 Points: 35 # Comments: 13",
+   "published_at": 1798658195.0,
+   "published_bj": "2026-12-31 03:16"
+  },
+  {
+   "id": "2d9605ed5d9a5da9",
+   "source": "Hacker News",
+   "title": "My Dinner with Rasputin (1924)",
+   "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+   "summary": "Article URL: https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/ Comments URL: https://news.ycombinator.com/item?id=51122861 Points: 31 # Comments: 7",
+   "published_at": 1798658183.0,
+   "published_bj": "2026-12-31 03:16"
+  },
+  {
+   "id": "6a17caf1887acc9a",
+   "source": "TechCrunch",
+   "title": "Is Kalshi stacked against the little guy?",
+   "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+   "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+   "published_at": 1798656586.0,
+   "published_bj": "2026-12-31 02:49"
   },
   {
    "id": "6ec4acf6b7b39799",
@@ -31,6 +184,15 @@
    "published_bj": "2026-12-31 02:15"
   },
   {
+   "id": "62e4edaf5a4b9e13",
+   "source": "Hacker News",
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 346 # Comments: 259",
+   "published_at": 1798654174.0,
+   "published_bj": "2026-12-31 02:09"
+  },
+  {
    "id": "20fbe66cb1447c3c",
    "source": "InfoQ中文",
    "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
@@ -40,6 +202,42 @@
    "published_bj": "2026-12-31 02:07"
   },
   {
+   "id": "e3f6f599685e3249",
+   "source": "cnBeta",
+   "title": "iOS 27.4 测试版代码显示触控功能可能被取消 苹果拍照控制按钮或将简化",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593400.htm",
+   "summary": "iOS 代码挖掘者 pdfu 近日发现的一批代码显示，苹果可能正在为“相机控制”（Camera Control）按键做重大调整：取消其触控感应功能，改为更简单的实体按键。这一变化或许将首先出现在即将发布的 iPhone 18e 上。该消息目前仍属传闻，可信度为“有可能”。 阅读全文",
+   "published_at": 1798653946.0,
+   "published_bj": "2026-12-31 02:05"
+  },
+  {
+   "id": "b3b6e01c09420ff0",
+   "source": "cnBeta",
+   "title": "黑客借《超级马力欧兄弟》漏洞在红白机的2KB内存中运行1.7KB神经网络",
+   "url": "https://www.cnbeta.com.tw/articles/game/1593398.htm",
+   "summary": "多名黑客近日利用《超级马力欧兄弟》中的一个速通漏洞，把一个神经网络装进任天堂红白机（NES）仅有的2KB内存，并借此运行任意代码，其中包括一个近似《毁灭战士》（Doom）的画面。生成式AI模型和神经网络通常是需要数GB内存的复杂程序，但其基本原理可以在几乎任何规模的硬件上实现，这次实验就是一个例子。 阅读全文",
+   "published_at": 1798653852.0,
+   "published_bj": "2026-12-31 02:04"
+  },
+  {
+   "id": "0ac935a7b63ebb4f",
+   "source": "cnBeta",
+   "title": "天文学家发现迄今最“原始”星系：几乎只由大爆炸遗留物质构成",
+   "url": "https://www.cnbeta.com.tw/articles/science/1593396.htm",
+   "summary": "一个国际天文学家团队利用位于智利的双子座南望远镜，发现了迄今观测到的化学成分最原始的星系。这个星系名为UMP-DLA-1，几乎完全由大爆炸产生的氢和氦组成，是一类全新星系的首个已知实例，为研究恒星如何在化学成分极为原始的环境中诞生提供了前所未有的机会。 阅读全文",
+   "published_at": 1798653784.0,
+   "published_bj": "2026-12-31 02:03"
+  },
+  {
+   "id": "3edfba849008c3d8",
+   "source": "cnBeta",
+   "title": "远古陨石推翻太阳系碳来源旧观点：小行星内部的水“改造”了碳",
+   "url": "https://www.cnbeta.com.tw/articles/science/1593394.htm",
+   "summary": "在地球生命出现之前，水可能就已在远古小行星内部改变碳的形态，并把化学线索留存在今天的陨石中。耶鲁大学牵头的一项研究认为，小行星可能为地球带来了部分水和碳。一块在摩洛哥沙漠发现的陨石，正在揭示这些物质在太阳系早期经历了什么。 阅读全文",
+   "published_at": 1798653676.0,
+   "published_bj": "2026-12-31 02:01"
+  },
+  {
    "id": "3a42a7777250fdcf",
    "source": "cnBeta",
    "title": "Mac版Office用户须在明年1月底前升级AutoUpdate 4.87 否则将无法收到后续更新",
@@ -47,6 +245,15 @@
    "summary": "微软 Office 各平台的应用会定期获得新功能，一些恼人的漏洞也会通过更新修复，因此借助 Microsoft 365 让这些应用保持最新十分重要。近日，微软针对 macOS 用户发出了一则重要提醒。 阅读全文",
    "published_at": 1798653541.0,
    "published_bj": "2026-12-31 01:59"
+  },
+  {
+   "id": "0bd2f83f264190c9",
+   "source": "Hacker News",
+   "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+   "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+   "summary": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 230 # Comments: 172",
+   "published_at": 1798653153.0,
+   "published_bj": "2026-12-31 01:52"
   },
   {
    "id": "85a91377d2c359d8",
@@ -92,6 +299,15 @@
    "summary": "Article URL: https://www.gq.com/story/artificial-movie-the-social-network Comments URL: https://news.ycombinator.com/item?id=51121539 Points: 14 # Comments: 0",
    "published_at": 1798652124.0,
    "published_bj": "2026-12-31 01:35"
+  },
+  {
+   "id": "4c4283366ea4c11f",
+   "source": "Hacker News",
+   "title": "Withings' reverses banning GrapheneOS after pressure",
+   "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+   "summary": "Article URL: https://support.withings.com/hc/en-us/community/posts/54581480694033 Comments URL: https://news.ycombinator.com/item?id=51121469 Points: 171 # Comments: 51",
+   "published_at": 1798651817.0,
+   "published_bj": "2026-12-31 01:30"
   },
   {
    "id": "b471f3f1f17c809a",

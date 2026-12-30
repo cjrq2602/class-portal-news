@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2026-12-30",
+ "window": {
+  "start_ts": 1798560000.0,
+  "end_ts": 1798646400.0
+ },
+ "generated_at": 1798667677.2112858,
+ "generator": "action",
+ "news_count": 400,
+ "keywords": [
+  "ai",
+  "手机",
+  "模型",
+  "发布",
+  "智能",
+  "中国",
+  "三星",
+  "美国",
+  "微软",
+  "iphone"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT早报”时间，大家好，现在是 2026 年 12 月 30 日星期三，今天的重要科技资讯有： 1. 2027 年“两新”政策“上新”，新闻联播",
+   "keyword": "ai",
+   "news_ids": [
+    "ed7671c3291f1a3b"
+   ],
+   "refs": [
+    {
+     "id": "ed7671c3291f1a3b",
+     "title": "IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名单移除长鑫存储...",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/049/448.htm",
+     "published_at": 1798586966.0
+    }
+   ]
+  },
+  {
+   "text": "【发布】IT之家 12 月 30 日消息，《矩阵：零日危机》运营团队今日宣布，由于业务调整，腾讯将于 2027 年 3 月 2 日 11 点正式停止《矩",
+   "keyword": "发布",
+   "news_ids": [
+    "42597f833d3e5935"
+   ],
+   "refs": [
+    {
+     "id": "42597f833d3e5935",
+     "title": "腾讯宣布游戏《矩阵：零日危机》2027 年 3 月 2 日在中国大陆停运",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/050/056.htm",
+     "published_at": 1798644286.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Here's what you need to do to get those pesky \"write with Gemini\" pop-up",
+   "keyword": "ai",
+   "news_ids": [
+    "a415f42ba4ca3fa3"
+   ],
+   "refs": [
+    {
+     "id": "a415f42ba4ca3fa3",
+     "title": "How to get the AI pop-ups in your Google Docs to go away",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+     "published_at": 1798644420.0
+    }
+   ]
+  },
+  {
+   "text": "【美国】SpaceX 寻求美国政府批准部署一个由 605 颗卫星组成的卫星星座 Lunarlink",
+   "keyword": "美国",
+   "news_ids": [
+    "3b923a0eb66efbbc"
+   ],
+   "refs": [
+    {
+     "id": "3b923a0eb66efbbc",
+     "title": "SpaceX 计划建造月球通信网络",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86300",
+     "published_at": 1798645232.0
+    }
+   ]
+  },
+  {
+   "text": "【推出】英特尔据传已取消基于Xe4“Druid”架构的消费级显卡计划",
+   "keyword": "推出",
+   "news_ids": [
+    "e1a08382105db6db"
+   ],
+   "refs": [
+    {
+     "id": "e1a08382105db6db",
+     "title": "​英特尔或跳过Xe4“Druid”游戏显卡 2028年数据中心GPU直接转向Xe5",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1593378.htm",
+     "published_at": 1798640429.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "3c0a2157ffc05a12"
+   ],
+   "refs": [
+    {
+     "id": "3c0a2157ffc05a12",
+     "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+     "source": "Hacker News",
+     "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+     "published_at": 1798645371.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://www",
+   "keyword": "",
+   "news_ids": [
+    "9f5f893bf3ffe9d6"
+   ],
+   "refs": [
+    {
+     "id": "9f5f893bf3ffe9d6",
+     "title": "I'd like to speak to a human.' In California, that will soon be a right",
+     "source": "Hacker News",
+     "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+     "published_at": 1798640109.0
+    }
+   ]
+  },
+  {
+   "text": "对于如今的大多数PC DIY玩家来说，通过安装多块显卡几乎成倍提升游戏帧数的时代早已远去",
+   "keyword": "",
+   "news_ids": [
+    "bff419c3af85e5a6"
+   ],
+   "refs": [
+    {
+     "id": "bff419c3af85e5a6",
+     "title": "双RTX 5090非官方“复活”SLI？玩家改装方案刷新3DMark成绩",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1593376.htm",
+     "published_at": 1798638379.0
+    }
+   ]
+  },
+  {
+   "text": "埃隆·马斯克今年7月表示，Grok Imagine将制作一部长篇荷马史诗改编作品",
+   "keyword": "",
+   "news_ids": [
+    "ef7066a1a08abe74"
+   ],
+   "refs": [
+    {
+     "id": "ef7066a1a08abe74",
+     "title": "马斯克画饼的Grok版《奥德赛》去哪儿了？",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/movie/1593360.htm",
+     "published_at": 1798637788.0
+    }
+   ]
+  },
+  {
+   "text": "汉堡大学研究团队发现，过去25年间，热带地区的厚厚高云出现的时间正在悄然改变：夜间更常出现，白天则相对减少",
+   "keyword": "",
+   "news_ids": [
+    "a8f48654196765ea"
+   ],
+   "refs": [
+    {
+     "id": "a8f48654196765ea",
+     "title": "热带云层昼夜节律生变 正在加剧全球变暖",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1593358.htm",
+     "published_at": 1798637388.0
+    }
+   ]
+  },
+  {
+   "text": "据路透社报道，Visible Alpha追踪的分析师预计，特斯拉2026年全球汽车交付量约为180万辆，同比增长9.8%，有望结束连续两年的下滑",
+   "keyword": "",
+   "news_ids": [
+    "4d660e9788da052b"
+   ],
+   "refs": [
+    {
+     "id": "4d660e9788da052b",
+     "title": "特斯拉2026年交付预计约180万辆 欧洲反弹中美销量或下滑",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1593352.htm",
+     "published_at": 1798632835.0
+    }
+   ]
+  },
+  {
+   "text": "英特尔酷睿Ultra 9 4990X BFC处理器的首批CPU-Z截图近日在社交媒体上流出，其夸张的核心配置引发关注",
+   "keyword": "",
+   "news_ids": [
+    "db297ca308fd1641"
+   ],
+   "refs": [
+    {
+     "id": "db297ca308fd1641",
+     "title": "英特尔酷睿Ultra 9 4990X BFC“Nova Lake”现身：52核、288MB L3 睿频功耗高达474瓦",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1593344.htm",
+     "published_at": 1798632287.0
+    }
+   ]
+  },
+  {
+   "text": "得克萨斯大学奥斯汀分校的地质学家发现，南极洲与北美之间存在一段古老的联系",
+   "keyword": "",
+   "news_ids": [
+    "34cd8f00563cbb9c"
+   ],
+   "refs": [
+    {
+     "id": "34cd8f00563cbb9c",
+     "title": "南极洲部分地区曾与古北美大陆相连 化石与岩石证据指向得克萨斯",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1593342.htm",
+     "published_at": 1798631907.0
+    }
+   ]
+  },
+  {
+   "text": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+   "keyword": "",
+   "news_ids": [
+    "ffd8f4ffc7fc13da"
+   ],
+   "refs": [
+    {
+     "id": "ffd8f4ffc7fc13da",
+     "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
+     "published_at": 1798628662.0
+    }
+   ]
+  },
+  {
+   "text": "期刊出版商施普林格·自然(Springer Nature)旗下平台 nature.com 和 Springer Nature Link 在下线超",
+   "keyword": "",
+   "news_ids": [
+    "b88e595135beea2c"
+   ],
+   "refs": [
+    {
+     "id": "b88e595135beea2c",
+     "title": "自然网站恢复上线",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86298",
+     "published_at": 1798625456.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-30 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 400 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、手机、模型 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "半导体",
+    "text": "先看「半导体」。IT早报”时间，大家好，现在是 2026 年 12 月 30 日星期三，今天的重要科技资讯有： 1. 2027 年“两新”政策“上新”，另有 325 条消息指向同一话题。从节奏上看，行业已经从「能不能做」转向「做得便不便宜」，这通常意味着竞争会更务实。",
+    "news_ids": [
+     "ed7671c3291f1a3b"
+    ],
+    "refs": [
+     {
+      "id": "ed7671c3291f1a3b",
+      "title": "IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名单移除长鑫存储...",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/049/448.htm",
+      "published_at": 1798586966.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "与此同时「游戏」。IT之家 12 月 30 日消息，《矩阵：零日危机》运营团队今日宣布，由于业务调整，腾讯将于 2027 年 3 月 2 日 11 点正式停止《矩阵，另有 8 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "42597f833d3e5935"
+    ],
+    "refs": [
+     {
+      "id": "42597f833d3e5935",
+      "title": "腾讯宣布游戏《矩阵：零日危机》2027 年 3 月 2 日在中国大陆停运",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/050/056.htm",
+      "published_at": 1798644286.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "通信",
+    "text": "另一个值得注意的方向是「通信」。SpaceX 寻求美国政府批准部署一个由 605 颗卫星组成的卫星星座 Lunarlink…，另有 1 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "3b923a0eb66efbbc"
+    ],
+    "refs": [
+     {
+      "id": "3b923a0eb66efbbc",
+      "title": "SpaceX 计划建造月球通信网络",
+      "source": "Solidot",
+      "url": "https://www.solidot.org/story?sid=86300",
+      "published_at": 1798645232.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "数据中心",
+    "text": "相比之下「数据中心」。英特尔据传已取消基于Xe4“Druid”架构的消费级显卡计划…。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "e1a08382105db6db"
+    ],
+    "refs": [
+     {
+      "id": "e1a08382105db6db",
+      "title": "​英特尔或跳过Xe4“Druid”游戏显卡 2028年数据中心GPU直接转向Xe5",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593378.htm",
+      "published_at": 1798640429.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "Robotaxi",
+      "desc": "无人驾驶出租车，车里没有司机，靠自动驾驶系统接单运营"
+     },
+     {
+      "term": "HBM",
+      "desc": "高带宽内存，把多层内存堆叠起来给 AI 芯片喂数据，缓解带宽瓶颈"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 手机 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 634
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-30 00:00",
+  "end": "2026-12-31 00:00"
+ }
+}
