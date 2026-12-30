@@ -1,8 +1,26 @@
 {
  "date": "2026-12-31",
- "generated_at": 1798626225.0390737,
- "count": 4,
+ "generated_at": 1798653604.6234128,
+ "count": 23,
  "items": [
+  {
+   "id": "cde16ff8f5e8a1af",
+   "source": "InfoQ中文",
+   "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
+   "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1798662614.0,
+   "published_bj": "2026-12-31 04:30"
+  },
+  {
+   "id": "6ec4acf6b7b39799",
+   "source": "InfoQ中文",
+   "title": "Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？",
+   "url": "https://www.infoq.cn/video/ePgXP8SfREihVF6X6kB2?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1798655473.0,
+   "published_bj": "2026-12-31 02:31"
+  },
   {
    "id": "b55500706bcdd1dd",
    "source": "InfoQ中文",
@@ -22,6 +40,87 @@
    "published_bj": "2026-12-31 02:07"
   },
   {
+   "id": "3a42a7777250fdcf",
+   "source": "cnBeta",
+   "title": "Mac版Office用户须在明年1月底前升级AutoUpdate 4.87 否则将无法收到后续更新",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593392.htm",
+   "summary": "微软 Office 各平台的应用会定期获得新功能，一些恼人的漏洞也会通过更新修复，因此借助 Microsoft 365 让这些应用保持最新十分重要。近日，微软针对 macOS 用户发出了一则重要提醒。 阅读全文",
+   "published_at": 1798653541.0,
+   "published_bj": "2026-12-31 01:59"
+  },
+  {
+   "id": "85a91377d2c359d8",
+   "source": "cnBeta",
+   "title": "人工智能敲响加密安全警钟 全球机构面临技术升级压力",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593390.htm",
+   "summary": "近期有关一些广泛使用的数字安全系统面临威胁的警告，让数学和技术领域一个曾经相对小众的分支成为关注焦点。对服务提供商的采访显示，帮助各类机构升级密码技术的初创企业、网络安全公司和咨询机构接到了大量求助电话。 阅读全文",
+   "published_at": 1798653043.0,
+   "published_bj": "2026-12-31 01:50"
+  },
+  {
+   "id": "ac0e4372fb06ef21",
+   "source": "cnBeta",
+   "title": "最朴实无华的黑客，偷走了Google最强模型的代码",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593388.htm",
+   "summary": "今年这个圣诞节，Google过得多少有点糟心……大伙还在蹲网传的 Gemini Neon 2，以为这会是谷Google歌给大家准备的圣诞惊喜。结果 Neon 2 的惊喜没等来，惊吓倒是先来了。 阅读全文",
+   "published_at": 1798652474.0,
+   "published_bj": "2026-12-31 01:41"
+  },
+  {
+   "id": "3dfe4991e7ef4b58",
+   "source": "cnBeta",
+   "title": "开云集团CEO为不当言论致歉 称应更加珍视忠实客户",
+   "url": "https://www.cnbeta.com.tw/articles/funny/1593386.htm",
+   "summary": "开云集团首席执行官Luca de Meo在领英上发布视频，就近期在一次全体员工会议上发表的有关客户的言论道歉。此前，古驰母公司CEO讲话视频流出，称一些大客户是“疯子” 。德梅奥在另一段视频中说： “你得有点毛病才会这样花钱，但我们非常喜欢他们。” 他补充道： “你要像挤奶牛一样挤他们，直到他们筋疲力尽。” 阅读全文",
+   "published_at": 1798652183.0,
+   "published_bj": "2026-12-31 01:36"
+  },
+  {
+   "id": "33beddae99720b00",
+   "source": "Hacker News",
+   "title": "Gucci faces backlash after bosses tell staff to 'milk' top customers 'like cows'",
+   "url": "https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566",
+   "summary": "Article URL: https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566 Comments URL: https://news.ycombinator.com/item?id=51121550 Points: 8 # Comments: 0",
+   "published_at": 1798652180.0,
+   "published_bj": "2026-12-31 01:36"
+  },
+  {
+   "id": "1edb7573bde38d96",
+   "source": "Hacker News",
+   "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
+   "url": "https://www.gq.com/story/artificial-movie-the-social-network",
+   "summary": "Article URL: https://www.gq.com/story/artificial-movie-the-social-network Comments URL: https://news.ycombinator.com/item?id=51121539 Points: 14 # Comments: 0",
+   "published_at": 1798652124.0,
+   "published_bj": "2026-12-31 01:35"
+  },
+  {
+   "id": "b471f3f1f17c809a",
+   "source": "Hacker News",
+   "title": "Embracing USB-C",
+   "url": "https://chuck.is/usb-c/",
+   "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 32 # Comments: 3",
+   "published_at": 1798651288.0,
+   "published_bj": "2026-12-31 01:21"
+  },
+  {
+   "id": "5a2459d24e9b09d2",
+   "source": "cnBeta",
+   "title": "Snap同意支付最高5亿美元 就儿童使用社交媒体问题达成和解",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593384.htm",
+   "summary": "Snap同意支付最高5亿美元，作为与一个由各州总检察长组成的联盟就涉及儿童和青少年使用Snapchat一案达成的和解的一部分。根据周三提交的一份文件，根据协议，Snap将向38个州、领地以及华盛顿特区支付总计约3.5亿美元，分八年按年分期支付，但须经各州法院批准。该数字还包括与内华达州就未成年人使用Snapchat达成的另一项“同意判决”中应付的金额。 阅读全文",
+   "published_at": 1798651188.0,
+   "published_bj": "2026-12-31 01:19"
+  },
+  {
+   "id": "ebf4aa4094fdce25",
+   "source": "cnBeta",
+   "title": "马斯克旗下SpaceX被曝使用Anthropic模型训练Grok 相关人员访问权限被永久切断",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593382.htm",
+   "summary": "马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断。上月，马斯克旗下 SpaceX 与特斯拉的工程师收到通知：他们对 Anthropic 人工智能模型的使用权限将 “立即停用”。 阅读全文",
+   "published_at": 1798651150.0,
+   "published_bj": "2026-12-31 01:19"
+  },
+  {
    "id": "bf48b5cbdbb176e1",
    "source": "InfoQ中文",
    "title": "AI 说“做完了”，客户凭什么付钱？",
@@ -38,6 +137,78 @@
    "summary": "点击查看原文>",
    "published_at": 1798650775.0,
    "published_bj": "2026-12-31 01:12"
+  },
+  {
+   "id": "f75a35c54b563ba7",
+   "source": "TechCrunch",
+   "title": "The worst hacks, breaches, and cyberattacks of 2026",
+   "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+   "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+   "published_at": 1798650300.0,
+   "published_bj": "2026-12-31 01:05"
+  },
+  {
+   "id": "320a449f704fff90",
+   "source": "Hacker News",
+   "title": "Ladybird is now available for Windows",
+   "url": "https://ladybird.org/posts/windows-alpha/",
+   "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 279 # Comments: 114",
+   "published_at": 1798649414.0,
+   "published_bj": "2026-12-31 00:50"
+  },
+  {
+   "id": "362bb9f14fd2b50d",
+   "source": "TechCrunch",
+   "title": "Geothermal promises to start reshaping the grid in 2027",
+   "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+   "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+   "published_at": 1798649100.0,
+   "published_bj": "2026-12-31 00:45"
+  },
+  {
+   "id": "cb93d26e8d53948a",
+   "source": "Hacker News",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 133 # Comments: 13",
+   "published_at": 1798648709.0,
+   "published_bj": "2026-12-31 00:38"
+  },
+  {
+   "id": "1ef6302716644585",
+   "source": "Hacker News",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 32 # Comments: 4",
+   "published_at": 1798648475.0,
+   "published_bj": "2026-12-31 00:34"
+  },
+  {
+   "id": "54c995acf5ca1a47",
+   "source": "IT之家",
+   "title": "4187 亿 GB！工信部披露我国今年前 11 个月移动互联网流量同比增长 16.7%",
+   "url": "https://www.ithome.com/1/050/063.htm",
+   "summary": "IT之家 12 月 31 日消息，据工信微报， 今年前 11 个月我国移动互联网流量达 4187 亿 GB ，同比增长 16.7%；11 月当月户均移动互联网接入流量 25.09GB，同比增长 14%。 前 11 个月，通信业整体运行平稳。电信业务总量平稳增长，新型基础设施建设有序推进，5G、千兆、物联网等用户规模持续扩大，移动互联网接入流量较快增长。前 11 个月， 电信业务收入累计完成 1.57 万亿元 ，同比下降 2.8%。按照上年不变价计算的电信业务总量同比增长 7.1%。 ▲ 电信业务收入和电信业务总量累计增速 IT之家从工信微报了解到，截至 11 月末，三家基础电信企业及中国广电的",
+   "published_at": 1798647521.0,
+   "published_bj": "2026-12-31 00:18"
+  },
+  {
+   "id": "d77f6edca510cc0f",
+   "source": "IT之家",
+   "title": "Epic 喜加一：类魂冒险游戏《蟹蟹寻宝奇遇》免费领，限时 24 小时",
+   "url": "https://www.ithome.com/1/050/062.htm",
+   "summary": "IT之家 12 月 31 日消息，Epic 今日送出的是类魂冒险游戏《蟹蟹寻宝奇遇》（Another Crab's Treasure），支持中文。一旦领取永久入库， 限时 24 小时 。下一款免费游戏将于 1 月 1 日公布。 领取链接：《 蟹蟹寻宝奇遇 》 IT之家附《蟹蟹寻宝奇遇》游戏简介： 一款在摇摇欲坠的世界里的类魂冒险游戏。 你作为寄居蟹克里尔，需要将周围的垃圾用作外壳，以抵御比你大很多倍的敌人的攻击。踏上史诗般的寻宝之旅，去买回被收回了的贝壳，并发现被污染的海洋背后的黑暗秘密。 垃圾还是宝藏？ 在这个海底社会，垃圾不仅是一种生活方式，更是一种宝贵的资源，从时尚到武器，它能被用于各种",
+   "published_at": 1798646728.0,
+   "published_bj": "2026-12-31 00:05"
+  },
+  {
+   "id": "add104222ae67d2e",
+   "source": "Solidot",
+   "title": "哈勃发现一颗正被母星磁虹吸的行星",
+   "url": "https://www.solidot.org/story?sid=86301",
+   "summary": "NASA 哈勃太空望远镜发现一颗太靠近母星，正被母星磁场虹吸的系外行星。这颗海王星大小的行星被称为 DS Tucanae A b，距离母星 DS Tuc A 大约 1300 万公里，公转一周仅八天。DS Tuc A 是一颗年轻的类太阳恒星，距离地球仅 140 光年。对行星的大气观测发现，其氢气正以每秒 100 到 400 公里被恒星吸取。研究人员估计，行星物质流失的速度可能超过每 10 亿年损失相当于四个地球质量的物质。这颗行星的质量不足地球的 15 倍，意味着其庞大的大气层最终可能会完全蒸发殆尽，仅剩一个致密的岩石内核。",
+   "published_at": 1798646487.0,
+   "published_bj": "2026-12-31 00:01"
   }
  ]
 }
