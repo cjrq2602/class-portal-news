@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
- "generated_at": 1798746298.1346045,
- "count": 27,
+ "generated_at": 1798753545.8670886,
+ "count": 35,
  "items": [
   {
    "id": "fb9cef96d53f4427",
@@ -22,6 +22,42 @@
    "published_bj": "2027-01-01 06:44"
   },
   {
+   "id": "437ecd6f4bed3271",
+   "source": "Hacker News",
+   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+   "url": "https://twitter.com/thdxr/status/2138493207973376212",
+   "summary": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 12 # Comments: 2",
+   "published_at": 1798751555.0,
+   "published_bj": "2027-01-01 05:12"
+  },
+  {
+   "id": "eda9e6f5a1458678",
+   "source": "Hacker News",
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 223 # Comments: 173",
+   "published_at": 1798749819.0,
+   "published_bj": "2027-01-01 04:43"
+  },
+  {
+   "id": "c2b0020d3d905d4f",
+   "source": "Hacker News",
+   "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+   "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+   "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 20 # Comments: 4",
+   "published_at": 1798747870.0,
+   "published_bj": "2027-01-01 04:11"
+  },
+  {
+   "id": "c306322cded78bf8",
+   "source": "cnBeta",
+   "title": "香港理工大学建成150公里量子加密网络 在商用光纤上实现芯片级密钥分发",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593602.htm",
+   "summary": "香港研究人员建成了一个全长约93英里（约150公里）的加密网络。该网络利用量子芯片生成密钥，并通过商用光纤分发。随着量子计算和人工智能的进步，传统加密的长期安全性受到关注，这一系统就是为保护敏感数据而设计的。它还能在同一条光纤上让量子密钥分发（QKD）与另外两种加密方式同时运行。银行和基础设施运营机构因此可以在不中断现有系统的前提下，增加一层防护。 阅读全文",
+   "published_at": 1798747144.0,
+   "published_bj": "2027-01-01 03:59"
+  },
+  {
    "id": "c3f9a04b9d319e3f",
    "source": "TechCrunch",
    "title": "AI is coming up with math that even experts find strange",
@@ -29,6 +65,33 @@
    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
    "published_at": 1798745278.0,
    "published_bj": "2027-01-01 03:27"
+  },
+  {
+   "id": "fba78ce04ca817e8",
+   "source": "Hacker News",
+   "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 62 # Comments: 26",
+   "published_at": 1798745242.0,
+   "published_bj": "2027-01-01 03:27"
+  },
+  {
+   "id": "9efc422f912bd3b1",
+   "source": "Hacker News",
+   "title": "Humans will walk on the Moon again before HS2 is finished",
+   "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+   "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 49 # Comments: 32",
+   "published_at": 1798745184.0,
+   "published_bj": "2027-01-01 03:26"
+  },
+  {
+   "id": "b1589e1806978231",
+   "source": "Hacker News",
+   "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+   "url": "https://orlp.net/blog/anchorsort/",
+   "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 51 # Comments: 7",
+   "published_at": 1798744825.0,
+   "published_bj": "2027-01-01 03:20"
   },
   {
    "id": "070fd65e7e2d4078",
@@ -225,6 +288,15 @@
    "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
    "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
    "summary": "Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers Comments URL: https://ne",
+   "published_at": 1798734144.0,
+   "published_bj": "2027-01-01 00:22"
+  },
+  {
+   "id": "396caa05262b8d72",
+   "source": "Hacker News",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 438 # Comment",
    "published_at": 1798734144.0,
    "published_bj": "2027-01-01 00:22"
   },
