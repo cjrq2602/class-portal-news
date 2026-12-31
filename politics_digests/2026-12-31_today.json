@@ -1,0 +1,366 @@
+{
+ "type": "today",
+ "date": "2026-12-31",
+ "window": {
+  "start_ts": 1798646400.0,
+  "end_ts": 1798678800.0
+ },
+ "generated_at": 1798703088.9919322,
+ "generator": "action",
+ "news_count": 27,
+ "keywords": [
+  "元旦",
+  "一文",
+  "上追",
+  "下避",
+  "与徒",
+  "专项",
+  "个税",
+  "乎所",
+  "事关",
+  "今日"
+ ],
+ "points": [
+  {
+   "text": "【元旦】元旦假期临近，全国铁路12月31日起启动元旦假期运输",
+   "keyword": "元旦",
+   "news_ids": [
+    "69be33379a528855"
+   ],
+   "refs": [
+    {
+     "id": "69be33379a528855",
+     "title": "北上追雪 南下避寒 全国铁路今日启动元旦假期运输",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757635.shtml",
+     "published_at": 1798673031.0
+    }
+   ]
+  },
+  {
+   "text": "【个税】2027年度个人所得税专项附加扣除信息确认",
+   "keyword": "个税",
+   "news_ids": [
+    "128a658b97e0a371"
+   ],
+   "refs": [
+    {
+     "id": "128a658b97e0a371",
+     "title": "事关收入，今天截止！个税专项附加扣除热点问题一文看懂",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757629.shtml",
+     "published_at": 1798670908.0
+    }
+   ]
+  },
+  {
+   "text": "【几乎】中新社华盛顿12月30日电 (记者 沙晗汀)美国联邦储备委员会12月30日公布的2026年12月货币政策会议纪要显示，几乎所有与会官员均认为，进",
+   "keyword": "几乎",
+   "news_ids": [
+    "8a113df26e8f9bb8"
+   ],
+   "refs": [
+    {
+     "id": "8a113df26e8f9bb8",
+     "title": "美联储会议纪要：几乎所有官员预计未来将继续加息",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml",
+     "published_at": 1798670640.0
+    }
+   ]
+  },
+  {
+   "text": "【与徒】2026年12月30日是香港艺人梅艳芳逝世23周年，挚友刘培基及香港组合“草蜢”成员先后在社交平台发文，以旧照、影片寄托哀思",
+   "keyword": "与徒",
+   "news_ids": [
+    "76a80d19ee538fc4"
+   ],
+   "refs": [
+    {
+     "id": "76a80d19ee538fc4",
+     "title": "梅艳芳骨灰尚未找回，挚友与徒弟最新发文",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757622.shtml",
+     "published_at": 1798648967.0
+    }
+   ]
+  },
+  {
+   "text": "因“AI转型、岗位消亡”被辞退，法院怎么判？",
+   "keyword": "",
+   "news_ids": [
+    "24c20aa39fd96126"
+   ],
+   "refs": [
+    {
+     "id": "24c20aa39fd96126",
+     "title": "因“AI转型、岗位消亡”被辞退，法院怎么判？",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/fz/2026/12-31/10757664.shtml",
+     "published_at": 1798678008.0
+    }
+   ]
+  },
+  {
+   "text": "伊朗最高领袖穆杰塔巴罕见照片密集曝光：戴眼镜，端坐室内，手握圆珠笔低头审阅写字",
+   "keyword": "",
+   "news_ids": [
+    "d9696dd30d5b5508"
+   ],
+   "refs": [
+    {
+     "id": "d9696dd30d5b5508",
+     "title": "伊朗最高领袖穆杰塔巴罕见照片密集曝光；特朗普被曝正考虑重启对伊大规模军事打击",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757662.shtml",
+     "published_at": 1798677778.0
+    }
+   ]
+  },
+  {
+   "text": "煙火透過精確控制時間的化學反應，產生繽紛色彩、圖案與聲響",
+   "keyword": "",
+   "news_ids": [
+    "9446188507355da1"
+   ],
+   "refs": [
+    {
+     "id": "9446188507355da1",
+     "title": "跨年煙火為何如此繽紛？揭開絢麗色彩背後的化學原理",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/cwdddyl5nmzeo/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1798676623.0
+    }
+   ]
+  },
+  {
+   "text": "藝術史學家帶你欣賞今年最引人注目的攝影作品，探索它們如何與昔日經典傑作遙相呼應",
+   "keyword": "",
+   "news_ids": [
+    "a7563a7543757995"
+   ],
+   "refs": [
+    {
+     "id": "a7563a7543757995",
+     "title": "從壯觀日食到倒下的機械人運動員：2026年15張最震撼的影像",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/cjr44279vkgzo/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1798676618.0
+    }
+   ]
+  },
+  {
+   "text": "2026年，有關世界末日的預言此起彼落",
+   "keyword": "",
+   "news_ids": [
+    "6aba49df3c35b442"
+   ],
+   "refs": [
+    {
+     "id": "6aba49df3c35b442",
+     "title": "2027年，人類距離世界末日有多遠？",
+     "source": "BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/c62330km3j9eo/trad?at_medium=RSS&at_campaign=rss",
+     "published_at": 1798676613.0
+    }
+   ]
+  },
+  {
+   "text": "这一年，高能X射线穿透物质微观结构，强流重离子在加速器中飞速穿行，“人造太阳”的等离子体在磁约束下持续燃烧……中国基础研究的“超级工具箱”正在不",
+   "keyword": "",
+   "news_ids": [
+    "b72a6d93daed2cae"
+   ],
+   "refs": [
+    {
+     "id": "b72a6d93daed2cae",
+     "title": "国之重器，加速奔跑！2026年大科学装置交出亮眼答卷",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757649.shtml",
+     "published_at": 1798675892.0
+    }
+   ]
+  },
+  {
+   "text": "近期，国际金价持续回落，带动国内金饰零售价回调，多个品牌金饰价格一日之间每克下调20元，成为年内低点，也带动了岁末黄金消费",
+   "keyword": "",
+   "news_ids": [
+    "330dd4e6c3f85215"
+   ],
+   "refs": [
+    {
+     "id": "330dd4e6c3f85215",
+     "title": "金饰克价一天降20元 这类产品销量大增",
+     "source": "中新网要闻",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757638.shtml",
+     "published_at": 1798673445.0
+    }
+   ]
+  },
+  {
+   "text": "海口市交通运输局12月31日1时发布停运通告：受琼州海峡大雾影响，海口新海港、秀英港和铁路南港已停运，预计停运持续至12月31日中午，具体复运时",
+   "keyword": "",
+   "news_ids": [
+    "a79653fb348765c7"
+   ],
+   "refs": [
+    {
+     "id": "a79653fb348765c7",
+     "title": "受大雾影响 海南海口“三港”已停运",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757634.shtml",
+     "published_at": 1798672935.0
+    }
+   ]
+  },
+  {
+   "text": "新闻1＋1丨以旧换新、贷款贴息，2027如何实施",
+   "keyword": "",
+   "news_ids": [
+    "ef8e6cb7b5868d2d"
+   ],
+   "refs": [
+    {
+     "id": "ef8e6cb7b5868d2d",
+     "title": "以旧换新、贷款贴息，2027如何实施？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757633.shtml",
+     "published_at": 1798672666.0
+    }
+   ]
+  },
+  {
+   "text": "中央气象台12月31日6时继续发布寒潮蓝色预警和大风蓝色预警，详情如下：",
+   "keyword": "",
+   "news_ids": [
+    "b49ce5600ba21eae"
+   ],
+   "refs": [
+    {
+     "id": "b49ce5600ba21eae",
+     "title": "寒潮+大风双预警！部分地区降温将超18℃",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757632.shtml",
+     "published_at": 1798672490.0
+    }
+   ]
+  },
+  {
+   "text": "12月31日新闻早报",
+   "keyword": "",
+   "news_ids": [
+    "0863939da6b5d0a7"
+   ],
+   "refs": [
+    {
+     "id": "0863939da6b5d0a7",
+     "title": "12月31日新闻早报",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/iframe/2026/12-31/10757631.shtml",
+     "published_at": 1798671885.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2026-12-31 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 27 条新闻，来自 3 家媒体。整体没有压倒性的单一主线，更像是几条线索并行推进。"
+   },
+   {
+    "kind": "section",
+    "heading": "出行",
+    "text": "先看「出行」。记者从交通运输部了解到，元旦假期七座及以下小型客车通行正常收取通行费，另有 3 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "d1372ab44db890fe"
+    ],
+    "refs": [
+     {
+      "id": "d1372ab44db890fe",
+      "title": "元旦高速不免费 三个短时出行高峰要注意→",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757619.shtml",
+      "published_at": 1798646545.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "事关收入",
+    "text": "与此同时「事关收入」。2027年度个人所得税专项附加扣除信息确认…，另有 1 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "128a658b97e0a371"
+    ],
+    "refs": [
+     {
+      "id": "128a658b97e0a371",
+      "title": "事关收入，今天截止！个税专项附加扣除热点问题一文看懂",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757629.shtml",
+      "published_at": 1798670908.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "美联储会议纪要",
+    "text": "另一个值得注意的方向是「美联储会议纪要」。中新社华盛顿12月30日电 (记者 沙晗汀)美国联邦储备委员会12月30日公布的2026年12月货币政策会议纪要显示，几乎所有与会官员均认为，另有 1 条消息指向同一话题。对普通用户来说，政策带来的变化通常滞后半年到一年，但方向一旦确定就很难逆转。",
+    "news_ids": [
+     "8a113df26e8f9bb8"
+    ],
+    "refs": [
+     {
+      "id": "8a113df26e8f9bb8",
+      "title": "美联储会议纪要：几乎所有官员预计未来将继续加息",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml",
+      "published_at": 1798670640.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "梅艳芳骨灰尚未找回",
+    "text": "相比之下「梅艳芳骨灰尚未找回」。2026年12月30日是香港艺人梅艳芳逝世23周年，挚友刘培基及香港组合“草蜢”成员先后在社交平台发文，以旧照，另有 1 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "76a80d19ee538fc4"
+    ],
+    "refs": [
+     {
+      "id": "76a80d19ee538fc4",
+      "title": "梅艳芳骨灰尚未找回，挚友与徒弟最新发文",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757622.shtml",
+      "published_at": 1798648967.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "隐私",
+      "desc": "个人信息的收集、使用与传播边界"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "整体看，这个时段的新闻还处在「消息多、结论少」的阶段，与其急着下判断，不如盯住接下来一两周有没有可验证的后续动作。"
+   }
+  ],
+  "word_count": 548
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2026-12-31 00:00",
+  "end": "2026-12-31 09:00"
+ }
+}
