@@ -1,8 +1,35 @@
 {
  "date": "2027-01-01",
- "generated_at": 1798718329.9077156,
- "count": 8,
+ "generated_at": 1798746298.1346045,
+ "count": 27,
  "items": [
+  {
+   "id": "fb9cef96d53f4427",
+   "source": "InfoQ中文",
+   "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+   "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1798757626.0,
+   "published_bj": "2027-01-01 06:53"
+  },
+  {
+   "id": "6ce361f8fbf5b5e0",
+   "source": "InfoQ中文",
+   "title": "一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相",
+   "url": "https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&utm_medium=article",
+   "summary": "点击查看原文>",
+   "published_at": 1798757074.0,
+   "published_bj": "2027-01-01 06:44"
+  },
+  {
+   "id": "c3f9a04b9d319e3f",
+   "source": "TechCrunch",
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "published_at": 1798745278.0,
+   "published_bj": "2027-01-01 03:27"
+  },
   {
    "id": "070fd65e7e2d4078",
    "source": "InfoQ中文",
@@ -31,6 +58,42 @@
    "published_bj": "2027-01-01 03:04"
   },
   {
+   "id": "f25fb1bb49dbfd69",
+   "source": "Hacker News",
+   "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 192 # Comments: 104",
+   "published_at": 1798743634.0,
+   "published_bj": "2027-01-01 03:00"
+  },
+  {
+   "id": "eab189cca52fe069",
+   "source": "Hacker News",
+   "title": "River-1-Base (2.66T-parameter open-weight model)",
+   "url": "https://river.ai/river-1-base",
+   "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 47 # Comments: 5",
+   "published_at": 1798742142.0,
+   "published_bj": "2027-01-01 02:35"
+  },
+  {
+   "id": "c139ea9f58671a04",
+   "source": "cnBeta",
+   "title": "“血检女神”伊丽莎白·霍姆斯带着翻案诉求迈入2027年",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593600.htm",
+   "summary": "在许多人于跨年夜思考新的开始之际，伊丽莎白·霍姆斯同样期待着一个新起点。这位Theranos创始人因欺诈投资者被判处约11年刑期，目前在得克萨斯州服刑。她已请求联邦法官撤销对她的定罪，或者至少就新获得的证据举行听证。霍姆斯的新律师团队指出，有超过2800万份实验室数据文件显示，Theranos的检测能够得出准确结果。政府此前曾称这些数据已经丢失或被销毁。 阅读全文",
+   "published_at": 1798741888.0,
+   "published_bj": "2027-01-01 02:31"
+  },
+  {
+   "id": "459a3c5142fbd96b",
+   "source": "TechCrunch",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "published_at": 1798741800.0,
+   "published_bj": "2027-01-01 02:30"
+  },
+  {
    "id": "0a2dc872bec23a01",
    "source": "InfoQ中文",
    "title": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
@@ -38,6 +101,15 @@
    "summary": "点击查看原文>",
    "published_at": 1798740997.0,
    "published_bj": "2027-01-01 02:16"
+  },
+  {
+   "id": "f26b796352a0910d",
+   "source": "TechCrunch",
+   "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+   "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+   "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+   "published_at": 1798740803.0,
+   "published_bj": "2027-01-01 02:13"
   },
   {
    "id": "fc27914fb93ebded",
@@ -49,6 +121,15 @@
    "published_bj": "2027-01-01 02:08"
   },
   {
+   "id": "2bf65842e62df768",
+   "source": "Hacker News",
+   "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+   "url": "https://packages.ubuntu.com/",
+   "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 64 # Comments: 24",
+   "published_at": 1798740280.0,
+   "published_bj": "2027-01-01 02:04"
+  },
+  {
    "id": "a2e2ded69c2e0eb5",
    "source": "InfoQ中文",
    "title": "一个视频，了解软件工厂、前沿软件工程，和 Kiro 最新发布",
@@ -56,6 +137,15 @@
    "summary": "点击查看原文>",
    "published_at": 1798739652.0,
    "published_bj": "2027-01-01 01:54"
+  },
+  {
+   "id": "7f82218eb5248743",
+   "source": "cnBeta",
+   "title": "改装玩家声称让两块RTX 5090跑通SLI 但性能只多出约8%",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593598.htm",
+   "summary": "双显卡游戏早已退出主流，但对经历过DIY装机黄金年代的玩家来说，这段时光依然令人怀念。英伟达和AMD都不再官方支持SLI或CrossFire，不过一位改装玩家声称，他绕开了这些限制，在两块RTX 5090显卡上“解锁”了SLI。 阅读全文",
+   "published_at": 1798738657.0,
+   "published_bj": "2027-01-01 01:37"
   },
   {
    "id": "46a4697a9fa13d93",
@@ -67,6 +157,60 @@
    "published_bj": "2027-01-01 01:23"
   },
   {
+   "id": "e863d340f62de23a",
+   "source": "Hacker News",
+   "title": "Most frontier labs are tracking you, and you cannot stop them",
+   "url": "https://awfulaitools.com/blog",
+   "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 338 # Comments: 145",
+   "published_at": 1798737725.0,
+   "published_bj": "2027-01-01 01:22"
+  },
+  {
+   "id": "f7a16898aef493ec",
+   "source": "cnBeta",
+   "title": "RetroMac新主题让Mac OS X变身BeOS风格 重现苹果当年的另一种选择",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593596.htm",
+   "summary": "免费 Mac 应用 RetroMac 近日推出一款新主题，让初代 Mac OS X 的桌面呈现出 BeOS 的外观。BeOS 是 30 年前苹果曾考虑用于 Mac 的竞争对手操作系统。 阅读全文",
+   "published_at": 1798736789.0,
+   "published_bj": "2027-01-01 01:06"
+  },
+  {
+   "id": "0a4c3ec2849939fb",
+   "source": "Hacker News",
+   "title": "Nimony 6.0.0 – The final evolution of Nim",
+   "url": "https://nimony.org/version_6_0_0.html",
+   "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 88 # Comments: 22",
+   "published_at": 1798735185.0,
+   "published_bj": "2027-01-01 00:39"
+  },
+  {
+   "id": "56d39620a0da1011",
+   "source": "cnBeta",
+   "title": "17年前的iPhone 3G变身网络服务器 改装者借助30针接口让旧机“重获新生”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593594.htm",
+   "summary": "一台已有17年历史的iPhone 3G仍能正常运行，本身就近乎奇迹：它不仅远远超出了正常使用寿命，机主在换用新机型时也没有把它当作废品丢弃。如今，有人选择了更具巧思的做法，把这台老款iPhone 3G改造成了一台可以正常工作的网络服务器。 阅读全文",
+   "published_at": 1798735020.0,
+   "published_bj": "2027-01-01 00:37"
+  },
+  {
+   "id": "e9cef783cf6f2c3e",
+   "source": "cnBeta",
+   "title": "新USB工具为老款英伟达GTX 16和RTX 20显卡带来Resizable BAR支持",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593592.htm",
+   "summary": "自英伟达RTX 30系列和AMD Radeon RX 6000系列起，所有显卡都已官方支持Resizable BAR。仍在使用RTX 20及更早型号的玩家，此前只能依靠第三方方案。如今出现了一个更简便、更安全的新选择，GTX 10系列显卡用户也有望获得支持。 阅读全文",
+   "published_at": 1798734978.0,
+   "published_bj": "2027-01-01 00:36"
+  },
+  {
+   "id": "0d70264165d76653",
+   "source": "cnBeta",
+   "title": "苹果将2019款15英寸MacBook Pro列入过时产品名单",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593590.htm",
+   "summary": "苹果已将2019款15英寸MacBook Pro加入其“复古与过时产品”名单中的“过时”类别。这意味着该机型原则上不再有资格获得硬件维修服务。 阅读全文",
+   "published_at": 1798734837.0,
+   "published_bj": "2027-01-01 00:33"
+  },
+  {
    "id": "b0a86a82b7ff45ec",
    "source": "InfoQ中文",
    "title": "让 Agent 住进操作系统，龙蜥想清楚了两件事",
@@ -74,6 +218,33 @@
    "summary": "点击查看原文>",
    "published_at": 1798734643.0,
    "published_bj": "2027-01-01 00:30"
+  },
+  {
+   "id": "c86cc63f6ec6cf8c",
+   "source": "Hacker News",
+   "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+   "summary": "Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers Comments URL: https://ne",
+   "published_at": 1798734144.0,
+   "published_bj": "2027-01-01 00:22"
+  },
+  {
+   "id": "91652bcdfd8cf237",
+   "source": "TechCrunch",
+   "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+   "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+   "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+   "published_at": 1798733400.0,
+   "published_bj": "2027-01-01 00:10"
+  },
+  {
+   "id": "87f3702278d71eee",
+   "source": "TechCrunch",
+   "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+   "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+   "published_at": 1798732800.0,
+   "published_bj": "2027-01-01 00:00"
   }
  ]
 }
