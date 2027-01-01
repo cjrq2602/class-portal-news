@@ -1,0 +1,374 @@
+{
+ "type": "today",
+ "date": "2027-01-01",
+ "window": {
+  "start_ts": 1798732800.0,
+  "end_ts": 1798765200.0
+ },
+ "generated_at": 1798790083.3847835,
+ "generator": "action",
+ "news_count": 76,
+ "keywords": [
+  "the",
+  "ai",
+  "of",
+  "claude",
+  "and",
+  "年",
+  "in",
+  "to",
+  "grok",
+  "微软"
+ ],
+ "points": [
+  {
+   "text": "【the】From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" la",
+   "keyword": "the",
+   "news_ids": [
+    "459a3c5142fbd96b"
+   ],
+   "refs": [
+    {
+     "id": "459a3c5142fbd96b",
+     "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "published_at": 1798741800.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+   "keyword": "ai",
+   "news_ids": [
+    "fb9cef96d53f4427"
+   ],
+   "refs": [
+    {
+     "id": "fb9cef96d53f4427",
+     "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
+     "published_at": 1798757626.0
+    }
+   ]
+  },
+  {
+   "text": "【the】AI promises to enable a new wave of fusion startups to make rapid progre",
+   "keyword": "the",
+   "news_ids": [
+    "91652bcdfd8cf237"
+   ],
+   "refs": [
+    {
+     "id": "91652bcdfd8cf237",
+     "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+     "published_at": 1798733400.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 1 月 1 日消息，在与播客主持人 Aakash Gupta 的对话中， 微软 Office 负责人苏米特 · 乔汉（Sumit Ch",
+   "keyword": "ai",
+   "news_ids": [
+    "63edcae41d42e266"
+   ],
+   "refs": [
+    {
+     "id": "63edcae41d42e266",
+     "title": "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/050/681.htm",
+     "published_at": 1798761448.0
+    }
+   ]
+  },
+  {
+   "text": "【claude】Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+   "keyword": "claude",
+   "news_ids": [
+    "cd57cd9ce33c5049"
+   ],
+   "refs": [
+    {
+     "id": "cd57cd9ce33c5049",
+     "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+     "source": "InfoQ中文",
+     "url": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article",
+     "published_at": 1798743871.0
+    }
+   ]
+  },
+  {
+   "text": "https://github",
+   "keyword": "",
+   "news_ids": [
+    "989eac0e31b315fe"
+   ],
+   "refs": [
+    {
+     "id": "989eac0e31b315fe",
+     "title": "Unkernel",
+     "source": "Hacker News",
+     "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+     "published_at": 1798763726.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://github",
+   "keyword": "",
+   "news_ids": [
+    "6d81a35cf6cf5d0f"
+   ],
+   "refs": [
+    {
+     "id": "6d81a35cf6cf5d0f",
+     "title": "Firecracker for macOS",
+     "source": "Hacker News",
+     "url": "https://github.com/exoharness/firecracker-macos",
+     "published_at": 1798759207.0
+    }
+   ]
+  },
+  {
+   "text": "18岁男子Fredrick Zyreck Poole与兄弟因争用PS5发生争执，随后因涉嫌在祖母家纵火遭警方逮捕",
+   "keyword": "",
+   "news_ids": [
+    "5299a514cfd0861e"
+   ],
+   "refs": [
+    {
+     "id": "5299a514cfd0861e",
+     "title": "18岁男子与兄弟争用PS5后涉嫌在祖母家纵火被捕",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/game/1593610.htm",
+     "published_at": 1798758409.0
+    }
+   ]
+  },
+  {
+   "text": "美国总统唐纳德·特朗普宣布了一项计划，将对在美国新建工厂的全球汽车制造商提供较低的关税税率",
+   "keyword": "",
+   "news_ids": [
+    "c53fa41c1f21ed46"
+   ],
+   "refs": [
+    {
+     "id": "c53fa41c1f21ed46",
+     "title": "特朗普将对在美新建工厂的车企提供汽车进口关税优惠",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1593606.htm",
+     "published_at": 1798758336.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://fil-c",
+   "keyword": "",
+   "news_ids": [
+    "db4002d17d5016ee"
+   ],
+   "refs": [
+    {
+     "id": "db4002d17d5016ee",
+     "title": "Fil-C Forks",
+     "source": "Hacker News",
+     "url": "https://fil-c.org/forks",
+     "published_at": 1798753293.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://journal",
+   "keyword": "",
+   "news_ids": [
+    "b903ec8f3ed2f49e"
+   ],
+   "refs": [
+    {
+     "id": "b903ec8f3ed2f49e",
+     "title": "No One Knows What's Coming",
+     "source": "Hacker News",
+     "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+     "published_at": 1798750827.0
+    }
+   ]
+  },
+  {
+   "text": "香港研究人员建成了一个全长约93英里（约150公里）的加密网络",
+   "keyword": "",
+   "news_ids": [
+    "c306322cded78bf8"
+   ],
+   "refs": [
+    {
+     "id": "c306322cded78bf8",
+     "title": "香港理工大学建成150公里量子加密网络 在商用光纤上实现芯片级密钥分发",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1593602.htm",
+     "published_at": 1798747144.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://orlp",
+   "keyword": "",
+   "news_ids": [
+    "b1589e1806978231"
+   ],
+   "refs": [
+    {
+     "id": "b1589e1806978231",
+     "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+     "source": "Hacker News",
+     "url": "https://orlp.net/blog/anchorsort/",
+     "published_at": 1798744825.0
+    }
+   ]
+  },
+  {
+   "text": "https://x",
+   "keyword": "",
+   "news_ids": [
+    "9d5fb14187710973"
+   ],
+   "refs": [
+    {
+     "id": "9d5fb14187710973",
+     "title": "Optimus Gen 3 plays soccer [video]",
+     "source": "Hacker News",
+     "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+     "published_at": 1798743602.0
+    }
+   ]
+  },
+  {
+   "text": "双显卡游戏早已退出主流，但对经历过DIY装机黄金年代的玩家来说，这段时光依然令人怀念",
+   "keyword": "",
+   "news_ids": [
+    "7f82218eb5248743"
+   ],
+   "refs": [
+    {
+     "id": "7f82218eb5248743",
+     "title": "改装玩家声称让两块RTX 5090跑通SLI 但性能只多出约8%",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1593598.htm",
+     "published_at": 1798738657.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2027-01-01 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 76 条新闻，来自 5 家媒体。把标题放在一起看，讨论主要集中在 AI、测试、代码 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！，另有 32 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "f977782b34753fbc"
+    ],
+    "refs": [
+     {
+      "id": "f977782b34753fbc",
+      "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "source": "InfoQ中文",
+      "url": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article",
+      "published_at": 1798762320.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "代码",
+    "text": "与此同时「代码」。Claude Code 创始人想用 AI 解决祖传代码维护难题，另有 20 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "fb9cef96d53f4427"
+    ],
+    "refs": [
+     {
+      "id": "fb9cef96d53f4427",
+      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+      "source": "InfoQ中文",
+      "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
+      "published_at": 1798757626.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "测试",
+    "text": "另一个值得注意的方向是「测试」。IT之家 1 月 1 日消息，在与播客主持人 Aakash Gupta 的对话中， 微软 Office 负责人苏米特 · 乔汉（Sumit Chauhan）坦言，另有 2 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "63edcae41d42e266"
+    ],
+    "refs": [
+     {
+      "id": "63edcae41d42e266",
+      "title": "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/050/681.htm",
+      "published_at": 1798761448.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "软件",
+    "text": "相比之下「软件」。Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？，另有 2 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "cd57cd9ce33c5049"
+    ],
+    "refs": [
+     {
+      "id": "cd57cd9ce33c5049",
+      "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+      "source": "InfoQ中文",
+      "url": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article",
+      "published_at": 1798743871.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "开源",
+      "desc": "源代码公开，允许他人查看、修改并再分发"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 测试 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 620
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2027-01-01 00:00",
+  "end": "2027-01-01 09:00"
+ }
+}

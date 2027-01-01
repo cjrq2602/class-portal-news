@@ -1,0 +1,362 @@
+{
+ "type": "today",
+ "date": "2027-01-01",
+ "window": {
+  "start_ts": 1798732800.0,
+  "end_ts": 1798765200.0
+ },
+ "generated_at": 1798790083.508032,
+ "generator": "action",
+ "news_count": 28,
+ "keywords": [
+  "保障",
+  "新年",
+  "迎接",
+  "消费",
+  "年",
+  "万个",
+  "中国",
+  "习近",
+  "亿消",
+  "何影"
+ ],
+ "points": [
+  {
+   "text": "【迎接】中新网1月1日电 2027年已在世界各地次第启幕，有人在漫天烟花中迎来零点的钟声，有人在诚挚的期许中告别旧年……",
+   "keyword": "迎接",
+   "news_ids": [
+    "ae0709f7a5ac3471"
+   ],
+   "refs": [
+    {
+     "id": "ae0709f7a5ac3471",
+     "title": "70万个气球、33声钟响、1360公斤心愿彩纸……全球相继迎接2027年",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758304.shtml",
+     "published_at": 1798764058.0
+    }
+   ]
+  },
+  {
+   "text": "【新年】中新网1月1日电 新年前夕，中国国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词",
+   "keyword": "新年",
+   "news_ids": [
+    "9614ef5507e608c7"
+   ],
+   "refs": [
+    {
+     "id": "9614ef5507e608c7",
+     "title": "国际媒体热议习近平主席新年贺词：传递中华文化“光彩熠熠”的魅力",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758284.shtml",
+     "published_at": 1798734115.0
+    }
+   ]
+  },
+  {
+   "text": "【保障】今天起，医疗保障法正式施行",
+   "keyword": "保障",
+   "news_ids": [
+    "cc4a2b78b581ffff"
+   ],
+   "refs": [
+    {
+     "id": "cc4a2b78b581ffff",
+     "title": "医疗保障法今天正式施行 这部新法将如何影响你的就医保障",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758307.shtml",
+     "published_at": 1798764987.0
+    }
+   ]
+  },
+  {
+   "text": "【消费】以旧换新撬动万亿销售，新一年政策实施将进一步优化",
+   "keyword": "消费",
+   "news_ids": [
+    "6f602b3e5b06ad41"
+   ],
+   "refs": [
+    {
+     "id": "6f602b3e5b06ad41",
+     "title": "千亿消费补贴“续费”，如何释放更大效能？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758298.shtml",
+     "published_at": 1798762899.0
+    }
+   ]
+  },
+  {
+   "text": "【健康】冬春季是流感等急性呼吸道传染病、诺如病毒胃肠炎、食源性疾病、一氧化碳中毒及低温相关健康风险的高发期",
+   "keyword": "健康",
+   "news_ids": [
+    "e51a14122b47d6fa"
+   ],
+   "refs": [
+    {
+     "id": "e51a14122b47d6fa",
+     "title": "5个健康提醒转给家人 出现这些症状需警惕",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758293.shtml",
+     "published_at": 1798752638.0
+    }
+   ]
+  },
+  {
+   "text": "既要处理待送订单，也要寻找维修渠道",
+   "keyword": "",
+   "news_ids": [
+    "aee77695ccd92671"
+   ],
+   "refs": [
+    {
+     "id": "aee77695ccd92671",
+     "title": "送单路上突发车辆故障，谁来为骑手提供稳定应急救援？",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758299.shtml",
+     "published_at": 1798763205.0
+    }
+   ]
+  },
+  {
+   "text": "科技助老 服务暖心",
+   "keyword": "",
+   "news_ids": [
+    "cbee9e29b0fd7f00"
+   ],
+   "refs": [
+    {
+     "id": "cbee9e29b0fd7f00",
+     "title": "AI，让养老更有“智”感",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758297.shtml",
+     "published_at": 1798762698.0
+    }
+   ]
+  },
+  {
+   "text": "中新社伦敦12月31日电 (记者 欧阳开宇)英国政府12月31日发布数据显示，2026年经英吉利海峡搭乘小型船只偷渡抵达英国的非法移民共计256",
+   "keyword": "",
+   "news_ids": [
+    "e72564b40e1ffa62"
+   ],
+   "refs": [
+    {
+     "id": "e72564b40e1ffa62",
+     "title": "2026年小船偷渡抵英人数降至六年新低",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758295.shtml",
+     "published_at": 1798761349.0
+    }
+   ]
+  },
+  {
+   "text": "1月1日新闻早报",
+   "keyword": "",
+   "news_ids": [
+    "16a59a0c35978b02"
+   ],
+   "refs": [
+    {
+     "id": "16a59a0c35978b02",
+     "title": "1月1日新闻早报",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/iframe/2027/01-01/10758294.shtml",
+     "published_at": 1798757933.0
+    }
+   ]
+  },
+  {
+   "text": "中新社华盛顿12月31日电 (记者 沙晗汀)美国住房金融机构房地美(Freddie Mac)当地时间12月31日公布数据显示，美国30年期固定抵",
+   "keyword": "",
+   "news_ids": [
+    "000eb906b4cb0e08"
+   ],
+   "refs": [
+    {
+     "id": "000eb906b4cb0e08",
+     "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml",
+     "published_at": 1798751987.0
+    }
+   ]
+  },
+  {
+   "text": "中新社香港1月1日电 题：璀璨烟花映维港 香港跨年启新章",
+   "keyword": "",
+   "news_ids": [
+    "abfc1869098f6028"
+   ],
+   "refs": [
+    {
+     "id": "abfc1869098f6028",
+     "title": "特写：璀璨烟花映维港 香港跨年启新章",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758290.shtml",
+     "published_at": 1798751941.0
+    }
+   ]
+  },
+  {
+   "text": "上海博物馆“大音希声：八大山人诞辰四百周年书画艺术大展”爆了！开展三天，展览日均参观者超过1.5万人次",
+   "keyword": "",
+   "news_ids": [
+    "f1d457c52f5f60bf"
+   ],
+   "refs": [
+    {
+     "id": "f1d457c52f5f60bf",
+     "title": "博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758292.shtml",
+     "published_at": 1798751585.0
+    }
+   ]
+  },
+  {
+   "text": "现在是1月1日0时，崭新的2027年如约而至",
+   "keyword": "",
+   "news_ids": [
+    "d4010feb49900a63"
+   ],
+   "refs": [
+    {
+     "id": "d4010feb49900a63",
+     "title": "2027年的第一篇推文，写给你",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758288.shtml",
+     "published_at": 1798736057.0
+    }
+   ]
+  },
+  {
+   "text": "作者：袁汝晶 刘思伟 徐梦文",
+   "keyword": "",
+   "news_ids": [
+    "21ea6d7f1ce2b711"
+   ],
+   "refs": [
+    {
+     "id": "21ea6d7f1ce2b711",
+     "title": "2027，幸会~",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758287.shtml",
+     "published_at": 1798736022.0
+    }
+   ]
+  },
+  {
+   "text": "直播外链：天安门广场举行2027年元旦升国旗仪式",
+   "keyword": "",
+   "news_ids": [
+    "8aea3005f8ef7492"
+   ],
+   "refs": [
+    {
+     "id": "8aea3005f8ef7492",
+     "title": "直播外链：天安门广场举行2027年元旦升国旗仪式",
+     "source": "中新网即时",
+     "url": "https://www.chinanews.com.cn/iframe/2027/01-01/10758286.shtml",
+     "published_at": 1798735476.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2027-01-01 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 28 条新闻，来自 2 家媒体。把标题放在一起看，讨论主要集中在 健康、医疗 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "全球",
+    "text": "先看「全球」。中新网1月1日电 2027年已在世界各地次第启幕，有人在漫天烟花中迎来零点的钟声，有人在诚挚的期许中告别旧年……，另有 5 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "ae0709f7a5ac3471"
+    ],
+    "refs": [
+     {
+      "id": "ae0709f7a5ac3471",
+      "title": "70万个气球、33声钟响、1360公斤心愿彩纸……全球相继迎接2027年",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758304.shtml",
+      "published_at": 1798764058.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "创新",
+    "text": "与此同时「创新」。中新社北京12月31日电 题：习近平新年贺词里的中国科技创新“长跑”…，另有 3 条消息指向同一话题。这条消息短期内的实际影响可能有限，但它指向的方向值得放进观察名单。",
+    "news_ids": [
+     "df8601dac3641c4a"
+    ],
+    "refs": [
+     {
+      "id": "df8601dac3641c4a",
+      "title": "近观中国）习近平新年贺词里的中国科技创新“长跑”",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758277.shtml",
+      "published_at": 1798732893.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "医疗",
+    "text": "另一个值得注意的方向是「医疗」。今天起，医疗保障法正式施行…，另有 1 条消息指向同一话题。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "cc4a2b78b581ffff"
+    ],
+    "refs": [
+     {
+      "id": "cc4a2b78b581ffff",
+      "title": "医疗保障法今天正式施行 这部新法将如何影响你的就医保障",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758307.shtml",
+      "published_at": 1798764987.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "补贴",
+    "text": "相比之下「补贴」。以旧换新撬动万亿销售，新一年政策实施将进一步优化…，另有 2 条消息指向同一话题。规则一旦落地，短期会抬高合规成本，中期则会把不合规的玩家清出场，头部反而受益。",
+    "news_ids": [
+     "6f602b3e5b06ad41"
+    ],
+    "refs": [
+     {
+      "id": "6f602b3e5b06ad41",
+      "title": "千亿消费补贴“续费”，如何释放更大效能？",
+      "source": "中新网即时",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758298.shtml",
+      "published_at": 1798762899.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 健康 和 医疗 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 526
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2027-01-01 00:00",
+  "end": "2027-01-01 09:00"
+ }
+}
