@@ -1,8 +1,242 @@
 {
  "date": "2027-01-01",
- "generated_at": 1798753545.8670886,
- "count": 35,
+ "generated_at": 1798766062.8783693,
+ "count": 71,
  "items": [
+  {
+   "id": "9d41aabcd1f70cb9",
+   "source": "Hacker News",
+   "title": "Wriston, Havelock, and the Return of Orality",
+   "url": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+   "summary": "Article URL: https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of Comments URL: https://news.ycombinator.com/item?id=51140979 Points: 4 # Comments: 0",
+   "published_at": 1798764428.0,
+   "published_bj": "2027-01-01 08:47"
+  },
+  {
+   "id": "6307bf61299757d7",
+   "source": "IT之家",
+   "title": "惨烈！英伟达 2026 股价大跌近 28%、市值蒸发 43.75%，三个月跌去近半个自己",
+   "url": "https://www.ithome.com/1/050/686.htm",
+   "summary": "IT之家 1 月 1 日消息，截至 2026 年最后一个交易日， 英伟达公司 2026 年股价下跌 27.69%，市值蒸发 2.52 万亿美元 （IT之家注：现汇率约合 16.82 万亿元人民币） ，创 2022 年以来最差年度表现。 IT之家发稿前查询英伟达股价，当地时间 2026 年 12 月 31 日美股收盘（北京时间 2027 年 1 月 1 日凌晨 5 点）报收 134.85 美元 （现汇率约合 900.3 元人民币） ，2026 年全年跌幅达 27.69%。 英伟达当前市值为 3.24 万亿美元 （现汇率约合 21.63 万亿元人民币） ， 相比较 2026 年 10 月 6 日创",
+   "published_at": 1798764168.0,
+   "published_bj": "2027-01-01 08:42"
+  },
+  {
+   "id": "989eac0e31b315fe",
+   "source": "Hacker News",
+   "title": "Unkernel",
+   "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+   "summary": "https://github.com/pithings/unkernel Comments URL: https://news.ycombinator.com/item?id=51140847 Points: 13 # Comments: 3",
+   "published_at": 1798763726.0,
+   "published_bj": "2027-01-01 08:35"
+  },
+  {
+   "id": "b9c503e6107619ba",
+   "source": "Hacker News",
+   "title": "The $25B Eigenvector [pdf]",
+   "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+   "summary": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 22 # Comments: 4",
+   "published_at": 1798763629.0,
+   "published_bj": "2027-01-01 08:33"
+  },
+  {
+   "id": "64643b8e67edf620",
+   "source": "TechCrunch",
+   "title": "The government squeezes in one more startup stake before 2027",
+   "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+   "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+   "published_at": 1798763233.0,
+   "published_bj": "2027-01-01 08:27"
+  },
+  {
+   "id": "87b69b97dd67b6ee",
+   "source": "IT之家",
+   "title": "Win11 将迎史诗级视觉统一：微软改造约 30 年 MMC 老古董界面，全力优化 WinUI 显示密度",
+   "url": "https://www.ithome.com/1/050/684.htm",
+   "summary": "IT之家 1 月 1 日消息，科技媒体 Windows Latest 今天（1 月 1 日）发布博文，通过审查 GitHub 仓库代码变动， 发现微软正在推进 Windows 11 界面原生 WinUI 改造，覆盖设备管理器、磁盘管理等。 IT之家援引博文介绍，微软已着手现代化改造管理控制台（MMC），后者是 Windows 系统自带的管理框架，从 Windows 2000 开始提供，已有约 30 年历史。 MMC 本身不提供具体功能，但作为容器，承载各种管理工具，让管理员用统一界面管理硬件、软件和网络组件。 针对 MMC 改造， 微软 Windows 和设备设计与研究主管马库斯 · 阿什（M",
+   "published_at": 1798762764.0,
+   "published_bj": "2027-01-01 08:19"
+  },
+  {
+   "id": "1ef9c722995a995c",
+   "source": "IT之家",
+   "title": "雷军率先“交卷”：2026 年，小米汽车全年交付超 43 万台",
+   "url": "https://www.ithome.com/1/050/683.htm",
+   "summary": "IT之家 1 月 1 日消息，小米创办人、董事长兼 CEO@雷军 在新年第一天汇报了小米汽车的新进展：2026 年，小米汽车全年交付量 超过 43 万台 。 IT之家附小米汽车 2026 年各月交付量： 1 月交付量超 39,000 台 2 月交付量超 20,000 台 3 月交付量超 20,000 台 4 月交付量超 30,000 台 5 月交付量超 30,000 台 6 月交付量超 30,000 台 7 月交付量超 30,000 台 8 月交付量超 30,000 台 9 月交付量超 40,000 台 10 月交付量超 50,000 台 11 月交付量超 50,000 台 值得一提的是，小米",
+   "published_at": 1798762392.0,
+   "published_bj": "2027-01-01 08:13"
+  },
+  {
+   "id": "c83079ae629ff178",
+   "source": "IT之家",
+   "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
+   "url": "https://www.ithome.com/1/050/682.htm",
+   "summary": "IT之家 1 月 1 日消息，北京时间今天（1 日）凌晨，SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者 开放。根据介绍，换用新模型后，Grok Bot 首次回复用户消息的速度提升约 60%。 订阅了 Ultra 的用户可直接体验新模型，其他用户则需前往 Grok 测试版页面，点击“申请测试（Request Beta）”，登录 Grok 账户后提交申请。需要提醒的是，Grok 官网的 Ultra 订阅月费为 200 美元 （IT之家注：现汇率约合 1,335 元人民币） 。 Grok 5 主攻编程和工程领域。为了检验模型的能力，SpaceXSI 甚",
+   "published_at": 1798761695.0,
+   "published_bj": "2027-01-01 08:01"
+  },
+  {
+   "id": "63edcae41d42e266",
+   "source": "IT之家",
+   "title": "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
+   "url": "https://www.ithome.com/1/050/681.htm",
+   "summary": "IT之家 1 月 1 日消息，在与播客主持人 Aakash Gupta 的对话中， 微软 Office 负责人苏米特 · 乔汉（Sumit Chauhan）坦言，Excel 中的 Copilot 在刚推出时，产品表现“并不出色”。 在此之前，这款 AI 功能已以每人每月 30 美元 （IT之家注：现汇率约合 200.3 元人民币） 的价格面向企业用户销售。 乔汉早年曾在微软担任首席软件开发工程师，还亲自编写过 Excel 数据透视表的部分功能。她于 2023 年期间希望 AI 能在办公应用中“完全完成人类能做的事”。 不过她表示当时的聊天模型还无法胜任这类深度推理任务，Copilot 可以围绕",
+   "published_at": 1798761448.0,
+   "published_bj": "2027-01-01 07:57"
+  },
+  {
+   "id": "9e65da2f4edcda09",
+   "source": "IT之家",
+   "title": "网络攻击一个月内“攻陷”美国五州，弗吉尼亚州宣布进入紧急状态",
+   "url": "https://www.ithome.com/1/050/680.htm",
+   "summary": "IT之家 1 月 1 日消息，据彭博社报道，美国弗吉尼亚州社会服务部门和野生动物管理部门遭到网络攻击，州长阿比盖尔 · 斯潘伯格随即宣布 全州进入紧急状态 。此前，已有另外 4 个州在 12 月宣布进入紧急状态。 当地时间 12 月 31 日，斯潘伯格发表声明称，这项行政令旨在确保州政府能够迅速调动资源应对网络安全威胁，授权开展紧急采购，并可动员州国民警卫队成员参与行动。 近期，美国各级政府网络遭遇了新一波网络攻击，从联邦政府到州及地方政府均受到波及。 黑客不仅利用安全漏洞发动攻击，还借助 AI 扩大攻势 。12 月早些时候，美国十多个州的失业保险系统成为攻击目标，引起联邦调查人员的关注。 斯",
+   "published_at": 1798760746.0,
+   "published_bj": "2027-01-01 07:45"
+  },
+  {
+   "id": "c30c0d5c768b5daa",
+   "source": "Hacker News",
+   "title": "What Do People Do All Day?",
+   "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+   "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 84 # Comments: 21",
+   "published_at": 1798760718.0,
+   "published_bj": "2027-01-01 07:45"
+  },
+  {
+   "id": "4941b3726e74f244",
+   "source": "Hacker News",
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "summary": "Article URL: https://simonwillison.net/2026/Dec/31/grok-5-river-1/ Comments URL: https://news.ycombinator.com/item?id=51140320 Points: 27 # Comments: 0",
+   "published_at": 1798760431.0,
+   "published_bj": "2027-01-01 07:40"
+  },
+  {
+   "id": "a7bcfd1fc7f5d77f",
+   "source": "IT之家",
+   "title": "IT早报 0101：腾讯客服回应微信聊天云存储 iOS 正测试同步 iCloud ；多手机厂商集体降价；原“死了么”App 获近千万融资 ...",
+   "url": "https://www.ithome.com/1/050/679.htm",
+   "summary": "“IT早报”时间，大家好，现在是 2027 年 1 月 1 日星期五，今天的重要科技资讯有： 1. 腾讯客服：微信暂无聊天记录付费云存储功能，iOS 版正小范围测试同步到本人 iCloud IT之家就有关该功能询问腾讯客服并得到回应称，目前没有微信官方的聊天记录云备份功能，微信服务器也不会保存你的聊天记录。iOS 版 WeChat 正在小范围测试同步到个人 iCloud 的能力，可在「我 &gt; 设置＞聊天记录管理＞同步到 iCloud&gt; 开启」查看。&gt;&gt; 查看详情 2. 至高 1000 元，华为 Mate 90 手机全系限时优惠 华为 Mate 90 全系开启限时优惠，活",
+   "published_at": 1798760273.0,
+   "published_bj": "2027-01-01 07:37"
+  },
+  {
+   "id": "ef861a78bed13868",
+   "source": "IT之家",
+   "title": "时隔 3 年：三星 Galaxy Z Fold9 折叠手机拟复活 S Pen 手写笔",
+   "url": "https://www.ithome.com/1/050/678.htm",
+   "summary": "IT之家 1 月 1 日消息，韩国媒体 ZDNet Korea 昨日（2026 年 12 月 31 日）发布博文，报道称 继三星笔记（Samsung Notes）应用代码变动线索外 ，还从供应链渠道获悉 Galaxy Z Fold9 系列手机将重启 S Pen 支持。 IT之家查询公开资料，三星从 2021 年的 Galaxy Z Fold3 到 2024 年的 Z Fold6，都为支持 S Pen 搭载了数位板。以 Galaxy Z Fold6 为例，折叠屏两侧各有一块厚 0.3 毫米的数位板，取消后折叠状态下的整机厚度可减少 0.6 毫米。 自 2024 年发布的 Galaxy Z Fol",
+   "published_at": 1798760075.0,
+   "published_bj": "2027-01-01 07:34"
+  },
+  {
+   "id": "c7574df063e43cb9",
+   "source": "Hacker News",
+   "title": "Plaud – Cybersecurity Incident",
+   "url": "https://security.plaud.ai/notice",
+   "summary": "Article URL: https://security.plaud.ai/notice Comments URL: https://news.ycombinator.com/item?id=51140232 Points: 24 # Comments: 6",
+   "published_at": 1798759925.0,
+   "published_bj": "2027-01-01 07:32"
+  },
+  {
+   "id": "b622dfc580094350",
+   "source": "IT之家",
+   "title": "法国国家安全证件局官网遭黑客入侵，护照、驾照办理等服务全面暂停",
+   "url": "https://www.ithome.com/1/050/677.htm",
+   "summary": "IT之家 1 月 1 日消息，据彭博社报道，当地时间 2026 年 12 月 31 日，负责管理护照、驾驶证等证件办理系统的法国国家安全证件局（France Titres – ANTS）官网遭到黑客入侵，法国内政部随即 暂停该网站的全部服务 。这也是近期法国遭遇的又一起借助 AI 发动的网络攻击。 法国内政部在声明中透露，此次入侵 可能导致个人数据泄露 。调查仍在进行，法国国家信息系统安全局也已接到通报。 法国内政部解释道：“出于预防考虑，在技术人员完成保障系统安全所必需的各项工作之前，法国国家安全证件局官网的所有服务都将暂停开放。我们会尽一切努力，争取早日完成各项检查。” 图源：Pixaba",
+   "published_at": 1798759889.0,
+   "published_bj": "2027-01-01 07:31"
+  },
+  {
+   "id": "988514d27e2b2cd8",
+   "source": "IT之家",
+   "title": "苹果最后一代 15 英寸 MacBook Pro 谢幕，2019 款机型进入“停产产品”名单",
+   "url": "https://www.ithome.com/1/050/676.htm",
+   "summary": "IT之家 1 月 1 日消息，赶在岁末年初之际，苹果又送走了一款老产品。当地时间 2026 年 12 月 31 日，苹果更新了官网支持页面，正式将 2019 款 15 英寸 MacBook Pro 列入全球“停产产品”名单。 按照苹果的规定，一款产品在全球停售超过 7 年后，就会自动被列为“停产产品”。届时，苹果将 停止提供一切硬件服务 ，官方及第三方维修服务商也无法再向苹果订购维修所需的零部件。 不过，Mac 笔记本电脑的电池是个例外。只要零部件仍有供应，用户在产品 停售后最长 10 年内仍有机会 获得电池维修或更换服务。 作为 苹果最后一代 15 英寸 MacBook Pro ，2019 ",
+   "published_at": 1798759426.0,
+   "published_bj": "2027-01-01 07:23"
+  },
+  {
+   "id": "be43e9f5740aa976",
+   "source": "IT之家",
+   "title": "AI 训练条款成导火索：微软与声优谈崩，《神鬼寓言》游戏痛失多语种配音",
+   "url": "https://www.ithome.com/1/050/675.htm",
+   "summary": "IT之家 1 月 1 日消息，科技媒体 Notebookcheck 昨日（2026 年 12 月 31 日）发布博文，报道称由于配音演员（声优）和微软在 AI 训练条款上存在分歧， 《神鬼寓言》（Fable）游戏上线后不会提供法语、卡斯蒂利亚西班牙语和意大利语配音。 IT之家查询公开资料，《神鬼寓言》（Fable）是 Playground Games 开发、XBOX Game Studios 发行的开放世界动作角色扮演游戏，也是 Fable 系列的重启之作。 游戏定于 2027 年 2 月 23 日发售，登陆 XBOX Series X/S、Windows 和 PS5。 剧情方面，游戏从孩童时",
+   "published_at": 1798759245.0,
+   "published_bj": "2027-01-01 07:20"
+  },
+  {
+   "id": "6d81a35cf6cf5d0f",
+   "source": "Hacker News",
+   "title": "Firecracker for macOS",
+   "url": "https://github.com/exoharness/firecracker-macos",
+   "summary": "Article URL: https://github.com/exoharness/firecracker-macos Comments URL: https://news.ycombinator.com/item?id=51140099 Points: 7 # Comments: 0",
+   "published_at": 1798759207.0,
+   "published_bj": "2027-01-01 07:20"
+  },
+  {
+   "id": "2929a920f1d91027",
+   "source": "IT之家",
+   "title": "黑客加紧开发漏洞利用工具，研究人员警告全球 3.5 亿部 iPhone 恐面临安全威胁",
+   "url": "https://www.ithome.com/1/050/674.htm",
+   "summary": "IT之家 1 月 1 日消息，据路透社报道，当地时间 12 月 31 日，移动安全公司 iVerify 和浏览器安全公司 Report URI 的研究人员警告，黑客正加紧开发一套漏洞利用工具，全球数亿部 iPhone 的安全或将受到威胁。 两家公司向路透社提供的调查结果显示，一伙身份不明的黑客尝试 将近期发现的两个漏洞串联起来， 反复测试、改进恶意代码。 IT之家从报道中获悉，研究人员将这套漏洞利用工具包命名为“d0wnp0ur”。一旦得手，黑客就有可能通过窃取网络流量数据， 绕过密码、短信验证码乃至安全密钥等身份验证手段 ，直接登录受害者的账户。 从开发出可用的 iOS 漏洞利用程序到反复改",
+   "published_at": 1798758646.0,
+   "published_bj": "2027-01-01 07:10"
+  },
+  {
+   "id": "c817534fa630f483",
+   "source": "cnBeta",
+   "title": "网传NS2版3D《超级马里奥》新作最早2027年6月亮相",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593612.htm",
+   "summary": "爆料人Nash Weedle透露，任天堂为Switch 2开发的3D《超级马里奥》新作，最早可能要到2027年6月才会亮相。Nash Weedle并未说清楚，任天堂是否已计划在6月公布新作，还是说6月只是最早可能公布的时间。任天堂通常会在这一时期举办大型直面会，但目前尚无证据表明这款新作会在直面会上亮相。 阅读全文",
+   "published_at": 1798758419.0,
+   "published_bj": "2027-01-01 07:06"
+  },
+  {
+   "id": "5299a514cfd0861e",
+   "source": "cnBeta",
+   "title": "18岁男子与兄弟争用PS5后涉嫌在祖母家纵火被捕",
+   "url": "https://www.cnbeta.com.tw/articles/game/1593610.htm",
+   "summary": "18岁男子Fredrick Zyreck Poole与兄弟因争用PS5发生争执，随后因涉嫌在祖母家纵火遭警方逮捕。祖母的部分财产受损，所幸无人受伤。 阅读全文",
+   "published_at": 1798758409.0,
+   "published_bj": "2027-01-01 07:06"
+  },
+  {
+   "id": "037be854d49a2cbd",
+   "source": "IT之家",
+   "title": "44/48/64 CU 三箭齐发：AMD RDNA 5 样卡被曝披“马甲”测试，故意锁死 1GHz 隐藏实力",
+   "url": "https://www.ithome.com/1/050/673.htm",
+   "summary": "IT之家 1 月 1 日消息，科技媒体 Wccftech 昨日（2026 年 12 月 31 日）发布博文， 报道称 AMD 正在秘密研发代号为 AlphaTrion2（简称 AT2）的新一代 GPU。 为避免外界提前窥探进度，部分早期工程样品似乎被伪装成现款 Radeon RX 9070 以及 ATLite 系列产品。 “工程样品”是芯片正式量产前用于验证设计与稳定性的早期版本，通常不会对外销售。AMD 把它们标注成已上市的型号，可以让外界难以从驱动或跑分数据库中辨认出真身。 根据网友 SixPie 在 AnandTech 论坛透露的内容，AT2 系列目前主要测试 44、48 和 64 个计",
+   "published_at": 1798758365.0,
+   "published_bj": "2027-01-01 07:06"
+  },
+  {
+   "id": "1698db77bf5507ba",
+   "source": "cnBeta",
+   "title": "Meta首席AI官就失言风波向员工致歉：不认为人类“愚蠢或可被替代”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593608.htm",
+   "summary": "媒体援引一份内部备忘录报道，Meta Platforms首席人工智能官（CAIO）亚历山大·王（Alexandr Wang）周三向员工致歉，针对此前媒体曝光他在一场私人聚会上的争议言论作出回应。他强调，自己并不认为人类是“愚蠢或可被替代的”。 阅读全文",
+   "published_at": 1798758348.0,
+   "published_bj": "2027-01-01 07:05"
+  },
+  {
+   "id": "c53fa41c1f21ed46",
+   "source": "cnBeta",
+   "title": "特朗普将对在美新建工厂的车企提供汽车进口关税优惠",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593606.htm",
+   "summary": "美国总统唐纳德·特朗普宣布了一项计划，将对在美国新建工厂的全球汽车制造商提供较低的关税税率。在周四发布的一项行政命令中，特朗普授权商务部长实质上建立一套配额制度，允许企业以较低税率进口固定数量的车辆，该数量须“与项目预期带来的美国年产能净增量相当”。 阅读全文",
+   "published_at": 1798758336.0,
+   "published_bj": "2027-01-01 07:05"
+  },
+  {
+   "id": "1ede416b9f3f570b",
+   "source": "cnBeta",
+   "title": "SpaceX推出Grok 5测试版Grok Bot 首次回复速度提升约六成",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593604.htm",
+   "summary": "SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。 阅读全文",
+   "published_at": 1798758174.0,
+   "published_bj": "2027-01-01 07:02"
+  },
   {
    "id": "fb9cef96d53f4427",
    "source": "InfoQ中文",
@@ -10,6 +244,15 @@
    "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
    "summary": "点击查看原文>",
    "published_at": 1798757626.0,
+   "published_bj": "2027-01-01 06:53"
+  },
+  {
+   "id": "8f8a9fa408f127dc",
+   "source": "IT之家",
+   "title": "三星 3 款新品渲染图曝光：首款耳挂式耳机、十余年来首款头戴耳机与高尔夫版手表亮相",
+   "url": "https://www.ithome.com/1/050/672.htm",
+   "summary": "IT之家 1 月 1 日消息，科技媒体 SamMobile 昨日（2026 年 12 月 31 日）发布博文，分享了一组新的渲染图片， 展示了 Galaxy Buds Active、Galaxy Studio 头戴式耳机，以及 Galaxy Watch Ultra 2 高尔夫版。 Galaxy Buds Active：首款耳挂式耳机 Galaxy Buds Active 内部代号为 T1，是三星首款耳挂式无线耳机，提供米色（白色）与黑色两种配色。 该产品采用耳挂加入耳道的设计，旨在运动时保持稳固佩戴，很可能具备防尘防水等级。充电盒的风格与 Galaxy Buds 4 相近，但据称不支持无线充电",
+   "published_at": 1798757592.0,
    "published_bj": "2027-01-01 06:53"
   },
   {
@@ -22,6 +265,69 @@
    "published_bj": "2027-01-01 06:44"
   },
   {
+   "id": "5146981f8779643d",
+   "source": "Hacker News",
+   "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md /",
+   "published_at": 1798756382.0,
+   "published_bj": "2027-01-01 06:33"
+  },
+  {
+   "id": "88c72ef2b25dba62",
+   "source": "Hacker News",
+   "title": "Open Problems in History",
+   "url": "https://historyproblems.com/about",
+   "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 74 # Comments: 30",
+   "published_at": 1798756114.0,
+   "published_bj": "2027-01-01 06:28"
+  },
+  {
+   "id": "9b9c5bc2bc4f470e",
+   "source": "Hacker News",
+   "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+   "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+   "summary": "Article URL: https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/ Comments URL: https://news.ycombinator.com/item?id=51139488 Points: 63 # Comments: 3",
+   "published_at": 1798755184.0,
+   "published_bj": "2027-01-01 06:13"
+  },
+  {
+   "id": "4316a0263e58a1e6",
+   "source": "Hacker News",
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 117 # Comments: 81",
+   "published_at": 1798754710.0,
+   "published_bj": "2027-01-01 06:05"
+  },
+  {
+   "id": "a8cfbc8c4a17de8f",
+   "source": "Hacker News",
+   "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+   "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+   "summary": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf Comments URL: https://news.ycombinator.com/item?id=51139410 Points: 27 # Comments: 7",
+   "published_at": 1798754700.0,
+   "published_bj": "2027-01-01 06:05"
+  },
+  {
+   "id": "9f1a7ab07aaa89de",
+   "source": "Hacker News",
+   "title": "Ask HN: Good Alternatives to Claude?",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, wi",
+   "published_at": 1798754700.0,
+   "published_bj": "2027-01-01 06:05"
+  },
+  {
+   "id": "db4002d17d5016ee",
+   "source": "Hacker News",
+   "title": "Fil-C Forks",
+   "url": "https://fil-c.org/forks",
+   "summary": "Article URL: https://fil-c.org/forks Comments URL: https://news.ycombinator.com/item?id=51139180 Points: 75 # Comments: 3",
+   "published_at": 1798753293.0,
+   "published_bj": "2027-01-01 05:41"
+  },
+  {
    "id": "437ecd6f4bed3271",
    "source": "Hacker News",
    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
@@ -29,6 +335,15 @@
    "summary": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 12 # Comments: 2",
    "published_at": 1798751555.0,
    "published_bj": "2027-01-01 05:12"
+  },
+  {
+   "id": "b903ec8f3ed2f49e",
+   "source": "Hacker News",
+   "title": "No One Knows What's Coming",
+   "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+   "summary": "Article URL: https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/ Comments URL: https://news.ycombinator.com/item?id=51138678 Points: 113 # Comments: 69",
+   "published_at": 1798750827.0,
+   "published_bj": "2027-01-01 05:00"
   },
   {
    "id": "eda9e6f5a1458678",
@@ -308,6 +623,15 @@
    "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
    "published_at": 1798733400.0,
    "published_bj": "2027-01-01 00:10"
+  },
+  {
+   "id": "22ae599b92545229",
+   "source": "IT之家",
+   "title": "暴跌 30.7%：信通院报告 2026 年 11 月国内手机出货量遇冷，厂商集体按下“减速键”",
+   "url": "https://www.ithome.com/1/050/670.htm",
+   "summary": "IT之家 1 月 1 日消息，中国信通院发布 2026 年 11 月国内手机市场运行分析报告： 出货量 2090.3 万部，同比下降 30.7%，其中，5G 手机 1927.0 万部，同比下降 30.2% ，占同期手机出货量的 92.2%。 国内手机市场总体情况 2026 年 1-11 月，国内市场手机出货量 2.39 亿部，同比下降 15.2%，其中，5G 手机 2.17 亿部，同比下降 11.0%，占同期手机出货量的 90.9%。IT之家附上相关截图如下： ▲ 国内手机市场出货量及 5G 手机占比 2026 年 11 月，国内手机上市新机型 13 款，同比下降 58.1%，其中 5G 手机",
+   "published_at": 1798732848.0,
+   "published_bj": "2027-01-01 00:00"
   },
   {
    "id": "87f3702278d71eee",
