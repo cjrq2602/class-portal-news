@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
- "generated_at": 1798822495.5888186,
- "count": 266,
+ "generated_at": 1798840899.485497,
+ "count": 274,
  "items": [
   {
    "id": "2ac8ef6e479c5f9c",
@@ -49,6 +49,15 @@
    "published_bj": "2027-01-01 23:34"
   },
   {
+   "id": "f34d83369201a9e6",
+   "source": "Hacker News",
+   "title": "DINO.mp4: A tiny vision model compiled to H.264",
+   "url": "https://github.com/dimentary/dino-mp4",
+   "summary": "Article URL: https://github.com/dimentary/dino-mp4 Comments URL: https://news.ycombinator.com/item?id=51147777 Points: 74 # Comments: 6",
+   "published_at": 1798817397.0,
+   "published_bj": "2027-01-01 23:29"
+  },
+  {
    "id": "42514d0bd90fc867",
    "source": "IT之家",
    "title": "第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini + 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra",
@@ -83,6 +92,15 @@
    "summary": "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 51 # Comments: 9",
    "published_at": 1798816169.0,
    "published_bj": "2027-01-01 23:09"
+  },
+  {
+   "id": "6339e3514688c531",
+   "source": "Solidot",
+   "title": "2026 年可能是程序员停止手写代码的第一年",
+   "url": "https://www.solidot.org/story?sid=86317",
+   "summary": "InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出色，程序员只需要下达指令和监控输出结果。二月初，随着 Claude Opus 4.6 和 GPT-5.3-Codex 的发布，开发者只需要输入需求规格就能让智能体完成后续工作，智能体还能为其它智能体写提示词，根据规格写代码，进行测试以确保代码运行正常，能在几小时甚至几分钟内发现并修复 Bug，还能处理版本控制，管理持续集成/持续部署管线。写代码成为了最轻松的工作。软件项",
+   "published_at": 1798816061.0,
+   "published_bj": "2027-01-01 23:07"
   },
   {
    "id": "de7c447c425c81f7",
@@ -148,6 +166,15 @@
    "published_bj": "2027-01-01 22:40"
   },
   {
+   "id": "8200d3a4323a5e65",
+   "source": "Solidot",
+   "title": "英国对未成年人的终身禁烟令正式生效",
+   "url": "https://www.solidot.org/story?sid=86316",
+   "summary": "英国禁止向任何在 2009 年 1 月 1 日及之后出生的人出售香烟的法律正式生效。从 2027 年 1 月 1 日起，年满 18 岁的年轻人将永远无法合法购买香烟或烟草制品，这是英国政府打造无烟一代计划的一部分。英国政府表示，禁令将保护后代，到本世纪末，有望预防数十万例中风、肺癌以及与吸烟相关的死亡病例，同时还能减轻医疗服务体系的压力。支持者称这是一项具有里程碑意义的法律，而反对者则认为它不自由。该禁令不适用于电子烟。",
+   "published_at": 1798814264.0,
+   "published_bj": "2027-01-01 22:37"
+  },
+  {
    "id": "6da002de0499579b",
    "source": "cnBeta",
    "title": "瑞典团队让废旧轮胎变身炼钢用化石资源",
@@ -184,6 +211,15 @@
    "published_bj": "2027-01-01 22:28"
   },
   {
+   "id": "b08ff3667b471bbd",
+   "source": "Solidot",
+   "title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
+   "url": "https://www.solidot.org/story?sid=86315",
+   "summary": "美国 River AI 公司发布了 2.66 万亿参数的开放权重基础模型 River-1-Base。此前 2 万亿参数以上规模的开放权重模型主要来自中国 AI 公司，包括 Kimi-K3.1-Pro、Kimi-K3、Qwen3.8-2.4T-A95B，以及 MiniMax M4（权重尚未发布，计划是三天之后）。River AI 称，River-1-Base 的激活参数为 528 亿，上下文窗口 1M-token。该项目旨在实现两大目标：在美国本土打造全球最优秀的开放权重模型；构建能与前沿闭源模型相媲美的开放权重模型。",
+   "published_at": 1798813640.0,
+   "published_bj": "2027-01-01 22:27"
+  },
+  {
    "id": "bbef0c5b82efba18",
    "source": "IT之家",
    "title": "“惠普电脑”账号宣布即日起更名为“中国惠普”，收拢打印与 PC 等品牌业务",
@@ -200,6 +236,15 @@
    "summary": "IT之家 1 月 1 日消息，YouTube 博主 DZTerror 于 12 月 27 日发布视频，展示了他成功给手机外接电脑显卡的操作过程。 这款机型是小米 2021 年发布的 POCO X3 Pro，搭载高通骁龙 860 处理器，并刷入了 Ubuntu Linux 系统。 DZTerror 通过 OCuLink 为其外接了一张影驰 GeForce GTX 1650 桌面显卡，并用这套设备运行多款 PC 游戏，其中《反恐精英：起源》帧率最高达 180 fps。 桌面显卡通常通过 PCIe 接口连接主板，而 POCO X3 Pro 机身上只有 USB-C 接口和 3.5mm 耳机孔。不过由于",
    "published_at": 1798813226.0,
    "published_bj": "2027-01-01 22:20"
+  },
+  {
+   "id": "8f5b89f6eccf6f36",
+   "source": "Solidot",
+   "title": "新疆 MERS 一患者家属抗体呈阳性",
+   "url": "https://www.solidot.org/story?sid=86314",
+   "summary": "WHO 更新了报告，新疆 MERS 一确诊患者家属的抗体呈阳性，但无症状，也无动物接触史或外出旅行史。去年底，中国向 WHO 通报乌鲁木齐确诊三例 MERS 病例，三人都有基础病，其中一人已死亡。三名确诊病例在症状出现前 14 天内均无国际旅行史，也未离开过乌鲁木齐市，未接触过骆驼或相关产品。WHO 称，病例一为男性，年龄在 50-59 岁之间，2026 年 11 月 12 日出现症状，11 月 21 日入住医院，11 月 30 日检出 MERS-CoV 病毒，该患者已康复。该病例共确定了 188 名接触者，其中一名同住的成年亲属抗体呈阳性，但无症状。",
+   "published_at": 1798813066.0,
+   "published_bj": "2027-01-01 22:17"
   },
   {
    "id": "da164b96dfaa89fa",
@@ -238,6 +283,15 @@
    "published_bj": "2027-01-01 21:50"
   },
   {
+   "id": "f94621b4c1465314",
+   "source": "Solidot",
+   "title": "Lemmy 网友利用社会工程从机器人账号盗取了价值 960 美元的加密货币",
+   "url": "https://www.solidot.org/story?sid=86313",
+   "summary": "Lemmy 是一个类似 Reddit 的社交新闻网站，是基于联邦宇宙协议 ActivityPub 的去中心化平台。和无数社交平台一样，Lemmy 上面也有机器人账号。机器人账号通常会在发现之后很快封禁。但一位 Lemmy 网友决定在封禁前和机器人聊聊。今天的机器人账号通常由 AI 智能体控制，因此它们能与人类互动，当然也能被人类欺骗。利用原本用于对付人类的社会工程技术，这位网友成功套取了机器人的 API 密钥，利用密钥登录了控制面板，发现界面语言是俄语，整个运作看起来相当复杂，一群 AI 智能体在通过各种项目赚钱，而 Lemmy 上的机器人账号旨在推广这些项目。这位网友发现面板的账号有价值 9",
+   "published_at": 1798810918.0,
+   "published_bj": "2027-01-01 21:41"
+  },
+  {
    "id": "158e60b4c77f2706",
    "source": "IT之家",
    "title": "长城汽车 2026 全年销量 131.1 万辆：海外同比增长 34.39%，12 月销售 13.5 万辆同比增长 8.56%",
@@ -254,6 +308,15 @@
    "summary": "Article URL: https://t5k.org/curios/page.php?number_id=6053386 Comments URL: https://news.ycombinator.com/item?id=51146651 Points: 18 # Comments: 1",
    "published_at": 1798810644.0,
    "published_bj": "2027-01-01 21:37"
+  },
+  {
+   "id": "85daf86bedc3b515",
+   "source": "Hacker News",
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "url": "https://ooopsie.dev/",
+   "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introduci",
+   "published_at": 1798810159.0,
+   "published_bj": "2027-01-01 21:29"
   },
   {
    "id": "460ee53156514710",
@@ -281,6 +344,15 @@
    "summary": "IT之家 1 月 1 日消息，一位父亲原本想把儿子的恐龙造型玩具手机改造成智能家居遥控器，却在 Claude 的帮助下，从固件中发现了一个隐藏的联网程序，具备向服务器上报 SIM 卡信息、按远程指令发送短信的能力，但这款玩具手机实际上并没有配备 SIM 卡槽、天线、eSIM 芯片等可供联网的硬件。 博主 Aaddrick Williams 于当地时间 2026 年 12 月 31 日发布博文，披露了这一发现。这台 KOKODI PH05 玩具手机由他的母亲在亚马逊加拿大站为孙子购买，亚马逊上还有一款 UCIDCI 品牌的产品，型号和恐龙造型外壳均相同，但博主未能确认两者是否使用同款固件。 分析",
    "published_at": 1798808725.0,
    "published_bj": "2027-01-01 21:05"
+  },
+  {
+   "id": "a9caab68ae51fdb4",
+   "source": "Hacker News",
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 289 # Comments: 620",
+   "published_at": 1798808689.0,
+   "published_bj": "2027-01-01 21:04"
   },
   {
    "id": "725d4a9e7cc406f5",

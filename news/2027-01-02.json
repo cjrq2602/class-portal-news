@@ -1,8 +1,161 @@
 {
  "date": "2027-01-02",
- "generated_at": 1798822495.5875254,
- "count": 4,
+ "generated_at": 1798840899.4838653,
+ "count": 22,
  "items": [
+  {
+   "id": "445d93bc19eecfbf",
+   "source": "cnBeta",
+   "title": "三星将停产P-Die DDR5内存 转向新一代Q-Die",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593732.htm",
+   "summary": "据存储企业Apacer（宇瞻）一份在社交平台上流传的备忘录显示，内存巨头三星正逐步淘汰旧款P-Die DDR5内存产品，改由新一代Q-Die产品接替。备忘录称，P-Die的最后一批出货将在2027年3月完成，客户今后可改为订购三星16GB、32Gb和64GB规格的Q-Die内存模组。所谓“Die”，指内存模组中的单个芯片部件，多个Die组合在一起，就构成DDR5 DIMM和SODIMM等产品。 阅读全文",
+   "published_at": 1798839628.0,
+   "published_bj": "2027-01-02 05:40"
+  },
+  {
+   "id": "31f40fe3cae86795",
+   "source": "Hacker News",
+   "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+   "url": "https://www.heliosinc.ai/engineer",
+   "summary": "Article URL: https://www.heliosinc.ai/engineer Comments URL: https://news.ycombinator.com/item?id=51152127 Points: 0 # Comments: 0",
+   "published_at": 1798837250.0,
+   "published_bj": "2027-01-02 05:00"
+  },
+  {
+   "id": "c8bd26583b7b5beb",
+   "source": "Hacker News",
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 31 # Comments: 6",
+   "published_at": 1798836843.0,
+   "published_bj": "2027-01-02 04:54"
+  },
+  {
+   "id": "1b5e3635afb23464",
+   "source": "Hacker News",
+   "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+   "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 38 # Comments: 8",
+   "published_at": 1798834456.0,
+   "published_bj": "2027-01-02 04:14"
+  },
+  {
+   "id": "4045acc938c5976d",
+   "source": "Hacker News",
+   "title": "Fil-C's Legacy Capability Models",
+   "url": "https://fil-c.org/legacy_capability_models",
+   "summary": "Article URL: https://fil-c.org/legacy_capability_models Comments URL: https://news.ycombinator.com/item?id=51151467 Points: 34 # Comments: 2",
+   "published_at": 1798833792.0,
+   "published_bj": "2027-01-02 04:03"
+  },
+  {
+   "id": "954f19a3bbe6e9bd",
+   "source": "cnBeta",
+   "title": "古巴承认在遭美国轰炸的设施内制造“防御性”无人机",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593730.htm",
+   "summary": "古巴一名军方负责人周五承认，古巴一直在周一遭美国轰炸的设施内制造用于防御的空中和海上无人机。其中一座仓库内遍布瓦砾，部分墙体仍然屹立，但布满撞击痕迹，烧焦的墙壁上有多个孔洞。现场还散落着该厂生产的家用电器残骸以及工业机械设备。 阅读全文",
+   "published_at": 1798832990.0,
+   "published_bj": "2027-01-02 03:49"
+  },
+  {
+   "id": "43c014ef3560701d",
+   "source": "Hacker News",
+   "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+   "url": "https://news.ycombinator.com/item?id=51150910",
+   "summary": "I run a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain. On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every embedded checkou",
+   "published_at": 1798831336.0,
+   "published_bj": "2027-01-02 03:22"
+  },
+  {
+   "id": "ed396b6228838937",
+   "source": "cnBeta",
+   "title": "SpaceX称Grok 5用22万块英伟达GPU训练11天 已\"打满\"火箭制导测试",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593728.htm",
+   "summary": "SpaceX 旗下人工智能部门 SpaceXSI 公布了新一代 Grok 5 模型的测试数据。据称，该模型在星舰（Starship）火箭的导航问题上明显超过了其他前沿模型。SpaceXSI 表示，Grok 5 专为科学和工程领域的高难度任务打造。不过在火箭导航指标上，公司只提供了 Grok 5 Beta 与 Grok 4.7 的对比数据。 阅读全文",
+   "published_at": 1798829740.0,
+   "published_bj": "2027-01-02 02:55"
+  },
+  {
+   "id": "5ac02d54c46ce97e",
+   "source": "Hacker News",
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive lands",
+   "published_at": 1798829315.0,
+   "published_bj": "2027-01-02 02:48"
+  },
+  {
+   "id": "efe188ca6140255c",
+   "source": "Hacker News",
+   "title": "Ask HN: Print Magazines Worth Supporting?",
+   "url": "https://news.ycombinator.com/item?id=51149801",
+   "summary": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting. Comments URL: https://news.ycombinator.com/item?id=51149801 P",
+   "published_at": 1798826808.0,
+   "published_bj": "2027-01-02 02:06"
+  },
+  {
+   "id": "25ca64cca0bfa607",
+   "source": "TechCrunch",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "published_at": 1798826400.0,
+   "published_bj": "2027-01-02 02:00"
+  },
+  {
+   "id": "8efe737036865d0a",
+   "source": "Hacker News",
+   "title": "SpaceX takes ownership of all inputs to Grok",
+   "url": "https://twitter.com/Senerman/status/2138786177440219534",
+   "summary": "Article URL: https://twitter.com/Senerman/status/2138786177440219534 Comments URL: https://news.ycombinator.com/item?id=51149357 Points: 208 # Comments: 59",
+   "published_at": 1798825061.0,
+   "published_bj": "2027-01-02 01:37"
+  },
+  {
+   "id": "92c6258b39dacd72",
+   "source": "Hacker News",
+   "title": "TRELLIS.3",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 492 # Comments: 156",
+   "published_at": 1798823218.0,
+   "published_bj": "2027-01-02 01:06"
+  },
+  {
+   "id": "c86943b13c37c4cc",
+   "source": "TechCrunch",
+   "title": "SPACs are back, and robot makers are lining up to use them",
+   "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+   "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+   "published_at": 1798822800.0,
+   "published_bj": "2027-01-02 01:00"
+  },
+  {
+   "id": "cc679a9436302962",
+   "source": "cnBeta",
+   "title": "分析：黄仁勋风波或引发对特朗普的第三次弹劾",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593726.htm",
+   "summary": "黄仁勋能够重回英伟达掌舵，很大程度上得益于特朗普总统的出手干预。去年11月，黄仁勋一度被短暂罢黜，特朗普亲自介入。他派副总统JD·万斯去劝说英伟达董事会，自己还在一个周末接入董事会电话会议，全力为黄仁勋游说。 阅读全文",
+   "published_at": 1798822604.0,
+   "published_bj": "2027-01-02 00:56"
+  },
+  {
+   "id": "62a941e8b8f158fe",
+   "source": "cnBeta",
+   "title": "美国情报机构负责人警告古巴无人机能力不断增强",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593724.htm",
+   "summary": "根据媒体披露美国四家情报机构负责人12月31日致国会的一封信中披露的最新解密情报，古巴一直在发展军用无人机能力，并加强与美国对手的安全联系，以应对美国可能采取的军事行动。这封信是在美国对古巴发动打击数日后发出的，当时特朗普政府正受到民主党人的严厉批评。许多民主党人质疑，古巴是否拥有足以威胁美国、并为美国发动打击提供正当理由的大规模攻击型无人机项目。 阅读全文",
+   "published_at": 1798822591.0,
+   "published_bj": "2027-01-02 00:56"
+  },
+  {
+   "id": "c4c60d6847915ca8",
+   "source": "Hacker News",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 199 # Comments: 66",
+   "published_at": 1798821510.0,
+   "published_bj": "2027-01-02 00:38"
+  },
   {
    "id": "265a306cffcbd695",
    "source": "Hacker News",
@@ -11,6 +164,15 @@
    "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 10 # Comments: 0",
    "published_at": 1798821133.0,
    "published_bj": "2027-01-02 00:32"
+  },
+  {
+   "id": "6783811e2cdcc70c",
+   "source": "Hacker News",
+   "title": "Crusader Kings III and AI Use",
+   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "summary": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 86 # Comments: 116",
+   "published_at": 1798820672.0,
+   "published_bj": "2027-01-02 00:24"
   },
   {
    "id": "863292729c6456dc",

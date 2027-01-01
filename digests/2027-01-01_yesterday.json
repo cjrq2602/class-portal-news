@@ -1,0 +1,382 @@
+{
+ "type": "yesterday",
+ "date": "2027-01-01",
+ "window": {
+  "start_ts": 1798732800.0,
+  "end_ts": 1798819200.0
+ },
+ "generated_at": 1798840901.1373622,
+ "generator": "action",
+ "news_count": 274,
+ "keywords": [
+  "ai",
+  "万辆",
+  "汽车",
+  "交付",
+  "the",
+  "销量",
+  "anthropic",
+  "同比",
+  "年",
+  "claude"
+ ],
+ "points": [
+  {
+   "text": "【ai】LG电子将在CES 2027上展示全新的LG Onspire",
+   "keyword": "ai",
+   "news_ids": [
+    "b48fcb337b89110a"
+   ],
+   "refs": [
+    {
+     "id": "b48fcb337b89110a",
+     "title": "LG将在CES 2027推出Onspire品牌 要让汽车从“加装AI”走向“围绕AI打造”",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1593698.htm",
+     "published_at": 1798799567.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" la",
+   "keyword": "ai",
+   "news_ids": [
+    "459a3c5142fbd96b"
+   ],
+   "refs": [
+    {
+     "id": "459a3c5142fbd96b",
+     "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "published_at": 1798741800.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 1 月 1 日消息，极狐汽车今日官宣，2026 年极狐汽车全年交付达 230,232 辆， 同比增长 60.26% ，增速位列主流新能",
+   "keyword": "ai",
+   "news_ids": [
+    "d6a3033fb62529ff"
+   ],
+   "refs": [
+    {
+     "id": "d6a3033fb62529ff",
+     "title": "极狐汽车 2026 年交付超 23 万辆，同比增长 60.26%",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/050/740.htm",
+     "published_at": 1798780165.0
+    }
+   ]
+  },
+  {
+   "text": "【汽车】IT之家 1 月 1 日消息，极氪今日官宣，2026 年全球交付汽车 381,927 辆， 同比增长 70.4% ",
+   "keyword": "汽车",
+   "news_ids": [
+    "58a6a433d579cf23"
+   ],
+   "refs": [
+    {
+     "id": "58a6a433d579cf23",
+     "title": "极氪 2026 年全球交付汽车超 38 万辆，同比增长 70.4%",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/050/737.htm",
+     "published_at": 1798779356.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】2026年是苹果产品发布最密集的年份之一",
+   "keyword": "ai",
+   "news_ids": [
+    "e399a67e242b3690"
+   ],
+   "refs": [
+    {
+     "id": "e399a67e242b3690",
+     "title": "苹果2027年产品阵容曝光：智能眼镜、二十周年版iPhone与更强Siri AI将接连登场",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1593710.htm",
+     "published_at": 1798813806.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 1 月 1 日消息，据 Semafor 当地时间周四援引美国国家情报总监 Jay Clayton（杰伊 · 克莱顿）的消息报道， Op",
+   "keyword": "ai",
+   "news_ids": [
+    "1ea784927dc872c1"
+   ],
+   "refs": [
+    {
+     "id": "1ea784927dc872c1",
+     "title": "美国白宫出手，OpenAI、Anthropic 等头部科技公司已聘请独立机构监管 AI",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/050/780.htm",
+     "published_at": 1798791513.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】IT之家 1 月 1 日消息，围绕 SpaceXSI 旗下 Grok 模型是否“蒸馏”Anthropic 的 Claude，马斯克在 X 平台转",
+   "keyword": "ai",
+   "news_ids": [
+    "68cbc23c8170d67f"
+   ],
+   "refs": [
+    {
+     "id": "68cbc23c8170d67f",
+     "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/050/761.htm",
+     "published_at": 1798783364.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 1 月 1 日消息，据日本媒体 AKIBA PC Hotline! 今日报道，AMD 高管确认 2027 年将继续延长 AM4 平台支",
+   "keyword": "",
+   "news_ids": [
+    "2ac8ef6e479c5f9c"
+   ],
+   "refs": [
+    {
+     "id": "2ac8ef6e479c5f9c",
+     "title": "DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/050/845.htm",
+     "published_at": 1798818277.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://thrl",
+   "keyword": "",
+   "news_ids": [
+    "ee7444ee7cf50319"
+   ],
+   "refs": [
+    {
+     "id": "ee7444ee7cf50319",
+     "title": "Alternative Firmware for Oasis Mini Sand Tables",
+     "source": "Hacker News",
+     "url": "https://thrl.ing/",
+     "published_at": 1798818225.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://37signals",
+   "keyword": "",
+   "news_ids": [
+    "34bf9220e78580cf"
+   ],
+   "refs": [
+    {
+     "id": "34bf9220e78580cf",
+     "title": "We exposed customer account details on December 30",
+     "source": "Hacker News",
+     "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+     "published_at": 1798816272.0
+    }
+   ]
+  },
+  {
+   "text": "InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以",
+   "keyword": "",
+   "news_ids": [
+    "6339e3514688c531"
+   ],
+   "refs": [
+    {
+     "id": "6339e3514688c531",
+     "title": "2026 年可能是程序员停止手写代码的第一年",
+     "source": "Solidot",
+     "url": "https://www.solidot.org/story?sid=86317",
+     "published_at": 1798816061.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 1 月 1 日消息，中核集团今日宣布，三门核电 6 号机组浇筑核岛第一罐混凝土（FCD），标志着三门核电三期工程建设全面铺开",
+   "keyword": "",
+   "news_ids": [
+    "e44f19c6ee59b210"
+   ],
+   "refs": [
+    {
+     "id": "e44f19c6ee59b210",
+     "title": "2027 年我国首台开工核电机组：三门核电 6 号机组浇筑核岛第一罐混凝土，采用华龙一号",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/050/838.htm",
+     "published_at": 1798814913.0
+    }
+   ]
+  },
+  {
+   "text": "耶路撒冷希伯来大学的研究人员找到了一种办法可以利用细胞自身的天然回收机制，清除一种助推癌症生长的蛋白质",
+   "keyword": "",
+   "news_ids": [
+    "217be5c80da8393e"
+   ],
+   "refs": [
+    {
+     "id": "217be5c80da8393e",
+     "title": "科学家借助细胞回收系统清除促癌蛋白 让癌细胞“吃掉”自己的命根子",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1593714.htm",
+     "published_at": 1798814437.0
+    }
+   ]
+  },
+  {
+   "text": "炼钢要消耗大量源自化石资源的碳，与此同时，数以百万计富含碳的废旧轮胎却因杂质太多，无法用于炼钢，只能当作垃圾丢弃",
+   "keyword": "",
+   "news_ids": [
+    "6da002de0499579b"
+   ],
+   "refs": [
+    {
+     "id": "6da002de0499579b",
+     "title": "瑞典团队让废旧轮胎变身炼钢用化石资源",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1593712.htm",
+     "published_at": 1798814237.0
+    }
+   ]
+  },
+  {
+   "text": "IT之家 1 月 1 日消息，据央视新闻 1 月 1 日报道，退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家",
+   "keyword": "",
+   "news_ids": [
+    "752a1922d2003fe6"
+   ],
+   "refs": [
+    {
+     "id": "752a1922d2003fe6",
+     "title": "全国统一军人家属证今日启用：电子证件形式制发，线上即可申领",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/050/836.htm",
+     "published_at": 1798813813.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2027-01-01 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "过去 24 小时共收录 274 条新闻，来自 7 家媒体。把标题放在一起看，讨论主要集中在 AI、交付、安全 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。LG电子将在CES 2027上展示全新的LG Onspire…，另有 73 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "b48fcb337b89110a"
+    ],
+    "refs": [
+     {
+      "id": "b48fcb337b89110a",
+      "title": "LG将在CES 2027推出Onspire品牌 要让汽车从“加装AI”走向“围绕AI打造”",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593698.htm",
+      "published_at": 1798799567.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "发布",
+    "text": "与此同时「发布」。美国 River AI 公司发布了 2.66 万亿参数的开放权重基础模型 River-1-Base…，另有 58 条消息指向同一话题。技术路线的胜负很少由一次发布会决定，接下来要看的是它能不能被更多团队低成本复用。",
+    "news_ids": [
+     "b08ff3667b471bbd"
+    ],
+    "refs": [
+     {
+      "id": "b08ff3667b471bbd",
+      "title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
+      "source": "Solidot",
+      "url": "https://www.solidot.org/story?sid=86315",
+      "published_at": 1798813640.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "交付",
+    "text": "另一个值得注意的方向是「交付」。IT之家 1 月 1 日消息，极狐汽车今日官宣，2026 年极狐汽车全年交付达 230,232 辆， 同比增长 60.26%，另有 13 条消息指向同一话题。这类交易背后通常是行业在提前整合，中小玩家的选择空间会被进一步压缩。",
+    "news_ids": [
+     "d6a3033fb62529ff"
+    ],
+    "refs": [
+     {
+      "id": "d6a3033fb62529ff",
+      "title": "极狐汽车 2026 年交付超 23 万辆，同比增长 60.26%",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/050/740.htm",
+      "published_at": 1798780165.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "增长",
+    "text": "相比之下「增长」。IT之家 1 月 1 日消息，极氪今日官宣，2026 年全球交付汽车 381,927 辆，另有 15 条消息指向同一话题。资本动作往往领先产品一年，值得盯的不是金额，而是钱最后花向了算力、场景还是补贴。",
+    "news_ids": [
+     "58a6a433d579cf23"
+    ],
+    "refs": [
+     {
+      "id": "58a6a433d579cf23",
+      "title": "极氪 2026 年全球交付汽车超 38 万辆，同比增长 70.4%",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/050/737.htm",
+      "published_at": 1798779356.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "Agent",
+      "desc": "智能体，能自己拆解任务、调用工具并连续执行的 AI 程序"
+     },
+     {
+      "term": "API",
+      "desc": "应用程序接口，让不同软件按约定好的方式互相调用"
+     },
+     {
+      "term": "数据中心",
+      "desc": "集中放置服务器、供电与散热设施的大型机房"
+     },
+     {
+      "term": "新能源",
+      "desc": "相对煤炭石油而言的清洁能源，常见的是光伏、风电和储能"
+     },
+     {
+      "term": "半导体",
+      "desc": "制造芯片的材料产业，处在整个电子工业的上游"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 交付 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 619
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2027-01-01 00:00",
+  "end": "2027-01-02 00:00"
+ }
+}
