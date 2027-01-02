@@ -1,8 +1,368 @@
 {
  "date": "2027-01-02",
- "generated_at": 1798883898.907979,
- "count": 168,
+ "generated_at": 1798908683.7238367,
+ "count": 214,
  "items": [
+  {
+   "id": "d2c062a793413339",
+   "source": "Hacker News",
+   "title": "How to Turn Off Smart TV Snooping Features",
+   "url": "https://www.consumerreports.org/electronics/privacy/how-to-turn-off-smart-tv-snooping-features-a4840102036/",
+   "summary": "Article URL: https://www.consumerreports.org/electronics/privacy/how-to-turn-off-smart-tv-snooping-features-a4840102036/ Comments URL: https://news.ycombinator.com/item?id=51161290 Points: 12 # Comments: 2",
+   "published_at": 1798905256.0,
+   "published_bj": "2027-01-02 23:54"
+  },
+  {
+   "id": "b49110daf66bc28e",
+   "source": "IT之家",
+   "title": "科学家自认研究速度不及 AI：OpenAI 已不再给智能体指定题目，允许其自主探索数学和计算机科学",
+   "url": "https://www.ithome.com/1/051/009.htm",
+   "summary": "IT之家 1 月 2 日消息，据《纽约时报》当地时间 2026 年 12 月 31 日报道，OpenAI 在 2026 年秋季改变了其 AI 智能体的科研方式。在 9 月宣布“解决”纳维-斯托克斯千禧年难题之后，研究人员不再给 AI 智能体指定具体的数学或计算机科学难题，而是让其在不同领域自主“漫游”、自由探索、自行寻找取得突破的机会。 长期以来，学术界一直在争论 AI 究竟能否产生自己的想法。2026 年 1 月，著名数学家陶哲轩曾将当时先进 AI 模型的数学能力比作“一名非常聪明的学生，为了考试把所有东西都背了下来，却没有深入理解其中的概念”。 如今，一些长期持怀疑态度的学者已经改变了看法",
+   "published_at": 1798905240.0,
+   "published_bj": "2027-01-02 23:54"
+  },
+  {
+   "id": "946f01681aea68cd",
+   "source": "Hacker News",
+   "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+   "url": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+   "summary": "Article URL: https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks Comments URL: https://news.ycombinator.com/item?id=51161166 Points: 106 # Comments: 22",
+   "published_at": 1798904555.0,
+   "published_bj": "2027-01-02 23:42"
+  },
+  {
+   "id": "ccafde7f058f6d6d",
+   "source": "IT之家",
+   "title": "只是想改个耳机设置都做不到：雷蛇用户吐槽 Win11 雷云吃掉约 17GB 内存、一度卡死、体验极差",
+   "url": "https://www.ithome.com/1/051/008.htm",
+   "summary": "IT之家 1 月 2 日消息，据 Wccftech，雷蛇用户 BHendo2K 今日在 Reddit 发帖吐槽，称其本来只是想修改一项耳机设置，结果雷云 4 直接卡死，相关后台进程占用了约 15～20GB 内存，到最后也没能成功修改设置。 如图所示，这台 Win11 电脑的系统内存总占用率当时达 91%，仅 RazerAppEngine 就有 20 个进程同时运行，合计占用 17520.8MB 内存，CPU 占用率为 14.3%。 IT之家注意到，其中三个进程的内存占用量分别达到 4244MB、4051.1MB 和 3717.9MB，仅这三个进程便消耗了约 11.7GB 内存，另外还有多个进程",
+   "published_at": 1798904305.0,
+   "published_bj": "2027-01-02 23:38"
+  },
+  {
+   "id": "2d0abbfb8223b2c1",
+   "source": "IT之家",
+   "title": "网易《无限大》都市开放世界游戏 1 月 9 日举行上线发布会，1 月 15 日全球公测",
+   "url": "https://www.ithome.com/1/051/007.htm",
+   "summary": "IT之家 1 月 2 日消息，网易游戏《无限大》今日宣布上线发布会将于 1 月 9 日 20:00 正式开播。 据官方公告，本次发布会将 为玩家介绍游戏的主要玩法 ，并带来战斗系统、都市生活、多人联机等玩法的具体情报；开服福利与后续更新计划也将在直播中一并公开，直播期间还有兑换码掉落。 作为一款开放世界都市游戏，《无限大》将于 2027 年 1 月 15 日全球全平台同步上线，登陆 PlayStation 5、PC 与移动端， 采用免费游玩模式 。 IT之家查询获悉，《无限大》（英文名 ANANTA）由网易雷火 Naked Rain 工作室开发，2023 年 8 月首次公开。游戏以都市开放世界",
+   "published_at": 1798904200.0,
+   "published_bj": "2027-01-02 23:36"
+  },
+  {
+   "id": "eeeb9f40cdd5dcc8",
+   "source": "Hacker News",
+   "title": "Old Dell Optiplex running 27B model at 15 tps",
+   "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+   "summary": "Article URL: https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/ Comments URL: https://news.ycombinator.com/item?id=51160922 Points: 51 # Comments: 40",
+   "published_at": 1798903153.0,
+   "published_bj": "2027-01-02 23:19"
+  },
+  {
+   "id": "93a43643cde69e6a",
+   "source": "Hacker News",
+   "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+   "summary": "Article URL: https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data Comments URL: https://news.ycombinator.com/item?id=51160796 Points: 33 # Comments: 10",
+   "published_at": 1798902439.0,
+   "published_bj": "2027-01-02 23:07"
+  },
+  {
+   "id": "1816f93445cfef76",
+   "source": "IT之家",
+   "title": "从聊天信息到手机定位，Anthropic 因 Claude 数据外传再遭集体诉讼",
+   "url": "https://www.ithome.com/1/051/006.htm",
+   "summary": "IT之家 1 月 2 日消息，当地时间 1 月 1 日，两名用户向美国加州北区联邦地区法院提起拟议集体诉讼，指控 Anthropic 长期未经用户知情同意，向第三方服务商 Sift 传输敏感数据，涉嫌违反《加州侵犯隐私法》（CIPA）、美国联邦《窃听法》等法律，原告寻求包括每人 1 万美元在内的多项法定赔偿。 据法院公开的 31 页起诉书，该案案号为 3:27-cv-00002，由加州居民戴维 · 拉米雷斯（David Ramirez）和威斯康星州居民丹妮尔 · 斯塔德韦尔（Danielle Studwell）提起，共列出七项诉因，被告为 Anthropic，Sift 并未被列为被告。 原告指",
+   "published_at": 1798902254.0,
+   "published_bj": "2027-01-02 23:04"
+  },
+  {
+   "id": "f7d14168934e41ac",
+   "source": "IT之家",
+   "title": "小鹏 MONA 旅行车清晰谍照曝光：头灯造型首次露出",
+   "url": "https://www.ithome.com/1/051/005.htm",
+   "summary": "IT之家 1 月 2 日消息，小红书网友 @ 湾区 今日分享了一组新车清晰谍照，预计为小鹏 MONA 旅行车，测试车的头灯造型首次露出。 从谍照看，测试车仍覆盖严密伪装贴纸，车身为五门旅行车比例，B 柱之后车顶线条平直延伸，尾窗上方配大尺寸扰流板， 尾灯采用贯穿式布局 。 车身细节上，测试车配备半隐藏式门把手与大尺寸多辐轮毂，车尾下方可见扩散器造型。内饰方面，预计新车将延续 MONA L 系列的座舱布局，配悬浮式中控屏。 据IT之家此前报道，小鹏 MONA 系列规划的旅行车内部代号为 D11T。博主 @MotorGogo 曾称，该车预计 2027 年第一季度发布。 截至发稿，小鹏官方尚未公布该",
+   "published_at": 1798901950.0,
+   "published_bj": "2027-01-02 22:59"
+  },
+  {
+   "id": "d6105f3660e70289",
+   "source": "IT之家",
+   "title": "Steam Deck 玩家爱爬塔：《杀戮尖塔》登顶 2026 热玩游戏榜，《星露谷物语》《博德之门 3》《幻兽帕鲁》《赛博朋克 2077》紧随其后",
+   "url": "https://www.ithome.com/1/051/004.htm",
+   "summary": "IT之家 1 月 2 日消息，Steam 官方最新更新的 Steam Deck 过去一年最热玩游戏榜单显示，《杀戮尖塔 2》登顶，《星露谷物语》《博德之门 3》分列第二、第三。 此次榜单统计周期为 2026 年 1 月 3 日至 2027 年 1 月 2 日，共收录 100 款游戏。 《杀戮尖塔》系列两部作品同时跻身前十。2026 年 3 月开启抢先体验的《杀戮尖塔 2》上线不足一年便夺得榜首，初代《杀戮尖塔》也较上一统计周期上升 5 位，排名第十。 在前十名中，《幻兽帕鲁》排名升幅最大，一口气上升 26 位，从第 30 名跃居第四。《赛博朋克 2077》上升 2 位，排名第五。 《黑帝斯 2",
+   "published_at": 1798900866.0,
+   "published_bj": "2027-01-02 22:41"
+  },
+  {
+   "id": "85724b0d5d3d8c08",
+   "source": "IT之家",
+   "title": "2027 款郑州日产锋坦 Frontier Pro 皮卡上市：插混 / 柴油 / 汽油可选，17.49 万元起",
+   "url": "https://www.ithome.com/1/051/003.htm",
+   "summary": "IT之家 1 月 2 日消息，1 月 1 日，郑州日产在内蒙古呼伦贝尔冰雪英雄会现场宣布 2027 款锋坦 Frontier Pro 上市。 据官方公布信息，2027 款锋坦 Frontier Pro 同步提供 插混、柴油、汽油 三种动力，共 8 款四驱车型，指导价区间 17.49 万～26.99 万元。其中，PHEV 版本指导价 21.49 万元起，燃油版 17.49 万元起。 车身尺寸方面，该车长宽高为 5494/1960/1950mm， 轴距 3300mm ；货箱内部尺寸 1520/1600/490mm，选装电动伸缩盖板后可用容积 1192L。外观提供破晓黄、苍岩灰专属配色，采用 2K ",
+   "published_at": 1798900761.0,
+   "published_bj": "2027-01-02 22:39"
+  },
+  {
+   "id": "5cc79b5a0a67dbcb",
+   "source": "Solidot",
+   "title": "AI 泡沫会在 2027 年破裂吗？",
+   "url": "https://www.solidot.org/story?sid=86323",
+   "summary": "美国 SEC 前主席 Gary Gensler 与诺贝尔经济学奖得主 Paul Krugman 讨论了 AI 泡沫以及其何时破裂。Gensler 认为到 2027 年底 AI 资本支出热潮将达到顶峰，随后开始回落。他说 AI 是我们这个时代最具变革性的技术，但人类历史上经历过多次类似的变革技术，从 1830 年代的运河到铁路、电气化、计算机时代、互联网等等。所有这些案例中都发生了类似的情况：预期营收实现的时间点往往滞后于投资热潮所设定的回报周期。1990 年代末铺设了大量光纤，结果发现其实际应用的速度和范围远未达到最初的预期。AI 投资所带来的回报，根本无法在合理时间内支撑起如此巨大的投入。他",
+   "published_at": 1798900703.0,
+   "published_bj": "2027-01-02 22:38"
+  },
+  {
+   "id": "1219220f05cdd657",
+   "source": "cnBeta",
+   "title": "PS5部分渠道报价超千美元 外媒建议考虑游戏PC",
+   "url": "https://www.cnbeta.com.tw/articles/game/1593842.htm",
+   "summary": "《给他爱6》发售后，索尼PS5和PS5 Pro一机难求。从黑色星期五以来的零售库存情况看，即使只想按涨价后的厂商建议零售价买到一台PS5，也几乎只能考虑二手、开箱或认证翻新机。部分卖家的报价已经接近一台性能强得多的游戏PC。 阅读全文",
+   "published_at": 1798900650.0,
+   "published_bj": "2027-01-02 22:37"
+  },
+  {
+   "id": "8c40fcb68153c41c",
+   "source": "cnBeta",
+   "title": "RTX 3060显卡重返Steam榜首 8GB显存配置占比破35%",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593840.htm",
+   "summary": "根据2026年12月Steam硬件调查数据，英伟达GeForce RTX 3060重新夺回最受欢迎显卡的位置，市场份额为3.55%，而此前曾登顶的RTX 5070则降至第二位，份额为3.46%。两款显卡的占比均有所下滑，但RTX 5070的跌幅更大。 阅读全文",
+   "published_at": 1798900336.0,
+   "published_bj": "2027-01-02 22:32"
+  },
+  {
+   "id": "86558eb1addf77f2",
+   "source": "Hacker News",
+   "title": "I don't get the 'Weight-Space Programming' hype",
+   "url": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+   "summary": "Article URL: https://char.lt/blog/2027/01/on-weight-space-programming/ Comments URL: https://news.ycombinator.com/item?id=51160450 Points: 60 # Comments: 37",
+   "published_at": 1798900313.0,
+   "published_bj": "2027-01-02 22:31"
+  },
+  {
+   "id": "2403c2f940134ccc",
+   "source": "cnBeta",
+   "title": "Epic Games首席执行官盛赞Grok 5：智能比肩Claude Opus 5.6与GPT-6.3 Astra 速度还更快",
+   "url": "https://www.cnbeta.com.tw/articles/game/1593838.htm",
+   "summary": "Epic Games创始人兼首席执行官蒂姆·斯威尼近日公开称赞SpaceX超级智能部门新发布的Grok 5模型，认为其在智能水平上足以与Anthropic和OpenAI的旗舰产品比肩，而响应速度仅需后者的大约三分之一。 阅读全文",
+   "published_at": 1798900271.0,
+   "published_bj": "2027-01-02 22:31"
+  },
+  {
+   "id": "1c8cfa6bf6302ebe",
+   "source": "Hacker News",
+   "title": "The Death of the Screen, for the Better",
+   "url": "https://vedtam.go.ro/blog/the-death-of-the-screen/",
+   "summary": "Article URL: https://vedtam.go.ro/blog/the-death-of-the-screen/ Comments URL: https://news.ycombinator.com/item?id=51160209 Points: 25 # Comments: 29",
+   "published_at": 1798899085.0,
+   "published_bj": "2027-01-02 22:11"
+  },
+  {
+   "id": "4090b5dd66d3c01d",
+   "source": "Hacker News",
+   "title": "CP/M 2.2 on Physical Hardware",
+   "url": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
+   "summary": "Article URL: https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html Comments URL: https://news.ycombinator.com/item?id=51160202 Points: 17 # Comments: 2",
+   "published_at": 1798899034.0,
+   "published_bj": "2027-01-02 22:10"
+  },
+  {
+   "id": "49a7c40ead2f5832",
+   "source": "IT之家",
+   "title": "结束两连跌并创历史新高：特斯拉 2026 年 Q4 全球交付 51.1 万辆汽车同比增长 22.2% 首次突破 50 万大关，全年 183.6 万辆同比增长约 12.2%",
+   "url": "https://www.ithome.com/1/051/002.htm",
+   "summary": "IT之家 1 月 2 日消息，特斯拉刚刚公布了 2026 年第四季度及全年产销数据，第四季度全球交付汽车 511037 辆，同比增长约 22.2%，环比增长约 5%，首次突破 50 万辆大关，创历史新高。 Q4 数据 产量（辆） 交付量（辆） 采用经营租赁会计处理的交付量占比 Model 3/Y 495,976 503,307 1% 其他车型 10,479 7,730 2% 合计 506,455 511,037 1% 全年数据 产量（辆） 交付量（辆） Model 3/Y 1,790,910 1,791,199 其他车型 40,080 44,519 合计 1,830,990 1,835,718",
+   "published_at": 1798898678.0,
+   "published_bj": "2027-01-02 22:04"
+  },
+  {
+   "id": "ab0aee1080452cc7",
+   "source": "IT之家",
+   "title": "我国第二款国产大飞机 C929 迎来国家评审转段，航程达 12000 公里",
+   "url": "https://www.ithome.com/1/051/001.htm",
+   "summary": "IT之家 1 月 2 日消息，据央视财经 1 月 2 日报道，中国商飞披露 C929 宽体客机正稳步推进详细设计，并迎来国家评审转段。 报道显示，我国第二款国产大飞机 C929 为 290 座级，航程可达 12000 公里 ，基本型客机为 282—440 座，可广泛满足全球国际间、区域间航空客运市场需求。报道未说明此次评审的具体环节与结论，C929 目前仍处于设计阶段。 IT之家查询获悉，飞机型号是按阶段推进的，顺序大致是概念设计、初步设计、详细设计、零部件试制与总装、地面试验、试飞、适航取证、批产交付。 每个阶段结束都有评审点 ，通过了才能进入下一阶段，这个过程就叫“转段”。 2026 年国",
+   "published_at": 1798898112.0,
+   "published_bj": "2027-01-02 21:55"
+  },
+  {
+   "id": "5b13fb72622d0a66",
+   "source": "Solidot",
+   "title": "科学家识别两类与抑郁症关联的脑细胞",
+   "url": "https://www.solidot.org/story?sid=86322",
+   "summary": "全世界有逾 2.64 亿人受抑郁症影响。根据发表在《Nature Genetics》期刊上的一项研究，科学家首次识别出两种在抑郁症患者大脑有显著变化的特定脑细胞类型。科学家对 59 名抑郁症患者和 41 名非抑郁症患者死后的脑组织进行了研究，他们利用基因组学技术分析了数千个独立脑细胞中的 DNA 和 RNA，确定哪些细胞的基因活性发生了改变，哪些 DNA 序列可能解释这些改变。分析显示，两种脑细胞的基因活性存在显著差异。其一是一组参与调节情绪和应对压力的兴奋性神经元。兴奋性神经元负责传递信号，增加其它神经元被激活的可能性，帮助信息在脑回路中传导。其二是小胶质细胞的一个特定亚型。小胶质细胞是大脑",
+   "published_at": 1798898073.0,
+   "published_bj": "2027-01-02 21:54"
+  },
+  {
+   "id": "fecf38a805871cd2",
+   "source": "IT之家",
+   "title": "用户反馈 Win11“挖矿”木马潜伏 817 天、重装系统也没能清掉，微软社区早有同类报告",
+   "url": "https://www.ithome.com/1/051/000.htm",
+   "summary": "IT之家 1 月 2 日消息，Reddit 用户 magnanimous 于 2026 年 12 月 31 日在 Windows11 板块发帖称，他在自己的笔记本电脑中发现了一个加密货币挖矿程序，最早痕迹可追溯至 2024 年 10 月 5 日，至发现时已持续约 817 天。 值得一提的是，该用户曾在 2024 年 12 月重装过系统，但因保留了原有用户配置文件，导致 AppData 路径下的恶意程序得以存活。 据介绍，该挖矿程序的藏身路径为 % LocalAppData%\\Updates（IT之家提醒：Windows 本身不会自动创建这一目录），启动文件名为 WindowsService.e",
+   "published_at": 1798897757.0,
+   "published_bj": "2027-01-02 21:49"
+  },
+  {
+   "id": "e6320f3514aa19cf",
+   "source": "Hacker News",
+   "title": "CoMaps release 2026.12.27 – Indoor maps",
+   "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+   "summary": "Article URL: https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/ Comments URL: https://news.ycombinator.com/item?id=51159838 Points: 201 # Comments: 53",
+   "published_at": 1798896584.0,
+   "published_bj": "2027-01-02 21:29"
+  },
+  {
+   "id": "cf1b26e6083e4b64",
+   "source": "IT之家",
+   "title": "米哈游重回全球抽卡手游收入榜首：《原神》《绝区零》包揽 12 月冠亚军，环比大涨 147% 和 450%",
+   "url": "https://www.ithome.com/1/050/999.htm",
+   "summary": "IT之家 1 月 2 日消息，据 Notebookcheck 今日报道，第三方统计平台 Gacha Revenue 最新公布的 2026 年 12 月全球抽卡类手游收入榜出炉，米哈游旗下《原神》《绝区零》包揽前两名，叠纸游戏旗下《恋与深空》位居第三。 其中，《原神》移动端预估收入从 11 月的 3809 万美元猛增至 9,407 万美元 （IT之家注：现汇率约合 6.28 亿元人民币） ，环比大涨约 147%，一举杀回榜首。 《绝区零》的增长势头更为迅猛，移动端预估收入从 843 万美元增至 4,634 万美元 （现汇率约合 3.1 亿元人民币） ，环比大涨约 450%，排名一口气上升 18 ",
+   "published_at": 1798896004.0,
+   "published_bj": "2027-01-02 21:20"
+  },
+  {
+   "id": "5cd29ea9ebeb52b5",
+   "source": "Hacker News",
+   "title": "Greece becomes first EU country to ban social media for children under 15",
+   "url": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+   "summary": "Article URL: https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15 Comments URL: https://news.ycombinator.com/item?id=51159760 Points: 165 # Comments: 167",
+   "published_at": 1798895947.0,
+   "published_bj": "2027-01-02 21:19"
+  },
+  {
+   "id": "eb575f336d70deca",
+   "source": "IT之家",
+   "title": "Steam 平台 2026 年上架 3.6 万款新游创新高：同比增长 71%，使用生成式 AI 占比 44.4%",
+   "url": "https://www.ithome.com/1/050/998.htm",
+   "summary": "IT之家 1 月 2 日消息，据第三方统计数据库 SteamDB 的数据，2026 年 Steam 共发行新游 36,144 款 ，同比增长约 71%，首次突破 3 万款并跨过 3.6 万款。 SteamDB 页面显示，2025 年该平台发行新游 21,132 款，2024 年为 18,392 款，2023 年为 13,989 款，2018 年为 8858 款。截至发稿，Steam 全球游戏库累计 158,457 款。按 36,144 款计算，2026 年平均每天约有 99 款新游上架。 月度数据显示，2026 年 1 月至 9 月，Steam 每月新游多在 1600 至 3000 款之间；1",
+   "published_at": 1798895457.0,
+   "published_bj": "2027-01-02 21:10"
+  },
+  {
+   "id": "1256b23c5c818258",
+   "source": "IT之家",
+   "title": "中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%",
+   "url": "https://www.ithome.com/1/050/996.htm",
+   "summary": "IT之家 1 月 2 日消息，根据韩国产业通商部 1 月 1 日公布的 2026 年全年进出口数据显示，韩国全年出口额同比大涨 68.2%，达 1.1931 万亿美元 （IT之家注：现汇率约合 7.97 万亿元人民币） ，首次突破万亿美元大关，创历史新高。其中，半导体出口额同比猛增 208%，占出口总额的比重已逼近五成。 据韩国《首尔经济日报》报道，韩国 2025 年出口额为 7,093 亿美元 （现汇率约合 4.74 万亿元人民币） ，仅用一年时间便在这一历史纪录的基础上增加了 4,838 亿美元 （现汇率约合 3.23 万亿元人民币） ，其中约四分之三的增量来自半导体。 2026 年，韩国",
+   "published_at": 1798895113.0,
+   "published_bj": "2027-01-02 21:05"
+  },
+  {
+   "id": "480b2f099c1aa6a9",
+   "source": "IT之家",
+   "title": "用电脑“烤鸡”：极客玩家改造 RTX 5050“空气炸锅”主机，边玩游戏边给炸鸡保温",
+   "url": "https://www.ithome.com/1/050/995.htm",
+   "summary": "IT之家 1 月 2 日消息，据 Tom's Hardware 昨日报道，YouTube 硬件改装博主 TrashBench 将一台 7.5 升的空气炸锅改造成了游戏电脑，利用英伟达 RTX 5050 显卡运行时产生的余热给炸鸡保温。 这一改装的灵感来自肯德基。IT之家曾报道，早在 2020 年 12 月 22 日，肯德基就曾联合酷冷至尊公布一款名为 KFConsole 的游戏主机，采用全家桶造型，内置专门的炸鸡保温舱，通过定制散热系统将硬件产生的热量用于炸鸡保温。 然而，六年过去了，这款主机迟迟未能上市，TrashBench 索性决定自己动手实现这一创意。 他首先拆除了空气炸锅原有的加热组件",
+   "published_at": 1798893956.0,
+   "published_bj": "2027-01-02 20:45"
+  },
+  {
+   "id": "6e724128151d3666",
+   "source": "IT之家",
+   "title": "OPPO Watch 5 智能手表推出“星芒粉”配色：1 月 20 日开售，现款 849 元起",
+   "url": "https://www.ithome.com/1/050/994.htm",
+   "summary": "IT之家 1 月 2 日消息，OPPO Watch 5 智能手表“星芒粉”配色今日上架京东等平台，预计 1 月 20 日 10:00 新色开售。目前官方暂未公布新品价格。 作为参考，OPPO Watch 5 定位“轻薄小方表”，机身厚度 9.2mm，重量低至 25g。 屏幕为 1.85 英寸 AMOLED ，分辨率 390×450、像素密度 322PPI，峰值亮度 3000 尼特。内置 351mAh 电池，常规续航 7 天、最长 10 天，开启屏幕常亮可用 3 天。 运动与健康功能包括 FatMax 超燃脂模式、100 多种运动模式、13 项睡眠监测与睡眠呼吸暂停风险评估，另支持腕温监测与生理",
+   "published_at": 1798893807.0,
+   "published_bj": "2027-01-02 20:43"
+  },
+  {
+   "id": "e6dcbbc2fbaed422",
+   "source": "IT之家",
+   "title": "小米米家电饭煲 3C 预售：0 氟涂层钛陶瓷胆、1.6/3/4L 可选，199 元起",
+   "url": "https://www.ithome.com/1/050/993.htm",
+   "summary": "IT之家 1 月 2 日消息，小米米家电饭煲 3C 现已开始预售，将于 1 月 7 日 10:00 正式开售， 售价 199 元起 ： 1.6L：售价 199 元 3L：售价 229 元 4L：售价 259 元 米家电饭煲 3C 采用 0 氟涂层钛陶瓷胆 ，未检出氟化物，同时添加钛粒子、采用高温烧结工艺，杜绝有害涂层脱落风险；采用六层合金厚釜结构，从外到内依次为保温防护层、有机硅防锈层、导磁产热层、铝合金导热层、超硬耐磨层、0 氟钛陶瓷不粘层。 这款电饭煲搭配屏显菜单，内置精煮饭、快煮饭、煮粥、热饭、蛋糕、营养蒸、煲汤、保温共 8 种模式；使用快煮饭功能煮 1 杯米约 26 分钟即可完成，内胆",
+   "published_at": 1798893448.0,
+   "published_bj": "2027-01-02 20:37"
+  },
+  {
+   "id": "da383cfcc2e64047",
+   "source": "Solidot",
+   "title": "希腊禁止 15 岁以下儿童使用社媒的法律生效",
+   "url": "https://www.solidot.org/story?sid=86321",
+   "summary": "2027 年 1 月 1 日，希腊禁止 15 岁以下儿童使用社媒的法律正式生效。希腊成为欧盟第一个在全国范围对儿童实施社媒禁令的国家。根据希腊议会去年 10 月通过的法律，社媒平台有责任核实账户持有者是否已经年满 15 周岁，或是否将在该日历年内年满 15 周岁。希腊数字治理部长 Dimitris Papastergiou 表示，对于不到 15 岁的儿童，如果无法区分现实世界与数字世界，会开始成为一大问题。全球有很多国家都在寻求限制儿童和青少年使用社媒。专家和家长日益担忧社媒平台可能带来的潜在危害，尤其是允许用户无限滚动浏览内容的平台。澳大利亚于 2025 年 12 月实施了全球首个针对 16",
+   "published_at": 1798893344.0,
+   "published_bj": "2027-01-02 20:35"
+  },
+  {
+   "id": "3ce5a39db1c032a9",
+   "source": "cnBeta",
+   "title": "中国广电新视界流媒体电视上线 九地试点可免费收看24路频道",
+   "url": "https://www.cnbeta.com.tw/articles/movie/1593836.htm",
+   "summary": "由中国广电牵头运营的“新视界”流媒体电视平台正式开播，率先在9个省份落地试点，当地用户能够免费收看首批24路频道。首批试点覆盖北京、上海、江苏、浙江、广东、重庆、四川、新疆、河北9个省（自治区、直辖市）的有线电视网络。 阅读全文",
+   "published_at": 1798892428.0,
+   "published_bj": "2027-01-02 20:20"
+  },
+  {
+   "id": "e10fea9948d22059",
+   "source": "cnBeta",
+   "title": "奥特曼砸1.6亿造了个末日都能“睡大觉”的房子 带独立电网能囤56万升水",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593834.htm",
+   "summary": "我们还在担心 AI 会不会抢走自己的饭碗，奥尔特曼已经在考虑世界末日该怎么过了。独立电网、备用发电机、183 米深的水井，以及足够装下 56 万升水的储水罐。这份看起来像是给末日生存游戏玩家准备的物资清单，出自 OpenAI CEO 奥尔特曼的私人庄园改造计划。 阅读全文",
+   "published_at": 1798892338.0,
+   "published_bj": "2027-01-02 20:18"
+  },
+  {
+   "id": "9025077b908c90db",
+   "source": "Hacker News",
+   "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+   "url": "https://42-decks.vercel.app/",
+   "summary": "Article URL: https://42-decks.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=51159201 Points: 273 # Comments: 97",
+   "published_at": 1798891683.0,
+   "published_bj": "2027-01-02 20:08"
+  },
+  {
+   "id": "d8de68a4eb41a43b",
+   "source": "IT之家",
+   "title": "蔚来李斌“为闪充点赞”：称赞比亚迪的滑轨悬吊设计，还有理想、特来电及宁德时代巧克力换电站",
+   "url": "https://www.ithome.com/1/050/991.htm",
+   "summary": "IT之家 1 月 2 日消息，蔚来创始人、董事长兼 CEO 李斌今日发布视频，分享其东北行程中的充换电设施考察情况。 据介绍，他 1 月 1 日在哈尔滨盛能时代停车场看到了蔚来、宁德时代的换电站，以及比亚迪、理想、特来电的闪充与超快充设施，并直言“比亚迪闪充建得很快”“闪充体验很好”，并为所有建设充电桩、换电站的车企和运营商点赞。 李斌在视频中提到理想 500 千瓦的 5C 超充、特来电专为出租车运营建设的 30 根充电桩，以及宁德时代的“巧克力换电站”，也确认了蔚来第五代换电站在东北的首批布局。 在比亚迪闪充桩前，他特别称赞了比亚迪滑轨悬吊式的设计，“对于力气小的用户确实有效”—— 传统超快",
+   "published_at": 1798891512.0,
+   "published_bj": "2027-01-02 20:05"
+  },
+  {
+   "id": "65b404f54585b44f",
+   "source": "Hacker News",
+   "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+   "url": "https://data.pewdiepie.com/",
+   "summary": "Article URL: https://data.pewdiepie.com/ Comments URL: https://news.ycombinator.com/item?id=51159124 Points: 174 # Comments: 151",
+   "published_at": 1798891096.0,
+   "published_bj": "2027-01-02 19:58"
+  },
+  {
+   "id": "ac95d26a1956109f",
+   "source": "IT之家",
+   "title": "OPPO“灵感构图”AI 拍照辅助功能适配公布：Find X10、一加 16 已支持，Find X9 系列后续跟进",
+   "url": "https://www.ithome.com/1/050/990.htm",
+   "summary": "IT之家 1 月 2 日消息，据 OPPO 官方客服文档，截至 1 月 2 日，相机“灵感构图”功能的适配名单有 3 款机型在列： OPPO Find X10 、 OPPO Find X10 Pro Max 与 一加 16 。 适配计划方面，官方列出的后续机型为 OPPO Find X9、Find X9 Pro、Find X9s Pro、Find X9 Ultra（含卫星版与哈苏大地探索版），以及一加 15、一加 15T。 Reno 系列、A 系列、K 系列在官方机型表中均为空，如有更新以官方消息和版本更新动态为准。截至发稿，官方未公布上述机型的推送时间。 灵感构图是 ColorOS 17 引",
+   "published_at": 1798890711.0,
+   "published_bj": "2027-01-02 19:51"
+  },
+  {
+   "id": "16a7a849010e0059",
+   "source": "IT之家",
+   "title": "微软高管谈 AI 转型：不喜欢新工作方式的员工可以另谋出路，没人能保证十年后还有多少工作岗位",
+   "url": "https://www.ithome.com/1/050/989.htm",
+   "summary": "IT之家 1 月 2 日消息，据 Windows Latest 今日报道，微软面向约 6 万名员工推出的自愿离职计划迎来收尾，2026 年 12 月 31 日是接受该方案的员工在微软工作的最后一天。 而就在三周前，微软副董事长兼总裁布拉德 · 史密斯（Brad Smith）曾公开表示，不喜欢 AI 带来的新工作方式的员工可以另谋出路。 根据微软 2026 年 12 月 8 日年度股东大会实录，史密斯在被问及 AI 如何改变工作性质及其对劳动力市场的影响时表示，这是他走到哪里都会遇到的问题，微软的员工也不例外。 “工作岗位在变，微软的岗位也在变。我们希望员工知道公司要往哪里走、持何种立场。从某种",
+   "published_at": 1798889761.0,
+   "published_bj": "2027-01-02 19:36"
+  },
+  {
+   "id": "b13b1b3e7fbe8a8f",
+   "source": "IT之家",
+   "title": "我国首次开放动态标志申请，手机开机动画可作为商标注册",
+   "url": "https://www.ithome.com/1/050/987.htm",
+   "summary": "IT之家 1 月 2 日消息，据国家知识产权局消息，新修订的《中华人民共和国商标法》正式施行首日（2027 年 1 月 1 日），新升级的商标网上申请系统共收到商标注册申请 2066 件， 其中包含动态标志商标申请 35 件。 据官方定义，动态标志商标是指在时间维度上以连续运动、位置变化、形态变换等方式呈现，能够识别和区分商品或者服务来源的标志。 新商标法增加了动态标志作为可注册要素 ，官方称此举直接回应数字经济、智能终端、文娱传媒等领域商标注册的现实需求。据国家知识产权局新闻发言人、副局长芮文彪此前确认， 手机开机动画可以作为商标申请注册 。 这是我国 首次开放动态标志 的商标注册申请。此前",
+   "published_at": 1798889116.0,
+   "published_bj": "2027-01-02 19:25"
+  },
+  {
+   "id": "e2e99fb67839b7d6",
+   "source": "IT之家",
+   "title": "两年抱仨：OpenAI CEO 奥尔特曼与丈夫迎来第三个孩子，晒出一家五口合照",
+   "url": "https://www.ithome.com/1/050/986.htm",
+   "summary": "IT之家 1 月 2 日消息，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）当地时间 1 月 1 日在 Instagram 上宣布，他与丈夫奥利弗 · 马尔赫林（Oliver Mulherin）迎来了第三个孩子，是一名男孩。 奥尔特曼还晒出了一家五口的合照，并配文称：“我们的第三个小宝贝上周出生了，正好赶上圣诞节和全家人一起看《小鬼当家》！他的哥哥和姐姐都非常兴奋。感觉自己无比幸运。” 照片中，奥尔特曼和丈夫穿着印有红色汽车图案的同款睡衣，一家五口坐在客厅沙发上看电视。奥尔特曼怀中抱着刚出生不久的小儿子，另外两个孩子则依偎在丈夫身旁。 IT之家查询公开报道获悉，奥尔特曼曾明",
+   "published_at": 1798888929.0,
+   "published_bj": "2027-01-02 19:22"
+  },
   {
    "id": "57929ad2df8572c9",
    "source": "InfoQ中文",
@@ -13,6 +373,42 @@
    "published_bj": "2027-01-02 19:00"
   },
   {
+   "id": "e73b951fe4c6d512",
+   "source": "IT之家",
+   "title": "无限套娃：玩家成功在《GTA 6》里玩上《GTA 6》，用的是杰森家的电视",
+   "url": "https://www.ithome.com/1/050/984.htm",
+   "summary": "IT之家 1 月 2 日消息，据 Notebookcheck 今日报道，玩家 Dieison Play 借助一款名为 ViceBox 的 Mod，成功实现了在《GTA 6》里玩《GTA 6》的壮举，用的还是男主角杰森家里的电视。 要实现这一“套娃”操作，需要同时运行两份《GTA 6》。其中，PC 负责运行安装了 ViceBox Mod 的第三方重编译版《GTA 6》，另一份游戏则在索尼 PS5 主机上运行，随后通过 Elgato 视频采集卡将主机画面实时传输至杰森家中的电视。 从技术原理来看，ViceBox 修改了《GTA 6》内置的 Bink 2 视频播放系统，让游戏中的电视能够接收外部应用",
+   "published_at": 1798886998.0,
+   "published_bj": "2027-01-02 18:49"
+  },
+  {
+   "id": "e2dc5ab45a3df005",
+   "source": "Solidot",
+   "title": "Steam 用户使用 Linux 比例达到 4.4%",
+   "url": "https://www.solidot.org/story?sid=86319",
+   "summary": "Valve 公布的 2026 年 12 月 Steam 硬件和软件调查显示，玩家运行的操作系统中 Linux 比例达到了 4.4%，比前一个月增长 0.22%。Windows 操作系统的份额略微降至 93.20%，OSX 占 2.40%。英语仍然是最流行的语言，英语用户占 40.07%，其次是简体中文用户占 20.88%，俄语用户占 9.95%。Steam 玩家所用 PC 最流行配置是 16GB 内存，8 核 CPU，以及英伟达 GeForce RTX 3060 显卡和 8GB 显存。玩家使用英特尔 CPU 的比例占 52.21%。AMD 占 47.79%。",
+   "published_at": 1798886766.0,
+   "published_bj": "2027-01-02 18:46"
+  },
+  {
+   "id": "aaaaa7447ba17e2e",
+   "source": "IT之家",
+   "title": "无需越狱就能开启苹果 iOS 版微信灰度功能：开源工具 WCLab 因“强开”WeChat 云备份收到腾讯通知而下架",
+   "url": "https://www.ithome.com/1/050/982.htm",
+   "summary": "IT之家 1 月 2 日消息，开源项目 WCLab（微信实验室）开发者 huamidev 今日表示，因收到腾讯委托的律所通知，已下架该项目。截至IT之家发稿，WCLab 的 GitHub 仓库原地址已显示 404，无法访问。 根据该项目在 GitHub 上的介绍，该项目通过修改微信本地实验缓存，开启或关闭部分灰度测试功能，无需越狱、注入代码或重新签名微信，最低支持 iOS 16.0。除云备份外，该工具还可用于开启液态玻璃、首页右上角搜索、半屏相册、朋友圈个人页改版等功能。 2026 年 12 月 30 日，V2EX 用户 @Lentin 发帖分享了通过 WCLab 开启微信云备份入口的方法，不",
+   "published_at": 1798885260.0,
+   "published_bj": "2027-01-02 18:21"
+  },
+  {
+   "id": "3b810e38a667267b",
+   "source": "IT之家",
+   "title": "消息称 OPPO、荣耀阔折叠手机都是 3 月左右发布，无痕技术超越苹果 iPhone Duo",
+   "url": "https://www.ithome.com/1/050/981.htm",
+   "summary": "IT之家 1 月 2 日消息，博主 @智慧皮卡丘 今日爆料，OPPO 和荣耀两家阔折叠都是 3 月左右（发布），硬件层面配置接近，均为骁龙 8E6 系列芯片，搭载 200Mp 主摄 + 联名影像， 以及超越 iPhone Duo 的无痕技术 。 博主还透露，目前 OPPO 和荣耀都在测试软件层面的 UI 适配和 AI 交互。 IT之家注意到，博主 @数码闲聊站 去年底（2026 年 12 月 24 日）曾爆料，OPPO 阔折叠新机代号为“云雀”， 目前已开始试产 ，该机电池典型值 7000mAh±（额定双电芯 4560+2210=6770mAh）。 此外，OPPO 阔折叠拥有 2nm AI 旗",
+   "published_at": 1798884557.0,
+   "published_bj": "2027-01-02 18:09"
+  },
+  {
    "id": "50a7a5d738439c65",
    "source": "InfoQ中文",
    "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
@@ -20,6 +416,24 @@
    "summary": "点击查看原文>",
    "published_at": 1798884000.0,
    "published_bj": "2027-01-02 18:00"
+  },
+  {
+   "id": "6e1f817dd9e1def9",
+   "source": "Solidot",
+   "title": "女性也存在性高潮后的不应期",
+   "url": "https://www.solidot.org/story?sid=86318",
+   "summary": "不应期指的是性高潮后身体对进一步性刺激不再产生反应的一段时间。不应期在男性身上已得到充分证实，而性学研究人员在上世纪认为女性没有不应期，因此能连续多次达到性高潮。根据发表在《The Journal of Sexual Medicine》期刊上的一项研究，女性也有类似男性的不应期，在经常能达到性高潮的女性中，逾 94% 表示在经历一次性高潮后完全不愿意继续进行性活动。这段恢复时间从 30 分钟到 21 小时不等，平均超过 6 小时。如果性行为未达到性高潮就结束，那么恢复期会短得多，平均为 22 分钟。这项研究涉及了每月有 8-9 次性行为的 117 名印度女性。",
+   "published_at": 1798883962.0,
+   "published_bj": "2027-01-02 17:59"
+  },
+  {
+   "id": "e6da4eecdf44ef5d",
+   "source": "IT之家",
+   "title": "vivo Y700 Pro Max 手机四款配色公布：自带“手电筒”，1 月 5 日发布",
+   "url": "https://www.ithome.com/1/050/980.htm",
+   "summary": "IT之家 1 月 2 日消息，vivo Y700 Pro Max 手机今日在京东等平台上架并开启预约，新机的配色及内存规格已公布（以上市为准）。 配色： 磐石黑、云岭白、大地脉动、天山红 内存规格： 8GB+128GB、8GB+256GB、8GB+512GB、12GB+256GB 从官方预热信息来看，vivo Y700 Pro Max 采用天圆地方经典设计，主打防尘防水、续航、抗摔、通信等，背部除了环状闪光灯，还有一个类似“手电筒”的部件。 ▲ 磐石黑 ▲ 天山红 ▲ 大地脉动 ▲ 云岭白 根据官方预告，新机采用“5 大耐用科技”如下： 超耐摔微晶玻璃 + 航空铝金属中框 潜航防水架构 + 声",
+   "published_at": 1798883925.0,
+   "published_bj": "2027-01-02 17:58"
   },
   {
    "id": "9b2b0d63124ce3f0",
