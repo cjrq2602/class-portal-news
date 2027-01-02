@@ -1,0 +1,346 @@
+{
+ "type": "today",
+ "date": "2027-01-02",
+ "window": {
+  "start_ts": 1798819200.0,
+  "end_ts": 1798851600.0
+ },
+ "generated_at": 1798875245.9595394,
+ "generator": "action",
+ "news_count": 56,
+ "keywords": [
+  "ai",
+  "of",
+  "in",
+  "to",
+  "游戏",
+  "美国",
+  "grok",
+  "hn",
+  "is",
+  "一代"
+ ],
+ "points": [
+  {
+   "text": "【ai】IT之家 1 月 2 日消息，据英国《金融时报》1 月 1 日报道，即将出任美国众议院议长的民主党人哈基姆 · 杰弗里斯呼吁暂停 AI 研发",
+   "keyword": "ai",
+   "news_ids": [
+    "86c880e3411f22f8"
+   ],
+   "refs": [
+    {
+     "id": "86c880e3411f22f8",
+     "title": "全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/050/858.htm",
+     "published_at": 1798849634.0
+    }
+   ]
+  },
+  {
+   "text": "【ai】Article URL: https://arxiv",
+   "keyword": "ai",
+   "news_ids": [
+    "c8bd26583b7b5beb"
+   ],
+   "refs": [
+    {
+     "id": "c8bd26583b7b5beb",
+     "title": "Detecting speech without AI in just 18 KiB of C",
+     "source": "Hacker News",
+     "url": "https://arxiv.org/abs/2612.49265",
+     "published_at": 1798836843.0
+    }
+   ]
+  },
+  {
+   "text": "【in】I run a small checkout platform",
+   "keyword": "in",
+   "news_ids": [
+    "43c014ef3560701d"
+   ],
+   "refs": [
+    {
+     "id": "43c014ef3560701d",
+     "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+     "source": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51150910",
+     "published_at": 1798831336.0
+    }
+   ]
+  },
+  {
+   "text": "【游戏】IT之家 1 月 2 日消息，据外媒 insider-gaming 昨日（1 月 1 日）报道，《逃离塔科夫》（Escape from Tark",
+   "keyword": "游戏",
+   "news_ids": [
+    "2c2658a887c389c0"
+   ],
+   "refs": [
+    {
+     "id": "2c2658a887c389c0",
+     "title": "改名也躲不过开发商出手：《逃离塔科夫》单人游戏模组 Single Player Tarkov 宣布 1 月 14 日关站",
+     "source": "IT之家",
+     "url": "https://www.ithome.com/1/050/859.htm",
+     "published_at": 1798849921.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://openaudible",
+   "keyword": "",
+   "news_ids": [
+    "2d7f2cf180f0cd10"
+   ],
+   "refs": [
+    {
+     "id": "2d7f2cf180f0cd10",
+     "title": "OpenAudible has been discontinued",
+     "source": "Hacker News",
+     "url": "https://openaudible.org/",
+     "published_at": 1798851162.0
+    }
+   ]
+  },
+  {
+   "text": "特斯拉无人驾驶出租车Cybercab车门上的字样，远看很容易被认成《赛博朋克2077》的标志",
+   "keyword": "",
+   "news_ids": [
+    "05c82edeacd64786"
+   ],
+   "refs": [
+    {
+     "id": "05c82edeacd64786",
+     "title": "特斯拉Cybercab车门字样酷似《赛博朋克2077》标志 引发侵权争议",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1593752.htm",
+     "published_at": 1798848729.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://weirdstuff",
+   "keyword": "",
+   "news_ids": [
+    "6b8bb0561b80a59e"
+   ],
+   "refs": [
+    {
+     "id": "6b8bb0561b80a59e",
+     "title": "Weirdstuff Warehouse Reopens",
+     "source": "Hacker News",
+     "url": "https://weirdstuff.com/",
+     "published_at": 1798841860.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://fil-c",
+   "keyword": "",
+   "news_ids": [
+    "4045acc938c5976d"
+   ],
+   "refs": [
+    {
+     "id": "4045acc938c5976d",
+     "title": "Fil-C's Legacy Capability Models",
+     "source": "Hacker News",
+     "url": "https://fil-c.org/legacy_capability_models",
+     "published_at": 1798833792.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://microsoft",
+   "keyword": "",
+   "news_ids": [
+    "92c6258b39dacd72"
+   ],
+   "refs": [
+    {
+     "id": "92c6258b39dacd72",
+     "title": "TRELLIS.3",
+     "source": "Hacker News",
+     "url": "https://microsoft.github.io/TRELLIS.3/",
+     "published_at": 1798823218.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://shellzine",
+   "keyword": "",
+   "news_ids": [
+    "265a306cffcbd695"
+   ],
+   "refs": [
+    {
+     "id": "265a306cffcbd695",
+     "title": "Chongqing on Cyberpunk 35mm",
+     "source": "Hacker News",
+     "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+     "published_at": 1798821133.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://etbe",
+   "keyword": "",
+   "news_ids": [
+    "bedbdfd283471fc0"
+   ],
+   "refs": [
+    {
+     "id": "bedbdfd283471fc0",
+     "title": "6K Monitors",
+     "source": "Hacker News",
+     "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+     "published_at": 1798820784.0
+    }
+   ]
+  },
+  {
+   "text": "目前，约有1.7万颗在役卫星正运行在地球上空",
+   "keyword": "",
+   "news_ids": [
+    "863292729c6456dc"
+   ],
+   "refs": [
+    {
+     "id": "863292729c6456dc",
+     "title": "ETH 苏黎世启动“ArboSat”实验,探索用木材替代卫星铝结构",
+     "source": "cnBeta",
+     "url": "https://www.cnbeta.com.tw/articles/science/1593722.htm",
+     "published_at": 1798820068.0
+    }
+   ]
+  },
+  {
+   "text": "Article URL: https://vitez",
+   "keyword": "",
+   "news_ids": [
+    "ce0b95eff3bd5fb7"
+   ],
+   "refs": [
+    {
+     "id": "ce0b95eff3bd5fb7",
+     "title": "Functor, Applicative, Monad",
+     "source": "Hacker News",
+     "url": "https://vitez.me/functor-applicative-monad",
+     "published_at": 1798819209.0
+    }
+   ]
+  }
+ ],
+ "article": {
+  "title": "2027-01-02 新闻总结",
+  "paragraphs": [
+   {
+    "kind": "lead",
+    "text": "今天共收录 56 条新闻，来自 4 家媒体。把标题放在一起看，讨论主要集中在 AI、游戏、安全 这几个方向上，其余消息更像是零散补充。"
+   },
+   {
+    "kind": "section",
+    "heading": "AI",
+    "text": "先看「AI」。IT之家 1 月 2 日消息，据英国《金融时报》1 月 1 日报道，另有 29 条消息指向同一话题。这类进展更像是把已有能力往工程化落地推了一步，真正的分水岭在于成本和可靠性能不能同时压下来。",
+    "news_ids": [
+     "86c880e3411f22f8"
+    ],
+    "refs": [
+     {
+      "id": "86c880e3411f22f8",
+      "title": "全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/050/858.htm",
+      "published_at": 1798849634.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "游戏",
+    "text": "与此同时「游戏」。IT之家 1 月 2 日消息，据外媒 insider-gaming 昨日（1 月 1 日）报道，另有 2 条消息指向同一话题。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "2c2658a887c389c0"
+    ],
+    "refs": [
+     {
+      "id": "2c2658a887c389c0",
+      "title": "改名也躲不过开发商出手：《逃离塔科夫》单人游戏模组 Single Player Tarkov 宣布 1 月 14 日关站",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/050/859.htm",
+      "published_at": 1798849921.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "特斯拉Cybercab车门字样酷",
+    "text": "另一个值得注意的方向是「特斯拉Cybercab车门字样酷」。特斯拉无人驾驶出租车Cybercab车门上的字样。单看一条新闻容易高估影响，放到最近几周的脉络里，它更像是一个渐进变化中的节点。",
+    "news_ids": [
+     "05c82edeacd64786"
+    ],
+    "refs": [
+     {
+      "id": "05c82edeacd64786",
+      "title": "特斯拉Cybercab车门字样酷似《赛博朋克2077》标志 引发侵权争议",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593752.htm",
+      "published_at": 1798848729.0
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "heading": "卫星",
+    "text": "相比之下「卫星」。目前，约有1.7万颗在役卫星正运行在地球上空…。对读者来说，值得留意的不是结论本身，而是它背后哪些前提正在被改变。",
+    "news_ids": [
+     "863292729c6456dc"
+    ],
+    "refs": [
+     {
+      "id": "863292729c6456dc",
+      "title": "ETH 苏黎世启动“ArboSat”实验,探索用木材替代卫星铝结构",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/science/1593722.htm",
+      "published_at": 1798820068.0
+     }
+    ]
+   },
+   {
+    "kind": "glossary",
+    "items": [
+     {
+      "term": "AI",
+      "desc": "人工智能，让机器完成识别、生成、判断等原本需要人做的任务"
+     },
+     {
+      "term": "GPU",
+      "desc": "图形处理器，因为擅长大规模并行计算，成了 AI 训练的主力硬件"
+     },
+     {
+      "term": "无人机",
+      "desc": "不需要机上飞行员、靠远程或自主控制的飞行器"
+     },
+     {
+      "term": "新能源",
+      "desc": "相对煤炭石油而言的清洁能源，常见的是光伏、风电和储能"
+     },
+     {
+      "term": "开源",
+      "desc": "源代码公开，允许他人查看、修改并再分发"
+     }
+    ]
+   },
+   {
+    "kind": "outlook",
+    "text": "把这几条放在一起看，最值得跟踪的是 AI 和 游戏 两条线：一条决定技术能走多远，一条决定它多快能落到普通人的日常里。至于其他消息，可以先放进观察名单，等后续有更实的进展再判断。"
+   }
+  ],
+  "word_count": 530
+ },
+ "ai_enhanced": false,
+ "schema": 1,
+ "window_bj": {
+  "start": "2027-01-02 00:00",
+  "end": "2027-01-02 09:00"
+ }
+}
